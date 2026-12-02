@@ -8401,7 +8401,7 @@ function renderSpeciesExitTicket(sp, expert = getSpeciesExpert(sp)) {
       level: 'Secundaria',
       time: '5 min',
       title: 'Explica sin memorizar',
-      purpose: `Completa: “${sp.nombre} es importante porque…”.`,
+      purpose: `Complete: “${sp.nombre} es importante porque…”.`,
       prompts: [
         `Use una fecha o lugar: ${evidenceAnchor}.`,
         'Añada una evidencia observable de la imagen, mapa o ficha.',
@@ -8597,7 +8597,7 @@ function renderTimeBoxedLearningPath(sp, expert = getSpeciesExpert(sp)) {
       steps: [
         'Elija un dato directo: holotipo, datación, yacimiento, rasgo o tecnología.',
         'Formule una inferencia y marque su límite.',
-        'Completa el ticket de salida del nivel que corresponda.'
+        'Complete el ticket de salida del nivel que corresponda.'
       ],
       product: 'Producto: miniargumento dato → inferencia → cautela.'
     },
@@ -9628,7 +9628,7 @@ function renderBiogeo() {
       </div>
       ${statsBar}
       <div style="margin-top:16px">
-        <div class="biogeo-legend-label"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="5" height="4" rx="1"/><rect x="9" y="18" width="5" height="4" rx="1"/><rect x="17" y="18" width="5" height="4" rx="1"/><path d="M4.5 22v-4a7 7 0 0 1 15 0v4"/><line x1="12" y1="6" x2="12" y2="18"/></svg></span>&nbsp;Taxones representados · Haz clic en cualquier nombre para abrir su ficha</div>
+        <div class="biogeo-legend-label"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="2" width="6" height="4" rx="1"/><rect x="2" y="18" width="5" height="4" rx="1"/><rect x="9" y="18" width="5" height="4" rx="1"/><rect x="17" y="18" width="5" height="4" rx="1"/><path d="M4.5 22v-4a7 7 0 0 1 15 0v4"/><line x1="12" y1="6" x2="12" y2="18"/></svg></span>&nbsp;Taxones representados · Haga clic en cualquier nombre para abrir su ficha</div>
         <div class="biogeo-legend-grid">${legendGroups}</div>
       </div>
     </div>
@@ -9820,7 +9820,7 @@ function renderMatrix() {
         actionBar.innerHTML = `
             <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:0 0 10px;border-bottom:1px solid var(--border);margin-bottom:10px">
                 <span style="font-size:0.71rem;font-family:'JetBrains Mono',monospace;color:var(--text-hint);flex:1">
-                    Pulsa una fila para abrir la ficha completa · ${DB.length} taxones
+                    Pulse una fila para abrir la ficha completa · ${DB.length} taxones
                 </span>
                 <button type="button" class="exam-btn"
                         data-action="openPresentation"
@@ -10067,7 +10067,7 @@ function cmpOnModalOpen(force) {
     const res = document.getElementById('compareResult');
     if (res) res.innerHTML = `<div class="cmp-status-msg">
       <strong>⚠ Error al renderizar la comparación</strong>
-      ${escapeHtmlText(e.message)}. Prueba a recargar el archivo.
+      ${escapeHtmlText(e.message)}. Pruebe a recargar el archivo.
     </div>`;
   }
 }
@@ -12836,7 +12836,7 @@ function buildTeachingTemplateText(templateId) {
     'Fecha: ' + new Date().toISOString().slice(0,10),
     '',
     'INSTRUCCIONES',
-    'Completa cada apartado con evidencia visible en PaleoBot. Distingue siempre dato observado, inferencia e incertidumbre.',
+    'Complete cada apartado con evidencia visible en PaleoBot. Distinga siempre dato observado, inferencia e incertidumbre.',
     '',
     'APARTADOS'
   ];
@@ -13701,7 +13701,7 @@ function renderTeachingCenter() {
         try {
           const hist = window.PaleoBotV61?.loadAdaptiveHistory?.();
           if (!hist || Object.keys(hist).length === 0)
-            return '<p style="color:var(--text-sec);font-size:0.84rem;">Sin historial todavía. Completa al menos un quiz adaptativo.</p>';
+            return '<p style="color:var(--text-sec);font-size:0.84rem;">Sin historial todavía. Complete al menos un quiz adaptativo.</p>';
           const entries = Object.entries(hist)
             .map(([k,v]) => ({ key:k, rate: v.fail/((v.ok||0)+(v.fail||0)||1), total:(v.ok||0)+(v.fail||0) }))
             .filter(e => e.total > 0)
@@ -18812,7 +18812,7 @@ function renderTreeBuilder() {
         <div class="builder-help-step"><strong>Añada especies</strong>Elija taxones desde la lista izquierda o carga una hipótesis guía.</div>
         <div class="builder-help-step"><strong>Active el modo</strong>Pulse <em>Modo conectar</em>; el lienzo cambiará de color.</div>
         <div class="builder-help-step"><strong>Marque origen</strong>Haga clic o toque el primer nodo. Quedará señalado como <em>origen</em>.</div>
-        <div class="builder-help-step"><strong>Marca destino</strong>Haz clic o toca el segundo nodo para crear la arista. Después compara la hipótesis.</div>
+        <div class="builder-help-step"><strong>Marque destino</strong>Haga clic o toque el segundo nodo para crear la arista. Después compare la hipótesis.</div>
       </div>
     </section>
     <div class="builder-model-strip">
@@ -18891,7 +18891,7 @@ function builderSelectNode(id) {
     treeBuilderState.selected = treeBuilderState.selected === id ? null : id;
     const sp = DB_INDEX[id];
     _builderMsg(treeBuilderState.selected
-      ? `Nodo marcado: ${shortTaxonName(sp?.nombre || id)}. Pulsa “Modo conectar” para usarlo como origen.`
+      ? `Nodo marcado: ${shortTaxonName(sp?.nombre || id)}. Pulse “Modo conectar” para usarlo como origen.`
       : 'Selección cancelada.');
     refreshTreeBuilder();
     return;
@@ -18918,7 +18918,7 @@ function builderSelectNode(id) {
     treeBuilderState.selected = null;
   } else {
     treeBuilderState.selected = null;
-    _builderMsg('Origen cancelado. Elige de nuevo un nodo origen.');
+    _builderMsg('Origen cancelado. Elija de nuevo un nodo origen.');
   }
   refreshTreeBuilder();
 }
@@ -18936,9 +18936,9 @@ function builderConnectSelected() {
     _builderMsg('Modo conectar desactivado.');
   } else if (treeBuilderState.selected) {
     const sp = DB_INDEX[treeBuilderState.selected];
-    _builderMsg(`Modo conectar activo. Origen: ${shortTaxonName(sp?.nombre || treeBuilderState.selected)}. Haz clic en el destino.`);
+    _builderMsg(`Modo conectar activo. Origen: ${shortTaxonName(sp?.nombre || treeBuilderState.selected)}. Haga clic en el destino.`);
   } else {
-    _builderMsg('Modo conectar activo. Haz clic en el nodo origen y después en el destino.');
+    _builderMsg('Modo conectar activo. Haga clic en el nodo origen y después en el destino.');
   }
   refreshTreeBuilder();
 }
@@ -19268,7 +19268,7 @@ function runDatingMethod(method) {
 
 function renderDatingResult() {
   const site = DATING_SITES[datingState.site];
-  if (!datingState.method) return `<div class="dating-result-card"><h3>Elige un método</h3><p style="font-size:0.82rem;color:var(--text-sec)">Piensa primero en la antigüedad aproximada, el material disponible y el rango útil de cada técnica.</p></div>`;
+  if (!datingState.method) return `<div class="dating-result-card"><h3>Elija un método</h3><p style="font-size:0.82rem;color:var(--text-sec)">Piense primero en la antigüedad aproximada, el material disponible y el rango útil de cada técnica.</p></div>`;
   const method = DATING_METHODS[datingState.method];
   const inRange = site.age >= method.min && site.age <= method.max;
   const allowed = site.allowed.includes(datingState.method);
@@ -19338,7 +19338,7 @@ const SOCRATIC_REFUTATIONS = {
 
 /** Mensajes de guía para cada acto socrático */
 const SOCRATIC_PROMPTS = {
-  0: '¿Qué tipo de evidencia emplearías para defender esta tesis? Identifica al menos una evidencia directa y una limitación conocida.',
+  0: '¿Qué tipo de evidencia emplearía para defender esta tesis? Identifique al menos una evidencia directa y una limitación conocida.',
   1: 'Redacta su argumento principal en 3–5 frases. Incluye: qué afirmas, qué evidencia lo respalda y qué cautela añadirías.',
   2: '¿Resiste su argumento la refutación presentada? Evalúa la solidez de su tesis (1 = se derrumba, 4 = se mantiene con matices).'
 };
@@ -19429,7 +19429,7 @@ function renderSocraticDebateModal(debateId) {
       </div>
       <p class="socratic-prompt">${escapeHtmlText(SOCRATIC_PROMPTS[0])}</p>
       <textarea class="socratic-textarea" id="soc-prep-${escapeHtmlAttr(debateId)}"
-        placeholder="Escribe aquí qué evidencias usarías y qué limitaciones reconoces…"
+        placeholder="Escriba aquí qué evidencias usaría y qué limitaciones reconoce…"
         aria-label="Campo de preparación del argumento">${escapeHtmlText(st.prep || '')}</textarea>
       <p class="socratic-hint">Referencias disponibles: ${(debate.refs || []).map(r => `${r.a} (${r.y})`).join('; ') || '—'}</p>
       <div class="socratic-nav">
@@ -19638,7 +19638,7 @@ function renderSocraticView() {
         </div>
 
         <div class="socratic-toggle-row" style="margin-top:12px">
-          <span style="font-size:0.75rem;color:var(--text-hint);font-family:var(--font-mono)">Elige su tesis y entra en modo socrático:</span>
+          <span style="font-size:0.75rem;color:var(--text-hint);font-family:var(--font-mono)">Elija su tesis y entre en modo socrático:</span>
           <div style="display:flex;gap:8px">
             <button type="button" class="socratic-toggle-btn"
                     data-soc-open="${escapeHtmlAttr(item.id)}" data-soc-thesis="A"
@@ -20031,7 +20031,7 @@ function _buildStratSVG(profile) {
 /** Construye el panel de detalle de la capa seleccionada */
 function _buildStratDetail(profile) {
   if (!_stratState.selectedLayer) {
-    return `<div class="strat-detail-empty">← Selecciona una capa del perfil para ver sus datos estratigráficos, método de datación y pregunta de razonamiento.</div>`;
+    return `<div class="strat-detail-empty">← Seleccione una capa del perfil para ver sus datos estratigráficos, método de datación y pregunta de razonamiento.</div>`;
   }
 
   const layer = profile.layers.find(l => l.id === _stratState.selectedLayer);
@@ -20818,7 +20818,7 @@ function _buildIntrogSVG() {
 /** Construye el panel lateral de detalle del evento seleccionado */
 function _buildIntrogPanel() {
   if (!_introgState.selectedEvent) {
-    return `<div class="introg-panel-empty">← Pulsa una flecha del diagrama para ver el detalle del evento de introgresión: porcentaje de herencia, período temporal y rasgos adaptativos asociados.</div>`;
+    return `<div class="introg-panel-empty">← Pulse una flecha del diagrama para ver el detalle del evento de introgresión: porcentaje de herencia, período temporal y rasgos adaptativos asociados.</div>`;
   }
   const ev = INTROGRESSION_EVENTS.find(e => e.id === _introgState.selectedEvent);
   if (!ev) return '';

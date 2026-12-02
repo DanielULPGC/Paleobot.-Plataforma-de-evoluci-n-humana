@@ -100,10 +100,10 @@
     const visited = [...visitedIds];
     // Pregunta por conjunto de vistas de mayor nivel
     if (visited.includes('constructor')) {
-      return '¿Qué decisiones de agrupamiento de tu árbol hipotético cambiarías ahora que has explorado más vistas? ¿Qué evidencia haría falta para resolver las incertidumbres que identificaste?';
+      return '¿Qué decisiones de agrupamiento de su árbol hipotético cambiaría ahora que ha explorado más vistas? ¿Qué evidencia haría falta para resolver las incertidumbres que identificaste?';
     }
     if (visited.includes('socratico') && visited.includes('debates')) {
-      return '¿Ha cambiado tu argumento inicial tras explorar las vistas de debate y razonamiento socrático? Escribe tu posición final en formato AERC (afirmación, evidencia, razonamiento, cautela).';
+      return '¿Ha cambiado su argumento inicial tras explorar las vistas de debate y razonamiento socrático? Escriba su posición final en formato AERC (afirmación, evidencia, razonamiento, cautela).';
     }
     if (visited.includes('genomica') && visited.includes('introgresion')) {
       return '¿Cómo combinarías la evidencia morfológica y la genómica para argumentar si neandertales y denisovanos eran "especies distintas" o "poblaciones diferenciadas"? ¿Qué criterio de especie usarías?';
@@ -145,7 +145,7 @@
         <div class="pb-ssm-header">
           <div class="pb-ssm-header-text">
             <h2 id="ssm-title">Síntesis de sesión</h2>
-            <p class="pb-ssm-subtitle">Resumen pedagógico de tu exploración en PaleoBot</p>
+            <p class="pb-ssm-subtitle">Resumen pedagógico de su exploración en PaleoBot</p>
           </div>
           <button type="button" class="pb-ssm-export-btn" id="ssmExportBtn"
             aria-label="Exportar síntesis de sesión como archivo de texto">
@@ -155,7 +155,7 @@
         <div id="pb-ssm-body">
           <!-- Contenido generado dinámicamente en cada apertura -->
           <p class="pb-ssm-empty">Aún no hay vistas exploradas en esta sesión.<br>
-            <small>Navega por el atlas y vuelve aquí para ver tu resumen.</small>
+            <small>Navegue por el atlas y vuelva aquí para ver su resumen.</small>
           </p>
         </div>
       </div>`;
@@ -174,7 +174,7 @@
     if (visitedArr.length === 0) {
       body.innerHTML = `<p class="pb-ssm-empty">
         Aún no has explorado ninguna vista en esta sesión.<br>
-        <small>Navega por el atlas y vuelve aquí para ver tu resumen.</small>
+        <small>Navegue por el atlas y vuelva aquí para ver su resumen.</small>
       </p>`;
       return;
     }
@@ -262,7 +262,7 @@
         </h3>
         <blockquote class="pb-ssm-synthesis-q">${_esc(synthesis)}</blockquote>
         <p class="pb-ssm-synthesis-hint">
-          Escribe tu respuesta en tu cuaderno o en el campo de notas del atlas
+          Escriba su respuesta en su cuaderno o en el campo de notas del atlas
           antes de exportar este resumen.
         </p>
       </section>`;

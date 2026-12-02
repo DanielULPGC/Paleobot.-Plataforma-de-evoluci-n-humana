@@ -1153,6 +1153,84 @@
       "evidence": "Captura y verificar_repo.py.",
       "impact": "Solo texto visible.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "7163c76c23b35d7061f0551e38376a0c1dac964e8cc9bd57d8924eff88a3fc4b",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "d86327bed6b0b4f19c4b08c1031d49a08d761aa5445a591e08f9db5a4f6553ff",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/044-script.js",
+      "import_sha256": "b5e34270c22832569807d0a8cb0cc21a0a0b9c1513fbf95dac7c9ebb2c7b4057",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/044-script.js.snapshot",
+      "previous_sha256": "ee4ed8d3f4b79d43395dc99acc955221b0bcffd39d8bd937b208e4fa99c2dda1",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/assets/js/80-features/044-script.js.snapshot",
+      "corrected_sha256": "28e3285cebd1cd3360c854eee877dbaaa0baedb439cdf59e874a74316dda5293",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/045-script.js",
+      "import_sha256": "37b330a3a0c6df384f2861ec7fa062f44e2e706ef9244832889e39771183101b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/045-script.js.snapshot",
+      "previous_sha256": "8bb3b47836ccd5ea07d5d3a51864f0d108b75c73c4b020f805975d0e4c1b249f",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/assets/js/80-features/045-script.js.snapshot",
+      "corrected_sha256": "0a2a321282c5394ebd21c1bfcac5f8e7c3595ae507f46b7f11b778fb913dcc83",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/058-script.js",
+      "import_sha256": "dfd49377212aada7281edc1394be98118461475ce1d790f5a27edec7aff42a35",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/058-script.js.snapshot",
+      "previous_sha256": "d3f82f4f7975b29c1e55f35a9e21c561e7a9b8cd980639aa651de9d097098113",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/assets/js/80-features/058-script.js.snapshot",
+      "corrected_sha256": "efb9b2ea3ed15340e56ea6bbae91700d0407d7e44c522927dffdc7086962145a",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/060-script.js",
+      "import_sha256": "4a1d670085c9ad7c45366c7b26e4dda06c6d41e7aad8b0e0f48a569465a36337",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/060-script.js.snapshot",
+      "previous_sha256": "a1a9bd21f815d28d9822b371bae48e710d0a7e400930dd3cb332e2fdb2bd66ef",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/assets/js/80-features/060-script.js.snapshot",
+      "corrected_sha256": "5e2776dc814d2dc4e94d31a3b7dbf4e60ef7d2815eefdaf494259d21ffcfa343",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "f1f13a3561fd68f392cac60798a509b6459a343e6a3dcaad2cfc50738ac858e6",
+      "previous_snapshot": "docs/historial/PB_GH_11r/atlas/index.html.snapshot",
+      "corrected_sha256": "0979db4371b5786a1ab5c1b085564a7f3a8de02913057d04f3acfe46aa8e1d5d",
+      "change": "Restos de segunda persona del singular (tú) en textos de interfaz pasan a trato de usted (imperativos, posesivos y condicionales).",
+      "reason": "M-4: trato uniforme de usted en un recurso para el DEA; continuación de la Tanda 5.",
+      "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
+      "impact": "Solo texto visible.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

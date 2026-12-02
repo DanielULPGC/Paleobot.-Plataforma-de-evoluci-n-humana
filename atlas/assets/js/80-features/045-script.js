@@ -468,7 +468,7 @@
                         font-family:var(--font-mono);white-space:nowrap;">Esc</kbd>
           </div>
           <p id="gs-help" style="font-size:0.72rem;color:var(--text-sec);margin:6px 2px 0;">
-            Busca entre taxones, vistas y términos del glosario. ↑↓ para navegar · Enter para abrir.
+            Busque entre taxones, vistas y términos del glosario. ↑↓ para navegar · Enter para abrir.
           </p>
         </div>
         <div id="gs-listbox" role="listbox" aria-label="Resultados de búsqueda"
