@@ -35,7 +35,7 @@
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 
   var escena = new THREE.Scene();
-  escena.fog = new THREE.Fog(0x0b1626, 10, 17.5);
+  escena.fog = new THREE.Fog(0x3d4d3c, 10, 18);
   var camara = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
   camara.position.set(0, 1.4, 13);
   camara.lookAt(0, 0, 0);
@@ -84,7 +84,7 @@
 
   // Estratos: anillos en las marcas de la escala y bandas alternas muy tenues.
   var MARCAS = [[0, 'presente'], [0.1, '100 ka'], [0.5, '500 ka'], [1, '1 Ma'], [2, '2 Ma'], [4, '4 Ma'], [7, '7 Ma'], [15, '15 Ma'], [23, '23 Ma']];
-  var lineaMat = new THREE.LineBasicMaterial({ color: 0xe9dcc0, transparent: true, opacity: 0.22, fog: true });
+  var lineaMat = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, fog: true });
   MARCAS.forEach(function (mk, i) {
     var pts = [];
     for (var k = 0; k <= 96; k++) { var a = k / 96 * Math.PI * 2; pts.push(new THREE.Vector3(Math.sin(a) * (RADIO + 0.35), yDe(mk[0]), Math.cos(a) * (RADIO + 0.35))); }
@@ -92,7 +92,7 @@
     if (i < MARCAS.length - 1 && i % 2 === 1) {
       var yA = yDe(MARCAS[i + 1][0]), yB = yDe(mk[0]);
       var banda = new THREE.Mesh(new THREE.CylinderGeometry(RADIO + 0.35, RADIO + 0.35, yB - yA, 96, 1, true),
-        new THREE.MeshBasicMaterial({ color: 0xe9dcc0, transparent: true, opacity: 0.035, side: THREE.DoubleSide, depthWrite: false, fog: true }));
+        new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.04, side: THREE.DoubleSide, depthWrite: false, fog: true }));
       banda.position.y = (yA + yB) / 2;
       corona.add(banda);
     }
