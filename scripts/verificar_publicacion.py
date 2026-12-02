@@ -113,6 +113,16 @@ def verify(root: Path = ROOT, *, http: bool = True, prefix: str = PREFIX):
     actual = hashlib.sha256((root / "index.html").read_bytes()).hexdigest()
     main_matches = actual == expected
     if not main_matches:
+        # Una corrección registrada puede cambiar la entrada si conserva el original (como en verificar_repo.py).
+        ultima = None
+        for nombre in sorted((root / "provenance").glob("PB_GH_*_CORRECCIONES.json")):
+            for c in json.loads(nombre.read_text(encoding="utf-8")).get("corrections", []):
+                if c.get("path") == "index.html":
+                    ultima = c
+        if ultima and ultima.get("import_sha256") == expected and ultima.get("corrected_sha256") == actual:
+            original = root / ultima.get("snapshot", "")
+            main_matches = original.is_file() and hashlib.sha256(original.read_bytes()).hexdigest() == expected
+    if not main_matches:
         issues.append({"source": "index.html", "reason": "wrong_main_entry",
                        "expected_sha256": expected, "actual_sha256": actual})
     nojekyll = (root / ".nojekyll").is_file()
