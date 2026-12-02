@@ -293,7 +293,7 @@
           </button>`).join('')}
       </div>
       <p class="exam-hint" style="font-size:0.75rem;color:var(--text-sec);margin-top:12px;">
-        ${q.sp ? `<em>${escSafe(q.sp)}</em> · ` : ''}Las preguntas se ajustan a tus respuestas anteriores
+        ${q.sp ? `<em>${escSafe(q.sp)}</em> · ` : ''}Las preguntas se ajustan a sus respuestas anteriores
       </p>`;
     // Focus en primera opción
     requestAnimationFrame(() => {

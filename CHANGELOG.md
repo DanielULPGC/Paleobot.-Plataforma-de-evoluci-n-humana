@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Trato de usted: restos en el atlas · 02/12/2026
+
+- 33 textos de interfaz que seguían en «tú» (imperativos, posesivos y condicionales) pasan a «usted» en `atlas/index.html`, `002-script.js`, `044`, `045`, `058` y `060`.
+- Se dejan sin tocar comentarios de código, mensajes de depuración y descriptores de nivel en tercera persona.
+- Estado previo en `docs/historial/PB_GH_11r/`.
+
 ## Flecha de la cronología y buscador en teléfono · 28/11/2026
 
 - La flecha de cada ficha de la lista pasa a la esquina de la tarjeta en pantallas estrechas (antes caía sola en una fila propia).

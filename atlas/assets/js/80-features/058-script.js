@@ -66,7 +66,7 @@
        ───────────────────────────────────────────────────────────────── */
 
     timeline: {
-      preguntaActivacion: '¿Cuántas especies de homininos han existido de forma simultánea? Elige dos taxones del atlas y comprueba si realmente coincidieron en el tiempo.',
+      preguntaActivacion: '¿Cuántas especies de homininos han existido de forma simultánea? Elija dos taxones del atlas y comprueba si realmente coincidieron en el tiempo.',
       objetivoCognitivo: 'Identificar y ordenar cronológicamente los principales taxones homininos situando apariciones, extinciones y solapamientos temporales',
       nivelBloom: 1, // Recordar → Comprender
       prerequisitos: [],
@@ -295,7 +295,7 @@
     },
 
     debates: {
-      preguntaActivacion: '¿Cuál es la diferencia entre una hipótesis fuerte y una especulación en ciencia? Elige una controversia del atlas y clasifica cada argumento.',
+      preguntaActivacion: '¿Cuál es la diferencia entre una hipótesis fuerte y una especulación en ciencia? Elija una controversia del atlas y clasifica cada argumento.',
       objetivoCognitivo: 'Evaluar argumentos científicos distinguiendo consenso, hipótesis robusta y especulación según el tipo y la cantidad de evidencia disponible',
       nivelBloom: 5, // Evaluar
       prerequisitos: ['phylo', 'revisiones'],
