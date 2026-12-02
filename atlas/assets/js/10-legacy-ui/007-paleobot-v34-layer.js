@@ -6,7 +6,7 @@
   const V34_BLOCK_COVERS = {
     taxonomia: {
       label:'Taxonomía',
-      image:'https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_afarensis_skull_-_Naturmuseum_Senckenberg_-_DSC02102.JPG?width=1200',
+      image:'assets/media/landing/hero.jpg',
       title:'Ordenar linajes y tiempos',
       copy:'Cronología, cladogramas y revisiones antes de pasar al territorio.'
     },
