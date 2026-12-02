@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## El atlas queda solo en claro · 02/12/2026
+
+- Decisión de la titular tras medir un modo oscuro de prueba: con los tokens en oscuro, axe dio entre 28 y 328 fallos de contraste por vista en las 30 vistas del atlas, por unos 1 460 colores claros fijos del código heredado. Se deshizo la prueba y se documenta la decisión en `atlas-sistema.css` § 1 (auditoría visual, V-3). El DEA, el recorrido y la consulta ligera siguen el modo oscuro del sistema.
+
 ## Auditoría visual: arreglos y opción A (verde oliva) · 02/12/2026
 
 Informe: `auditorias/paleobot-auditoria-visual-2026-12-02.md` (proyecto). Decisión de la titular: arreglar y adoptar la opción A.
