@@ -56,17 +56,17 @@ body.pb-v50-unified .modal-content .exam-btn:not(.linked) {
    cajón, presentación) siguen oscuras (pasarlas a papel es L3). Sus tokens son los del oscuro de
    «Azul profundo y arena» (contrastes ya medidos en SISTEMA.md § 6), con nombre propio para que no dependan de
    prefers-color-scheme:
-     --pizarra #0f1a28 · --pizarra-2 #16243a · --pizarra-3 #1c2c44        (fondos)
+     --pizarra #1c261d · --pizarra-2 #243026 · --pizarra-3 #2b382c        (fondos)
      --sobre-pizarra #eae6da (14,04:1 sobre --pizarra; 11,27:1 sobre --pizarra-3)
-     --sobre-pizarra-2 #b8c2cf (9,72:1 / 7,81:1) · --pizarra-acento #7cc4d8 (8,96:1 / 7,20:1; texto
-     --pizarra sobre él 8,96:1) · --pizarra-borde #2c3d56 (decorativo) · --pizarra-borde-control #7a8aa0
+     --sobre-pizarra-2 #c3cbbf (9,38:1 / 8,27:1) · --pizarra-acento #7cc4d8 (7,99:1 / 7,04:1; texto
+     --pizarra sobre él 7,99:1; verde profundo, opción A del 02-12-2026) · --pizarra-borde #3b4a3c (decorativo) · --pizarra-borde-control #869484
      (4,98:1 / 4,00:1) · --foco-pizarra #f2b04a (9,25:1 sobre --pizarra; 7,42:1 sobre --pizarra-3). El --foco claro #9a4f00 da 2,9:1 sobre pizarra: por eso
      las superficies oscuras usan --foco-pizarra.
    Contrastes calculados con la fórmula WCAG 2.x (cr.py de la T2, ver informe). */
 :root:root {
-  --pizarra: #0f1a28; --pizarra-2: #16243a; --pizarra-3: #1c2c44;
-  --sobre-pizarra: #eae6da; --sobre-pizarra-2: #b8c2cf; --pizarra-acento: #7cc4d8;
-  --pizarra-borde: #2c3d56; --pizarra-borde-control: #7a8aa0; --foco-pizarra: #f2b04a;
+  --pizarra: #1c261d; --pizarra-2: #243026; --pizarra-3: #2b382c;
+  --sobre-pizarra: #eae6da; --sobre-pizarra-2: #c3cbbf; --pizarra-acento: #7cc4d8;
+  --pizarra-borde: #3b4a3c; --pizarra-borde-control: #869484; --foco-pizarra: #f2b04a;
   /* Escala de dato del atlas (DIRECCION § 2.6): rótulo de eje/leyenda y cifra destacada. */
   --t-dato: .8125rem;  /* 13 px (antes 12): mínimo de rótulos de dato, ejes, leyendas y celdas densas */
   --t-cifra: 2rem;    /* 32 px: cifra destacada */
@@ -181,15 +181,17 @@ html body.pb-v50-unified { background: var(--papel) !important; color: var(--tin
    local, sin descarga: «Playfair Display» → Lexend (mismo archivo de assets/fuentes/); «Source Sans 3» y
    «JetBrains Mono» → fuentes del sistema por local(); si ninguna existe, la regla se descarta y se usa la
    pila de respaldo de cada declaración. */
+/* Identidad «Estrato» (02-12-2026): «Playfair Display» → Source Serif 4 y «JetBrains Mono» → IBM Plex Mono (locales, OFL),
+   para que los rótulos y SVG heredados que escriben esas familias salgan con la letra de titular y de dato del sistema. */
 @font-face {
   font-family: "Playfair Display";
-  src: url("../../../../assets/fuentes/lexend-latin.woff2") format("woff2");
-  font-weight: 100 900; font-style: normal; font-display: swap;
+  src: url("../../../../assets/fuentes/source-serif-4-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: "Playfair Display";
-  src: url("../../../../assets/fuentes/lexend-latin.woff2") format("woff2");
-  font-weight: 100 900; font-style: italic; font-display: swap;
+  src: url("../../../../assets/fuentes/source-serif-4-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 900; font-style: italic; font-display: swap;
 }
 @font-face {
   font-family: "Source Sans 3";
@@ -198,8 +200,13 @@ html body.pb-v50-unified { background: var(--papel) !important; color: var(--tin
 }
 @font-face {
   font-family: "JetBrains Mono";
-  src: local("Segoe UI"), local("SegoeUI"), local(".SF NS"), local("SF Pro Text"), local("Roboto"), local("Helvetica Neue"), local("Ubuntu"), local("Cantarell"), local("Noto Sans"), local("DejaVu Sans"), local("Liberation Sans"), local("Arial");
-  font-weight: 100 900; font-display: swap;
+  src: url("../../../../assets/fuentes/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 100 450; font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../../../../assets/fuentes/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 451 900; font-display: swap;
 }
 /* Controles: la pila de lectura (los botones no heredan la familia). Tamaño del agente de usuario
    (13,33 px) → --t-xs; campos → --t-m (≥ 16 px evita el zoom automático en iOS). Especificidad 0: toda

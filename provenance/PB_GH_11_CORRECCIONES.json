@@ -1296,6 +1296,45 @@
       "evidence": "Capturas a 390 y 1366 px, axe, verificar_repo.py y pruebas.",
       "impact": "Solo presentación (y un texto en el caso de «Avance»).",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "273b30f86ebaf9ab03531a58b3882b120b0688d924dfb2a8a617605309a49605",
+      "previous_snapshot": "docs/historial/PB_GH_11u/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "8d6f442e2eadf56b8a22a8ac4448a4ceaa695554f423317b124641f51558ac19",
+      "change": "Subtema oscuro del recorrido en verde profundo (#1c261d, #243026, #2b382c y tintas y bordes ajustados), como el modo oscuro de la base.",
+      "reason": "Decisión de la titular (02-12-2026): arreglos de la auditoría visual y opción A (verde oliva como color de marca y un único oscuro verde).",
+      "evidence": "auditorias/paleobot-auditoria-visual-2026-12-02.md; capturas, axe, verificar_repo.py y pruebas.",
+      "impact": "Presentación (color, letra) y un rótulo retirado.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "d86327bed6b0b4f19c4b08c1031d49a08d761aa5445a591e08f9db5a4f6553ff",
+      "previous_snapshot": "docs/historial/PB_GH_11u/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "d0acf138a9e77ec859dc7ac674977e4987431d39eb3f4d0ead1ef35167cca963",
+      "change": "Se retira el rótulo suelto «clicable» del mapa regional de África.",
+      "reason": "Decisión de la titular (02-12-2026): arreglos de la auditoría visual y opción A (verde oliva como color de marca y un único oscuro verde).",
+      "evidence": "auditorias/paleobot-auditoria-visual-2026-12-02.md; capturas, axe, verificar_repo.py y pruebas.",
+      "impact": "Presentación (color, letra) y un rótulo retirado.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "862dcf750971c659b6467259c7382933e6320786937f35a1e8178319f6cf00d4",
+      "previous_snapshot": "docs/historial/PB_GH_11u/ligera/index.html.snapshot",
+      "corrected_sha256": "455ce910808626807439321653bdd13b5eb97a15a30556b6f23a425754d2684a",
+      "change": "Regenerada con el modo oscuro en verde profundo y la cabecera en verde oliva; contenido y datos idénticos.",
+      "reason": "Decisión de la titular (02-12-2026): arreglos de la auditoría visual y opción A (verde oliva como color de marca y un único oscuro verde).",
+      "evidence": "auditorias/paleobot-auditoria-visual-2026-12-02.md; capturas, axe, verificar_repo.py y pruebas.",
+      "impact": "Presentación (color, letra) y un rótulo retirado.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

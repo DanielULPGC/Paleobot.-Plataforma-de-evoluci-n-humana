@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## Auditoría visual: arreglos y opción A (verde oliva) · 02/12/2026
+
+Informe: `auditorias/paleobot-auditoria-visual-2026-12-02.md` (proyecto). Decisión de la titular: arreglar y adoptar la opción A.
+- **Opción A:** el verde oliva (#3d4d3c) pasa a ser el color de marca en las bandas de cabecera (portada del atlas, barra de salto, DEA, consulta ligera); el interior sigue en arena. Un único oscuro verde profundo (#1c261d, #243026, #2b382c) sustituye a la pizarra azul en el modo oscuro de la base, el recorrido y la barra del atlas. Contrastes recalculados (tinta 12,5:1; acento 8,0:1; borde de control 4,9:1 sobre el fondo oscuro); la comprobación de contraste del verificador pasa.
+- **V-4:** «Playfair Display» se resuelve a Source Serif 4 y «JetBrains Mono» a IBM Plex Mono (antes a Lexend y a una sin serifa del sistema).
+- **V-5 y V-6:** suelo de 13 px en insignias y rótulos de África, clima y mapa; rótulos SVG del clima con mínimo de 12; en teléfono, el mapa regional de África muestra solo los números, más grandes, y remite a la lista.
+- **V-7:** se retira el rótulo suelto «clicable». **V-8:** una sola etiqueta de incertidumbre («Debatida») por tarjeta.
+- Pendiente: modo oscuro del atlas (V-3), peso y hosts externos (V-9, V-10), pruebas en dispositivos reales (V-12).
+- Estados previos en `docs/historial/PB_GH_11u/`.
+
 ## Portada: tonos y tipología de la portada 3D anterior con la tabla de rangos · 02/12/2026
 
 Decisión de la titular: mantener los tonos y la tipología de la portada 3D anterior, combinados con la idea actual.

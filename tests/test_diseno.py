@@ -118,7 +118,7 @@ class DisenoPBGH10(unittest.TestCase):
 
     def test_rechaza_proyeccion_oscura_que_hereda_tinta_clara(self):
         # A1 de la verificación independiente: el bloque oscuro de .proyeccion no redefinía --tinta-2.
-        self.editar('assets/paleobot-base.css','--tinta-2: #cdd6e0; ','')
+        self.editar('assets/paleobot-base.css','--tinta-2: #d3dacf; ','')
         self.assertFalse(self.result(CONTRASTE))
 
     def test_rechaza_foco_sin_contraste_en_oscuro(self):

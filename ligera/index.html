@@ -92,27 +92,27 @@
 /* Color · oscuro (se puede forzar el claro con data-tema="claro" en <html>) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
-    --papel: #0f1a28;
-    --superficie: #16243a;
-    --hundido: #1c2c44;
+    --papel: #1c261d;
+    --superficie: #243026;
+    --hundido: #2b382c;
     --tinta: #eae6da;
-    --tinta-2: #b8c2cf;
-    --tinta-3: #9fadbd;
+    --tinta-2: #c3cbbf;
+    --tinta-3: #a6b0a2;
     --acento: #7cc4d8;
     --acento-fuerte: #b5e2ee;
-    --sobre-acento: #0f1a28;
-    --acento-suave: #1a3a48;
+    --sobre-acento: #1c261d;
+    --acento-suave: #1f3a3c;
     --debatida: #f4d27a;
     --debatida-fondo: #3a3220;
     --bien: #8fd19e;
     --bien-fondo: #1f3324;
     --mal: #ff9d8f;
     --mal-fondo: #3d2320;
-    --borde: #2c3d56;
-    --borde-control: #7a8aa0;
+    --borde: #3b4a3c;
+    --borde-control: #869484;
     --foco: #f2b04a;
-    --tierra: #27374d;
-    --mar: #12253a;
+    --tierra: #2e3c30;
+    --mar: #16252b;
     --sombra-flotante: 0 4px 16px rgba(0, 0, 0, .5);
   }
 }
@@ -128,7 +128,7 @@
   :root:not([data-tema="claro"]).proyeccion,
   :root:not([data-tema="claro"]) .proyeccion {
     /* Toda tinta que .proyeccion (claro) redefine se redefine aquí: si no, el oscuro heredaría la del claro. */
-    --papel: #09121e; --tinta: #f7f6f2; --tinta-2: #cdd6e0; --tinta-3: #b4c0cd; --borde: #7a8aa0;
+    --papel: #141c15; --tinta: #f7f6f2; --tinta-2: #d3dacf; --tinta-3: #b7c1b3; --borde: #869484;
   }
 }
 
@@ -329,13 +329,13 @@ footer { padding: var(--e-4) 0; background: var(--hundido); color: var(--tinta-2
 :root {
   --f-display: "Source Serif 4", "Iowan Old Style", Georgia, "Times New Roman", serif;
   --f-dato: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --noche: #0b1626; --sobre-noche: #e9dcc0; --sobre-noche-2: #c7b996; --filete-noche: rgba(233, 220, 192, .18);
+  --noche: #3d4d3c; --sobre-noche: #f2f3ef; --sobre-noche-2: #d5dbd2; --filete-noche: rgba(242, 243, 239, .18);
 }
 h1, h2, h3 { font-family: var(--f-display); letter-spacing: -.005em; }
 i { font-family: var(--f-display); }
 @media screen {
   .hero { background: var(--noche); border-bottom-color: var(--filete-noche); padding: var(--e-6) 0 var(--e-5); }
-  .hero h1 { color: #f4ecdb; }
+  .hero h1 { color: #ffffff; }
   .hero p { color: var(--sobre-noche); }
   .hero .kicker { color: var(--sobre-noche-2); font-family: var(--f-dato); font-weight: 500; text-transform: none; }
   .hero nav a { color: var(--sobre-noche); background: transparent; border-color: var(--sobre-noche-2); }
