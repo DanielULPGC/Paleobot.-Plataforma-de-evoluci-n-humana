@@ -613,3 +613,26 @@ body.proyeccion #boton-proyectar:hover { border-color: var(--acento); color: var
   .cruces { display: none; }
   .barra { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+
+/* ---------- Identidad «Estrato» (02-12-2026): titulares en serif, datos en monoespaciada y cabecera en banda «noche».
+   Fuentes y tokens --noche/--sobre-noche en assets/paleobot-estrato.css. ---------- */
+h1, h2, h3, .marca { font-family: var(--f-display); letter-spacing: -.005em; }
+i { font-family: var(--f-display); }
+.fechas, .linea-tiempo .unidad-eje { font-family: var(--f-dato); }
+.cabecera { background: var(--noche); border-bottom-color: var(--filete-noche); }
+.cabecera :focus-visible { outline-color: var(--sobre-noche); }
+.antetitulo { color: var(--sobre-noche-2); font-family: var(--f-dato); }
+.marca { color: var(--sobre-noche); font-size: var(--t-l); }
+@media (min-width: 48rem) {
+  .ajustes { border-left-color: var(--filete-noche); }
+  .ajustes .boton-ajuste { color: var(--sobre-noche); }
+  .ajustes .boton-ajuste:hover, .ajustes .boton-ajuste[aria-pressed="true"] { background: var(--noche-2); color: var(--sobre-noche); }
+}
+@media (max-width: 47.99rem) {
+  .boton-ajustes { color: var(--sobre-noche); }
+  .boton-ajustes[aria-expanded="true"] { background: var(--noche-2); color: var(--sobre-noche); }
+}
+@media print {
+  .cabecera { background: none; border-bottom-color: var(--borde); }
+  .antetitulo, .marca { color: var(--tinta); }
+}

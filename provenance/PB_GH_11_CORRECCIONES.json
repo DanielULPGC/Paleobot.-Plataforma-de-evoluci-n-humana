@@ -1231,6 +1231,71 @@
       "evidence": "Revisión de imperativos y posesivos en atlas/; verificar_repo.py y pruebas.",
       "impact": "Solo texto visible.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "index.html",
+      "import_sha256": "450d073a2b19c56af1b332ef24bb1718a5e8fc30d2fee51420ede3d45121c5a3",
+      "snapshot": "docs/historial/BASE_4D320EE/index.html.snapshot",
+      "previous_sha256": "450d073a2b19c56af1b332ef24bb1718a5e8fc30d2fee51420ede3d45121c5a3",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/index.html.snapshot",
+      "corrected_sha256": "cb5fbce5a499aa21e47c33f583d6584aeddc6d0933e843cd5268dfd30b146b32",
+      "change": "La raíz redirige a la portada «Estrato» (atlas/recorrido/portada-estrato.html); la portada 3D anterior (portada-sylva.html) se conserva y se enlaza en la lista.",
+      "reason": "Decisión de la titular (02-12-2026): identidad visual nueva, con la portada 3D rediseñada como entrada principal.",
+      "evidence": "verificar_repo.py, pruebas y capturas a 390 y 1366 px.",
+      "impact": "Cambia la página de entrada; no se elimina nada.",
+      "return": "Restaurar el snapshot o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "4227fd628a87b6125279905da51e0db40990891f07eef8f0c51d9ac4fe3addc0",
+      "previous_snapshot": "docs/historial/PB_GH_11s/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "273b30f86ebaf9ab03531a58b3882b120b0688d924dfb2a8a617605309a49605",
+      "change": "Importa assets/paleobot-estrato.css; titulares, marca y nombres de especie del recorrido en Source Serif 4.",
+      "reason": "Decisión de la titular (02-12-2026): identidad visual nueva «Estrato» en todo PaleoBot.",
+      "evidence": "Capturas a 390 y 1366 px, axe, verificar_repo.py y pruebas.",
+      "impact": "Solo presentación (y un texto en el caso de «Avance»).",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "0979db4371b5786a1ab5c1b085564a7f3a8de02913057d04f3acfe46aa8e1d5d",
+      "previous_snapshot": "docs/historial/PB_GH_11s/atlas/index.html.snapshot",
+      "corrected_sha256": "035e3e2a07200700a407a14ffff5d1d05ff8e8f0dcfa0a83a04ea578fab9188d",
+      "change": "«Avanza a su ritmo» pasa a «Avance a su ritmo» (trato de usted).",
+      "reason": "Decisión de la titular (02-12-2026): identidad visual nueva «Estrato» en todo PaleoBot.",
+      "evidence": "Capturas a 390 y 1366 px, axe, verificar_repo.py y pruebas.",
+      "impact": "Solo presentación (y un texto en el caso de «Avance»).",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/atlas.html",
+      "import_sha256": "32726e975421953f0f409c4eab556862906c16701920211b6514d9077f1e4c4e",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/atlas.html.snapshot",
+      "previous_sha256": "f42323b6a3dc9f40a698ba28b0b091c65e5c9ba1fd61b58a9512573b80c07db5",
+      "previous_snapshot": "docs/historial/PB_GH_11s/atlas/recorrido/atlas.html.snapshot",
+      "corrected_sha256": "112f4b6e53b5a1c7fd807da92ad1627ae14c7e0fc7e50be2941da296a5bf9714",
+      "change": "«Avanza a su ritmo» pasa a «Avance a su ritmo» (trato de usted).",
+      "reason": "Decisión de la titular (02-12-2026): identidad visual nueva «Estrato» en todo PaleoBot.",
+      "evidence": "Capturas a 390 y 1366 px, axe, verificar_repo.py y pruebas.",
+      "impact": "Solo presentación (y un texto en el caso de «Avance»).",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "ac3bba598de3313dfa2127caddef22dc4def76711c4c5717e1d273e967d59163",
+      "previous_snapshot": "docs/historial/PB_GH_11s/ligera/index.html.snapshot",
+      "corrected_sha256": "862dcf750971c659b6467259c7382933e6320786937f35a1e8178319f6cf00d4",
+      "change": "Regenerada desde src/entrada_ligera con la capa «Estrato» (titulares en serif, cabecera en banda «noche»); contenido y datos idénticos.",
+      "reason": "Decisión de la titular (02-12-2026): identidad visual nueva «Estrato» en todo PaleoBot.",
+      "evidence": "Capturas a 390 y 1366 px, axe, verificar_repo.py y pruebas.",
+      "impact": "Solo presentación (y un texto en el caso de «Avance»).",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

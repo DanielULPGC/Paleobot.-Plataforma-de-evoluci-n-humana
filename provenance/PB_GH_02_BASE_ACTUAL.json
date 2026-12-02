@@ -4281,7 +4281,8 @@
       "git_blob_sha1": "d85166bc567cd1bdc6a95da25f94ede9d6611615",
       "sha256": "450d073a2b19c56af1b332ef24bb1718a5e8fc30d2fee51420ede3d45121c5a3",
       "retained_paths": [
-        "index.html"
+        "index.html",
+        "docs/historial/BASE_4D320EE/index.html.snapshot"
       ]
     },
     {

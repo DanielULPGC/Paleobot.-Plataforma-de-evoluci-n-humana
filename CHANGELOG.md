@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## Identidad visual «Estrato» · 02/12/2026
+
+Decisión de la titular: identidad visual nueva en todo PaleoBot, con la portada 3D rediseñada como entrada. La paleta «Azul profundo y arena» no cambia.
+- **Portada nueva** (`atlas/recorrido/portada-estrato.html`), ahora entrada del sitio: tabla de rangos en 3D construida con `datos.js` (52 barras por rango temporal, escala logarítmica de 23 Ma al presente, color por clado, punteado si está en debate; se detiene, se arrastra y abre la ficha), cuatro entradas al recurso, vitrina con cuatro piezas y sus créditos. La portada 3D anterior (`portada-sylva.html`) se conserva y se enlaza.
+- **Tipografía:** Source Serif 4 en titulares y nombres de especie; IBM Plex Mono en fechas y rótulos de dato; Lexend y la pila del sistema siguen en la lectura. Fuentes alojadas en `assets/fuentes/` (SIL OFL 1.1), sin peticiones externas; hoja común `assets/paleobot-estrato.css`.
+- **Banda «noche»** (#0b1626) en las cabeceras del DEA y de la consulta ligera y en la portada del atlas; un solo acento en las tarjetas de la portada del atlas.
+- Atlas, recorrido, DEA y consulta ligera reciben la capa de forma aditiva (`95-sistema/paleta.css`, `integracion.css`, `dea.css`, `src/entrada_ligera/estilos.css`).
+- «Avanza a su ritmo» pasa a «Avance a su ritmo».
+- Comprobado: axe sin incidencias a 390 y 1366 px en portada, atlas, cronología del recorrido, DEA y consulta ligera; sin desbordes; verificador con 0 fallos; `construir.py --check`.
+- Estados previos en `docs/historial/PB_GH_11s/`.
+
 ## Trato de usted: restos en el atlas · 02/12/2026
 
 - 33 textos de interfaz que seguían en «tú» (imperativos, posesivos y condicionales) pasan a «usted» en `atlas/index.html`, `002-script.js`, `044`, `045`, `058` y `060`.
