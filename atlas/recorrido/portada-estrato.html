@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PaleoBot · Atlas de paleoantropología</title>
+<meta name="description" content="Atlas de paleoantropología de la ULPGC: 52 entradas del registro fósil situadas en el tiempo y el territorio, con la evidencia y sus cautelas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%230d1b2e'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23e9dcc0' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/paleobot-base.css">
+<link rel="stylesheet" href="../../assets/paleobot-estrato.css">
+<link rel="stylesheet" href="estrato/estrato.css">
+</head>
+<body class="estrato">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="cabecera-interior">
+    <a class="marca" href="portada-estrato.html" aria-label="PaleoBot, inicio">
+      <svg class="marca-signo" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M9.7 20V4M14.3 20V13M19 20V7"/></svg>
+      <span class="marca-texto"><span class="marca-nombre">PaleoBot</span><span class="marca-sub">Atlas de paleoantropología</span></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <ul>
+        <li><a href="../index.html">Atlas</a></li>
+        <li><a href="index.html">Recorrido</a></li>
+        <li><a href="ficha.html">Fichas</a></li>
+        <li><a href="../../dea/">Curso DEA</a></li>
+        <li><a href="../../ligera/">Consulta ligera</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1">
+  <section class="portada" aria-labelledby="titular">
+    <div class="portada-interior">
+      <div class="portada-texto">
+        <p class="rotulo">23 Ma → presente · 52 entradas</p>
+        <h1 id="titular">El registro fósil de la evolución humana, <em>especie a especie</em></h1>
+        <p class="entradilla">Un atlas para situar cada especie en el tiempo y en el territorio, y para distinguir lo que la evidencia sostiene de lo que sigue en debate.</p>
+        <div class="acciones">
+          <a class="boton boton-principal" href="../index.html">Entrar al atlas</a>
+          <a class="boton boton-secundario" href="../../dea/">Curso «África, cuna de la humanidad»</a>
+        </div>
+      </div>
+
+      <figure class="columna" aria-labelledby="columna-pie">
+        <div class="columna-lienzo" id="columna">
+          <canvas id="escena" aria-hidden="true"></canvas>
+          <ol class="eje" aria-hidden="true"></ol>
+          <div class="ficha-flotante" id="ficha-flotante" hidden></div>
+        </div>
+        <figcaption id="columna-pie">
+          <span class="pie-titulo">Tabla de rangos en tres dimensiones.</span>
+          Cada barra es una entrada del atlas, desde su registro más antiguo hasta el más reciente; escala logarítmica en millones de años (Ma). Las barras punteadas son atribuciones en debate.
+          <a href="cronologia.html">Ver la cronología en texto</a>.
+        </figcaption>
+        <ul class="leyenda" aria-label="Clados"></ul>
+        <button class="pausa" type="button" id="pausa" aria-pressed="false">Detener el giro</button>
+      </figure>
+    </div>
+  </section>
+
+  <section class="entradas" aria-labelledby="entradas-titulo">
+    <div class="seccion-interior">
+      <h2 id="entradas-titulo">Cuatro maneras de entrar</h2>
+      <ol class="tarjetas">
+        <li class="tarjeta">
+          <span class="tarjeta-num" aria-hidden="true">01</span>
+          <h3><a href="../index.html">Atlas interactivo</a></h3>
+          <p>Cronología, mapa, filogenia, clima y fichas con sus fuentes. Para consultar y comparar.</p>
+          <span class="tarjeta-dato">31 vistas</span>
+        </li>
+        <li class="tarjeta">
+          <span class="tarjeta-num" aria-hidden="true">02</span>
+          <h3><a href="index.html">Recorrido guiado</a></h3>
+          <p>Paso a paso y en orden: tiempo, parentesco, territorio, métodos y clima.</p>
+          <span class="tarjeta-dato">5 temas</span>
+        </li>
+        <li class="tarjeta">
+          <span class="tarjeta-num" aria-hidden="true">03</span>
+          <h3><a href="../../dea/">Curso del DEA</a></h3>
+          <p>Seis sesiones para el Diploma de Estudios Africanos, con notas, repaso y rúbrica.</p>
+          <span class="tarjeta-dato">6 sesiones</span>
+        </li>
+        <li class="tarjeta">
+          <span class="tarjeta-num" aria-hidden="true">04</span>
+          <h3><a href="../../ligera/">Consulta ligera</a></h3>
+          <p>Las fichas en texto, sin animaciones. Funciona en cualquier dispositivo y se imprime bien.</p>
+          <span class="tarjeta-dato">50 fichas</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="vitrina" aria-labelledby="vitrina-titulo">
+    <div class="seccion-interior">
+      <h2 id="vitrina-titulo">De la vitrina</h2>
+      <p class="seccion-entradilla">Cuatro piezas a lo largo de siete millones de años. Casi todo lo que se expone en los museos son moldes y reconstrucciones; cada etiqueta dice qué es.</p>
+      <ul class="piezas">
+        <li class="pieza">
+          <a href="ficha.html?id=sahelanthropus">
+            <img src="../../img/taxones/sahel.jpg" alt="Molde del cráneo de Sahelanthropus tchadensis visto de frente" loading="lazy" decoding="async" width="500" height="500">
+            <span class="pieza-edad">7,2-6,8 Ma</span>
+            <span class="pieza-nombre"><i>Sahelanthropus tchadensis</i></span>
+          </a>
+          <p class="pieza-etiqueta">Molde del cráneo TM 266-01-060-1, no fósil original.</p>
+          <p class="pieza-credito">Didier Descouens · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+        </li>
+        <li class="pieza">
+          <a href="ficha.html?id=afarensis">
+            <img src="../../img/taxones/afarensis.jpg" alt="Reconstrucción del cráneo de Lucy, Australopithecus afarensis" loading="lazy" decoding="async" width="500" height="500">
+            <span class="pieza-edad">3,9-2,9 Ma</span>
+            <span class="pieza-nombre"><i>Australopithecus afarensis</i></span>
+          </a>
+          <p class="pieza-etiqueta">Reconstrucción del cráneo de Lucy, no fósil original.</p>
+          <p class="pieza-credito">Pbuergler; recorte de Dunkleosteus77 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+        </li>
+        <li class="pieza">
+          <a href="ficha.html?id=naledi">
+            <img src="../../img/taxones/naledi.jpg" alt="Reconstrucción craneal de Homo naledi" loading="lazy" decoding="async" width="500" height="500">
+            <span class="pieza-edad">335-236 ka</span>
+            <span class="pieza-nombre"><i>Homo naledi</i></span>
+          </a>
+          <p class="pieza-etiqueta">Reconstrucción a partir de moldes de dos individuos.</p>
+          <p class="pieza-credito">Martinvl · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+        </li>
+        <li class="pieza">
+          <a href="ficha.html?id=neanderthalensis">
+            <img src="../../img/taxones/neander.jpg" alt="Cráneo exhibido como Homo neanderthalensis en Augsburgo" loading="lazy" decoding="async" width="500" height="500">
+            <span class="pieza-edad">430-40 ka</span>
+            <span class="pieza-nombre"><i>Homo neanderthalensis</i></span>
+          </a>
+          <p class="pieza-etiqueta">Cráneo expuesto en Augsburgo; la fuente no aclara si es original o copia.</p>
+          <p class="pieza-credito">Tiia Monto · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cifras" aria-label="El atlas en cifras">
+    <div class="seccion-interior">
+      <dl>
+        <div><dt>Entradas</dt><dd>52</dd></div>
+        <div><dt>Profundidad</dt><dd>23 Ma</dd></div>
+        <div><dt>Clados</dt><dd>5</dd></div>
+        <div><dt>Referencias</dt><dd>revisadas por pares</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="seccion-interior">
+    <p>Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria. Licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">CC BY-NC 4.0</a>. Este sitio no recoge datos personales.</p>
+    <p>Los rangos temporales son aproximados y revisables (Wood y Boyle, 2016, y estudios primarios citados en cada ficha). <a href="../../img/taxones/CREDITOS.md">Créditos de las imágenes</a>. <a href="portada-sylva.html">Portada anterior</a>.</p>
+  </div>
+</footer>
+
+<script src="inner-green-assets/three.min.js"></script>
+<script src="datos.js"></script>
+<script src="estrato/estrato.js"></script>
+</body>
+</html>

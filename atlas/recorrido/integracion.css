@@ -1,3 +1,4 @@
+@import url("../../assets/paleobot-estrato.css"); /* Identidad «Estrato» (02-12-2026): fuentes de titular y de dato. */
 html,body { max-width:100%; overflow-x:hidden; }
 /* PB-GH-10 · Recorrido sobre el sistema base «Azul profundo y arena» (../../assets/paleobot-base.css).
    La hoja base aporta Lexend local, escala tipográfica, espaciado, radios, foco y la etiqueta .pb-etiqueta.
@@ -53,7 +54,7 @@ html,body { max-width:100%; overflow-x:hidden; }
   :root.pb-recorrido { --t-display: 4.5rem; } /* tamaño «display» 2 (72 px), solo en pantallas anchas */
 }
 .pb-recorrido body { font-size: var(--t-m); line-height: var(--il-cuerpo); }
-.pb-recorrido :is(h1, h2, h3) { font-family: var(--f-titulo); font-weight: 600; line-height: var(--il-titulo); letter-spacing: 0; overflow-wrap: break-word; }
+.pb-recorrido :is(h1, h2, h3) { font-family: var(--f-display); font-weight: 600; line-height: var(--il-titulo); letter-spacing: 0; overflow-wrap: break-word; }
 .pb-recorrido :is(.btn, .volver, .barra nav a, .barra .marca, .pb-lab-link, .k, .kicker, .num, .ir) { font-family: var(--f-titulo); }
 /* La barra superior: fondo plano (sin vidrio esmerilado) */
 .pb-recorrido .barra { background: var(--papel); backdrop-filter: none; }
@@ -199,3 +200,8 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 
 /* PB-GH-10 · Etiqueta de incertidumbre del sistema (variante oscura por tokens) junto al texto que la explica */
 .pb-recorrido .pb-etiqueta { margin-right:var(--e-2); vertical-align:.1em; }
+
+/* Identidad «Estrato» (02-12-2026): nombres de especie en serif cursiva y marca en serif, como en la portada. */
+.pb-recorrido :is(h1, h2, h3) { letter-spacing: -.005em; }
+.pb-recorrido .barra .marca { font-family: var(--f-display); }
+.pb-recorrido i { font-family: var(--f-display); }
