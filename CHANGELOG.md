@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Portada: tonos y tipología de la portada 3D anterior con la tabla de rangos · 02/12/2026
+
+Decisión de la titular: mantener los tonos y la tipología de la portada 3D anterior, combinados con la idea actual.
+- De la anterior: gris oliva #4a4d44 con su suelo de luz, Lexend fina en grande, menú en cápsula flotante con la marca en baldosa clara, tarjetas claras de radio amplio, palabra de fondo «ATLAS», rótulo vertical «Cronología» y cifras con icono (taxones y profundidad temporal).
+- De la actual: tabla de rangos en 3D (colores de escena adaptados al oliva), cuatro entradas, vitrina con créditos y cifras.
+- La portada sigue siendo la entrada del sitio; la portada 3D anterior se conserva y se enlaza al pie.
+- Comprobado: axe sin incidencias a 390 px, sin desbordes ni errores de consola a 390 y 1366 px.
+
 ## Identidad visual «Estrato» · 02/12/2026
 
 Decisión de la titular: identidad visual nueva en todo PaleoBot, con la portada 3D rediseñada como entrada. La paleta «Azul profundo y arena» no cambia.
