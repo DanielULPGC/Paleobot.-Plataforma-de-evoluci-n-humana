@@ -13,10 +13,10 @@
   --f-dato: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
   /* Banda «noche»: cabeceras y portada, igual en claro y en oscuro. Contrastes sobre --noche:
      --sobre-noche 13,9:1; --sobre-noche-2 9,4:1; --sobre-noche-3 7,1:1. */
-  --noche: #0b1626;
-  --noche-2: #13233a;
-  --sobre-noche: #e9dcc0;
-  --sobre-noche-2: #c7b996;
-  --sobre-noche-3: #a3a99f;
-  --filete-noche: rgba(233, 220, 192, .18);
+  --noche: #3d4d3c;
+  --noche-2: #485a47;
+  --sobre-noche: #f2f3ef;
+  --sobre-noche-2: #d5dbd2;
+  --sobre-noche-3: #b9c2b6;
+  --filete-noche: rgba(242, 243, 239, .18);
 }

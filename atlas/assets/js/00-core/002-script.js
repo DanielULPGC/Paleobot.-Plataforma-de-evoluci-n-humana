@@ -5540,7 +5540,6 @@ function renderAfricaMap(regions, activeId) {
         <h3>Mapa regional interpretativo</h3>
         <p>Marcadores por foco fosilífero. El número indica taxones visibles con el filtro actual.</p>
       </div>
-      <span>clicable</span>
     </div>
     <div class="africa-map-wrap">
       <svg class="africa-map-svg" viewBox="0 0 800 620" role="group" aria-label="Mapa esquemático de África con regiones paleoantropológicas">
