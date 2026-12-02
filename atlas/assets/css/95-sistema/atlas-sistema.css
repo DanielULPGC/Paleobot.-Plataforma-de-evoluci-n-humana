@@ -37,7 +37,9 @@ body.pb-v50-unified .modal-content .exam-btn:not(.linked) {
    paleobot-base.css cambia los tokens con prefers-color-scheme: dark, pero el atlas genera ~1 460 style=
    con colores claros fijos: un oscuro a medias rompería el contraste. Dentro del atlas los tokens se
    fijan en sus valores CLAROS también bajo la media oscura (:root:root:root, (0,3,0), gana a
-   :root:not([data-tema="claro"]), (0,2,0)), y color-scheme: light. Modo oscuro: pendiente (L3). */
+   :root:not([data-tema="claro"]), (0,2,0)), y color-scheme: light. Decisión de la titular (02-12-2026): el atlas queda
+   solo en claro. Motivo medido: con los tokens en oscuro, axe da entre 28 y 328 fallos de contraste por vista en las 30
+   vistas por los colores fijos heredados. El DEA, el recorrido y la consulta ligera sí siguen el modo oscuro. */
 :root:root { color-scheme: light; }
 @media (prefers-color-scheme: dark) {
   :root:root:root {
