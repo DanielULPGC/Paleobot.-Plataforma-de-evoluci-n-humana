@@ -1,16 +1,16 @@
 /* PaleoBot · portada «Estrato» con los tonos y la tipología de la portada 3D anterior (portada-sylva.html), 02-12-2026.
-   De la anterior: gris oliva #4a4d44 con su suelo de luz, Lexend fina en grande, menú en cápsula flotante,
+   De la anterior: verde oliva #3d4d3c (más verde que el #4a4d44 de la anterior) con su suelo de luz, Lexend fina en grande, menú en cápsula flotante,
    tarjetas claras #f2f3ef de radio amplio, palabra de fondo «ATLAS» y rótulo vertical. De la actual: tabla de
    rangos en 3D con datos.js, cuatro entradas, vitrina con créditos y cifras. Fuentes locales (SIL OFL 1.1).
-   Contrastes (WCAG 2.x): #ffffff sobre #4a4d44 = 9,0:1; rgba(255,255,255,.78) ≈ #cfd0cd sobre #4a4d44 = 6,1:1;
-   #23261f sobre #f2f3ef = 14,6:1; #5b6056 sobre #f2f3ef = 5,9:1; #ffffff sobre #383b34 = 11,2:1. */
+   Contrastes (WCAG 2.x): #ffffff sobre #3d4d3c = 9,0:1; rgba(255,255,255,.78) sobre #3d4d3c ≈ 6,5:1;
+   #23261f sobre #f2f3ef = 14,6:1; #5b6056 sobre #f2f3ef = 5,9:1; #ffffff sobre #2f3b2f = 11,7:1. */
 
 :root {
   --f-serif: var(--f-display);
   --f-cuerpo: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --oliva: #4a4d44;          /* fondo de la portada (anterior) */
-  --oliva-hondo: #383b34;    /* fondo de las secciones */
-  --oliva-capsula: rgba(34, 40, 31, .78);
+  --oliva: #3d4d3c;          /* fondo de la portada (anterior) */
+  --oliva-hondo: #2f3b2f;    /* fondo de las secciones */
+  --oliva-capsula: rgba(26, 38, 26, .80);
   --tinta-clara: #ffffff;
   --tinta-clara-2: rgba(255, 255, 255, .78);
   --tinta-clara-3: rgba(255, 255, 255, .66);
@@ -87,7 +87,7 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 @media (max-width: 30rem) { .boton { width: 100%; } }
 .datos-portada { display: flex; flex-wrap: wrap; gap: 1.25rem 2.5rem; margin: 2.25rem 0 0; }
 .datos-portada > div { display: grid; grid-template-columns: auto 1fr; column-gap: .75rem; align-items: center; }
-.datos-portada > div::before { content: ""; grid-row: span 2; width: 26px; height: 26px; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .45); box-shadow: inset 0 0 0 5px rgba(74, 77, 68, 1), inset 0 0 0 6px rgba(255, 255, 255, .35); }
+.datos-portada > div::before { content: ""; grid-row: span 2; width: 26px; height: 26px; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, .45); box-shadow: inset 0 0 0 5px rgba(61, 77, 60, 1), inset 0 0 0 6px rgba(255, 255, 255, .35); }
 .datos-portada dt { font-size: .875rem; color: var(--tinta-clara-3); }
 .datos-portada dd { margin: 0; font-weight: 500; font-size: 1rem; }
 
@@ -112,7 +112,7 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 
 /* ── secciones: oliva hondo con tarjetas claras ───────────────────── */
 .entradas, .vitrina, .cifras { padding-block: 4.5rem; }
-.vitrina { background: #41443c; }
+.vitrina { background: #364436; }
 .estrato h2 { font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.75rem); font-weight: 300; letter-spacing: -.01em; margin-bottom: 1.75rem; }
 .seccion-entradilla { max-width: 40rem; margin: -.75rem 0 2rem; color: var(--tinta-clara-2); }
 
@@ -149,7 +149,7 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 .cifras dt { font-size: .875rem; color: var(--tinta-clara-3); text-transform: uppercase; letter-spacing: .14em; }
 .cifras dd { margin: .3rem 0 0; font-size: 2rem; font-weight: 300; line-height: 1.1; }
 
-.pie { background: #2c2e28; color: var(--tinta-clara-2); padding-block: 2.5rem; font-size: .9375rem; }
+.pie { background: #243024; color: var(--tinta-clara-2); padding-block: 2.5rem; font-size: .9375rem; }
 .pie p { margin: 0 0 .6rem; max-width: 52rem; }
 
 @media (prefers-reduced-motion: reduce) { .estrato * { transition: none !important; } }

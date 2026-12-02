@@ -35,7 +35,7 @@
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 
   var escena = new THREE.Scene();
-  escena.fog = new THREE.Fog(0x4a4d44, 10, 18);
+  escena.fog = new THREE.Fog(0x3d4d3c, 10, 18);
   var camara = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
   camara.position.set(0, 1.4, 13);
   camara.lookAt(0, 0, 0);
