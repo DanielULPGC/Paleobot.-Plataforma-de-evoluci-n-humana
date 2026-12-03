@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## Desde el DEA, el atlas se abre en «Nivel Básico» · 03/12/2026
+
+- Decisión de la titular (auditoría del 03-12-2026, D-1). El enlace «Atlas completo» del DEA lleva `?nivel=basico`; el atlas acepta el parámetro `nivel` (`basico`, `universitario` o `doctorado`) en `95-sistema/enlace-vista.js`, fija el selector y aplica el nivel con el mismo evento que usa la persona. Sin parámetro, el atlas arranca como antes (Nivel Doctorado). Comprobado: con el parámetro, selector y nivel activo en «basico»; sin él, «doctorado»; sin errores de consola.
+- Estado previo en `docs/historial/PB_GH_11x/`.
+
 ## Fechas del gráfico de rangos y «grupos» en la portada · 03/12/2026
 
 Auditoría científica, técnica y didáctica del 03-12-2026.
