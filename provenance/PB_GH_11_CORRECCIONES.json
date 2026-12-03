@@ -1374,6 +1374,19 @@
       "evidence": "Registro de peticiones por vista (Playwright): sin upload.wikimedia.org para la portada; ArcGIS solo en la vista Mapa. verificar_repo.py y pruebas.",
       "impact": "Menos peticiones externas y menos peso en las vistas que no son el mapa; el mapa sigue usando ArcGIS al abrirse.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "d0acf138a9e77ec859dc7ac674977e4987431d39eb3f4d0ead1ef35167cca963",
+      "previous_snapshot": "docs/historial/PB_GH_11w/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "4ed2060556325940d9f0e5979f767f185e884741bd38dacc0aa33c7e1ec5630b",
+      "change": "Gráfico de rangos del árbol temporal (GROUPS): cepranensis 0,85-0,45 → 0,45-0,35 Ma; omo_i 0,20-0,18 → 0,233-0,20 Ma; flores 0,85-0,05 → 0,10-0,06 Ma; luzon 0,70-0,06 → 0,067-0,05 Ma, alineados con las fichas del atlas, el recorrido y la consulta ligera.",
+      "reason": "Auditoría científica del 03-12-2026 (C-2, C-3, C-5): valores superados o referidos a otro objeto (artefactos o restos de atribución debatida).",
+      "evidence": "Muttoni et al. (2009), doi:10.1016/j.epsl.2009.06.032; Vidal et al. (2022), doi:10.1038/s41586-021-04275-8; Sutikna et al. (2016), doi:10.1038/nature17179; Détroit et al. (2019), doi:10.1038/s41586-019-1067-9 (consultados el 03-12-2026).",
+      "impact": "Solo las barras de cuatro taxones en el gráfico de rangos.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
