@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Fechas del gráfico de rangos y «grupos» en la portada · 03/12/2026
+
+Auditoría científica, técnica y didáctica del 03-12-2026.
+- **Gráfico de rangos del árbol temporal del atlas:** cuatro barras pasan a los valores de las fichas, el recorrido y la consulta ligera: *H. cepranensis* 450-350 ka (antes 850-450; Muttoni et al., 2009, doi:10.1016/j.epsl.2009.06.032), Omo I 233-200 ka (antes 200-180; Vidal et al., 2022, doi:10.1038/s41586-021-04275-8), *H. floresiensis* 100-60 ka (antes 850-50, que mezclaba artefactos y restos de Mata Menge; Sutikna et al., 2016, doi:10.1038/nature17179) y *H. luzonensis* 67-50 ka (antes 700-60; Détroit et al., 2019, doi:10.1038/s41586-019-1067-9).
+- **Portada:** «5 clados» pasa a «5 grupos» y la leyenda indica que «Hominoideos miocenos y formas basales» es un grupo no natural.
+- Quedan para revisión experta otras diferencias menores del mismo gráfico (*prometheus*, *robustus*, *rudolfensis*, *rhodesiensis*, *antecessor*, *longi*, *neanderthalensis*, denisovanos).
+- Estado previo en `docs/historial/PB_GH_11w/`.
+
 ## Menos peticiones externas en el atlas · 02/12/2026
 
 Auditoría visual V-9 y V-10; criterio de la titular (10-11-2026) de alojar las imágenes como copias en el sitio.

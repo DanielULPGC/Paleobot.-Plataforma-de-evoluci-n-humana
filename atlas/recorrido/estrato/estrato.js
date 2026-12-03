@@ -1,7 +1,7 @@
 /* PaleoBot · portada «Estrato»: tabla de rangos en 3D (prototipo, 02-12-2026).
    Cada entrada de datos.js es una barra vertical entre su registro más antiguo (desde) y el más reciente (hasta),
    en escala logarítmica de Ma. Las entradas con atribución en debate se dibujan punteadas. Las barras se
-   disponen en corona, agrupadas por clado, y la corona gira despacio; se puede detener, arrastrar y, al
+   disponen en corona, agrupadas por grupo (los cinco grupos del atlas; «formas basales» no es un clado), y la corona gira despacio; se puede detener, arrastrar y, al
    señalar una barra, ver su nombre y abrir su ficha. Sin WebGL o sin datos, la figura remite a la cronología. */
 (function () {
   'use strict';
@@ -15,7 +15,7 @@
   if (!D || !window.THREE || !lienzo) return;
 
   var ORDEN = ['basales', 'kenya', 'austra', 'paran', 'homo'];
-  var NOMBRES = { basales: 'Hominoideos miocenos y formas basales', kenya: 'Kenyanthropus', austra: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
+  var NOMBRES = { basales: 'Hominoideos miocenos y formas basales (grupo no natural)', kenya: 'Kenyanthropus', austra: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
   var css = getComputedStyle(document.documentElement);
   var COLOR = {};
   ORDEN.forEach(function (c) { COLOR[c] = (css.getPropertyValue('--c-' + c) || '#e9dcc0').trim(); });
