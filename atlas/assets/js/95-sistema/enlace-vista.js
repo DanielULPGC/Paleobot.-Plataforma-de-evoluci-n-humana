@@ -57,3 +57,21 @@
   if (document.readyState === 'complete') iniciar(); else window.addEventListener('load', iniciar, { once: true });
   window.PBEnlaceVista = { colocar: colocar, vista: function () { return pedida; } };
 })();
+
+/* Enlace profundo ?nivel=<basico|universitario|doctorado> (03-12-2026). Decisión de la titular: desde el DEA el atlas
+   se abre en «Nivel Básico» (auditoría del 03-12-2026, D-1). Sin el parámetro, el atlas arranca como antes. Al
+   terminar la carga se fija el selector y se avisa con el mismo evento «change» que usa la persona al elegir nivel;
+   después puede cambiarlo libremente. Solo se aceptan los tres valores del selector. */
+(function () {
+  'use strict';
+  var nivel = '';
+  try { nivel = new URLSearchParams(window.location.search).get('nivel') || ''; } catch (e) { nivel = ''; }
+  if (['basico', 'universitario', 'doctorado'].indexOf(nivel) < 0) return;
+  function aplicar() {
+    var sel = document.getElementById('nivelEducativo');
+    if (!sel || sel.value === nivel) return;
+    sel.value = nivel;
+    sel.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  if (document.readyState === 'complete') aplicar(); else window.addEventListener('load', aplicar, { once: true });
+})();
