@@ -1335,6 +1335,45 @@
       "evidence": "auditorias/paleobot-auditoria-visual-2026-12-02.md; capturas, axe, verificar_repo.py y pruebas.",
       "impact": "Presentación (color, letra) y un rótulo retirado.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "035e3e2a07200700a407a14ffff5d1d05ff8e8f0dcfa0a83a04ea578fab9188d",
+      "previous_snapshot": "docs/historial/PB_GH_11v/atlas/index.html.snapshot",
+      "corrected_sha256": "502f9dc8495a2fbbdc255aa7aea8849ebed0d08bbf805fdf035e463def07c58a",
+      "change": "El fondo ráster de ArcGIS del mapa pasa a data-pb-href (se carga al mostrar el mapa); las dos imágenes de portada heredadas del cráneo de A. afarensis (Daderot, CC0) apuntan a la copia local assets/media/landing/hero.jpg en lugar de upload.wikimedia.org y commons.",
+      "reason": "Auditoría visual V-9 y V-10 (02-12-2026) y decisión de la titular del 10-11-2026 de alojar las imágenes como copias en el propio sitio.",
+      "evidence": "Registro de peticiones por vista (Playwright): sin upload.wikimedia.org para la portada; ArcGIS solo en la vista Mapa. verificar_repo.py y pruebas.",
+      "impact": "Menos peticiones externas y menos peso en las vistas que no son el mapa; el mapa sigue usando ArcGIS al abrirse.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js",
+      "import_sha256": "cd34caef39e8df21b22ca8c6a7c583e68c3da31907f26ceb1f9d5309c80504f9",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js.snapshot",
+      "previous_sha256": "afdedb462cec5b78a7b26266ebbb54581c5f642ef1aa1673cbd08e24a7411f7f",
+      "previous_snapshot": "docs/historial/PB_GH_11v/atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js.snapshot",
+      "corrected_sha256": "8df9c7b1ddfe1c565ee36f8dbdcf0ee015c024b6ae9639df3b553633d702d067",
+      "change": "Imagen de portada v50 del cráneo de A. afarensis desde la copia local assets/media/landing/hero.jpg (antes commons.wikimedia.org).",
+      "reason": "Auditoría visual V-9 y V-10 (02-12-2026) y decisión de la titular del 10-11-2026 de alojar las imágenes como copias en el propio sitio.",
+      "evidence": "Registro de peticiones por vista (Playwright): sin upload.wikimedia.org para la portada; ArcGIS solo en la vista Mapa. verificar_repo.py y pruebas.",
+      "impact": "Menos peticiones externas y menos peso en las vistas que no son el mapa; el mapa sigue usando ArcGIS al abrirse.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js",
+      "import_sha256": "fab0d660b913db50208c5e53587fa80534563928c10ce053eba16b973bacf75c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "previous_sha256": "af0c4905c692a854135e169968ea7c43e9101c128a1e7507eab0fdcc64fdcf00",
+      "previous_snapshot": "docs/historial/PB_GH_11v/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "corrected_sha256": "814d12d8950c8c5be11ef8bdcc7d9118b86a6acb18797fa6f9264febfe93cbf0",
+      "change": "Imagen del cráneo de A. afarensis desde la copia local assets/media/landing/hero.jpg (antes commons.wikimedia.org).",
+      "reason": "Auditoría visual V-9 y V-10 (02-12-2026) y decisión de la titular del 10-11-2026 de alojar las imágenes como copias en el propio sitio.",
+      "evidence": "Registro de peticiones por vista (Playwright): sin upload.wikimedia.org para la portada; ArcGIS solo en la vista Mapa. verificar_repo.py y pruebas.",
+      "impact": "Menos peticiones externas y menos peso en las vistas que no son el mapa; el mapa sigue usando ArcGIS al abrirse.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

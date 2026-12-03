@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Menos peticiones externas en el atlas · 02/12/2026
+
+Auditoría visual V-9 y V-10; criterio de la titular (10-11-2026) de alojar las imágenes como copias en el sitio.
+- Las imágenes heredadas de portada del cráneo de *A. afarensis* (Daderot, CC0) salen de la copia local `assets/media/landing/hero.jpg` en lugar de upload.wikimedia.org y commons (`atlas/index.html`, `007`, `024`).
+- El fondo ráster de ArcGIS del mapa se pide la primera vez que se muestra la vista Mapa (`data-pb-href` y `95-sistema/costas.js`); antes se descargaba (unos 2048 × 1024 px) al abrir cualquier vista. Sin red, se ven las costas locales.
+- Quedan 17 imágenes de galerías (holotipos y otras) que siguen en commons.wikimedia.org: no se han podido copiar desde este entorno (sin acceso a Wikimedia). Para alojarlas habría que ampliar `scripts/obtener_imagenes.py`, que hoy solo cubre las imágenes verificadas de las fichas, y ejecutarlo desde un equipo con red.
+- Estados previos en `docs/historial/PB_GH_11v/`.
+
 ## El atlas queda solo en claro · 02/12/2026
 
 - Decisión de la titular tras medir un modo oscuro de prueba: con los tokens en oscuro, axe dio entre 28 y 328 fallos de contraste por vista en las 30 vistas del atlas, por unos 1 460 colores claros fijos del código heredado. Se deshizo la prueba y se documenta la decisión en `atlas-sistema.css` § 1 (auditoría visual, V-3). El DEA, el recorrido y la consulta ligera siguen el modo oscuro del sistema.

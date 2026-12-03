@@ -104,7 +104,26 @@
     window.initDetailLeaflet = envuelta;
   }
 
+  // Auditoría visual V-10 (02-12-2026): el fondo ráster de ArcGIS (#mapRasterBg) ya no se pide al cargar cualquier
+  // vista, sino la primera vez que se muestra el mapa. Hasta entonces y sin red, se ven las costas locales.
+  function rasterDiferido() {
+    var raster = document.getElementById('mapRasterBg');
+    var vista = document.getElementById('view-map');
+    if (!raster || !vista || !raster.getAttribute('data-pb-href')) return;
+    function cargar() {
+      if (!raster.getAttribute('data-pb-href') || !vista.classList.contains('active')) return false;
+      if (!raster.getAttribute('href')) raster.setAttribute('href', raster.getAttribute('data-pb-href'));
+      raster.removeAttribute('data-pb-href');
+      return true;
+    }
+    if (!cargar()) {
+      var mo = new MutationObserver(function () { if (cargar()) mo.disconnect(); });
+      mo.observe(vista, { attributes: true, attributeFilter: ['class'] });
+    }
+  }
+
   function iniciar() {
+    rasterDiferido();
     mapaGrande();
     lentes();
     var grid = document.getElementById('mapLensGrid');

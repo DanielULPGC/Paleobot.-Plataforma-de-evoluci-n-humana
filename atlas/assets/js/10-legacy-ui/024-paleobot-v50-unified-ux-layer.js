@@ -145,7 +145,7 @@
     hero.innerHTML = `
       <div class="pb-v50-hero-inner">
         <picture class="pb-v50-hero-media" aria-hidden="true">
-          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_afarensis_skull_-_Naturmuseum_Senckenberg_-_DSC02102.JPG?width=2200" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer">
+          <img src="assets/media/landing/hero.jpg" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer">
         </picture>
         <div class="pb-v50-hero-copy">
           <span class="pb-v50-kicker">PaleoBot · Atlas interactivo</span>
