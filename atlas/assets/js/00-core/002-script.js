@@ -3611,7 +3611,7 @@ function renderSpeciesMediaFigure(sp) {
 }
 
 let currentSpecies = null;
-let nivelActual = 'doctorado';
+let nivelActual = 'basico'; // 04-12-2026: el atlas arranca en Nivel Básico (decisión de la titular)
 let cladoFilter = 'all';
 let timeFilter = { old: 23, young: 0 };
 
@@ -7596,7 +7596,7 @@ function updateScrollTopButton() {
 
 
 function updateLevel() {
-    nivelActual = document.getElementById('nivelEducativo')?.value || 'doctorado';
+    nivelActual = document.getElementById('nivelEducativo')?.value || 'basico';
     syncComplexityMode();
     // FIX #7: usar currentSpecies en vez de buscar por innerText
     if(currentSpecies) showDetail(currentSpecies);

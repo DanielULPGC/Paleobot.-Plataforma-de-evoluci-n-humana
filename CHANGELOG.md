@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## El atlas arranca en «Nivel Básico» desde cualquier entrada · 04/12/2026
+
+- Decisión de la titular: el atlas seguía abriéndose en «Nivel Doctorado» al entrar desde la portada o directamente (el cambio del 03-12 solo afectaba al enlace del DEA). Ahora arranca en «Nivel Básico» desde cualquier entrada (`atlas/index.html` y `002-script.js`); `?nivel=universitario` o `?nivel=doctorado` abren otro nivel y el selector permite cambiarlo. Comprobado en navegador con la entrada directa, con `#main-content` y con 14 enlaces `?view=`.
+- Estado previo en `docs/historial/PB_GH_11y/`.
+
 ## Desde el DEA, el atlas se abre en «Nivel Básico» · 03/12/2026
 
 - Decisión de la titular (auditoría del 03-12-2026, D-1). El enlace «Atlas completo» del DEA lleva `?nivel=basico`; el atlas acepta el parámetro `nivel` (`basico`, `universitario` o `doctorado`) en `95-sistema/enlace-vista.js`, fija el selector y aplica el nivel con el mismo evento que usa la persona. Sin parámetro, el atlas arranca como antes (Nivel Doctorado). Comprobado: con el parámetro, selector y nivel activo en «basico»; sin él, «doctorado»; sin errores de consola.
