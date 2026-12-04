@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## Aparato visual: ficha de museo, interior del atlas unificado y suelo de 13 px · 04/12/2026
+
+Decisión de la titular («adelante con todo»).
+- **Ficha de especie como etiqueta de museo:** nombre en Source Serif 4 cursiva, cabecera con filete de acento, fechas en IBM Plex Mono y, bajo la cabecera, una **barra «Lugar en el tiempo»** con la escala logarítmica de la portada (23 Ma-hoy); punteada si la atribución está en debate o revisión. Coma decimal (norma RAE) en las fechas de la ficha y de las listas («3,9-2,9 Ma»).
+- **Interior del atlas unificado:** títulos de tarjeta y bloque en Source Serif 4; la prosa que salía en monoespaciada vuelve a Lexend; los paneles oscuros heredados en azul marino (Aula, mapa, primatología, dispersión) pasan al oscuro verde; el azul heredado que no codifica el clado *Homo* (barras de introgresión y de continentes, tarjetas y botones de África, chips de Bloom, cabecera de Biomoléculas) pasa al acento; el botón principal de Aula deja el amarillo.
+- **Suelo de 13 px** (`95-sistema/suelo-letra.js`): todo texto HTML de las vistas por debajo de 13 px sube a 13 px (antes 1 400 nodos entre 9,9 y 12,8 px en 21 vistas medidas); quedan solo rótulos SVG de Coexistencias y Contexto, cuyo tamaño depende del viewBox. En Continentes, las barras demasiado cortas ocultan su rótulo recortado (sigue en la columna y como título emergente) y el eje deja de montar «1 Ma», «300 ka» y «Hoy».
+- **Pictogramas:** comprobado que no queda ningún emoji visible en las 31 vistas (solo la flecha tipográfica «↔»).
+- **Titular de la portada:** se mantiene la Lexend fina por decisión de la titular del 02-12-2026 (tonos y tipología de la portada anterior); el resto del recurso usa Source Serif 4.
+- Comprobado: axe sin incidencias y sin desbordes en 12 vistas a 390 y 1366 px; verificador sin fallos.
+- Estados previos en `docs/historial/PB_GH_11z/`.
+
 ## El atlas arranca en «Nivel Básico» desde cualquier entrada · 04/12/2026
 
 - Decisión de la titular: el atlas seguía abriéndose en «Nivel Doctorado» al entrar desde la portada o directamente (el cambio del 03-12 solo afectaba al enlace del DEA). Ahora arranca en «Nivel Básico» desde cualquier entrada (`atlas/index.html` y `002-script.js`); `?nivel=universitario` o `?nivel=doctorado` abren otro nivel y el selector permite cambiarlo. Comprobado en navegador con la entrada directa, con `#main-content` y con 14 enlaces `?view=`.

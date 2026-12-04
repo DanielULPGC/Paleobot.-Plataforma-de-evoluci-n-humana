@@ -1413,6 +1413,32 @@
       "evidence": "Navegador: /atlas/index.html, con #main-content y con ?view= abren en básico; ?nivel=doctorado sigue disponible; 14 enlaces ?view= comprobados. verificar_repo.py y pruebas.",
       "impact": "Nivel inicial del atlas para todas las entradas; el selector permite cambiarlo.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/imsmanifest.xml",
+      "import_sha256": "f7b757706b78805c1700039fc88c189000896e4439f98f18cde6070a55c95369",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/imsmanifest.xml.snapshot",
+      "previous_sha256": "88755a658cf6e9c5942e2a4aa16f0259598013f656f284a923f198776c71cf2e",
+      "previous_snapshot": "docs/historial/PB_GH_11z/atlas/imsmanifest.xml.snapshot",
+      "corrected_sha256": "42a1abe2ce381e9f6c90978ff9172c449fd5fe142897d89961c9ab4bc82841af",
+      "change": "Añade assets/js/95-sistema/suelo-letra.js al manifiesto.",
+      "reason": "Decisión de la titular (04-12-2026), «adelante con todo» tras proponer mejoras del aparato visual: ficha como etiqueta de museo, interior del atlas unificado y suelo de 13 px.",
+      "evidence": "Capturas antes y después a 390 y 1366 px; axe y desbordes en las vistas; verificar_repo.py y pruebas.",
+      "impact": "Solo presentación.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "ee99a178347c60a5131d5252cd5bd162694cc8e27511a5054931a218568c14ee",
+      "previous_snapshot": "docs/historial/PB_GH_11z/atlas/index.html.snapshot",
+      "corrected_sha256": "c23534a59d0de38288ef6fa47b9a5dd7abd7a23b64fbb93fa645dca76b7efcb0",
+      "change": "Carga 95-sistema/suelo-letra.js (suelo de 13 px para el texto de las vistas, barras cortas y eje sin solapes).",
+      "reason": "Decisión de la titular (04-12-2026), «adelante con todo» tras proponer mejoras del aparato visual: ficha como etiqueta de museo, interior del atlas unificado y suelo de 13 px.",
+      "evidence": "Capturas antes y después a 390 y 1366 px; axe y desbordes en las vistas; verificar_repo.py y pruebas.",
+      "impact": "Solo presentación.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
