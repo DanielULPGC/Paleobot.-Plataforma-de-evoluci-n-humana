@@ -1387,6 +1387,32 @@
       "evidence": "Muttoni et al. (2009), doi:10.1016/j.epsl.2009.06.032; Vidal et al. (2022), doi:10.1038/s41586-021-04275-8; Sutikna et al. (2016), doi:10.1038/nature17179; Détroit et al. (2019), doi:10.1038/s41586-019-1067-9 (consultados el 03-12-2026).",
       "impact": "Solo las barras de cuatro taxones en el gráfico de rangos.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "502f9dc8495a2fbbdc255aa7aea8849ebed0d08bbf805fdf035e463def07c58a",
+      "previous_snapshot": "docs/historial/PB_GH_11y/atlas/index.html.snapshot",
+      "corrected_sha256": "ee99a178347c60a5131d5252cd5bd162694cc8e27511a5054931a218568c14ee",
+      "change": "El selector de nivel marca «Nivel Básico» como opción inicial (antes «Nivel Doctorado»).",
+      "reason": "Decisión de la titular (04-12-2026): el atlas seguía abriéndose en Nivel Doctorado al entrar desde la portada; debe arrancar en Nivel Básico (auditoría del 03-12-2026, D-1).",
+      "evidence": "Navegador: /atlas/index.html, con #main-content y con ?view= abren en básico; ?nivel=doctorado sigue disponible; 14 enlaces ?view= comprobados. verificar_repo.py y pruebas.",
+      "impact": "Nivel inicial del atlas para todas las entradas; el selector permite cambiarlo.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "4ed2060556325940d9f0e5979f767f185e884741bd38dacc0aa33c7e1ec5630b",
+      "previous_snapshot": "docs/historial/PB_GH_11y/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "66ca555428feddfa0b620226a6485378a61a8e321fc62a5b72b6ac867fd12325",
+      "change": "nivelActual arranca en 'basico' (antes 'doctorado'); valor de respaldo de updateLevel también 'basico'.",
+      "reason": "Decisión de la titular (04-12-2026): el atlas seguía abriéndose en Nivel Doctorado al entrar desde la portada; debe arrancar en Nivel Básico (auditoría del 03-12-2026, D-1).",
+      "evidence": "Navegador: /atlas/index.html, con #main-content y con ?view= abren en básico; ?nivel=doctorado sigue disponible; 14 enlaces ?view= comprobados. verificar_repo.py y pruebas.",
+      "impact": "Nivel inicial del atlas para todas las entradas; el selector permite cambiarlo.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
