@@ -123,19 +123,19 @@
           <p class="pbnm-kicker">Hemeroteca critica externa</p>
           <h3 id="pbnm-title">Nutcracker Man: lecturas atribuidas</h3>
           <p class="pbnm-intro">
-            Seleccion de enlaces recientes del archivo didactico integrado para contextualizar debates,
-            yacimientos y noticias sobre paleoantropologia humana.
+            Selección de enlaces recientes del archivo didáctico integrado para contextualizar debates,
+            yacimientos y noticias sobre paleoantropología humana.
           </p>
           <p class="pbnm-disclaimer">
-            Se integran metadatos y enlaces, no cuerpos textuales ni imagenes externas. Esta hemeroteca no sustituye
-            la revision cientifica del atlas ni modifica las fichas validadas.
+            Se integran metadatos y enlaces, no cuerpos textuales ni imágenes externas. Esta hemeroteca no sustituye
+            la revisión científica del atlas ni modifica las fichas validadas.
           </p>
         </div>
         <div class="pbnm-kpis" aria-label="Resumen del corpus Nutcracker Man">
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.observedPosts)}</strong><span>entradas observadas</span></div>
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.resources.length)}</strong><span>lecturas seleccionadas</span></div>
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.externalReferenceLinks)}</strong><span>enlaces externos registrados</span></div>
-          <div class="pbnm-kpi"><strong>${escapeHtml(corpus.reviewedAt)}</strong><span>fecha de revision</span></div>
+          <div class="pbnm-kpi"><strong>${escapeHtml(corpus.reviewedAt)}</strong><span>fecha de revisión</span></div>
         </div>
       </div>
       <div class="pbnm-controls">

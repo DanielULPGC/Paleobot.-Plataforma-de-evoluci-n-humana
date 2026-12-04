@@ -458,7 +458,7 @@ const glosario = {
   "cigomaticos": "Pómulos; su expansión suele relacionarse con musculatura masticatoria potente.",
   "torus occipital": "Engrosamiento óseo en la región posterior del cráneo.",
   "platicefalo": "Cráneo bajo y alargado.",
-  "boveda craneal": "Parte superior y lateral del cráneo que contiene el encéfalo.",
+  "bóveda craneal": "Parte superior y lateral del cráneo que contiene el encéfalo.",
   "postcraneal": "Todo el esqueleto por debajo del cráneo.",
   "dimorfismo sexual": "Diferencias anatómicas sistemáticas entre machos y hembras de una especie.",
   "anagenica": "Evolución lineal de una especie hacia otra sin ramificación clara.",
@@ -476,117 +476,117 @@ const glosario = {
   "lordosis": "Curvatura hacia delante de la columna lumbar.",
   "sinfisis mandibular": "Región de unión de las dos mitades de la mandíbula en la línea media.",
   "sabana": "Paisaje abierto dominado por hierbas con árboles o arbustos dispersos.",
-  "acrecion dental": "Proceso de formación y deposición de tejidos dentales, útil para estudiar crecimiento, dieta y desarrollo individual.",
+  "acreción dental": "Proceso de formación y deposición de tejidos dentales, útil para estudiar crecimiento, dieta y desarrollo individual.",
   "ADN antiguo": "Material genético recuperado de restos arqueológicos o paleontológicos; su preservación depende de temperatura, humedad, antigüedad y contexto tafonómico.",
   "admixtura": "Mezcla genética entre poblaciones previamente diferenciadas, como la hibridación entre Homo sapiens, neandertales y denisovanos.",
   "alometria": "Relación entre el cambio de tamaño corporal y la forma o proporción de estructuras anatómicas.",
-  "arco cigomatico": "Puente óseo lateral del cráneo donde se insertan músculos masticatorios; su robustez informa sobre cargas de masticación.",
+  "arco cigomático": "Puente óseo lateral del cráneo donde se insertan músculos masticatorios; su robustez informa sobre cargas de masticación.",
   "arco longitudinal": "Curvatura del pie humano que contribuye a la propulsión y absorción de impactos durante la marcha bípeda.",
   "arqueoestratigrafia": "Análisis de la posición de materiales arqueológicos dentro de una secuencia sedimentaria para reconstruir cronología y procesos de depósito.",
   "arte mueble": "Objeto transportable con decoración o significado simbólico, como placas grabadas, colgantes o figurillas.",
-  "asimetria fluctuante": "Pequeñas desviaciones bilaterales de la simetría esperada, usadas como indicador de estrés del desarrollo.",
+  "asimetría fluctuante": "Pequeñas desviaciones bilaterales de la simetría esperada, usadas como indicador de estrés del desarrollo.",
   "bioestratigrafia": "Datación relativa basada en la presencia de fósiles guía o asociaciones faunísticas con distribución temporal conocida.",
   "bifaz": "Herramienta lítica tallada por ambas caras, característica del Achelense, aunque con variación regional y funcional.",
   "braquiacion": "Locomoción suspensoria mediante balanceo de los brazos, típica de algunos primates arborícolas.",
   "brecha osifera": "Depósito cementado que contiene restos óseos, frecuente en cuevas kársticas sudafricanas.",
   "canino honing": "Sistema de afilado entre canino superior y premolar inferior, reducido o perdido en homininos tempranos.",
   "capacidad craneal": "Volumen interno aproximado del neurocráneo, usado como proxy del tamaño cerebral aunque no equivale directamente a capacidad cognitiva.",
-  "caracter derivado": "Rasgo evolutivo nuevo respecto al estado ancestral de referencia; puede ayudar a diagnosticar clados.",
-  "caracter primitivo": "Rasgo heredado de ancestros remotos; su presencia compartida no implica por sí sola parentesco estrecho.",
+  "carácter derivado": "Rasgo evolutivo nuevo respecto al estado ancestral de referencia; puede ayudar a diagnosticar clados.",
+  "carácter primitivo": "Rasgo heredado de ancestros remotos; su presencia compartida no implica por sí sola parentesco estrecho.",
   "catarrinos": "Grupo de primates del Viejo Mundo que incluye cercopitecos, simios y humanos.",
   "cementocronologia": "Estimación de edad o estacionalidad a partir de líneas de crecimiento del cemento dental.",
   "chopper": "Canto tallado simple con un filo abrupto, frecuente en industrias olduvayenses.",
   "clado": "Grupo formado por un ancestro común y todos sus descendientes.",
-  "cladistica": "Método de clasificación que agrupa organismos según caracteres derivados compartidos.",
+  "cladística": "Método de clasificación que agrupa organismos según caracteres derivados compartidos.",
   "convergencia evolutiva": "Aparición independiente de rasgos similares en linajes distintos por presiones selectivas semejantes.",
-  "correlacion estratigrafica": "Vinculación de capas de distintos yacimientos mediante litología, fauna, paleomagnetismo o niveles volcánicos.",
-  "cortical osea": "Capa compacta externa del hueso; su grosor y distribucion informan sobre carga mecanica y locomocion.",
+  "correlación estratigráfica": "Vinculación de capas de distintos yacimientos mediante litología, fauna, paleomagnetismo o niveles volcánicos.",
+  "cortical osea": "Capa compacta externa del hueso; su grosor y distribución informan sobre carga mecánica y locomoción.",
   "craneometria": "Medición cuantitativa del cráneo para comparar forma, tamaño y variación poblacional o taxonómica.",
-  "cronologia bayesiana": "Modelo estadístico que integra dataciones y relaciones estratigráficas para estimar rangos temporales más robustos.",
-  "datacion absoluta": "Estimación cronológica expresada en unidades de tiempo mediante métodos radiométricos, luminiscentes u otros procedimientos calibrables.",
-  "datacion relativa": "Ordenación temporal de restos o niveles sin obtener necesariamente una edad numérica directa.",
-  "dentina": "Tejido mineralizado bajo el esmalte dental; conserva informacion sobre desarrollo y, a veces, senales isotopicas.",
-  "diagnosis taxonomica": "Conjunto de rasgos que permite diferenciar formalmente un taxon de otros comparables.",
-  "diagenesis": "Alteraciones fisicas, quimicas y biologicas que afectan a restos y sedimentos tras el enterramiento.",
-  "dispersal": "Proceso de expansion geografica de una poblacion o linaje hacia nuevas regiones.",
+  "cronología bayesiana": "Modelo estadístico que integra dataciones y relaciones estratigráficas para estimar rangos temporales más robustos.",
+  "datación absoluta": "Estimación cronológica expresada en unidades de tiempo mediante métodos radiométricos, luminiscentes u otros procedimientos calibrables.",
+  "datación relativa": "Ordenación temporal de restos o niveles sin obtener necesariamente una edad numérica directa.",
+  "dentina": "Tejido mineralizado bajo el esmalte dental; conserva información sobre desarrollo y, a veces, señales isotopicas.",
+  "diagnosis taxonómica": "Conjunto de rasgos que permite diferenciar formalmente un taxon de otros comparables.",
+  "diagenesis": "Alteraciones físicas, químicas y biológicas que afectan a restos y sedimentos tras el enterramiento.",
+  "dispersal": "Proceso de expansión geográfica de una población o linaje hacia nuevas regiones.",
   "dolicocefalia": "Tendencia a un cráneo relativamente alargado en sentido anteroposterior.",
-  "ecotono": "Zona de transicion entre ecosistemas, relevante para interpretar mosaicos de sabana, bosque y ribera.",
-  "endemismo insular": "Restriccion de un linaje a una isla o archipielago, a menudo asociada a enanismo, gigantismo o trayectorias evolutivas peculiares.",
-  "enanismo insular": "Reduccion evolutiva del tamano corporal en islas, generalmente por recursos limitados y ausencia de ciertos depredadores.",
-  "encefalizacion": "Incremento relativo del tamano cerebral respecto al tamano corporal esperado.",
+  "ecotono": "Zona de transición entre ecosistemas, relevante para interpretar mosaicos de sabana, bosque y ribera.",
+  "endemismo insular": "Restricción de un linaje a una isla o archipiélago, a menudo asociada a enanismo, gigantismo o trayectorias evolutivas peculiares.",
+  "enanismo insular": "Reducción evolutiva del tamaño corporal en islas, generalmente por recursos limitados y ausencia de ciertos depredadores.",
+  "encefalizacion": "Incremento relativo del tamaño cerebral respecto al tamaño corporal esperado.",
   "endocraneo": "Molde interno de la cavidad craneal, natural o virtual, que permite inferir forma cerebral externa.",
-  "epifisis": "Extremo articular de un hueso largo; su fusion informa sobre edad de muerte y desarrollo.",
-  "equifinalidad tafonomica": "Situacion en la que procesos distintos producen patrones oseos o sedimentarios parecidos.",
-  "escapula dorsalizada": "Orientacion de la escapula hacia la espalda, vinculada a posturas ortogradas y movilidad del hombro.",
+  "epifisis": "Extremo articular de un hueso largo; su fusión informa sobre edad de muerte y desarrollo.",
+  "equifinalidad tafonomica": "Situación en la que procesos distintos producen patrones óseos o sedimentarios parecidos.",
+  "escápula dorsalizada": "Orientación de la escápula hacia la espalda, vinculada a posturas ortogradas y movilidad del hombro.",
   "esmalte dental": "Tejido externo muy mineralizado de los dientes; su grosor es informativo para dieta y filogenia.",
-  "especie cronoestratigrafica": "Unidad taxonomica reconocida principalmente por continuidad temporal y cambios graduales en una secuencia.",
-  "especimen tipo": "Ejemplar de referencia usado en la definicion formal de un taxon; puede coincidir con el holotipo.",
-  "estratigrafia": "Estudio de la superposicion, composicion y relaciones de capas sedimentarias o volcanicas.",
-  "eustasia": "Variacion global del nivel del mar, importante para reconstruir puentes terrestres, costas y rutas de dispersion.",
-  "exaptacion": "Rasgo que adquiere una funcion nueva distinta de aquella por la que pudo haberse originado.",
-  "facies sedimentaria": "Conjunto de rasgos de un deposito que indica el ambiente de sedimentacion, como rio, lago, cueva o duna.",
+  "especie cronoestratigrafica": "Unidad taxonómica reconocida principalmente por continuidad temporal y cambios graduales en una secuencia.",
+  "espécimen tipo": "Ejemplar de referencia usado en la definición formal de un taxon; puede coincidir con el holotipo.",
+  "estratigrafía": "Estudio de la superposición, composición y relaciones de capas sedimentarias o volcánicas.",
+  "eustasia": "Variación global del nivel del mar, importante para reconstruir puentes terrestres, costas y rutas de dispersión.",
+  "exaptacion": "Rasgo que adquiere una función nueva distinta de aquella por la que pudo haberse originado.",
+  "facies sedimentaria": "Conjunto de rasgos de un depósito que indica el ambiente de sedimentación, como río, lago, cueva o duna.",
   "falange proximal": "Primer hueso de un dedo desde la mano o el pie; su curvatura puede informar sobre trepa o bipedismo.",
   "filogenia": "Hipótesis de relaciones evolutivas entre organismos o taxones.",
-  "fosa canina": "Depresion maxilar bajo la orbita; su presencia o grado se usa en comparaciones faciales de Homo.",
+  "fosa canina": "Depresión maxilar bajo la órbita; su presencia o grado se usa en comparaciones faciales de Homo.",
   "fosa temporal": "Región lateral del cráneo ocupada por el músculo temporal, relevante para inferir potencia masticatoria.",
-  "gracilidad": "Reduccion relativa de robustez osea y muscular; en Homo sapiens suele compararse con formas arcaicas mas robustas.",
-  "hibridacion": "Cruce entre poblaciones o linajes diferenciados que produce descendencia con aporte genetico mixto.",
-  "hiperdontia": "Numero de dientes superior al patron normal; no es frecuente como rasgo diagnostico principal en homininos.",
-  "hipoplasia del esmalte": "Defecto de formacion del esmalte que puede indicar episodios de estres fisiologico durante el desarrollo.",
-  "industria litica": "Conjunto de herramientas de piedra y desechos de talla asociados a una tradicion tecnica.",
-  "isotopos estables": "Variantes no radiactivas de elementos como carbono, oxigeno o nitrogeno usadas para inferir dieta, clima y movilidad.",
-  "knuckle-walking": "Locomocion cuadrupeda apoyada sobre los nudillos, propia de chimpances y gorilas, clave en debates sobre el ancestro comun.",
-  "lascas": "Fragmentos desprendidos de un nucleo durante la talla litica; pueden ser residuos o herramientas.",
-  "lateralidad manual": "Preferencia por una mano en actividades; puede inferirse indirectamente por marcas de corte, herramientas o anatomia.",
-  "linea de Movius": "Frontera arqueologica propuesta entre areas con bifaces achelenses abundantes y regiones asiaticas con predominio de tecnologias de lascas.",
-  "lomekwense": "Industria litica muy antigua, alrededor de 3.3 Ma, documentada en Lomekwi 3, anterior al Olduvayense clasico.",
-  "luminiscencia": "Familia de tecnicas que estiman cuando minerales estuvieron expuestos por ultima vez a luz o calor.",
-  "magnetoestratigrafia": "Datacion relativa basada en inversiones del campo magnetico terrestre registradas en sedimentos o rocas.",
-  "mandibula robusta": "Mandibula con cuerpo alto, ramas potentes o areas de insercion muscular desarrolladas.",
-  "marcas de corte": "Estrias producidas por herramientas liticas sobre hueso, usadas para inferir descarnado, desarticulacion o procesamiento.",
-  "matriz cladistica": "Tabla de taxones y caracteres usada para inferir relaciones filogeneticas mediante patrones de rasgos compartidos.",
-  "metatarso": "Hueso largo del pie entre tarso y falanges; su forma ayuda a interpretar marcha, arco plantar y propulsion.",
-  "microdesgaste dental": "Patrones microscopicos de rayas y hoyuelos en dientes, relacionados con alimentos consumidos poco antes de la muerte.",
-  "Modo 1": "Tecnologia litica simple basada en nucleos y lascas, asociada al Olduvayense.",
-  "Modo 2": "Tecnologia litica con configuracion bifacial, especialmente bifaces y hendedores achelenses.",
-  "Modo 3": "Tecnologia de nucleo preparado, como Levallois, caracteristica de contextos musteriense y MSA.",
-  "monofilia": "Condicion de un grupo que incluye al ancestro comun y todos sus descendientes.",
-  "morfometria geometrica": "Analisis estadistico de la forma mediante puntos anatomicos homologos y coordenadas.",
+  "gracilidad": "Reducción relativa de robustez osea y muscular; en Homo sapiens suele compararse con formas arcaicas más robustas.",
+  "hibridación": "Cruce entre poblaciones o linajes diferenciados que produce descendencia con aporte genético mixto.",
+  "hiperdontia": "Número de dientes superior al patrón normal; no es frecuente como rasgo diagnóstico principal en homininos.",
+  "hipoplasia del esmalte": "Defecto de formación del esmalte que puede indicar episodios de estrés fisiológico durante el desarrollo.",
+  "industria lítica": "Conjunto de herramientas de piedra y desechos de talla asociados a una tradición técnica.",
+  "isótopos estables": "Variantes no radiactivas de elementos como carbono, oxígeno o nitrógeno usadas para inferir dieta, clima y movilidad.",
+  "knuckle-walking": "Locomoción cuadrupeda apoyada sobre los nudillos, propia de chimpancés y gorilas, clave en debates sobre el ancestro común.",
+  "lascas": "Fragmentos desprendidos de un núcleo durante la talla lítica; pueden ser residuos o herramientas.",
+  "lateralidad manual": "Preferencia por una mano en actividades; puede inferirse indirectamente por marcas de corte, herramientas o anatomía.",
+  "línea de Movius": "Frontera arqueológica propuesta entre áreas con bifaces achelenses abundantes y regiones asiáticas con predominio de tecnologías de lascas.",
+  "lomekwense": "Industria lítica muy antigua, alrededor de 3.3 Ma, documentada en Lomekwi 3, anterior al Olduvayense clásico.",
+  "luminiscencia": "Familia de técnicas que estiman cuando minerales estuvieron expuestos por última vez a luz o calor.",
+  "magnetoestratigrafia": "Datación relativa basada en inversiones del campo magnético terrestre registradas en sedimentos o rocas.",
+  "mandíbula robusta": "Mandíbula con cuerpo alto, ramas potentes o áreas de inserción muscular desarrolladas.",
+  "marcas de corte": "Estrías producidas por herramientas líticas sobre hueso, usadas para inferir descarnado, desarticulación o procesamiento.",
+  "matriz cladística": "Tabla de taxones y caracteres usada para inferir relaciones filogeneticas mediante patrones de rasgos compartidos.",
+  "metatarso": "Hueso largo del pie entre tarso y falanges; su forma ayuda a interpretar marcha, arco plantar y propulsión.",
+  "microdesgaste dental": "Patrones microscópicos de rayas y hoyuelos en dientes, relacionados con alimentos consumidos poco antes de la muerte.",
+  "Modo 1": "Tecnología lítica simple basada en núcleos y lascas, asociada al Olduvayense.",
+  "Modo 2": "Tecnología lítica con configuración bifacial, especialmente bifaces y hendedores achelenses.",
+  "Modo 3": "Tecnología de núcleo preparado, como Levallois, característica de contextos musteriense y MSA.",
+  "monofilia": "Condición de un grupo que incluye al ancestro común y todos sus descendientes.",
+  "morfometría geométrica": "Análisis estadístico de la forma mediante puntos anatómicos homólogos y coordenadas.",
   "neurocraneo": "Parte del cráneo que aloja el encéfalo, distinta del esplacnocráneo o cara.",
-  "nicho ecologico": "Conjunto de recursos, condiciones y funciones que caracterizan la posicion de una poblacion en un ecosistema.",
-  "nucleo litico": "Bloque de materia prima del que se extraen lascas mediante talla.",
+  "nicho ecológico": "Conjunto de recursos, condiciones y funciones que caracterizan la posición de una población en un ecosistema.",
+  "núcleo lítico": "Bloque de materia prima del que se extraen lascas mediante talla.",
   "ontogenia": "Proceso de desarrollo de un individuo desde etapas juveniles hasta la madurez.",
-  "paleodieta": "Reconstruccion de la alimentacion mediante dientes, isotopos, microdesgaste, residuos o contexto faunistico.",
-  "paleoecologia": "Estudio de ecosistemas antiguos y de la relacion entre organismos, clima, vegetacion y paisaje.",
-  "paleomagnetismo": "Registro de la orientacion magnetica antigua en rocas o sedimentos, usado para correlacionar cronologias.",
-  "paleoproteomica": "Analisis de proteinas antiguas, especialmente colageno o proteinas dentales, util cuando el ADN no se conserva.",
-  "parafilia": "Grupo que incluye un ancestro comun pero no todos sus descendientes.",
-  "paratipo": "Ejemplar adicional usado en la descripcion formal de una especie junto al holotipo.",
-  "patina": "Alteracion superficial de herramientas o huesos por procesos quimicos y ambientales tras su deposicion.",
-  "pedomorfosis": "Retencion de rasgos juveniles en adultos, posible mecanismo de cambio evolutivo de la forma.",
+  "paleodieta": "Reconstrucción de la alimentación mediante dientes, isótopos, microdesgaste, residuos o contexto faunístico.",
+  "paleoecologia": "Estudio de ecosistemas antiguos y de la relación entre organismos, clima, vegetación y paisaje.",
+  "paleomagnetismo": "Registro de la orientación magnética antigua en rocas o sedimentos, usado para correlacionar cronologias.",
+  "paleoproteomica": "Análisis de proteínas antiguas, especialmente colágeno o proteínas dentales, útil cuando el ADN no se conserva.",
+  "parafilia": "Grupo que incluye un ancestro común pero no todos sus descendientes.",
+  "paratipo": "Ejemplar adicional usado en la descripción formal de una especie junto al holotipo.",
+  "patina": "Alteración superficial de herramientas o huesos por procesos químicos y ambientales tras su deposición.",
+  "pedomorfosis": "Retención de rasgos juveniles en adultos, posible mecanismo de cambio evolutivo de la forma.",
   "plano nucal": "Región posterior e inferior del cráneo relacionada con inserciones musculares del cuello.",
-  "poblacion panmictica": "Poblacion ideal en la que todos los individuos tienen igual probabilidad de cruzarse; rara vez se cumple en contextos reales.",
-  "polifilia": "Agrupacion artificial de taxones que no comparten un ancestro comun exclusivo dentro del grupo propuesto.",
-  "prognatismo alveolar": "Proyeccion anterior de la region dentoalveolar de maxilar o mandibula.",
-  "proteomica dental": "Estudio de proteinas conservadas en dientes para inferir afinidades evolutivas cuando no hay ADN.",
-  "quirografia litica": "Patron tecnico observable en la talla que puede reflejar gestos, aprendizaje y tradicion artesanal.",
-  "raquis": "Columna vertebral; su curvatura y estructura se relacionan con postura y locomocion.",
-  "reloj molecular": "Estimacion de tiempos de divergencia evolutiva a partir de tasas de cambio genetico.",
-  "retoque": "Modificacion secundaria del borde de una lasca o herramienta para ajustar forma, filo o funcion.",
-  "sima": "Cavidad vertical o profunda, frecuente en sistemas karsicos con acumulaciones fosiles.",
-  "sinapomorfia": "Caracter derivado compartido que sostiene la agrupacion de un clado.",
-  "sistema karsico": "Paisaje de rocas solubles con cuevas, galerias y simas, muy importante para la preservacion fosil.",
-  "taxon": "Unidad de clasificacion biologica, como especie, genero, familia o clado.",
-  "taxonomia alfa": "Descripcion, diagnosis y delimitacion formal de especies o taxones.",
-  "tefrocronologia": "Datacion y correlacion de niveles de ceniza volcanica por composicion geoquimica y edad radiometrica.",
-  "tobas volcanicas": "Depositos de ceniza volcanica consolidada, muy utiles para datar y correlacionar yacimientos.",
-  "torus angular": "Engrosamiento mandibular en la region del angulo, usado en comparaciones morfologicas de mandibulas.",
-  "torus mandibular": "Engrosamiento oseo interno de la mandibula; puede tener variacion poblacional y funcional.",
-  "traza de uso": "Marca microscopica o macroscopica en una herramienta que informa sobre su funcion.",
-  "variabilidad intraespecifica": "Diferencias dentro de una misma especie debidas a sexo, edad, poblacion, ambiente o variacion individual.",
-  "yacimiento primario": "Contexto donde los restos se conservan cerca de su lugar original de deposicion.",
+  "población panmíctica": "Población ideal en la que todos los individuos tienen igual probabilidad de cruzarse; rara vez se cumple en contextos reales.",
+  "polifilia": "Agrupación artificial de taxones que no comparten un ancestro común exclusivo dentro del grupo propuesto.",
+  "prognatismo alveolar": "Proyección anterior de la región dentoalveolar de maxilar o mandíbula.",
+  "proteomica dental": "Estudio de proteínas conservadas en dientes para inferir afinidades evolutivas cuando no hay ADN.",
+  "quirografía lítica": "Patrón técnico observable en la talla que puede reflejar gestos, aprendizaje y tradición artesanal.",
+  "raquis": "Columna vertebral; su curvatura y estructura se relacionan con postura y locomoción.",
+  "reloj molecular": "Estimación de tiempos de divergencia evolutiva a partir de tasas de cambio genético.",
+  "retoque": "Modificación secundaria del borde de una lasca o herramienta para ajustar forma, filo o función.",
+  "sima": "Cavidad vertical o profunda, frecuente en sistemas karsicos con acumulaciones fósiles.",
+  "sinapomorfia": "Carácter derivado compartido que sostiene la agrupación de un clado.",
+  "sistema karsico": "Paisaje de rocas solubles con cuevas, galerías y simas, muy importante para la preservación fósil.",
+  "taxon": "Unidad de clasificación biológica, como especie, género, familia o clado.",
+  "taxonomía alfa": "Descripción, diagnosis y delimitación formal de especies o taxones.",
+  "tefrocronologia": "Datación y correlación de niveles de ceniza volcánica por composición geoquimica y edad radiometrica.",
+  "tobas volcánicas": "Depósitos de ceniza volcánica consolidada, muy útiles para datar y correlacionar yacimientos.",
+  "torus angular": "Engrosamiento mandibular en la región del ángulo, usado en comparaciones morfológicas de mandíbulas.",
+  "torus mandibular": "Engrosamiento óseo interno de la mandíbula; puede tener variación poblacional y funcional.",
+  "traza de uso": "Marca microscópica o macroscopica en una herramienta que informa sobre su función.",
+  "variabilidad intraespecifica": "Diferencias dentro de una misma especie debidas a sexo, edad, población, ambiente o variación individual.",
+  "yacimiento primario": "Contexto donde los restos se conservan cerca de su lugar original de deposición.",
   "yacimiento secundario": "Contexto donde los restos han sido desplazados o redepositados antes de su enterramiento final.",
-  "zigomatico": "Hueso del pomulo; su proyeccion lateral se relaciona con el aparato masticatorio.",
+  "zigomatico": "Hueso del pómulo; su proyección lateral se relaciona con el aparato masticatorio.",
   "abrasión dental": "Desgaste de los dientes producido por partículas duras o sedimentos abrasivos; ayuda a inferir dieta, procesado alimentario y ambiente.",
   "acetábulo": "Cavidad de la pelvis donde articula la cabeza del fémur; su orientación es clave para estudiar bipedismo y carga corporal.",
   "ADN sedimentario": "Material genético recuperado directamente de sedimentos, útil para detectar presencia humana o faunística aun sin restos óseos identificables.",
@@ -781,7 +781,7 @@ const glosario = {
   "sedimento lacustre": "Depósito formado en un lago o ambiente asociado.",
   "selección natural": "Proceso por el que rasgos heredables que aumentan supervivencia o reproducción tienden a hacerse más frecuentes.",
   "sesgo de excavación": "Distorsión causada por dónde, cómo y cuánto se ha excavado.",
-  "silex": "Roca silícea de fractura controlable, muy usada para fabricar herramientas.",
+  "sílex": "Roca silícea de fractura controlable, muy usada para fabricar herramientas.",
   "sutura craneal": "Línea de unión entre huesos del cráneo; su cierre puede aportar información sobre desarrollo.",
   "tecnología compuesta": "Herramienta formada por varias partes, por ejemplo una punta lítica fijada a un mango.",
   "ulna": "Hueso medial del antebrazo, también llamado cúbito.",
@@ -827,7 +827,7 @@ const GLOSSARY_LEVEL_OVERRIDES = {
     avanzado: "Es central para distinguir conducta humana de procesos naturales y para evitar sobreinterpretar acumulaciones fósiles.",
     ejemplo: "Ejemplo: en Homo naledi, la tafonomía es clave para discutir la hipótesis de enterramiento."
   },
-  "estratigrafia": {
+  "estratigrafía": {
     secundaria: "Estudio de las capas de tierra o roca de un yacimiento.",
     bachillerato: "La posición de un fósil en una capa ayuda a ordenar qué es más antiguo o más reciente.",
     avanzado: "Debe integrarse con procesos de formación, correlación, dataciones y posibles redeposiciones.",
@@ -845,7 +845,7 @@ const GLOSSARY_LEVEL_OVERRIDES = {
     avanzado: "Implica hibridación y retrocruzamientos; puede ser neutra, perjudicial o adaptativa según el fragmento genómico.",
     ejemplo: "Ejemplo: variantes denisovanas relacionadas con adaptación a altura en poblaciones tibetanas."
   },
-  "industria litica": {
+  "industria lítica": {
     secundaria: "Conjunto de herramientas de piedra fabricadas o usadas por grupos humanos.",
     bachillerato: "Incluye núcleos, lascas, bifaces, restos de talla y estilos técnicos.",
     avanzado: "Se estudia mediante cadena operativa, materias primas, traceología, refitting y contexto espacial.",
@@ -926,10 +926,10 @@ const DISCOVERY_DATES = {
   proconsul:       { anio: 1931, autor: "A. T. Hopwood",              especimen: "Koru, Kenia" },
   morotopithecus:  { anio: 1961, autor: "W. W. Bishop",               especimen: "Moroto, Uganda" },
   dryopithecus:    { anio: 1856, autor: "É. Lartet",                  especimen: "Saint-Gaudens, Francia" },
-  pierolapithecus: { anio: 2002, autor: "S. Moya-Sola et al.",        especimen: "Barranc de Can Vila 1, Cataluna (descrito 2004)" },
-  anoiapithecus:   { anio: 2004, autor: "S. Moya-Sola et al.",        especimen: "Abocador de Can Mata, Cataluna (descrito 2009)" },
+  pierolapithecus: { anio: 2002, autor: "S. Moya-Sola et al.",        especimen: "Barranc de Can Vila 1, Cataluña (descrito 2004)" },
+  anoiapithecus:   { anio: 2004, autor: "S. Moya-Sola et al.",        especimen: "Abocador de Can Mata, Cataluña (descrito 2009)" },
   nakalipithecus:  { anio: 2005, autor: "Y. Kunimatsu et al.",        especimen: "Nakali, Kenia (descrito 2007)" },
-  chororapithecus: { anio: 2005, autor: "G. Suwa et al.",             especimen: "Formacion Chorora, Etiopia (descrito 2007; edad revisada 2016)" },
+  chororapithecus: { anio: 2005, autor: "G. Suwa et al.",             especimen: "Formación Chorora, Etiopía (descrito 2007; edad revisada 2016)" },
   graecopithecus:  { anio: 1944, autor: "G. H. R. von Koenigswald",   especimen: "Pyrgos, Grecia (mandíbula 1944; dientes, 2017)" },
   sahel:           { anio: 2001, autor: "M. Brunet et al.",           especimen: "Toros-Menalla, Chad" },
   orrorin:         { anio: 2000, autor: "B. Senut & M. Pickford",     especimen: "Tugen Hills, Kenia" },
@@ -1052,7 +1052,7 @@ const BIB_REF_TAGS = {
   contextual: 'Contextual',
   debated: 'Debate activo',
   verified: 'DOI verificado',
-  caution: 'Interpretacion debatida',
+  caution: 'Interpretación debatida',
   noDoi: 'Sin DOI'
 };
 
@@ -1242,7 +1242,7 @@ function runFloatingPanelControl(trigger) {
       fn(trigger);
       return true;
     }
-    console.warn('Boton flotante sin accion conectada:', action);
+    console.warn('Botón flotante sin acción conectada:', action);
     return false;
   }
   const modalId = trigger.dataset.modalToggle;
@@ -3054,21 +3054,21 @@ Object.assign(MEDIA_OVERRIDES, {
 Object.assign(MEDIA_OVERRIDES, {
   kadabba: {
     url: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ardipithecus_kadabba_fossils.jpg",
-    tipo: "fosiles dentales y postcraneales", titulo: "Fosiles atribuidos a Ardipithecus kadabba",
-    nota: "Sustituye la reconstruccion generica previa por material fosil abierto; adecuado para subrayar que el taxon se conoce por restos fragmentarios.",
+    tipo: "fósiles dentales y postcraneales", titulo: "Fósiles atribuidos a Ardipithecus kadabba",
+    nota: "Sustituye la reconstrucción genérica previa por material fósil abierto; adecuado para subrayar que el taxon se conoce por restos fragmentarios.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ardipithecus_kadabba_fossils.jpg"
   },
   afarensis: {
     url: "https://upload.wikimedia.org/wikipedia/commons/3/35/%22Lucy%22_Australopithecus.jpg",
-    tipo: "esqueleto fosil / molde museistico", titulo: "Lucy, Australopithecus afarensis",
-    nota: "Sustituye una reconstruccion corporal por referencia osteologica; permite leer locomocion y proporciones sin anadir rasgos blandos especulativos.",
+    tipo: "esqueleto fósil / molde museístico", titulo: "Lucy, Australopithecus afarensis",
+    nota: "Sustituye una reconstrucción corporal por referencia osteológica; permite leer locomoción y proporciones sin añadir rasgos blandos especulativos.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:%22Lucy%22_Australopithecus.jpg"
   },
   antecessor: {
     url: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Reproducciones_del_cr%C3%A1neo_%28frontal_ATD6-15_%29_y_mand%C3%ADbula_%28parte_del_esqueleto_facial_ATD6-69%29_del_Ni%C3%B1o_de_la_Gran_Dolina_%28Hom%C3%ADnido_3%29._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg",
-    tipo: "reproducciones fosiles", titulo: "ATD6-15 y ATD6-69, Nino de la Gran Dolina",
-    nota: "Imagen de reproducciones del material de Atapuerca; mejora la ficha al sustituir reconstruccion facial por evidencia craneofacial directa.",
-    fuente: "Wikimedia Commons / Museo Arqueologico Nacional", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Reproducciones_del_cr%C3%A1neo_(frontal_ATD6-15_)_y_mand%C3%ADbula_(parte_del_esqueleto_facial_ATD6-69)_del_Ni%C3%B1o_de_la_Gran_Dolina_(Hom%C3%ADnido_3)._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg"
+    tipo: "reproducciones fósiles", titulo: "ATD6-15 y ATD6-69, Niño de la Gran Dolina",
+    nota: "Imagen de reproducciones del material de Atapuerca; mejora la ficha al sustituir reconstrucción facial por evidencia craneofacial directa.",
+    fuente: "Wikimedia Commons / Museo Arqueológico Nacional", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Reproducciones_del_cr%C3%A1neo_(frontal_ATD6-15_)_y_mand%C3%ADbula_(parte_del_esqueleto_facial_ATD6-69)_del_Ni%C3%B1o_de_la_Gran_Dolina_(Hom%C3%ADnido_3)._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg"
   },
   sapiens: {
     url: "https://upload.wikimedia.org/wikipedia/commons/1/16/Qafzeh_9-Homo_sapiens.jpg",
@@ -3081,80 +3081,80 @@ Object.assign(MEDIA_OVERRIDES, {
 Object.assign(MEDIA_OVERRIDES, {
   proconsul: {
     url: "https://upload.wikimedia.org/wikipedia/commons/2/25/Proconsul_heseloni_Tubingen.jpg",
-    tipo: "fosil / replica museistica", titulo: "Proconsul heseloni, material museistico",
-    nota: "Sustituye el montaje esqueletico por una imagen mas directa de material museistico asociado a Proconsul.",
+    tipo: "fósil / replica museística", titulo: "Proconsul heseloni, material museístico",
+    nota: "Sustituye el montaje esquelético por una imagen más directa de material museístico asociado a Proconsul.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Proconsul_heseloni_Tubingen.jpg"
   },
   graecopithecus: {
     url: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Graecopithecus_%28from_PLoS_ONE%29.jpg",
-    tipo: "figura academica abierta", titulo: "Graecopithecus freybergi, mandibula y diente",
-    nota: "Sustituye la miniatura de baja resolucion por una figura abierta de mayor resolucion procedente de PLoS ONE.",
+    tipo: "figura académica abierta", titulo: "Graecopithecus freybergi, mandíbula y diente",
+    nota: "Sustituye la miniatura de baja resolución por una figura abierta de mayor resolución procedente de PLoS ONE.",
     fuente: "Wikimedia Commons / PLoS ONE", licencia: "CC BY 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Graecopithecus_(from_PLoS_ONE).jpg"
   },
   orrorin: {
     url: "https://upload.wikimedia.org/wikipedia/commons/0/04/Orrorin_NMNH.jpg",
-    tipo: "fosil / replica museistica", titulo: "Orrorin tugenensis, material NMNH",
-    nota: "Sustituye una imagen de baja resolucion por una referencia museistica vertical de mayor calidad.",
+    tipo: "fósil / replica museística", titulo: "Orrorin tugenensis, material NMNH",
+    nota: "Sustituye una imagen de baja resolución por una referencia museística vertical de mayor calidad.",
     fuente: "Wikimedia Commons / NMNH", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Orrorin_NMNH.jpg"
   },
   ramidus: {
     url: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ardipithecus_Ramidus-MGL_96730-P5030040-white.jpg",
     tipo: "cráneo / molde museístico", titulo: "Ardipithecus ramidus, molde craneal",
-    nota: "Archivo Commons verificado de alta resolucion; reemplaza un enlace antiguo que ya no devolvia metadatos.",
+    nota: "Archivo Commons verificado de alta resolución; reemplaza un enlace antiguo que ya no devolvía metadatos.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0 fr", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ardipithecus_Ramidus-MGL_96730-P5030040-white.jpg"
   },
   anamensis: {
     url: "https://upload.wikimedia.org/wikipedia/commons/2/24/Australopithecus_anamensis_skull.png",
     tipo: "cráneo / reconstrucción osteológica", titulo: "Australopithecus anamensis, cráneo",
-    nota: "Imagen abierta y especifica del taxon, de resolucion suficiente para ficha academica.",
+    nota: "Imagen abierta y especifica del taxon, de resolución suficiente para ficha académica.",
     fuente: "Wikimedia Commons", licencia: "CC0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Australopithecus_anamensis_skull.png"
   },
   deyiremeda: {
     url: "https://upload.wikimedia.org/wikipedia/commons/3/31/Australopithecus_deyiremeda.png",
     tipo: "material craneodental", titulo: "Australopithecus deyiremeda",
-    nota: "Archivo abierto especifico del taxon; reemplaza un enlace anterior sin metadatos activos.",
+    nota: "Archivo abierto específico del taxon; reemplaza un enlace anterior sin metadatos activos.",
     fuente: "Wikimedia Commons", licencia: "CC0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Australopithecus_deyiremeda.png"
   },
   bahrelghazali: {
     url: "https://upload.wikimedia.org/wikipedia/commons/8/87/Abel_australopithecus.png",
-    tipo: "figura academica abierta", titulo: "Abel, Australopithecus bahrelghazali",
-    nota: "Imagen abierta de alta resolucion asociada al material de Abel; se usa por ausencia de fotografia institucional libre directa.",
+    tipo: "figura académica abierta", titulo: "Abel, Australopithecus bahrelghazali",
+    nota: "Imagen abierta de alta resolución asociada al material de Abel; se usa por ausencia de fotografía institucional libre directa.",
     fuente: "Wikimedia Commons", licencia: "CC BY 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Abel_australopithecus.png"
   },
   africanus: {
     url: "https://upload.wikimedia.org/wikipedia/commons/5/52/Australopithecus_africanus_%28Sts_5_cast%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8945.jpg",
     tipo: "molde craneal", titulo: "STS 5, Australopithecus africanus",
-    nota: "Molde de alta resolucion de Mrs Ples; mejora la calidad visual y mantiene referencia osteologica directa.",
+    nota: "Molde de alta resolución de Mrs Ples; mejora la calidad visual y mantiene referencia osteológica directa.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Australopithecus_africanus_(Sts_5_cast)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8945.jpg"
   },
   prometheus: {
     url: "https://upload.wikimedia.org/wikipedia/commons/9/95/Litte_Foot%2C_Skull.JPG",
     tipo: "cráneo fósil / molde", titulo: "Little Foot, StW 573",
-    nota: "Referencia de alta resolucion para el ejemplar Little Foot, mas adecuada que el enlace antiguo.",
+    nota: "Referencia de alta resolución para el ejemplar Little Foot, más adecuada que el enlace antiguo.",
     fuente: "Wikimedia Commons", licencia: "CC BY 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Litte_Foot,_Skull.JPG"
   },
   boisei: {
     url: "https://upload.wikimedia.org/wikipedia/commons/0/07/Paranthropus_boisei_IMG_2932.jpg",
     tipo: "cráneo / molde museístico", titulo: "Paranthropus boisei",
-    nota: "Imagen de alta resolucion en dominio publico, adecuada para observar robustez craneomandibular.",
-    fuente: "Wikimedia Commons", licencia: "Dominio publico", sourceUrl: "https://commons.wikimedia.org/wiki/File:Paranthropus_boisei_IMG_2932.jpg"
+    nota: "Imagen de alta resolución en dominio público, adecuada para observar robustez craneomandibular.",
+    fuente: "Wikimedia Commons", licencia: "Dominio público", sourceUrl: "https://commons.wikimedia.org/wiki/File:Paranthropus_boisei_IMG_2932.jpg"
   },
   habilis: {
     url: "https://upload.wikimedia.org/wikipedia/commons/6/61/Homo_habilis-MGL_95213-P4150642-white.jpg",
     tipo: "cráneo / molde museístico", titulo: "Homo habilis, molde craneal",
-    nota: "Sustituye el enlace anterior por archivo Commons verificado de alta resolucion.",
+    nota: "Sustituye el enlace anterior por archivo Commons verificado de alta resolución.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0 fr", sourceUrl: "https://commons.wikimedia.org/wiki/File:Homo_habilis-MGL_95213-P4150642-white.jpg"
   },
   erectus: {
     url: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Homo_erectus_skull_cast%2C_World_Museum_Liverpool.JPG",
     tipo: "molde craneal", titulo: "Homo erectus, World Museum Liverpool",
-    nota: "Molde craneal de alta resolucion; mejora el enlace previo y mantiene una lectura anatomica clara.",
+    nota: "Molde craneal de alta resolución; mejora el enlace previo y mantiene una lectura anatómica clara.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Homo_erectus_skull_cast,_World_Museum_Liverpool.JPG"
   },
   cepranensis: {
     url: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Homo_cepranensis.png",
-    tipo: "figura osteologica abierta", titulo: "Homo cepranensis",
-    nota: "Se usa la mejor imagen abierta de alta resolucion disponible; el material sigue siendo taxonomicamente discutido.",
+    tipo: "figura osteológica abierta", titulo: "Homo cepranensis",
+    nota: "Se usa la mejor imagen abierta de alta resolución disponible; el material sigue siendo taxonomicamente discutido.",
     fuente: "Wikimedia Commons", licencia: "CC BY 2.5", sourceUrl: "https://commons.wikimedia.org/wiki/File:Homo_cepranensis.png"
   },
   bodoensis: {
@@ -3172,13 +3172,13 @@ Object.assign(MEDIA_OVERRIDES, {
   helmei: {
     url: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Florisbad_NMNH.jpg",
     tipo: "cráneo / molde museístico", titulo: "Florisbad, Homo helmei",
-    nota: "Referencia NMNH de buena resolucion para el material Florisbad.",
+    nota: "Referencia NMNH de buena resolución para el material Florisbad.",
     fuente: "Wikimedia Commons / NMNH", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Florisbad_NMNH.jpg"
   },
   naledi: {
     url: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Homo_naledi_holotype_specimen_%28DH1%29.jpg",
     tipo: "holotipo / cráneo compuesto", titulo: "Homo naledi, DH1",
-    nota: "Imagen del holotipo DH1 de alta resolucion; mejora la consistencia academica de la ficha.",
+    nota: "Imagen del holotipo DH1 de alta resolución; mejora la consistencia académica de la ficha.",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Homo_naledi_holotype_specimen_(DH1).jpg"
   },
   idaltu: {
@@ -4451,8 +4451,8 @@ const ACTIVE_DEBATES = [
     pro: 'Un sector lo interpreta como Homo muy basal, quizá cercano a los primeros linajes del género, porque combina locomoción plenamente bípeda, dentición relativamente Homo y un patrón evolutivo en mosaico.',
     con: 'Otros autores creen que la mezcla de rasgos no basta para fijar su posición y advierten que puede estar más derivado de lo esperado o representar una rama lateral muy especializada sin relación directa con sapiens.',
     refs: [
-      { a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution', note:'Leer junto con las respuestas criticas y la revision tafonomica.' },
-      { a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution', note:'eLife indica que la asociacion entre grabados, cronologia y autor sigue abierta.' },
+      { a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution', note:'Leer junto con las respuestas críticas y la revisión tafonomica.' },
+      { a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution', note:'eLife indica que la asociación entre grabados, cronología y autor sigue abierta.' },
       { a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'Am J Biol Anthropol', d:'10.1002/ajpa.24983', kind:'primary', status:'verified' }
     ]
   },
@@ -4472,12 +4472,12 @@ const ACTIVE_DEBATES = [
   },
   {
     id: 'sapiens_structured_origin',
-    titulo: 'Origen de Homo sapiens: poblacion unica o red africana estructurada',
+    titulo: 'Origen de Homo sapiens: población única o red africana estructurada',
     resumen: 'La evidencia 2023-2025 favorece un origen africano reticulado, con subpoblaciones conectadas intermitentemente y no una sola cuna puntual.',
     clados: ['homo'],
     temas: ['Homo sapiens', 'Africa', 'paleogenomica', 'modelo reticulado'],
-    pro: 'El modelo estructurado explica mejor la diversidad genetica africana profunda y encaja con un registro fosil y arqueologico distribuido por varias regiones.',
-    con: 'Sigue siendo necesario ligar con mas precision genomas, fosiles concretos y contextos arqueologicos; no todos los nodos poblacionales antiguos estan muestreados.',
+    pro: 'El modelo estructurado explica mejor la diversidad genética africana profunda y encaja con un registro fósil y arqueológico distribuido por varias regiones.',
+    con: 'Sigue siendo necesario ligar con más precisión genomas, fósiles concretos y contextos arqueológicos; no todos los nodos poblacionales antiguos están muestreados.',
     refs: [
       { a:'Ragsdale et al.', y:2023, t:'A weakly structured stem for human origins in Africa', j:'Nature', d:'10.1038/s41586-023-06055-y', kind:'primary', status:'verified' },
       { a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified' },
@@ -4487,11 +4487,11 @@ const ACTIVE_DEBATES = [
   {
     id: 'early_europe_turnover',
     titulo: 'Primer poblamiento de Europa occidental',
-    resumen: 'El rostro ATE7-1 de Sima del Elefante obliga a distinguir la llegada temprana de Homo aff. erectus de la poblacion posterior representada por Homo antecessor.',
+    resumen: 'El rostro ATE7-1 de Sima del Elefante obliga a distinguir la llegada temprana de Homo aff. erectus de la población posterior representada por Homo antecessor.',
     clados: ['homo'],
     temas: ['Atapuerca', 'Homo aff. erectus', 'Homo antecessor', 'dispersiones'],
-    pro: 'La morfologia primitiva de ATE7-1 y su edad de 1,4-1,1 Ma apuntan a una ocupacion occidental temprana distinta de Gran Dolina TD6.',
-    con: 'La asignacion es provisional y depende de material facial parcial; no debe convertirse en una especie nueva ni en una linea ancestral directa sin mas fosiles.',
+    pro: 'La morfología primitiva de ATE7-1 y su edad de 1,4-1,1 Ma apuntan a una ocupación occidental temprana distinta de Gran Dolina TD6.',
+    con: 'La asignación es provisional y depende de material facial parcial; no debe convertirse en una especie nueva ni en una línea ancestral directa sin más fósiles.',
     refs: [
       { a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0', kind:'primary', status:'verified' }
     ]
@@ -5600,7 +5600,7 @@ function renderAfricaLearningRoutes(visibleAfricaTaxa) {
         <strong>Producto académico breve</strong>
         <p>${escapeHtmlText(route.product)}</p>
       </div>
-      <button type="button" class="africa-question-open" data-africa-question-region="${escapeHtmlAttr(route.regions[0] || '')}">Abrir primera region</button>
+      <button type="button" class="africa-question-open" data-africa-question-region="${escapeHtmlAttr(route.regions[0] || '')}">Abrir primera región</button>
     </article>`;
   }).join('');
 
@@ -5711,7 +5711,7 @@ function renderAfricaQuestionBank() {
       <div class="africa-question-focus">
         <strong>Qué debe aparecer</strong>
         <p>${escapeHtmlText(item.focus)}</p>
-        <button type="button" class="africa-question-open" data-africa-question-region="${escapeHtmlAttr(item.regions[0] || '')}">Abrir region relacionada</button>
+        <button type="button" class="africa-question-open" data-africa-question-region="${escapeHtmlAttr(item.regions[0] || '')}">Abrir región relacionada</button>
       </div>
     </article>`;
   }).join('');
@@ -7396,7 +7396,7 @@ function ensureModalBackButtons() {
     btn.type = 'button';
     btn.className = 'modal-back-btn';
     btn.dataset.modalBack = overlay.id;
-    btn.setAttribute('aria-label', 'Volver atras y cerrar ventana');
+    btn.setAttribute('aria-label', 'Volver atrás y cerrar ventana');
     btn.innerHTML = '<span class="ico" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg></span>Volver';
     content.prepend(btn);
   });
@@ -8458,10 +8458,10 @@ function buildPrereadingConcepts(sp, expert = getSpeciesExpert(sp)) {
   ].filter(Boolean).join(' ');
   const rules = [
     { term: 'holotipo', label: 'holotipo', tag: 'taxonomia', reason: 'Ancla el nombre científico a un material concreto.', check: 'Localiza qué resto sostiene el nombre de la especie.', when: () => !!sp.holo },
-    { term: 'estratigrafia', label: 'estratigrafía', tag: 'datacion', reason: 'Ayuda a ordenar capas, yacimientos y edades.', check: 'Distingue fecha absoluta, capa y asociación faunística.', when: () => /dataci[oó]n|estratigraf|sediment|nivel|capa|ar-ar|k-ar|esr|osl|uranio|biocronolog/i.test(context) },
+    { term: 'estratigrafía', label: 'estratigrafía', tag: 'datacion', reason: 'Ayuda a ordenar capas, yacimientos y edades.', check: 'Distingue fecha absoluta, capa y asociación faunística.', when: () => /dataci[oó]n|estratigraf|sediment|nivel|capa|ar-ar|k-ar|esr|osl|uranio|biocronolog/i.test(context) },
     { term: 'bipedismo', label: 'bipedismo', tag: 'anatomia', reason: 'Es clave para interpretar locomoción sin simplificar la evolución.', check: 'Busque qué parte del esqueleto permite discutir postura o marcha.', when: () => /b[ií]ped|locomoc|foramen|f[eé]mur|pelvis|pie|hallux|postcrane/i.test(context) },
     { term: 'capacidad craneal', label: 'capacidad craneal', tag: 'anatomia', reason: 'No equivale por sí sola a inteligencia: exige comparación cautelosa.', check: 'Compare volumen, cronología y contexto antes de sacar conclusiones.', when: () => !!sp.cc && String(sp.cc) !== '?' },
-    { term: 'industria litica', label: 'industria lítica', tag: 'tecnologia', reason: 'Conecta restos materiales con conducta, aprendizaje y transmisión cultural.', check: 'Separa herramienta asociada, tradición técnica e inferencia conductual.', when: () => /herramient|l[ií]tic|Olduvayense|Achelense|Musteriense|Levallois|bifaz|lascas?|modo\s*[1-5]/i.test(context) },
+    { term: 'industria lítica', label: 'industria lítica', tag: 'tecnologia', reason: 'Conecta restos materiales con conducta, aprendizaje y transmisión cultural.', check: 'Separa herramienta asociada, tradición técnica e inferencia conductual.', when: () => /herramient|l[ií]tic|Olduvayense|Achelense|Musteriense|Levallois|bifaz|lascas?|modo\s*[1-5]/i.test(context) },
     { term: 'paleogenómica', label: 'paleogenómica', tag: 'paleogenomica', reason: 'Permite estudiar parentesco y mezcla, pero depende de preservación.', check: 'Pregunta si la evidencia es ADN directo o comparación indirecta.', when: () => /adn|gen[oó]m|paleogen|denisov|neandertal|mitocondrial|nuclear|introgresi/i.test(context) },
     { term: 'paleoproteomica', label: 'paleoproteómica', tag: 'paleogenomica', reason: 'Aporta evidencia molecular cuando el ADN antiguo no se conserva.', check: 'Identifique si se habla de proteínas, colágeno o esmalte dental.', when: () => /prote[oó]m|col[aá]geno|prote[ií]na|esmalte/i.test(context) },
     { term: 'clado', label: 'clado', tag: 'filogenia', reason: 'Evita leer la evolución como una escalera lineal.', check: 'Formule parentesco como hipótesis de ramas, no como ranking de progreso.', when: () => true },
@@ -8528,7 +8528,7 @@ function getPlainLanguageCaution(sp, expert = getSpeciesExpert(sp)) {
   if (/no documentada|ninguna|sin/i.test(sp.herramientas || expert.cultura || '')) {
     return 'No confundas ausencia de herramientas conservadas con ausencia total de conducta compleja.';
   }
-  return 'No ordenes las especies como una escalera de progreso: compara evidencias concretas.';
+  return 'No órdenes las especies como una escalera de progreso: compara evidencias concretas.';
 }
 
 function renderPlainLanguageSummary(sp, expert = getSpeciesExpert(sp)) {
@@ -10373,7 +10373,7 @@ function _cmpRender3DComparativeViewer(species, seriesColors) {
     <div class="cmp-3d-head">
       <div>
         <strong>Modelos volumetricos esquematicos</strong>
-        <span>No son reconstrucciones forenses ni mallas reales: traducen rasgos documentados a volumen visual para comparar boveda craneal, prognatismo, toro supraorbitario y robustez mandibular.</span>
+        <span>No son reconstrucciones forenses ni mallas reales: traducen rasgos documentados a volumen visual para comparar bóveda craneal, prognatismo, toro supraorbitario y robustez mandibular.</span>
       </div>
     </div>
     <div class="cmp-3d-grid">
@@ -11641,11 +11641,11 @@ function setupChartInteraction() {
 const PRIMATE_MODELS = [
   {
     id: 'chimpanzee',
-    name: 'Chimpance comun',
+    name: 'Chimpancé común',
     taxon: 'Pan troglodytes',
     field: 'Gombe, Taï, Bossou, Ngogo',
     value: 'Modelo clave para herramientas, caza cooperativa, aprendizaje social y conflicto intergrupal.',
-    caution: 'No representa al ultimo ancestro comun: su locomocion de nudillos y su conducta son tambien derivadas.',
+    caution: 'No representa al último ancestro común: su locomoción de nudillos y su conducta son también derivadas.',
     traits: ['herramientas', 'caza', 'coaliciones', 'aprendizaje social']
   },
   {
@@ -11653,8 +11653,8 @@ const PRIMATE_MODELS = [
     name: 'Bonobo',
     taxon: 'Pan paniscus',
     field: 'Wamba, LuiKotale, Lomako',
-    value: 'Modelo comparativo para cooperacion, tolerancia social, sexualidad socioafectiva y reduccion de agresion letal.',
-    caution: 'No debe usarse como imagen simple de una humanidad pacifica originaria: su ecologia y estructura social son especificas.',
+    value: 'Modelo comparativo para cooperación, tolerancia social, sexualidad socioafectiva y reducción de agresión letal.',
+    caution: 'No debe usarse como imagen simple de una humanidad pacífica originaria: su ecología y estructura social son específicas.',
     traits: ['tolerancia', 'alianzas femeninas', 'comunicacion', 'juego social']
   },
   {
@@ -11662,8 +11662,8 @@ const PRIMATE_MODELS = [
     name: 'Gorila',
     taxon: 'Gorilla spp.',
     field: 'Virunga, Bwindi, Odzala',
-    value: 'Ayuda a comparar dimorfismo sexual, dieta folivora, vida en harenes y locomocion cuadrupeda robusta.',
-    caution: 'Su gran tamano corporal y especializacion folivora no son una plantilla directa para primeros homininos.',
+    value: 'Ayuda a comparar dimorfismo sexual, dieta folivora, vida en harenes y locomoción cuadrupeda robusta.',
+    caution: 'Su gran tamaño corporal y especialización folivora no son una plantilla directa para primeros homininos.',
     traits: ['dimorfismo', 'folivoria', 'liderazgo', 'knuckle-walking']
   },
   {
@@ -11671,8 +11671,8 @@ const PRIMATE_MODELS = [
     name: 'Orangutan',
     taxon: 'Pongo spp.',
     field: 'Borneo y Sumatra',
-    value: 'Modelo para arborealismo, inteligencia tecnica individual, cultura local y flexibilidad conductual en ambientes forestales.',
-    caution: 'Su aislamiento asiatico y locomocion suspensoria lo hacen util para comparar hominoideos, no para reconstruir directamente Hominini.',
+    value: 'Modelo para arborealismo, inteligencia técnica individual, cultura local y flexibilidad conductual en ambientes forestales.',
+    caution: 'Su aislamiento asiático y locomoción suspensoria lo hacen útil para comparar hominoideos, no para reconstruir directamente Hominini.',
     traits: ['arborealismo', 'planificacion', 'cultura local', 'solitarismo relativo']
   }
 ];
@@ -11680,17 +11680,17 @@ const PRIMATE_MODELS = [
 const PRIMATE_TRAIT_MATRIX = [
   {
     trait: 'Uso de herramientas',
-    apes: 'Documentado con variacion regional en chimpances y orangutanes; mas limitado en gorilas y bonobos.',
+    apes: 'Documentado con variación regional en chimpancés y orangutanes; más limitado en gorilas y bonobos.',
     hominin: 'Permite contextualizar Lomekwi, Olduvayense y uso oportunista de objetos antes de Homo.',
     evidence: 'shared',
-    caution: 'Herramienta usada no equivale automaticamente a industria litica acumulativa.'
+    caution: 'Herramienta usada no equivale automáticamente a industria lítica acumulativa.'
   },
   {
     trait: 'Aprendizaje social',
-    apes: 'Transmision de tecnicas y preferencias locales; evidencia reciente muestra adquisicion social de habilidades dificiles de innovar.',
-    hominin: 'Marco comparativo para discutir tradicion tecnologica, enseñanza y cultura acumulativa.',
+    apes: 'Transmisión de técnicas y preferencias locales; evidencia reciente muestra adquisición social de habilidades difíciles de innovar.',
+    hominin: 'Marco comparativo para discutir tradición tecnológica, enseñanza y cultura acumulativa.',
     evidence: 'shared',
-    caution: 'La cultura acumulativa humana implica escalas de fidelidad, lenguaje y acumulacion historica distintas.'
+    caution: 'La cultura acumulativa humana implica escalas de fidelidad, lenguaje y acumulación histórica distintas.'
   },
   {
     trait: 'Locomocion',
@@ -11751,76 +11751,76 @@ const PRIMATE_ANALOGY_SCENARIOS = [
   },
   {
     id: 'bonobo',
-    title: 'Bonobos y cooperacion',
-    claim: 'La tolerancia social de los bonobos permite discutir condiciones ecologicas y sociales de cooperacion, pero no prueba que los primeros Homo fueran pacificos.',
+    title: 'Bonobos y cooperación',
+    claim: 'La tolerancia social de los bonobos permite discutir condiciones ecológicas y sociales de cooperación, pero no prueba que los primeros Homo fueran pacíficos.',
     answer: 'aceptable',
-    feedback: 'Bien planteado: usa la comparacion para abrir preguntas, no para cerrar conclusiones sobre conducta fosil.'
+    feedback: 'Bien planteado: usa la comparación para abrir preguntas, no para cerrar conclusiones sobre conducta fósil.'
   },
   {
     id: 'language',
     title: 'Gestos y lenguaje',
-    claim: 'Los gestos de grandes simios muestran capacidades comunicativas relevantes, aunque no permiten deducir lenguaje humano sintactico en homininos sin otras evidencias.',
+    claim: 'Los gestos de grandes simios muestran capacidades comunicativas relevantes, aunque no permiten deducir lenguaje humano sintáctico en homininos sin otras evidencias.',
     answer: 'cautelosa',
-    feedback: 'Es una lectura cautelosa. Reconoce continuidad comunicativa, pero exige evidencias adicionales para lenguaje simbolico complejo.'
+    feedback: 'Es una lectura cautelosa. Reconoce continuidad comunicativa, pero exige evidencias adicionales para lenguaje simbólico complejo.'
   }
 ];
 
 const PRIMATE_FIELDWORK_CASES = [
   {
     name: 'Jane Goodall',
-    site: 'Gombe, chimpances',
-    contribution: 'Observacion longitudinal de herramientas, caza, parentesco social y personalidades individuales.',
-    methodLesson: 'El seguimiento a largo plazo permite ver variacion, aprendizaje y trayectorias vitales que una visita breve oculta.',
-    caution: 'La habituacion, el aprovisionamiento historico y el sesgo de casos carismaticos deben discutirse explicitamente.'
+    site: 'Gombe, chimpancés',
+    contribution: 'Observación longitudinal de herramientas, caza, parentesco social y personalidades individuales.',
+    methodLesson: 'El seguimiento a largo plazo permite ver variación, aprendizaje y trayectorias vitales que una visita breve oculta.',
+    caution: 'La habituación, el aprovisionamiento histórico y el sesgo de casos carismáticos deben discutirse explícitamente.'
   },
   {
     name: 'Dian Fossey',
-    site: 'Virunga, gorilas de montana',
-    contribution: 'Trabajo clave sobre organizacion social, conservacion y vulnerabilidad de poblaciones de gorilas.',
-    methodLesson: 'La primatologia moderna combina conducta, conservacion, demografia y etica de intervencion.',
-    caution: 'No toda estrategia historica de conservacion es aceptable hoy; conviene leerla en su contexto y revisar sus limites.'
+    site: 'Virunga, gorilas de montaña',
+    contribution: 'Trabajo clave sobre organización social, conservación y vulnerabilidad de poblaciones de gorilas.',
+    methodLesson: 'La primatología moderna combina conducta, conservación, demografía y ética de intervención.',
+    caution: 'No toda estrategia histórica de conservación es aceptable hoy; conviene leerla en su contexto y revisar sus límites.'
   },
   {
     name: 'Birute Galdikas',
     site: 'Tanjung Puting, orangutanes',
-    contribution: 'Documentacion de vida semisolitara, crianza prolongada, arborealismo y flexibilidad conductual.',
-    methodLesson: 'Los modelos comparativos deben incluir tambien grandes simios no africanos para evitar pan-centrismo simplificador.',
-    caution: 'La ecologia insular asiatica no se extrapola directamente al origen africano de Hominini.'
+    contribution: 'Documentación de vida semisolitara, crianza prolongada, arborealismo y flexibilidad conductual.',
+    methodLesson: 'Los modelos comparativos deben incluir también grandes simios no africanos para evitar pan-centrismo simplificador.',
+    caution: 'La ecología insular asiática no se extrapola directamente al origen africano de Hominini.'
   },
   {
-    name: 'Primatologia contemporanea',
-    site: 'Redes multi-sitio y genomica',
-    contribution: 'Integra drones, camaras, genetica no invasiva, bioacustica, aprendizaje social y datos abiertos.',
-    methodLesson: 'La comparacion robusta necesita muestras multi-sitio y protocolos replicables, no solo relatos de campo.',
-    caution: 'Los datos masivos no eliminan sesgos de observacion, conservacion desigual o categorias culturales heredadas.'
+    name: 'Primatología contemporánea',
+    site: 'Redes multi-sitio y genómica',
+    contribution: 'Integra drones, cámaras, genética no invasiva, bioacústica, aprendizaje social y datos abiertos.',
+    methodLesson: 'La comparación robusta necesita muestras multi-sitio y protocolos replicables, no solo relatos de campo.',
+    caution: 'Los datos masivos no eliminan sesgos de observación, conservación desigual o categorías culturales heredadas.'
   }
 ];
 
 const PRIMATE_STUDY_DESIGN_STEPS = [
   {
     step: 'Pregunta observable',
-    example: 'Como varia la frecuencia de uso de herramientas segun edad, sexo, estacion o disponibilidad de recursos?',
-    pitfall: 'Evitar preguntas teleologicas del tipo "por que se hicieron mas humanos"; no son observables ni falsables.'
+    example: '¿Cómo varía la frecuencia de uso de herramientas según edad, sexo, estación o disponibilidad de recursos?',
+    pitfall: 'Evitar preguntas teleológicas del tipo "por que se hicieron más humanos"; no son observables ni falsables.'
   },
   {
     step: 'Unidad de muestreo',
-    example: 'Focal animal sampling, registros de barrido por intervalos o eventos discretos de alimentacion, juego y conflicto.',
-    pitfall: 'No mezclar individuos, grupos y poblaciones como si fueran una misma escala analitica.'
+    example: 'Focal animal sampling, registros de barrido por intervalos o eventos discretos de alimentación, juego y conflicto.',
+    pitfall: 'No mezclar individuos, grupos y poblaciones como si fueran una misma escala analítica.'
   },
   {
     step: 'Variable operacional',
-    example: 'Definir "herramienta", "cooperacion" o "gesto comunicativo" con criterios observables y replicables.',
-    pitfall: 'Las categorias intuitivas producen datos fragiles si no se transforman en indicadores medibles.'
+    example: 'Definir "herramienta", "cooperación" o "gesto comunicativo" con criterios observables y replicables.',
+    pitfall: 'Las categorías intuitivas producen datos frágiles si no se transforman en indicadores medibles.'
   },
   {
     step: 'Control de sesgos',
-    example: 'Registrar visibilidad, esfuerzo de observacion, habituacion, presencia humana, estacion y eventos excepcionales.',
+    example: 'Registrar visibilidad, esfuerzo de observación, habituación, presencia humana, estación y eventos excepcionales.',
     pitfall: 'Una conducta espectacular no equivale a una conducta frecuente ni representativa.'
   },
   {
     step: 'Puente paleoantropologico',
-    example: 'Vincular el dato vivo con anatomia, tafonomia, arqueologia, ambiente o genetica antes de inferir sobre homininos.',
-    pitfall: 'La analogia sin puente documental convierte la comparacion en relato, no en inferencia cientifica.'
+    example: 'Vincular el dato vivo con anatomía, tafonomía, arqueología, ambiente o genética antes de inferir sobre homininos.',
+    pitfall: 'La analogía sin puente documental convierte la comparación en relato, no en inferencia científica.'
   }
 ];
 
@@ -11849,7 +11849,7 @@ function renderPrimateTraitMatrix() {
   </tr>`).join('');
   return `<div class="primate-matrix-wrap">
     <table class="primate-matrix">
-      <thead><tr><th>Rasgo</th><th>Grandes simios vivos</th><th>Uso en evolucion humana</th><th>Lectura</th><th>Cautela</th></tr></thead>
+      <thead><tr><th>Rasgo</th><th>Grandes simios vivos</th><th>Uso en evolución humana</th><th>Lectura</th><th>Cautela</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>
   </div>`;
@@ -11857,7 +11857,7 @@ function renderPrimateTraitMatrix() {
 
 function renderPrimateReferences() {
   const refs = getPrimateRecentReferences();
-  if (!refs.length) return '<div class="primate-ref">No hay referencias recientes de primatologia cargadas en el bloque tematico.</div>';
+  if (!refs.length) return '<div class="primate-ref">No hay referencias recientes de primatología cargadas en el bloque temático.</div>';
   return `<div class="primate-ref-list">${refs.map(ref => `<article class="primate-ref">
     <strong>${escapeHtmlText(ref.a)} (${escapeHtmlText(ref.y)})</strong><br>
     ${escapeHtmlText(ref.t)}<br>
@@ -11890,7 +11890,7 @@ function renderPrimateFieldworkCases() {
     <h4>${escapeHtmlText(item.name)}</h4>
     <p><strong>${escapeHtmlText(item.site)}</strong></p>
     <p>${escapeHtmlText(item.contribution)}</p>
-    <p><strong>Leccion metodologica:</strong> ${escapeHtmlText(item.methodLesson)}</p>
+    <p><strong>Lección metodológica:</strong> ${escapeHtmlText(item.methodLesson)}</p>
     <small><strong>Cautela:</strong> ${escapeHtmlText(item.caution)}</small>
   </article>`).join('')}</div>`;
 }
@@ -12041,7 +12041,7 @@ const TEACHING_CLASS_SEQUENCE = [
     focus: 'Pregunta motriz',
     teacher: 'Plantea un problema: ¿qué especies coexistían en África hace 2 Ma y qué evidencias lo sostienen?',
     student: 'Explore cronología, mapa y fichas; selecciona 3 taxones con yacimiento documentado.',
-    evidence: 'Tabla inicial taxon-tiempo-region-evidencia.'
+    evidence: 'Tabla inicial taxón-tiempo-región-evidencia.'
   },
   {
     session: 'Sesión 2',
@@ -12362,10 +12362,10 @@ const TEACHING_SECTION_AUDIT_NOTES = {
 const TEACHING_ACTIVITY_BANK = [
   {
     level: 'ESO / Bachillerato',
-    title: 'Instantanea hace 2 Ma',
-    prompt: 'Use cronologia, mapa y banco de datos para identificar que homininos pudieron coexistir hace aproximadamente 2 Ma.',
-    product: 'Mapa comentado con 3 taxones, region, yacimiento y cautela cronologica.',
-    evidence: 'Cronologia, ubicacion, yacimiento y al menos una ficha.',
+    title: 'Instantánea hace 2 Ma',
+    prompt: 'Use cronología, mapa y banco de datos para identificar que homininos pudieron coexistir hace aproximadamente 2 Ma.',
+    product: 'Mapa comentado con 3 taxones, región, yacimiento y cautela cronológica.',
+    evidence: 'Cronología, ubicación, yacimiento y al menos una ficha.',
     view: 'timeline'
   },
   {
@@ -12378,9 +12378,9 @@ const TEACHING_ACTIVITY_BANK = [
   },
   {
     level: 'Bachillerato / Grado',
-    title: 'Africa no es un unico escenario',
-    prompt: 'Compare dos regiones africanas y explica como el ambiente condiciona la interpretacion del registro fosil.',
-    product: 'Tabla comparativa region-taxones-ambiente-evidencia.',
+    title: 'África no es un único escenario',
+    prompt: 'Compare dos regiones africanas y explica como el ambiente condiciona la interpretación del registro fósil.',
+    product: 'Tabla comparativa región-taxones-ambiente-evidencia.',
     evidence: 'Módulo África, contexto paleoambiental y mapa.',
     view: 'africa'
   },
@@ -12453,7 +12453,7 @@ const TEACHING_ACCESS_SUPPORTS = [
     profile: 'Debate oral o ansiedad comunicativa',
     goal: 'Garantizar participación académica con formatos alternativos.',
     supports: [
-      'Ofrecer guion: tesis, evidencia, limite y contraargumento.',
+      'Ofrecer guion: tesis, evidencia, límite y contraargumento.',
       'Permitir intervención escrita previa o rol de relator/a de evidencia.',
       'Evaluar calidad argumental, no rapidez ni seguridad escénica.'
     ],
@@ -12473,32 +12473,32 @@ const TEACHING_ACCESS_SUPPORTS = [
 
 const TEACHING_RESEARCH_ROUTES = [
   {
-    title: 'Africa como laboratorio evolutivo',
-    question: 'Como se articulan Rift, aridificacion, mosaicos ecologicos y diversidad hominina?',
+    title: 'África como laboratorio evolutivo',
+    question: '¿Cómo se articulan Rift, aridificación, mosaicos ecológicos y diversidad hominina?',
     data: 'Taxones africanos, regiones, yacimientos, bibliografía africana 2023-2026 y contexto paleoambiental.',
     views: ['africa','contexto','clima']
   },
   {
     title: 'Bipedismo: evidencia y cautelas',
-    question: 'Que partes del esqueleto permiten inferir locomocion y donde empiezan las dudas?',
-    data: 'Completitud fosil, rasgos postcraneales, Sahelanthropus, Orrorin, Ardipithecus y Australopithecus.',
+    question: '¿Qué partes del esqueleto permiten inferir locomoción y dónde empiezan las dudas?',
+    data: 'Completitud fósil, rasgos postcraneales, Sahelanthropus, Orrorin, Ardipithecus y Australopithecus.',
     views: ['tree','aula','debates']
   },
   {
-    title: 'Paleogenomica y morfologia',
-    question: 'Cuando el ADN antiguo confirma, matiza o complica la lectura anatomica?',
-    data: 'Neandertales, denisovanos, sapiens arcaicos, introgresion y ausencia de ADN en taxones africanos antiguos.',
+    title: 'Paleogenómica y morfología',
+    question: '¿Cuándo el ADN antiguo confirma, matiza o complica la lectura anatómica?',
+    data: 'Neandertales, denisovanos, sapiens arcaicos, introgresión y ausencia de ADN en taxones africanos antiguos.',
     views: ['genomica','coexistencias','bibliografia']
   },
   {
-    title: 'Yacimiento como unidad de analisis',
-    question: 'Que cambia si partimos del sitio, la estratigrafia y el metodo de datacion en vez de la especie?',
-    data: 'Olduvai, Hadar, Atapuerca, Sterkfontein, Rising Star y laboratorios de datacion.',
+    title: 'Yacimiento como unidad de análisis',
+    question: '¿Qué cambia si partimos del sitio, la estratigrafía y el método de datación en vez de la especie?',
+    data: 'Olduvai, Hadar, Atapuerca, Sterkfontein, Rising Star y laboratorios de datación.',
     views: ['yacimientos','datacion','map']
   },
   {
-    title: 'Primatologia sin escalera evolutiva',
-    question: 'Como usar grandes simios vivos para pensar la evolucion humana sin convertirlos en ancestros directos?',
+    title: 'Primatología sin escalera evolutiva',
+    question: '¿Cómo usar grandes simios vivos para pensar la evolución humana sin convertirlos en ancestros directos?',
     data: 'Modelos comparativos, matriz de rasgos, bibliografía reciente y protocolo de analogía responsable.',
     views: ['primatologia','tree','contexto']
   }
@@ -12545,44 +12545,44 @@ const SCIENTIFIC_HYPOTHESIS_COMPARATOR = [
 const TEACHING_DOWNLOADABLE_TEMPLATES = [
   {
     id: 'ficha-fosil',
-    title: 'Ficha de lectura de fosil',
+    title: 'Ficha de lectura de fósil',
     audience: 'ESO, Bachillerato y Grado',
     purpose: 'Ayuda a leer una ficha sin confundir dato, inferencia e hipótesis.',
     sections: [
-      'Taxon seleccionado y cronologia.',
-      'Yacimiento, region y metodo de datacion.',
+      'Taxon seleccionado y cronología.',
+      'Yacimiento, región y método de datación.',
       'Partes del esqueleto documentadas y ausentes.',
-      'Rasgos anatomicos con evidencia directa.',
-      'Inferencias permitidas y limites.',
+      'Rasgos anatómicos con evidencia directa.',
+      'Inferencias permitidas y límites.',
       'Dos referencias con DOI y una pregunta abierta.'
     ]
   },
   {
     id: 'yacimiento',
-    title: 'Guia de analisis de yacimiento',
+    title: 'Guía de análisis de yacimiento',
     audience: 'Grado, MUFP y TFG/TFM',
-    purpose: 'Desplaza la atencion desde la especie hacia contexto, estratigrafia y metodo.',
+    purpose: 'Desplaza la atención desde la especie hacia contexto, estratigrafía y método.',
     sections: [
-      'Localizacion y marco geologico.',
-      'Taxones documentados y asociacion estratigrafica.',
-      'Tecnicas de datacion aplicables y no aplicables.',
-      'Tafonomia: preservacion, mezcla o redeposicion.',
-      'Preguntas de investigacion que el sitio permite formular.',
+      'Localización y marco geológico.',
+      'Taxones documentados y asociación estratigráfica.',
+      'Técnicas de datación aplicables y no aplicables.',
+      'Tafonomía: preservación, mezcla o redeposicion.',
+      'Preguntas de investigación que el sitio permite formular.',
       'Limitaciones documentales y bibliografía reciente.'
     ]
   },
   {
     id: 'debate',
-    title: 'Rubrica de debate cientifico',
+    title: 'Rúbrica de debate científico',
     audience: 'Bachillerato, Universidad y seminarios',
-    purpose: 'Ordena controversias como argumentacion basada en evidencia, no como opinion.',
+    purpose: 'Ordena controversias como argumentación basada en evidencia, no como opinión.',
     sections: [
-      'Tesis A y tesis B formuladas con precision.',
+      'Tesis A y tesis B formuladas con precisión.',
       'Evidencia que sostiene cada postura.',
-      'Calidad de las fuentes y actualidad bibliografica.',
+      'Calidad de las fuentes y actualidad bibliográfica.',
       'Contraargumentos y datos que faltan.',
       'Nivel de consenso: alto, medio, bajo o abierto.',
-      'Conclusion provisional con cautela epistemica.'
+      'Conclusión provisional con cautela epistemica.'
     ]
   },
   {
@@ -12605,57 +12605,57 @@ const TEACHING_DOWNLOADABLE_TEMPLATES = [
     audience: 'TFG, TFM y doctorado inicial',
     purpose: 'Convierte una ficha o ruta del atlas en problema investigable y acotado.',
     sections: [
-      'Tema amplio y delimitacion cronologica/geografica.',
+      'Tema amplio y delimitación cronologica/geografica.',
       'Pregunta investigable en una frase.',
       'Hipótesis provisional o expectativa analítica.',
       'Corpus de datos: taxones, yacimientos, bibliografía y mapas.',
-      'Metodo principal y justificacion.',
-      'Riesgos: sesgo del registro, dataciones, taxonomia o ausencia de ADN.'
+      'Método principal y justificación.',
+      'Riesgos: sesgo del registro, dataciones, taxonomía o ausencia de ADN.'
     ]
   },
   {
     id: 'primatologia',
-    title: 'Plantilla de comparacion primatologica',
+    title: 'Plantilla de comparación primatologica',
     audience: 'Bachillerato, Grado, MUFP y seminarios',
-    purpose: 'Permite comparar grandes simios vivos y homininos sin caer en relatos lineales o analogias abusivas.',
+    purpose: 'Permite comparar grandes simios vivos y homininos sin caer en relatos lineales o analogías abusivas.',
     sections: [
       'Especie viva o modelo comparativo seleccionado.',
-      'Rasgo observado: conducta, anatomia, genetica o ecologia.',
-      'Fuente de evidencia: observacion de campo, experimento, genoma o literatura comparada.',
+      'Rasgo observado: conducta, anatomía, genética o ecología.',
+      'Fuente de evidencia: observación de campo, experimento, genoma o literatura comparada.',
       'Hipótesis sobre evolución humana que ayuda a formular.',
-      'Tipo de similitud: homologia, convergencia, analogia funcional o incertidumbre.',
-      'Limite explicito: que no puede afirmarse con esta comparacion.'
+      'Tipo de similitud: homología, convergencia, analogía funcional o incertidumbre.',
+      'Límite explícito: que no puede afirmarse con esta comparación.'
     ]
   },
   {
     id: 'observacion-primates',
-    title: 'Cuaderno de observacion primatologica',
+    title: 'Cuaderno de observación primatologica',
     audience: 'ESO avanzado, Bachillerato, Grado y MUFP',
-    purpose: 'Estructura una observacion comparativa sin antropomorfismo, con variables claras y limites de inferencia.',
+    purpose: 'Estructura una observación comparativa sin antropomorfismo, con variables claras y límites de inferencia.',
     sections: [
       'Pregunta observable formulada sin finalidad evolutiva predeterminada.',
-      'Especie, poblacion, lugar y condiciones de observacion.',
+      'Especie, población, lugar y condiciones de observación.',
       'Unidad de muestreo: individuo focal, grupo, evento o intervalo temporal.',
-      'Variable operacional: definicion exacta de la conducta o rasgo observado.',
-      'Registro de contexto: alimento, estacion, visibilidad, presencia humana y composicion del grupo.',
-      'Sesgo posible: habituacion, seleccion de casos, esfuerzo desigual o interpretacion antropomorfica.',
-      'Puente con evolucion humana: anatomia, arqueologia, paleoambiente, tafonomia o genetica.',
-      'Limite de inferencia: que puede sostenerse, que queda abierto y que evidencia faltaria.'
+      'Variable operacional: definición exacta de la conducta o rasgo observado.',
+      'Registro de contexto: alimento, estación, visibilidad, presencia humana y composición del grupo.',
+      'Sesgo posible: habituación, selección de casos, esfuerzo desigual o interpretación antropomorfica.',
+      'Puente con evolución humana: anatomía, arqueología, paleoambiente, tafonomía o genética.',
+      'Límite de inferencia: que puede sostenerse, que queda abierto y que evidencia faltaría.'
     ]
   },
   {
     id: 'rubrica-competencial',
-    title: 'Rubrica competencial de evolucion humana',
-    audience: 'ESO, Bachillerato, Grado y formacion docente',
-    purpose: 'Evalua el uso de evidencia, pensamiento evolutivo, razonamiento espacial, metodo y comunicacion academica.',
+    title: 'Rúbrica competencial de evolución humana',
+    audience: 'ESO, Bachillerato, Grado y formación docente',
+    purpose: 'Evalúa el uso de evidencia, pensamiento evolutivo, razonamiento espacial, método y comunicación académica.',
     sections: [
-      'Criterio 1: evidencia cientifica usada de forma verificable.',
+      'Criterio 1: evidencia científica usada de forma verificable.',
       'Criterio 2: pensamiento evolutivo no lineal.',
-      'Criterio 3: lectura geografica y paleoambiental del registro.',
-      'Criterio 4: datacion, metodo y limites del registro fosil.',
+      'Criterio 3: lectura geográfica y paleoambiental del registro.',
+      'Criterio 4: datación, método y límites del registro fósil.',
       'Criterio 5: comunicación académica con bibliografía y cautela epistémica.',
       'Escala: inicial, adecuado, avanzado y experto.',
-      'Producto evaluable: ficha, debate, panel, infografia, microensayo o dossier.'
+      'Producto evaluable: ficha, debate, panel, infografía, microensayo o dossier.'
     ]
   }
 ];
@@ -12673,9 +12673,9 @@ function getTeachingDoiCount(sp) {
 function getTeachingCompletenessLabel(sp) {
   const profile = getFossilCompletenessProfile(sp);
   const count = Object.values(profile).filter(Boolean).length;
-  if (count >= 3) return { label: 'Alta', cls: 'high', note: `${count}/4 modulos` };
-  if (count === 2) return { label: 'Media', cls: 'medium', note: `${count}/4 modulos` };
-  return { label: 'Baja', cls: 'low', note: `${count}/4 modulos` };
+  if (count >= 3) return { label: 'Alta', cls: 'high', note: `${count}/4 módulos` };
+  if (count === 2) return { label: 'Media', cls: 'medium', note: `${count}/4 módulos` };
+  return { label: 'Baja', cls: 'low', note: `${count}/4 módulos` };
 }
 
 function getTeachingGenomicsLabel(sp) {
@@ -12734,7 +12734,7 @@ function teachingRowsToCSV(rows) {
 
 function exportTeachingDatasetCSV() {
   const rows = buildTeachingDataset();
-  if (!rows.length) { alert('No hay taxones visibles para exportar. Ajusta filtros o busqueda.'); return; }
+  if (!rows.length) { alert('No hay taxones visibles para exportar. Ajusta filtros o búsqueda.'); return; }
   PaleoBot.ExportManager.downloadFile(
     teachingRowsToCSV(rows),
     'paleobot_banco_datos_docente_' + new Date().toISOString().slice(0,10) + '.csv',
@@ -12745,7 +12745,7 @@ function exportTeachingDatasetCSV() {
 function buildTeachingGuideText() {
   const visible = DB.filter(matchesActiveFilters);
   const lines = [
-    'PaleoBot - Guia docente e investigadora',
+    'PaleoBot - Guía docente e investigadora',
     'Fecha: ' + new Date().toISOString().slice(0,10),
     '',
     'Taxones visibles: ' + visible.length,
@@ -12761,29 +12761,29 @@ function buildTeachingGuideText() {
   TEACHING_CLASS_SEQUENCE.forEach(item => {
     lines.push('', item.session + ' - ' + item.focus, 'Docente: ' + item.teacher, 'Alumnado: ' + item.student, 'Evidencia: ' + item.evidence);
   });
-  lines.push('', 'RUTINA AERC DE ARGUMENTACION CIENTIFICA');
+  lines.push('', 'RUTINA AERC DE ARGUMENTACIÓN CIENTÍFICA');
   TEACHING_ARGUMENT_ROUTINE.forEach(item => {
-    lines.push('', item.step + ' - ' + item.title, 'Consigna: ' + item.prompt, 'Ejemplo: ' + item.example, 'Comprobacion: ' + item.check);
+    lines.push('', item.step + ' - ' + item.title, 'Consigna: ' + item.prompt, 'Ejemplo: ' + item.example, 'Comprobación: ' + item.check);
   });
-  lines.push('', 'SEMAFORO DE IDEAS PREVIAS Y ERRORES FRECUENTES');
+  lines.push('', 'SEMÁFORO DE IDEAS PREVIAS Y ERRORES FRECUENTES');
   TEACHING_MISCONCEPTION_CHECKS.forEach(item => {
-    lines.push('', 'Idea previa: ' + item.misconception, 'Correccion: ' + item.correction, 'Evidencia para reconducir: ' + item.evidence, 'Microtarea: ' + item.prompt);
+    lines.push('', 'Idea previa: ' + item.misconception, 'Corrección: ' + item.correction, 'Evidencia para reconducir: ' + item.evidence, 'Microtarea: ' + item.prompt);
   });
   lines.push('', 'TICKETS DE SALIDA METACOGNITIVOS');
   TEACHING_EXIT_TICKETS.forEach(item => {
     lines.push('', item.level + ' - ' + item.title, 'Finalidad: ' + item.purpose, 'Preguntas: ' + item.prompts.join(' | '));
   });
-  lines.push('', 'COEVALUACION RAPIDA ENTRE PARES');
+  lines.push('', 'COEVALUACION RÁPIDA ENTRE PARES');
   TEACHING_PEER_REVIEW.forEach(item => {
     lines.push('', item.title, 'Pregunta: ' + item.question, 'Feedback: ' + item.feedback, 'Niveles: ' + item.levels.join(' / '));
   });
-  lines.push('', 'AUDITORIA DIDACTICA POR PARTES DEL ATLAS');
+  lines.push('', 'AUDITORÍA DIDÁCTICA POR PARTES DEL ATLAS');
   getTeachingSectionAuditRows().forEach(row => {
     lines.push(
       '',
       row.title + ' [' + row.family + ']',
       'Fortaleza: ' + row.strength,
-      'Riesgo didactico: ' + row.risk,
+      'Riesgo didáctico: ' + row.risk,
       'Mejora accionable: ' + row.improvement,
       'Producto evaluable: ' + row.product,
       'Prioridad: ' + row.priority
@@ -12793,25 +12793,25 @@ function buildTeachingGuideText() {
   TEACHING_ACTIVITY_BANK.forEach(item => {
     lines.push('', item.level + ' - ' + item.title, 'Reto: ' + item.prompt, 'Producto: ' + item.product, 'Evidencia: ' + item.evidence, 'Vista de apoyo: ' + item.view);
   });
-  lines.push('', 'COMPARADOR DE HIPOTESIS CIENTIFICAS');
+  lines.push('', 'COMPARADOR DE HIPÓTESIS CIENTÍFICAS');
   SCIENTIFIC_HYPOTHESIS_COMPARATOR.forEach(model => {
-    lines.push('', model.title, 'Hipotesis: ' + model.claim, 'Evidencia: ' + model.evidence, 'Prueba: ' + model.test, 'Vistas: ' + model.views.join(', '));
+    lines.push('', model.title, 'Hipótesis: ' + model.claim, 'Evidencia: ' + model.evidence, 'Prueba: ' + model.test, 'Vistas: ' + model.views.join(', '));
   });
   lines.push('', 'ANDAMIAJES Y ADAPTACIONES DE ACCESO');
   TEACHING_ACCESS_SUPPORTS.forEach(item => {
     lines.push('', item.profile, 'Objetivo: ' + item.goal, 'Apoyos: ' + item.supports.join(' | '), 'Cautela: ' + item.warning);
   });
-  lines.push('', 'RUBRICA COMPETENCIAL');
+  lines.push('', 'RÚBRICA COMPETENCIAL');
   TEACHING_COMPETENCY_RUBRIC.forEach(item => {
     lines.push('', item.criterion, 'Inicial: ' + item.basic, 'Adecuado/avanzado: ' + item.advanced, 'Experto: ' + item.expert);
   });
-  lines.push('', 'RUTAS DE INVESTIGACION');
+  lines.push('', 'RUTAS DE INVESTIGACIÓN');
   TEACHING_RESEARCH_ROUTES.forEach(route => {
     lines.push('', route.title, 'Pregunta: ' + route.question, 'Datos: ' + route.data, 'Vistas: ' + route.views.join(', '));
   });
   lines.push('', 'PLANTILLAS DESCARGABLES');
   TEACHING_DOWNLOADABLE_TEMPLATES.forEach(template => {
-    lines.push('', template.title, 'Publico: ' + template.audience, 'Finalidad: ' + template.purpose, 'Apartados: ' + template.sections.join(' | '));
+    lines.push('', template.title, 'Público: ' + template.audience, 'Finalidad: ' + template.purpose, 'Apartados: ' + template.sections.join(' | '));
   });
   return lines.join('\n');
 }
@@ -12830,7 +12830,7 @@ function buildTeachingTemplateText(templateId) {
   const visible = buildTeachingDataset().slice(0, 8);
   const lines = [
     'PaleoBot - ' + template.title,
-    'Publico recomendado: ' + template.audience,
+    'Público recomendado: ' + template.audience,
     'Finalidad: ' + template.purpose,
     'Fecha: ' + new Date().toISOString().slice(0,10),
     '',
@@ -12844,7 +12844,7 @@ function buildTeachingTemplateText(templateId) {
   });
   if (visible.length) {
     lines.push('TAXONES VISIBLES SUGERIDOS');
-    visible.forEach(row => lines.push('- ' + row.taxon + ' | ' + row.cronologia + ' | ' + row.ubicacion + ' | evidencia ' + row.evidencia + ' | confianza anatomia ' + row.confianza_anatomia + ' | confianza taxonomia ' + row.confianza_taxonomia));
+    visible.forEach(row => lines.push('- ' + row.taxon + ' | ' + row.cronologia + ' | ' + row.ubicacion + ' | evidencia ' + row.evidencia + ' | confianza anatomía ' + row.confianza_anatomia + ' | confianza taxonomía ' + row.confianza_taxonomia));
   }
   lines.push('', 'CRITERIO DE CALIDAD', 'La respuesta debe citar al menos una ficha, un yacimiento o mapa, distinguir dato directo/inferencia y justificar la confianza de dos afirmaciones.');
   return lines.join('\n');
@@ -12853,7 +12853,7 @@ function buildTeachingTemplateText(templateId) {
 function exportTeachingTemplateTXT(templateId) {
   const template = TEACHING_DOWNLOADABLE_TEMPLATES.find(item => item.id === templateId);
   const text = buildTeachingTemplateText(templateId);
-  if (!template || !text) { alert('No se encontro la plantilla solicitada.'); return; }
+  if (!template || !text) { alert('No se encontró la plantilla solicitada.'); return; }
   PaleoBot.ExportManager.downloadFile(
     text,
     'paleobot_plantilla_' + template.id + '_' + new Date().toISOString().slice(0,10) + '.txt',
@@ -13350,15 +13350,15 @@ function auditButtonConnectivity(root = document) {
   const actionContracts = getActionContractMap();
   const issues = [];
   buttons.forEach(btn => {
-    const label = (btn.textContent || btn.getAttribute('aria-label') || btn.className || 'boton sin etiqueta')
+    const label = (btn.textContent || btn.getAttribute('aria-label') || btn.className || 'botón sin etiqueta')
       .replace(/\s+/g, ' ')
       .trim()
-      .slice(0, 80) || 'boton sin etiqueta';
+      .slice(0, 80) || 'botón sin etiqueta';
     if (btn.dataset.view && !document.getElementById('view-' + btn.dataset.view)) {
       issues.push(`${label}: vista no encontrada (${btn.dataset.view})`);
     }
     if (btn.dataset.action && typeof actionContracts[btn.dataset.action] !== 'function') {
-      issues.push(`${label}: accion no conectada (${btn.dataset.action})`);
+      issues.push(`${label}: acción no conectada (${btn.dataset.action})`);
     }
     if (btn.dataset.navFamily && !NAV_FAMILY_META[btn.dataset.navFamily]) {
       issues.push(`${label}: familia no encontrada (${btn.dataset.navFamily})`);
@@ -13375,11 +13375,11 @@ function auditFloatingPanelControls(root = document) {
   const actionContracts = getActionContractMap();
   const issues = [];
   buttons.forEach(btn => {
-    const label = (btn.getAttribute('aria-label') || btn.textContent || 'boton flotante sin etiqueta')
+    const label = (btn.getAttribute('aria-label') || btn.textContent || 'botón flotante sin etiqueta')
       .replace(/\s+/g, ' ')
       .trim();
     if (btn.dataset.action && typeof actionContracts[btn.dataset.action] !== 'function') {
-      issues.push(`${label}: accion no conectada (${btn.dataset.action})`);
+      issues.push(`${label}: acción no conectada (${btn.dataset.action})`);
     } else if (btn.dataset.modalToggle && !document.getElementById(btn.dataset.modalToggle)) {
       issues.push(`${label}: modal no encontrado (${btn.dataset.modalToggle})`);
     } else if (!btn.dataset.action && !btn.dataset.modalToggle) {
@@ -13398,11 +13398,11 @@ function auditFloatingPanelControls(root = document) {
 function auditButtonTypeSafety(root = document) {
   const buttons = Array.from(root.querySelectorAll('button'));
   const missingType = buttons.filter(btn => !btn.hasAttribute('type')).map(btn => {
-    const label = (btn.textContent || btn.getAttribute('aria-label') || btn.className || 'boton sin etiqueta')
+    const label = (btn.textContent || btn.getAttribute('aria-label') || btn.className || 'botón sin etiqueta')
       .replace(/\s+/g, ' ')
       .trim()
       .slice(0, 80);
-    return label || 'boton sin etiqueta';
+    return label || 'botón sin etiqueta';
   });
   return { total: buttons.length, missingType };
 }
@@ -13480,24 +13480,24 @@ function auditDomIdSafety() {
 function auditDidacticScientificImprovements() {
   const sampleRow = buildTeachingDataset(DB.slice(0, 1))[0] || {};
   const checks = [
-    ['evidencia vs interpretacion', typeof renderEvidenceInterpretationPanel === 'function'],
+    ['evidencia vs interpretación', typeof renderEvidenceInterpretationPanel === 'function'],
     ['escala de confianza', typeof renderConfidenceScale === 'function'],
-    ['comparador de hipotesis', Array.isArray(SCIENTIFIC_HYPOTHESIS_COMPARATOR) && SCIENTIFIC_HYPOTHESIS_COMPARATOR.length >= 5],
+    ['comparador de hipótesis', Array.isArray(SCIENTIFIC_HYPOTHESIS_COMPARATOR) && SCIENTIFIC_HYPOTHESIS_COMPARATOR.length >= 5],
     ['actividades por nivel', Array.isArray(TEACHING_ACTIVITY_BANK) && TEACHING_ACTIVITY_BANK.length >= 6],
-    ['bibliografia comentada', typeof getReferenceTeachingNote === 'function'],
+    ['bibliografía comentada', typeof getReferenceTeachingNote === 'function'],
     ['confianza exportable', 'confianza_anatomia' in sampleRow && 'confianza_taxonomia' in sampleRow],
-    ['agenda de investigacion por taxon', typeof renderResearchAgendaPanel === 'function' && typeof getResearchGapProfile === 'function'],
-    ['guia visual de uso', Boolean(document.querySelector('.visual-use-guide'))],
-    ['protocolo de verificacion cientifica', typeof renderScientificVerificationProtocol === 'function' && Array.isArray(SCIENTIFIC_VERIFICATION_PROTOCOL) && SCIENTIFIC_VERIFICATION_PROTOCOL.length >= 6],
+    ['agenda de investigación por taxon', typeof renderResearchAgendaPanel === 'function' && typeof getResearchGapProfile === 'function'],
+    ['guía visual de uso', Boolean(document.querySelector('.visual-use-guide'))],
+    ['protocolo de verificación científica', typeof renderScientificVerificationProtocol === 'function' && Array.isArray(SCIENTIFIC_VERIFICATION_PROTOCOL) && SCIENTIFIC_VERIFICATION_PROTOCOL.length >= 6],
     ['trazabilidad de fuentes por ficha', typeof renderSourceTraceabilityPanel === 'function' && typeof getSourceTraceabilityProfile === 'function'],
     ['matriz de riesgo de afirmaciones', typeof renderScientificClaimRiskMatrix === 'function' && Array.isArray(SCIENTIFIC_CLAIM_RISK_MATRIX) && SCIENTIFIC_CLAIM_RISK_MATRIX.length >= 4],
     ['dispersión asiática verificada', typeof renderAsiaView === 'function' && Array.isArray(ASIA_CASES) && ASIA_CASES.length >= 5 && Array.isArray(ASIA_SOURCES) && ASIA_SOURCES.length >= 6],
     ['poblamiento europeo verificado', typeof renderEuropeView === 'function' && Array.isArray(EUROPE_CASES) && EUROPE_CASES.length >= 5 && Array.isArray(EUROPE_SOURCES) && EUROPE_SOURCES.length >= 7],
     ['entrada por perfiles rediseñada', Boolean(document.querySelector('.design-entry-panel'))],
-    ['navegacion por objetivos', Boolean(document.querySelector('.nav-objective-strip'))],
+    ['navegación por objetivos', Boolean(document.querySelector('.nav-objective-strip'))],
     ['modo clase funcional', typeof activateClassMode === 'function' && Boolean(document.querySelector('[data-action="activateClassMode"]'))],
-    ['ficha rapida de especie', typeof renderPlainLanguageSummary === 'function'],
-    ['verificacion global ciencia didactica diseno', typeof renderGlobalQualityDashboard === 'function' && Array.isArray(GLOBAL_QUALITY_AUDIT) && GLOBAL_QUALITY_AUDIT.length === 3],
+    ['ficha rápida de especie', typeof renderPlainLanguageSummary === 'function'],
+    ['verificación global ciencia didáctica diseño', typeof renderGlobalQualityDashboard === 'function' && Array.isArray(GLOBAL_QUALITY_AUDIT) && GLOBAL_QUALITY_AUDIT.length === 3],
     ['estructura visual simplificada', Boolean(document.querySelector('.atlas-workbench'))],
     ['portada principal independiente', Boolean(document.querySelector('.main-cover')) && !document.querySelector('.main-cover')?.closest('.container')]
   ];
@@ -13537,11 +13537,11 @@ function buildSelfAuditReport() {
   const doiTotal = DB.reduce((sum, sp) => sum + getTeachingDoiCount(sp), 0);
   const directGenomics = DB.filter(sp => getTeachingGenomicsLabel(sp) !== 'Sin datos genomicos directos').length;
   return [
-    { label: 'Vistas navegables', status: missingViewSections.length ? 'bad' : 'ok', value: missingViewSections.length ? 'Faltan: ' + missingViewSections.join(', ') : `${uniqueViews.length} vistas con seccion asociada.` },
+    { label: 'Vistas navegables', status: missingViewSections.length ? 'bad' : 'ok', value: missingViewSections.length ? 'Faltan: ' + missingViewSections.join(', ') : `${uniqueViews.length} vistas con sección asociada.` },
     { label: 'Botones funcionales', status: controlAudit.issues.length ? 'bad' : 'ok', value: controlAudit.issues.length ? 'Sin contrato: ' + controlAudit.issues.join(' | ') : `${controlAudit.ok}/${controlAudit.total} botones del DOM actual con contrato funcional.` },
-    { label: 'Botones interconectados', status: connectivityAudit.issues.length ? 'bad' : 'ok', value: connectivityAudit.issues.length ? connectivityAudit.issues.join(' | ') : `${connectivityAudit.ok}/${connectivityAudit.total} botones enlazan con una vista, accion o familia real.` },
+    { label: 'Botones interconectados', status: connectivityAudit.issues.length ? 'bad' : 'ok', value: connectivityAudit.issues.length ? connectivityAudit.issues.join(' | ') : `${connectivityAudit.ok}/${connectivityAudit.total} botones enlazan con una vista, acción o familia real.` },
     { label: 'Panel flotante', status: floatingPanelAudit.issues.length ? 'bad' : 'ok', value: floatingPanelAudit.issues.length ? floatingPanelAudit.issues.join(' | ') : `${floatingPanelAudit.ok}/${floatingPanelAudit.total} botones flotantes con destino real y capa interactiva correcta.` },
-    { label: 'Tipos de botón', status: buttonTypeAudit.missingType.length ? 'warn' : 'ok', value: buttonTypeAudit.missingType.length ? `${buttonTypeAudit.missingType.length}/${buttonTypeAudit.total} botones sin type explicito. No hay formularios activos, pero conviene tiparlos si se integran formularios.` : 'Todos los botones declaran type explicito.' },
+    { label: 'Tipos de botón', status: buttonTypeAudit.missingType.length ? 'warn' : 'ok', value: buttonTypeAudit.missingType.length ? `${buttonTypeAudit.missingType.length}/${buttonTypeAudit.total} botones sin type explícito. No hay formularios activos, pero conviene tiparlos si se integran formularios.` : 'Todos los botones declaran type explícito.' },
     { label: 'Estados pulsados', status: pressedStateAudit.missingState.length ? 'warn' : 'ok', value: pressedStateAudit.missingState.length ? `${pressedStateAudit.missingState.length}/${pressedStateAudit.total} controles activos sin aria-pressed: ${pressedStateAudit.missingState.join(' | ')}` : `${pressedStateAudit.total} controles con estado activo exponen aria-pressed.` },
     { label: 'Identificadores DOM', status: duplicatedIds.length ? 'warn' : 'ok', value: duplicatedIds.length ? duplicatedIds.join(' | ') : 'Sin duplicados reales en el DOM actual.' },
     { label: 'IDs de datos', status: domIdAudit.unsafeSpeciesIds.length ? 'warn' : 'ok', value: domIdAudit.unsafeSpeciesIds.length ? `Normalización DOM activa para: ${domIdAudit.unsafeSpeciesIds.join(', ')}` : `${domIdAudit.total} IDs de taxón compatibles con DOM directo.` },
@@ -13610,7 +13610,7 @@ function renderTeachingDataTable(rows) {
   return `<div class="teaching-data-wrap">
     <div class="teaching-data-scroll">
       <table class="teaching-data-table">
-        <thead><tr><th>Taxon</th><th>Clado</th><th>Cronologia</th><th>Region</th><th>Yacimiento / holotipo</th><th>Datacion</th><th>Evidencia</th><th>Paleogenomica</th><th>Paleoproteómica</th><th>DOI</th></tr></thead>
+        <thead><tr><th>Taxon</th><th>Clado</th><th>Cronología</th><th>Región</th><th>Yacimiento / holotipo</th><th>Datación</th><th>Evidencia</th><th>Paleogenómica</th><th>Paleoproteómica</th><th>DOI</th></tr></thead>
         <tbody>${body || `<tr><td colspan="10">No hay registros visibles con los filtros activos.</td></tr>`}</tbody>
       </table>
     </div>
@@ -13641,10 +13641,10 @@ function renderTeachingCenter() {
       </div>
     </div>
     <div class="teaching-grid">
-      <article class="teaching-card"><h3>${escapeHtmlText(rows.length)}</h3><p>Taxones visibles en el banco de datos segun filtros activos.</p><span class="teaching-chip">Dataset vivo</span></article>
-      <article class="teaching-card"><h3>${escapeHtmlText(africaCount)}</h3><p>Registros con localizacion africana o vinculada al registro africano principal.</p><span class="teaching-chip">Foco Africa</span></article>
+      <article class="teaching-card"><h3>${escapeHtmlText(rows.length)}</h3><p>Taxones visibles en el banco de datos según filtros activos.</p><span class="teaching-chip">Dataset vivo</span></article>
+      <article class="teaching-card"><h3>${escapeHtmlText(africaCount)}</h3><p>Registros con localización africana o vinculada al registro africano principal.</p><span class="teaching-chip">Foco África</span></article>
       <article class="teaching-card"><h3>${escapeHtmlText(doiCount)}</h3><p>DOI verificados asociados a las fichas visibles y referencias complementarias.</p><span class="teaching-chip">Trazabilidad</span></article>
-      <article class="teaching-card"><h3>${escapeHtmlText(genomicCount)}</h3><p>Taxones con lectura paleogenomica directa, contextual o indirecta.</p><span class="teaching-chip">ADN antiguo</span></article>
+      <article class="teaching-card"><h3>${escapeHtmlText(genomicCount)}</h3><p>Taxones con lectura paleogenómica directa, contextual o indirecta.</p><span class="teaching-chip">ADN antiguo</span></article>
       <article class="teaching-card"><h3>${escapeHtmlText(proteomicCount)}</h3><p>Taxones con campo paleoproteómico directo o contextual.</p><span class="teaching-chip">Proteínas antiguas</span></article>
     </div>
     <div id="teachingAuditReport">${renderSelfAuditReport()}</div>
@@ -13883,65 +13883,65 @@ function itinNav(dir) {
 
 // ── REFERENCIAS SUPLEMENTARIAS, CON CAPA VERIFICADA 2023-2026 ──
 const RECENT_THEMATIC_REFS = [
-  {theme:'Actualizacion verificada 2023-2026: fosiles y yacimientos', a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Homo a 2,78 y 2,59 Ma y Australopithecus indeterminado a 2,63 Ma: refuerza un escenario de diversidad y coexistencia antes de 2,5 Ma.'},
-  {theme:'Actualizacion verificada 2023-2026: fosiles y yacimientos', a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0', kind:'primary', status:'verified', note:'ATE7-1, Sima del Elefante TE7, 1,4-1,1 Ma; asignacion prudente a Homo aff. erectus.'},
-  {theme:'Actualizacion verificada 2023-2026: fosiles y yacimientos', a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315', kind:'primary', status:'verified', note:'El nitrogeno en esmalte apunta a dieta variable pero principalmente vegetal en Australopithecus de Sterkfontein.'},
-  {theme:'Actualizacion verificada 2023-2026: fosiles y yacimientos', a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797', kind:'primary', status:'verified', note:'Ocre como herramienta especializada de retoque, no solo como pigmento simbolico.'},
-  {theme:'Primatologia y hominoideos vivos', a:'Webb et al.', y:2024, t:'Gradual exacerbation of obstetric constraints during hominoid evolution implied by re-evaluation of cephalopelvic fit in chimpanzees', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02558-7', kind:'primary', status:'verified', note:'Conecta anatomia comparada de chimpances con la evolucion obstetrica hominoidea.'},
-  {theme:'Primatologia y hominoideos vivos', a:'van Elst et al.', y:2024, t:'Integrative taxonomy clarifies the evolution of a cryptic primate clade', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02547-w', kind:'primary', status:'verified'},
-  {theme:'Primatologia y hominoideos vivos', a:'van Holstein et al.', y:2024, t:'Multidimensional primate niche space sheds light on interspecific competition in primate evolution', j:'Communications Biology', d:'10.1038/s42003-024-06324-0', kind:'primary', status:'verified'},
-  {theme:'Primatologia y hominoideos vivos', a:'van Leeuwen et al.', y:2024, t:'Chimpanzees use social information to acquire a skill they fail to innovate', j:'Nature Human Behaviour', d:'10.1038/s41562-024-01836-5', kind:'primary', status:'verified', note:'Clave para comparar aprendizaje social, cultura acumulativa y limites de innovacion en chimpances.'},
-  {theme:'Primatologia y hominoideos vivos', a:'Yoo et al.', y:2025, t:'Complete sequencing of ape genomes', j:'Nature', d:'10.1038/s41586-025-08816-3', kind:'dataset', status:'verified', note:'Recurso genomico de referencia para comparar humanos, chimpances, bonobos, gorilas, orangutanes y siamang.'},
-  {theme:'Registro, sesgos y macroevolucion hominina', a:'van Holstein & Foley', y:2024, t:'Diversity-dependent speciation and extinction in hominins', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02390-z', kind:'primary', status:'verified'},
-  {theme:'Registro, sesgos y macroevolucion hominina', a:'Rowan et al.', y:2024, t:'Long-term biotic homogenization in the East African Rift System over the last 6 million years of hominin evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02462-0', kind:'primary', status:'verified'},
-  {theme:'Registro, sesgos y macroevolucion hominina', a:'Nature Ecology & Evolution', y:2024, t:'Spatial bias in the fossil record affects understanding of human evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02524-3', kind:'synthesis', status:'verified', note:'Advertencia metodologica sobre la distribucion desigual del registro fosil.'},
-  {theme:'Registro, sesgos y macroevolucion hominina', a:'Fuentes', y:2024, t:'An unbalanced history misrepresents the study of human evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02541-2', kind:'synthesis', status:'verified', note:'Referencia util para una lectura critica, no eurocentrica ni lineal, de la paleoantropologia.'},
-  {theme:'Registro, sesgos y macroevolucion hominina', a:'Marchal et al.', y:2025, t:'The hominin fossil record of the Omo-Turkana Basin', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103731', kind:'synthesis', status:'verified'},
-  {theme:'Bipedismo, anatomia funcional y Homo temprano', a:'Lawrence et al.', y:2025, t:'Acetabular orientation, pelvic shape, and the evolution of hominin bipedality', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2024.103633', kind:'primary', status:'verified'},
-  {theme:'Bipedismo, anatomia funcional y Homo temprano', a:'Sekhavati et al.', y:2025, t:'A phylogenetic perspective on the evolution of early hominin foot morphology', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103682', kind:'primary', status:'verified'},
-  {theme:'Bipedismo, anatomia funcional y Homo temprano', a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'American Journal of Biological Anthropology', d:'10.1002/ajpa.24983', kind:'primary', status:'verified'},
-  {theme:'Bipedismo, anatomia funcional y Homo temprano', a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified'},
-  {theme:'Bipedismo, anatomia funcional y Homo temprano', a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified'},
-  {theme:'Paleogenomica e introgresion arcaica', a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified'},
-  {theme:'Paleogenomica e introgresion arcaica', a:'Sumer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified'},
-  {theme:'Paleogenomica e introgresion arcaica', a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified'},
-  {theme:'Paleogenomica e introgresion arcaica', a:'Mallick et al.', y:2024, t:'The Allen Ancient DNA Resource (AADR) a curated compendium of ancient human genomes', j:'Scientific Data', d:'10.1038/s41597-024-03031-7', kind:'dataset', status:'verified'},
-  {theme:'Paleogenomica e introgresion arcaica', a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified', note:'Actualiza la interpretacion de la estructura poblacional africana desde genomas antiguos del sur de Africa.'}
+  {theme:'Actualización verificada 2023-2026: fósiles y yacimientos', a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Homo a 2,78 y 2,59 Ma y Australopithecus indeterminado a 2,63 Ma: refuerza un escenario de diversidad y coexistencia antes de 2,5 Ma.'},
+  {theme:'Actualización verificada 2023-2026: fósiles y yacimientos', a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0', kind:'primary', status:'verified', note:'ATE7-1, Sima del Elefante TE7, 1,4-1,1 Ma; asignación prudente a Homo aff. erectus.'},
+  {theme:'Actualización verificada 2023-2026: fósiles y yacimientos', a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315', kind:'primary', status:'verified', note:'El nitrógeno en esmalte apunta a dieta variable pero principalmente vegetal en Australopithecus de Sterkfontein.'},
+  {theme:'Actualización verificada 2023-2026: fósiles y yacimientos', a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797', kind:'primary', status:'verified', note:'Ocre como herramienta especializada de retoque, no solo como pigmento simbólico.'},
+  {theme:'Primatología y hominoideos vivos', a:'Webb et al.', y:2024, t:'Gradual exacerbation of obstetric constraints during hominoid evolution implied by re-evaluation of cephalopelvic fit in chimpanzees', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02558-7', kind:'primary', status:'verified', note:'Conecta anatomía comparada de chimpancés con la evolución obstétrica hominoidea.'},
+  {theme:'Primatología y hominoideos vivos', a:'van Elst et al.', y:2024, t:'Integrative taxonomy clarifies the evolution of a cryptic primate clade', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02547-w', kind:'primary', status:'verified'},
+  {theme:'Primatología y hominoideos vivos', a:'van Holstein et al.', y:2024, t:'Multidimensional primate niche space sheds light on interspecific competition in primate evolution', j:'Communications Biology', d:'10.1038/s42003-024-06324-0', kind:'primary', status:'verified'},
+  {theme:'Primatología y hominoideos vivos', a:'van Leeuwen et al.', y:2024, t:'Chimpanzees use social information to acquire a skill they fail to innovate', j:'Nature Human Behaviour', d:'10.1038/s41562-024-01836-5', kind:'primary', status:'verified', note:'Clave para comparar aprendizaje social, cultura acumulativa y límites de innovación en chimpancés.'},
+  {theme:'Primatología y hominoideos vivos', a:'Yoo et al.', y:2025, t:'Complete sequencing of ape genomes', j:'Nature', d:'10.1038/s41586-025-08816-3', kind:'dataset', status:'verified', note:'Recurso genomico de referencia para comparar humanos, chimpancés, bonobos, gorilas, orangutanes y siamang.'},
+  {theme:'Registro, sesgos y macroevolución hominina', a:'van Holstein & Foley', y:2024, t:'Diversity-dependent speciation and extinction in hominins', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02390-z', kind:'primary', status:'verified'},
+  {theme:'Registro, sesgos y macroevolución hominina', a:'Rowan et al.', y:2024, t:'Long-term biotic homogenization in the East African Rift System over the last 6 million years of hominin evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02462-0', kind:'primary', status:'verified'},
+  {theme:'Registro, sesgos y macroevolución hominina', a:'Nature Ecology & Evolution', y:2024, t:'Spatial bias in the fossil record affects understanding of human evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02524-3', kind:'synthesis', status:'verified', note:'Advertencia metodológica sobre la distribución desigual del registro fósil.'},
+  {theme:'Registro, sesgos y macroevolución hominina', a:'Fuentes', y:2024, t:'An unbalanced history misrepresents the study of human evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02541-2', kind:'synthesis', status:'verified', note:'Referencia útil para una lectura critica, no eurocentrica ni lineal, de la paleoantropología.'},
+  {theme:'Registro, sesgos y macroevolución hominina', a:'Marchal et al.', y:2025, t:'The hominin fossil record of the Omo-Turkana Basin', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103731', kind:'synthesis', status:'verified'},
+  {theme:'Bipedismo, anatomía funcional y Homo temprano', a:'Lawrence et al.', y:2025, t:'Acetabular orientation, pelvic shape, and the evolution of hominin bipedality', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2024.103633', kind:'primary', status:'verified'},
+  {theme:'Bipedismo, anatomía funcional y Homo temprano', a:'Sekhavati et al.', y:2025, t:'A phylogenetic perspective on the evolution of early hominin foot morphology', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103682', kind:'primary', status:'verified'},
+  {theme:'Bipedismo, anatomía funcional y Homo temprano', a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'American Journal of Biological Anthropology', d:'10.1002/ajpa.24983', kind:'primary', status:'verified'},
+  {theme:'Bipedismo, anatomía funcional y Homo temprano', a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified'},
+  {theme:'Bipedismo, anatomía funcional y Homo temprano', a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified'},
+  {theme:'Paleogenómica e introgresión arcaica', a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified'},
+  {theme:'Paleogenómica e introgresión arcaica', a:'Sumer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified'},
+  {theme:'Paleogenómica e introgresión arcaica', a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified'},
+  {theme:'Paleogenómica e introgresión arcaica', a:'Mallick et al.', y:2024, t:'The Allen Ancient DNA Resource (AADR) a curated compendium of ancient human genomes', j:'Scientific Data', d:'10.1038/s41597-024-03031-7', kind:'dataset', status:'verified'},
+  {theme:'Paleogenómica e introgresión arcaica', a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified', note:'Actualiza la interpretación de la estructura poblacional africana desde genomas antiguos del sur de África.'}
 ];
 
 const THEORY_UPDATES_2023_2026 = [
-  {title:'Origen de Homo sapiens: modelo africano estructurado', summary:'La lectura actual favorece poblaciones africanas conectadas de forma intermitente, no un origen puntual simple en una sola region.', ref:{a:'Ragsdale et al.', y:2023, t:'A weakly structured stem for human origins in Africa', j:'Nature', d:'10.1038/s41586-023-06055-y'}},
-  {title:'Diversidad temprana antes de 2,5 Ma', summary:'Ledi-Geraru refuerza que Homo, Australopithecus y Paranthropus pudieron solaparse regionalmente; la evolucion temprana no fue una escalera lineal.', ref:{a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4'}},
-  {title:'Dieta de Australopithecus: menos carne regular de lo supuesto', summary:'El esmalte dental de Sterkfontein no sostiene consumo sustancial de carne de mamiferos; conviene separar hipotesis de carnivoria de evidencia directa.', ref:{a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315'}},
+  {title:'Origen de Homo sapiens: modelo africano estructurado', summary:'La lectura actual favorece poblaciones africanas conectadas de forma intermitente, no un origen puntual simple en una sola región.', ref:{a:'Ragsdale et al.', y:2023, t:'A weakly structured stem for human origins in Africa', j:'Nature', d:'10.1038/s41586-023-06055-y'}},
+  {title:'Diversidad temprana antes de 2,5 Ma', summary:'Ledi-Geraru refuerza que Homo, Australopithecus y Paranthropus pudieron solaparse regionalmente; la evolución temprana no fue una escalera lineal.', ref:{a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4'}},
+  {title:'Dieta de Australopithecus: menos carne regular de lo supuesto', summary:'El esmalte dental de Sterkfontein no sostiene consumo sustancial de carne de mamíferos; conviene separar hipótesis de carnivoria de evidencia directa.', ref:{a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315'}},
   {title:'Poblamiento europeo temprano: discontinuidad probable', summary:'ATE7-1 indica una forma Homo aff. erectus anterior a Homo antecessor y sugiere reemplazos o cambios poblacionales durante el Pleistoceno inferior.', ref:{a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0'}},
-  {title:'Homo naledi: conducta compleja como debate, no consenso cerrado', summary:'La version eLife de 2025 refuerza la hipotesis de enterramiento, pero la propia evaluacion mantiene cautelas y exige replicacion independiente.', ref:{a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3'}},
-  {title:'Paleogenomica: mezcla neandertal estrechada a 50,5-43,5 ka', summary:'Genomas antiguos y actuales concentran el episodio compartido principal de introgresion neandertal poco despues de la expansion fuera de Africa.', ref:{a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010'}}
+  {title:'Homo naledi: conducta compleja como debate, no consenso cerrado', summary:'La versión eLife de 2025 refuerza la hipótesis de enterramiento, pero la propia evaluación mantiene cautelas y exige replicación independiente.', ref:{a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3'}},
+  {title:'Paleogenómica: mezcla neandertal estrechada a 50,5-43,5 ka', summary:'Genomas antiguos y actuales concentran el episodio compartido principal de introgresión neandertal poco después de la expansión fuera de África.', ref:{a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010'}}
 ];
 
 const SITE_UPDATES_2023_2026 = [
-  {site:'Ledi-Geraru, Etiopia', summary:'Nuevo registro dental de Homo y Australopithecus entre 2,78 y 2,59 Ma; clave para explicar coexistencia de linajes tempranos.', ref:{a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4'}},
-  {site:'Sima del Elefante TE7, Atapuerca', summary:'ATE7-1, 1,4-1,1 Ma, aporta el rostro humano mas antiguo identificado en Europa occidental y se asigna con cautela a Homo aff. erectus.', ref:{a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0'}},
-  {site:'Sterkfontein Member 4', summary:'Isotopos de nitrogeno en esmalte cambian la discusion didactica sobre dieta australopitecina: plantas C3 y carne no regular.', ref:{a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315'}},
-  {site:'Omo-Turkana Basin', summary:'Sintesis de 1231 especimenes y 117 publicaciones; util para hablar de sesgo de muestreo, asignacion taxonomica y densidad regional del registro.', ref:{a:'Marchal et al.', y:2025, t:'The hominin fossil record of the Omo-Turkana Basin', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103731'}},
-  {site:'Blombos Cave', summary:'Retoque especializado con ocre en niveles MSA de 90-70 ka; desplaza el ocre de una lectura solo simbolica a otra tambien tecnologica.', ref:{a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797'}}
+  {site:'Ledi-Geraru, Etiopía', summary:'Nuevo registro dental de Homo y Australopithecus entre 2,78 y 2,59 Ma; clave para explicar coexistencia de linajes tempranos.', ref:{a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4'}},
+  {site:'Sima del Elefante TE7, Atapuerca', summary:'ATE7-1, 1,4-1,1 Ma, aporta el rostro humano más antiguo identificado en Europa occidental y se asigna con cautela a Homo aff. erectus.', ref:{a:'Huguet et al.', y:2025, t:'The earliest human face of Western Europe', j:'Nature', d:'10.1038/s41586-025-08681-0'}},
+  {site:'Sterkfontein Member 4', summary:'Isótopos de nitrógeno en esmalte cambian la discusión didáctica sobre dieta australopitecina: plantas C3 y carne no regular.', ref:{a:'Ludecke et al.', y:2025, t:'Australopithecus at Sterkfontein did not consume substantial mammalian meat', j:'Science', d:'10.1126/science.adq7315'}},
+  {site:'Omo-Turkana Basin', summary:'Síntesis de 1231 especímenes y 117 publicaciones; útil para hablar de sesgo de muestreo, asignación taxonómica y densidad regional del registro.', ref:{a:'Marchal et al.', y:2025, t:'The hominin fossil record of the Omo-Turkana Basin', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103731'}},
+  {site:'Blombos Cave', summary:'Retoque especializado con ocre en niveles MSA de 90-70 ka; desplaza el ocre de una lectura solo simbólica a otra también tecnológica.', ref:{a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797'}}
 ];
 
 const AFRICA_RECENT_BIBLIOGRAPHY = [
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Rowan et al.', y:2024, t:'Long-term biotic homogenization in the East African Rift System over the last 6 million years of hominin evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02462-0', kind:'primary', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Olaka & Ebinger', y:2023, t:'Tectonic and Paleoclimatic Setting for Hominin Evolution in Eastern Africa', j:'Elements', d:'10.2138/gselements.19.2.82', kind:'synthesis', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Boes et al.', y:2024, t:'Aridity, availability of drinking water and freshwater foods, and hominin and archeological sites during the Late Pliocene-Early Pleistocene in the western region of the Turkana Basin (Kenya): A review', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103466', kind:'synthesis', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Beck et al.', y:2024, t:'ICDP workshop on the Deep Drilling in the Turkana Basin project: exploring the link between environmental factors and hominin evolution over the past 4 Myr', j:'Scientific Drilling', d:'10.5194/sd-33-93-2024', kind:'synthesis', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Schaebitz et al.', y:2021, t:'Hydroclimate changes in eastern Africa over the past 200,000 years may have influenced early human dispersal', j:'Communications Earth & Environment', d:'10.1038/s43247-021-00195-7', kind:'primary', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Trauth et al.', y:2024, t:'Early warning signals of the termination of the African Humid Period(s)', j:'Nature Communications', d:'10.1038/s41467-024-47921-1', kind:'primary', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Krueger et al.', y:2021, t:'Exploring the Past Biosphere of Chew Bahir/Southern Ethiopia: Cross-Species Hybridization Capture of Ancient Sedimentary DNA from a Deep Drill Core', j:'Frontiers in Earth Science', d:'10.3389/feart.2021.683010', kind:'primary', status:'verified'},
-  {theme:'Cronologia, paleoambiente y marco africano', a:'Njau et al.', y:2021, t:'The Olduvai Gorge Coring Project: Drilling high resolution palaeoclimatic and palaeoenvironmental archives to constrain hominin evolution', j:'Palaeogeography, Palaeoclimatology, Palaeoecology', d:'10.1016/j.palaeo.2020.110059', kind:'primary', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Rowan et al.', y:2024, t:'Long-term biotic homogenization in the East African Rift System over the last 6 million years of hominin evolution', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02462-0', kind:'primary', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Olaka & Ebinger', y:2023, t:'Tectonic and Paleoclimatic Setting for Hominin Evolution in Eastern Africa', j:'Elements', d:'10.2138/gselements.19.2.82', kind:'synthesis', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Boes et al.', y:2024, t:'Aridity, availability of drinking water and freshwater foods, and hominin and archeological sites during the Late Pliocene-Early Pleistocene in the western region of the Turkana Basin (Kenya): A review', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103466', kind:'synthesis', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Beck et al.', y:2024, t:'ICDP workshop on the Deep Drilling in the Turkana Basin project: exploring the link between environmental factors and hominin evolution over the past 4 Myr', j:'Scientific Drilling', d:'10.5194/sd-33-93-2024', kind:'synthesis', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Schaebitz et al.', y:2021, t:'Hydroclimate changes in eastern Africa over the past 200,000 years may have influenced early human dispersal', j:'Communications Earth & Environment', d:'10.1038/s43247-021-00195-7', kind:'primary', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Trauth et al.', y:2024, t:'Early warning signals of the termination of the African Humid Period(s)', j:'Nature Communications', d:'10.1038/s41467-024-47921-1', kind:'primary', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Krueger et al.', y:2021, t:'Exploring the Past Biosphere of Chew Bahir/Southern Ethiopia: Cross-Species Hybridization Capture of Ancient Sedimentary DNA from a Deep Drill Core', j:'Frontiers in Earth Science', d:'10.3389/feart.2021.683010', kind:'primary', status:'verified'},
+  {theme:'Cronología, paleoambiente y marco africano', a:'Njau et al.', y:2021, t:'The Olduvai Gorge Coring Project: Drilling high resolution palaeoclimatic and palaeoenvironmental archives to constrain hominin evolution', j:'Palaeogeography, Palaeoclimatology, Palaeoecology', d:'10.1016/j.palaeo.2020.110059', kind:'primary', status:'verified'},
 
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Daver et al.', y:2022, t:'Postcranial evidence of late Miocene hominin bipedalism in Chad', j:'Nature', d:'10.1038/s41586-022-04901-z', kind:'primary', status:'verified'},
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Stamos & Alemseged', y:2023, t:'Hominin locomotion and evolution in the Late Miocene to Late Pliocene', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103332', kind:'synthesis', status:'verified'},
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Lawrence et al.', y:2025, t:'Acetabular orientation, pelvic shape, and the evolution of hominin bipedality', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2024.103633', kind:'primary', status:'verified'},
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Sekhavati et al.', y:2025, t:'A phylogenetic perspective on the evolution of early hominin foot morphology', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103682', kind:'primary', status:'verified'},
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Grine et al.', y:2022, t:'The taxonomic attribution of African hominin postcrania from the Miocene through the Pleistocene: Associations and assumptions', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2022.103255', kind:'synthesis', status:'verified'},
-  {theme:'Primeros homininos, bipedismo y anatomia funcional', a:'Hammond et al.', y:2025, t:'The behavioural ecology of hominin locomotion: what can we learn from landscapes of fear and primate terrestriality?', j:'Frontiers in Ecology and Evolution', d:'10.3389/fevo.2025.1473794', kind:'synthesis', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Daver et al.', y:2022, t:'Postcranial evidence of late Miocene hominin bipedalism in Chad', j:'Nature', d:'10.1038/s41586-022-04901-z', kind:'primary', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Stamos & Alemseged', y:2023, t:'Hominin locomotion and evolution in the Late Miocene to Late Pliocene', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103332', kind:'synthesis', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Lawrence et al.', y:2025, t:'Acetabular orientation, pelvic shape, and the evolution of hominin bipedality', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2024.103633', kind:'primary', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Sekhavati et al.', y:2025, t:'A phylogenetic perspective on the evolution of early hominin foot morphology', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103682', kind:'primary', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Grine et al.', y:2022, t:'The taxonomic attribution of African hominin postcrania from the Miocene through the Pleistocene: Associations and assumptions', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2022.103255', kind:'synthesis', status:'verified'},
+  {theme:'Primeros homininos, bipedismo y anatomía funcional', a:'Hammond et al.', y:2025, t:'The behavioural ecology of hominin locomotion: what can we learn from landscapes of fear and primate terrestriality?', j:'Frontiers in Ecology and Evolution', d:'10.3389/fevo.2025.1473794', kind:'synthesis', status:'verified'},
 
   {theme:'Australopithecus, Paranthropus y Homo temprano', a:'Fornai et al.', y:2021, t:'Sacrum morphology supports taxonomic heterogeneity of Australopithecus africanus at Sterkfontein Member 4', j:'Communications Biology', d:'10.1038/s42003-021-01850-7', kind:'primary', status:'verified'},
   {theme:'Australopithecus, Paranthropus y Homo temprano', a:'Stratford & Crompton', y:2021, t:'Introduction to special issue: A 3.67 Ma Australopithecus prometheus skeleton from Sterkfontein Caves, South Africa', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2021.103008', kind:'synthesis', status:'verified'},
@@ -13957,16 +13957,16 @@ const AFRICA_RECENT_BIBLIOGRAPHY = [
   {theme:'Australopithecus, Paranthropus y Homo temprano', a:'Hanon et al.', y:2022, t:'Early Pleistocene hominin subsistence behaviors in South Africa: Evidence from the hominin-bearing deposit of Coopers D (Bloubank Valley, South Africa)', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2021.103116', kind:'primary', status:'verified'},
   {theme:'Australopithecus, Paranthropus y Homo temprano', a:'Chazan', y:2022, t:'Early hominin group size: A perspective from Bestwood 1, Northern Cape Province, South Africa', j:'Quaternary International', d:'10.1016/j.quaint.2021.05.017', kind:'synthesis', status:'verified'},
 
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Robbins et al.', y:2021, t:'Providing context to the Homo naledi fossils: Constraints from flowstones on the age of sediment deposits in Rising Star Cave, South Africa', j:'Chemical Geology', d:'10.1016/j.chemgeo.2021.120108', kind:'primary', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Traynor et al.', y:2022, t:'The relative limb size of Homo naledi', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2022.103235', kind:'primary', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'American Journal of Biological Anthropology', d:'10.1002/ajpa.24983', kind:'primary', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Morrissey et al.', y:2023, t:'The stratigraphy and formation of Middle Stone Age deposits in Cave 1B, Klasies River Main site, South Africa, with implications for the context, age, and cultural association of the KRM 41815/SAM-AP 6222 human mandible', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103414', kind:'primary', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Tommy et al.', y:2021, t:'Trabecular bone properties in the ilium of the Middle Paleolithic/Middle Stone Age Border Cave 3 Homo sapiens infant and the onset of independent gait', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2021.102984', kind:'primary', status:'verified'},
-  {theme:'Homo naledi y Africa austral pleistocena', a:'Cameron et al.', y:2021, t:'Small body size phenotypes among Middle and Later Stone Age Southern Africans', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2020.102943', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Robbins et al.', y:2021, t:'Providing context to the Homo naledi fossils: Constraints from flowstones on the age of sediment deposits in Rising Star Cave, South Africa', j:'Chemical Geology', d:'10.1016/j.chemgeo.2021.120108', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Traynor et al.', y:2022, t:'The relative limb size of Homo naledi', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2022.103235', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'American Journal of Biological Anthropology', d:'10.1002/ajpa.24983', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Morrissey et al.', y:2023, t:'The stratigraphy and formation of Middle Stone Age deposits in Cave 1B, Klasies River Main site, South Africa, with implications for the context, age, and cultural association of the KRM 41815/SAM-AP 6222 human mandible', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103414', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Tommy et al.', y:2021, t:'Trabecular bone properties in the ilium of the Middle Paleolithic/Middle Stone Age Border Cave 3 Homo sapiens infant and the onset of independent gait', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2021.102984', kind:'primary', status:'verified'},
+  {theme:'Homo naledi y África austral pleistocena', a:'Cameron et al.', y:2021, t:'Small body size phenotypes among Middle and Later Stone Age Southern Africans', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2020.102943', kind:'primary', status:'verified'},
 
   {theme:'Middle Stone Age, tecnologia y simbolismo', a:'Blinkhorn & Grove', y:2021, t:'Explanations of variability in Middle Stone Age stone tool assemblage composition and raw material use in Eastern Africa', j:'Archaeological and Anthropological Sciences', d:'10.1007/s12520-020-01250-8', kind:'synthesis', status:'verified'},
   {theme:'Middle Stone Age, tecnologia y simbolismo', a:'Shipton et al.', y:2021, t:'The Middle to Later Stone Age transition at Panga ya Saidi, in the tropical coastal forest of eastern Africa', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2021.102954', kind:'primary', status:'verified'},
@@ -13980,23 +13980,23 @@ const AFRICA_RECENT_BIBLIOGRAPHY = [
   {theme:'Middle Stone Age, tecnologia y simbolismo', a:'Stanistreet et al.', y:2025, t:'Luminescence and radiocarbon dating the Naisiusiu Beds type section and timing of the Middle Stone Age/Later Stone Age transition at Olduvai Gorge, Tanzania', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2025.103675', kind:'primary', status:'verified'},
   {theme:'Middle Stone Age, tecnologia y simbolismo', a:'Jimenez-Garcia et al.', y:2025, t:'A Taphonomic Study of DS-22A (Bed I, Olduvai Gorge) and Its Implications for Reconstructing Hominin-Carnivore Interactions at Early Pleistocene Anthropogenic Sites', j:'Quaternary', d:'10.3390/quat8030035', kind:'primary', status:'verified'},
 
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Vidal et al.', y:2022, t:'Age of the oldest known Homo sapiens from eastern Africa', j:'Nature', d:'10.1038/s41586-021-04275-8', kind:'primary', status:'verified'},
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Ragsdale et al.', y:2023, t:'A weakly structured stem for human origins in Africa', j:'Nature', d:'10.1038/s41586-023-06055-y', kind:'primary', status:'verified'},
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Mounier et al.', y:2021, t:'A new Upper Pleistocene hominin calvarium from West-Turkana (Kenya)', j:'Bulletins et memoires de la Societe d Anthropologie de Paris', d:'10.4000/bmsap.7121', kind:'primary', status:'verified'},
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Berger & Hawks', y:2023, t:'Revisiting the age of the Florisbad hominin material', j:'HOMO', d:'10.1127/homo/2023/1541', kind:'synthesis', status:'verified'},
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Yu et al.', y:2025, t:'The Complexity of ESR Signals in Tooth Enamel Fragments, A Comparison of Examples from Jebel Irhoud (Morocco) and Broken Hill (Zambia)', j:'Archaeometry', d:'10.1111/arcm.70047', kind:'primary', status:'verified'},
-  {theme:'Sapiens africano, geocronologia y paleogenomica', a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Vidal et al.', y:2022, t:'Age of the oldest known Homo sapiens from eastern Africa', j:'Nature', d:'10.1038/s41586-021-04275-8', kind:'primary', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Ragsdale et al.', y:2023, t:'A weakly structured stem for human origins in Africa', j:'Nature', d:'10.1038/s41586-023-06055-y', kind:'primary', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Mounier et al.', y:2021, t:'A new Upper Pleistocene hominin calvarium from West-Turkana (Kenya)', j:'Bulletins et memoires de la Societe d Anthropologie de Paris', d:'10.4000/bmsap.7121', kind:'primary', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Berger & Hawks', y:2023, t:'Revisiting the age of the Florisbad hominin material', j:'HOMO', d:'10.1127/homo/2023/1541', kind:'synthesis', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Yu et al.', y:2025, t:'The Complexity of ESR Signals in Tooth Enamel Fragments, A Comparison of Examples from Jebel Irhoud (Morocco) and Broken Hill (Zambia)', j:'Archaeometry', d:'10.1111/arcm.70047', kind:'primary', status:'verified'},
+  {theme:'Sapiens africano, geocronología y paleogenómica', a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'},
 
-  {theme:'Primatologia africana y modelos comparativos', a:'Fannin et al.', y:2023, t:'Enamel chipping and its ecological correlates in African papionins: Implications for hominin feeding behavior', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103330', kind:'primary', status:'verified'},
-  {theme:'Primatologia africana y modelos comparativos', a:'Putt & Holden', y:2025, t:'Rethinking early hominin toolmaking through comparative primate models', j:'Journal of Archaeological Science', d:'10.1016/j.jas.2025.106306', kind:'synthesis', status:'verified'},
-  {theme:'Primatologia africana y modelos comparativos', a:'van Holstein & Foley', y:2022, t:'A process-based approach to hominin taxonomy provides new perspectives on hominin speciation', j:'Evolutionary Anthropology', d:'10.1002/evan.21946', kind:'synthesis', status:'verified'},
-  {theme:'Primatologia africana y modelos comparativos', a:'van Holstein & Foley', y:2024, t:'Diversity-dependent speciation and extinction in hominins', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02390-z', kind:'primary', status:'verified'}
+  {theme:'Primatología africana y modelos comparativos', a:'Fannin et al.', y:2023, t:'Enamel chipping and its ecological correlates in African papionins: Implications for hominin feeding behavior', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103330', kind:'primary', status:'verified'},
+  {theme:'Primatología africana y modelos comparativos', a:'Putt & Holden', y:2025, t:'Rethinking early hominin toolmaking through comparative primate models', j:'Journal of Archaeological Science', d:'10.1016/j.jas.2025.106306', kind:'synthesis', status:'verified'},
+  {theme:'Primatología africana y modelos comparativos', a:'van Holstein & Foley', y:2022, t:'A process-based approach to hominin taxonomy provides new perspectives on hominin speciation', j:'Evolutionary Anthropology', d:'10.1002/evan.21946', kind:'synthesis', status:'verified'},
+  {theme:'Primatología africana y modelos comparativos', a:'van Holstein & Foley', y:2024, t:'Diversity-dependent speciation and extinction in hominins', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02390-z', kind:'primary', status:'verified'}
 ];
 
 const EXTRA_REFS = {
   'neander': [
     {a:'Hajdinjak et al.', y:2021, t:'Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry', j:'Nature', d:'10.1038/s41586-021-03335-3'},
-    {a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified', note:'Actualiza la cronologia de la introgresion neandertal con genomas antiguos y actuales.'},
+    {a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified', note:'Actualiza la cronología de la introgresión neandertal con genomas antiguos y actuales.'},
     {a:'Sumer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified', note:'Datos genomicos tempranos de humanos modernos europeos; clave para fechar la mezcla neandertal.'},
     {a:'Prüfer et al.', y:2021, t:'A genome sequence from a modern human skull over 45,000 years old from Zlatý kÅ¯Åˆ in Czechia', j:'Nature Ecol Evol', d:'10.1038/s41559-021-01443-x'},
     {a:'Peyrégne et al.', y:2019, t:'Nuclear DNA from two early Neandertals reveals 80,000 years of genetic continuity in Europe', j:'Sci Adv', d:'10.1126/sciadv.aaw5873'},
@@ -14005,7 +14005,7 @@ const EXTRA_REFS = {
     {a:'Slon et al.', y:2018, t:'The genome of the offspring of a Neanderthal mother and a Denisovan father', j:'Nature', d:'10.1038/s41586-018-0455-x'},
     {a:'Jacobs et al.', y:2019, t:'Multiple deeply divergent Denisovan ancestries in Papuans', j:'Cell', d:'10.1016/j.cell.2019.02.035'},
     {a:'Massilani et al.', y:2020, t:'Denisovan ancestry and population history of early East Asians', j:'Science', d:'10.1126/science.abc1166'},
-    {a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified', note:'Sintesis reciente sobre eventos multiples de introgresion denisovana.'},
+    {a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified', note:'Síntesis reciente sobre eventos múltiples de introgresión denisovana.'},
   ],
   'sapiens': [
     {a:'Stringer & Galway-Witham', y:2017, t:'On the origin of our species', j:'Nature', d:'10.1038/546212a'},
@@ -14015,8 +14015,8 @@ const EXTRA_REFS = {
     {a:'Mallick et al.', y:2024, t:'The Allen Ancient DNA Resource (AADR): a curated compendium of ancient human genomes', j:'Sci Data', d:'10.1038/s41597-024-03031-7', kind:'dataset', status:'verified'},
     {a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified'},
     {a:'Sumer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified'},
-    {a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified', note:'Publicado en diciembre de 2025; actualiza la discusion sobre estructura poblacional africana con genomas antiguos del sur de Africa.'},
-    {a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797', kind:'primary', status:'verified', note:'Reformula el ocre como recurso tambien tecnologico en contextos MSA.'},
+    {a:'Jakobsson et al.', y:2025, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified', note:'Publicado en diciembre de 2025; actualiza la discusión sobre estructura poblacional africana con genomas antiguos del sur de África.'},
+    {a:'Velliky et al.', y:2025, t:'Unveiling the multifunctional use of ochre in the Middle Stone Age: Specialized ochre retouchers from Blombos Cave', j:'Science Advances', d:'10.1126/sciadv.ads2797', kind:'primary', status:'verified', note:'Reformula el ocre como recurso también tecnológico en contextos MSA.'},
   ],
   'sediba': [
     {a:'Williams et al.', y:2021, t:'New fossils of Australopithecus sediba reveal a nearly complete lower back', j:'eLife', d:'10.7554/eLife.70447'},
@@ -14044,7 +14044,7 @@ const EXTRA_REFS = {
     {a:'Antón et al.', y:2014, t:'Evolution of early Homo: an integrated biological perspective', j:'Science', d:'10.1126/science.1236828'},
   ],
   'habilis': [
-    {a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Nuevos restos de Homo en Ledi-Geraru a 2,78 y 2,59 Ma; no equivalen automaticamente a H. habilis, pero actualizan el marco de Homo temprano.'},
+    {a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Nuevos restos de Homo en Ledi-Geraru a 2,78 y 2,59 Ma; no equivalen automáticamente a H. habilis, pero actualizan el marco de Homo temprano.'},
     {a:'Villmoare et al.', y:2015, t:'Early Homo at 2.8 Ma from Ledi-Geraru, Afar, Ethiopia', j:'Science', d:'10.1126/science.aaa1343'},
     {a:'Harmand et al.', y:2015, t:'3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya', j:'Nature', d:'10.1038/nature14464'},
   ],
@@ -14056,7 +14056,7 @@ const EXTRA_REFS = {
     {a:'Mounier & Mirazón Lahr', y:2019, t:'Deciphering African late middle Pleistocene hominin diversity', j:'Nat Commun', d:'10.1038/s41467-019-11213-w'},
   ],
   'afarensis': [
-    {a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Australopithecus indeterminado en Afar tras la desaparicion local de A. afarensis; importante para no cerrar el linaje en una sola especie.'},
+    {a:'Villmoare et al.', y:2025, t:'New discoveries of Australopithecus and Homo from Ledi-Geraru, Ethiopia', j:'Nature', d:'10.1038/s41586-025-09390-4', kind:'primary', status:'verified', note:'Australopithecus indeterminado en Afar tras la desaparición local de A. afarensis; importante para no cerrar el linaje en una sola especie.'},
     {a:'DeSilva et al.', y:2018, t:'A nearly complete foot from Dikika, Ethiopia and its implications for the ontogeny and function of Australopithecus afarensis', j:'Sci Adv', d:'10.1126/sciadv.aar7723'},
   ],
   'erectus': [
@@ -14072,10 +14072,10 @@ const EXTRA_REFS = {
     {a:'Gómez-Robles', y:2020, t:'Dental evolutionary rates and its implications for the Neanderthal–modern human divergence', j:'Sci Adv', d:'10.1126/sciadv.aaw1268'},
   ],
   'naledi': [
-    {a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution', note:'Version revisada de 2025; debe leerse junto con las criticas tafonomicas y estratigraficas.'},
-    {a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution', note:'eLife mantiene la importancia potencial, pero advierte que la evidencia de autor, cronologia e intencionalidad sigue incompleta.'},
-    {a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified', note:'Contrapunto critico imprescindible para presentar el debate de forma equilibrada.'},
-    {a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified', note:'Sintesis reciente sobre anatomia, edad, contexto y controversias conductuales.'},
+    {a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution', note:'Versión revisada de 2025; debe leerse junto con las críticas tafonómicas y estratigráficas.'},
+    {a:'Berger et al.', y:2025, t:'An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi in the Rising Star cave system, South Africa', j:'eLife', d:'10.7554/eLife.89102.3', kind:'debated', status:'caution', note:'eLife mantiene la importancia potencial, pero advierte que la evidencia de autor, cronología e intencionalidad sigue incompleta.'},
+    {a:'Martinon-Torres et al.', y:2024, t:'No scientific evidence that Homo naledi buried their dead and produced rock art', j:'Journal of Human Evolution', d:'10.1016/j.jhevol.2023.103464', kind:'debated', status:'verified', note:'Contrapunto crítico imprescindible para presentar el debate de forma equilibrada.'},
+    {a:'Pettitt & Wood', y:2024, t:'What we know and do not know after the first decade of Homo naledi', j:'Nature Ecology & Evolution', d:'10.1038/s41559-024-02470-0', kind:'synthesis', status:'verified', note:'Síntesis reciente sobre anatomía, edad, contexto y controversias conductuales.'},
     {a:'Hurst et al.', y:2024, t:'The endocast morphology of LES1, Homo naledi', j:'Am J Biol Anthropol', d:'10.1002/ajpa.24983', kind:'primary', status:'verified'},
   ],
 };
@@ -14218,7 +14218,7 @@ function abrirBiblio() {
 
     let html = renderRecentResearchUpdatePanel();
     const africaByGroup = africaRecent2023.reduce((acc, ref) => {
-        const theme = ref.theme || 'Africa 2023-2026';
+        const theme = ref.theme || 'África 2023-2026';
         if (!acc[theme]) acc[theme] = [];
         acc[theme].push(ref);
         return acc;
@@ -14231,7 +14231,7 @@ function abrirBiblio() {
             .join('');
         html += `<div class="bib-species-group bib-theme-group bib-africa-group">
           <div class="bib-species-header" data-bib-toggle>
-            <h3>Africa 2023-2026 · ${escapeHtmlText(theme)}</h3>
+            <h3>África 2023-2026 · ${escapeHtmlText(theme)}</h3>
             <span class="bib-species-count">${escapeHtmlText(refs.length)} refs</span>
             <span class="ico" data-icon="fa-chevron-down"></span>
           </div>
@@ -14239,7 +14239,7 @@ function abrirBiblio() {
         </div>`;
     });
     const thematicByGroup = RECENT_THEMATIC_REFS.reduce((acc, ref) => {
-        const theme = ref.theme || 'Actualizacion bibliografica 2024-2026';
+        const theme = ref.theme || 'Actualización bibliográfica 2024-2026';
         if (!acc[theme]) acc[theme] = [];
         acc[theme].push(ref);
         return acc;
@@ -16086,12 +16086,12 @@ function renderPresSlide() {
 
 const PRES_MAP_CONTEXTS = [
   { id:'east_africa', label:'Rift africano / cuencas del Turkana-Awash-Olduvai', bounds:{ minLat:-8, maxLat:18, minLng:28, maxLng:46 } },
-  { id:'south_africa', label:'Karst sudafricano y Africa austral', bounds:{ minLat:-35, maxLat:-10, minLng:18, maxLng:34 } },
+  { id:'south_africa', label:'Karst sudafricano y África austral', bounds:{ minLat:-35, maxLat:-10, minLng:18, maxLng:34 } },
   { id:'north_africa', label:'Magreb y corredor sahariano', bounds:{ minLat:18, maxLat:38, minLng:-15, maxLng:28 } },
-  { id:'europe', label:'Europa y Mediterraneo', bounds:{ minLat:34, maxLat:56, minLng:-12, maxLng:48 } },
-  { id:'caucasus', label:'Caucaso y puerta euroasiatica', bounds:{ minLat:35, maxLat:48, minLng:34, maxLng:52 } },
+  { id:'europe', label:'Europa y Mediterráneo', bounds:{ minLat:34, maxLat:56, minLng:-12, maxLng:48 } },
+  { id:'caucasus', label:'Cáucaso y puerta euroasiatica', bounds:{ minLat:35, maxLat:48, minLng:34, maxLng:52 } },
   { id:'east_asia', label:'Asia oriental e interior continental', bounds:{ minLat:24, maxLat:55, minLng:74, maxLng:132 } },
-  { id:'island_asia', label:'Sudeste asiatico insular y Pacifico occidental', bounds:{ minLat:-12, maxLat:22, minLng:95, maxLng:130 } }
+  { id:'island_asia', label:'Sudeste asiático insular y Pacífico occidental', bounds:{ minLat:-12, maxLat:22, minLng:95, maxLng:130 } }
 ];
 
 const PRES_WORLD_LAND_PATHS = [
@@ -16306,7 +16306,7 @@ function renderPresMap(sp, col) {
     '<rect class="pres-map-lesson-card" x="510" y="356" width="220" height="86" rx="10"/>' +
     '<text class="pres-map-lesson-title" x="524" y="379">Comparación</text>' +
     '<text class="pres-map-lesson-text" x="524" y="402">Los puntos blancos son sitios</text>' +
-    '<text class="pres-map-lesson-text" x="524" y="418">proximos para contrastar.</text>' +
+    '<text class="pres-map-lesson-text" x="524" y="418">próximos para contrastar.</text>' +
     '<rect class="pres-map-lesson-card" x="750" y="356" width="220" height="86" rx="10"/>' +
     '<text class="pres-map-lesson-title" x="764" y="379">Cautela</text>' +
     '<text class="pres-map-lesson-text" x="764" y="402">Cercanía geográfica no prueba</text>' +
@@ -16614,8 +16614,8 @@ const CLADOGRAM_INFO = {
   island_homo: {
     label: 'Homo insular',
     time: 0.85,
-    syn: 'Persistencia de linajes humanos en islas del Sudeste Asiatico con mosaicos de rasgos primitivos y derivados.',
-    note: 'Floresiensis y luzonensis se muestran como ramas terminales comparativas, no como una relacion ancestro-descendiente cerrada.'
+    syn: 'Persistencia de linajes humanos en islas del Sudeste Asiático con mosaicos de rasgos primitivos y derivados.',
+    note: 'Floresiensis y luzonensis se muestran como ramas terminales comparativas, no como una relación ancestro-descendiente cerrada.'
   },
   late_archaic: {
     label: 'Linajes pleistocenos tardíos',
@@ -17616,8 +17616,8 @@ const HOLOTYPE_INSTITUTIONS = {
   proconsul: 'National Museums of Kenya',
   morotopithecus: 'Uganda Museum / colecciones de Moroto',
   dryopithecus: 'Colecciones paleontológicas europeas',
-  pierolapithecus: 'Institut Català de Paleontologia Miquel Crusafont',
-  anoiapithecus: 'Institut Català de Paleontologia Miquel Crusafont',
+  pierolapithecus: 'Institut Català de Paleontología Miquel Crusafont',
+  anoiapithecus: 'Institut Català de Paleontología Miquel Crusafont',
   nakalipithecus: 'National Museums of Kenya',
   chororapithecus: 'National Museum of Ethiopia',
   graecopithecus: 'Colección paleontológica de Pyrgos Vassilissis',

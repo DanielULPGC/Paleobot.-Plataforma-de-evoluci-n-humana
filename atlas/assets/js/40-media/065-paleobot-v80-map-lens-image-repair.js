@@ -4,7 +4,7 @@
 
   const LENS_META = {
     east_africa: {
-      title:'Africa oriental',
+      title:'África oriental',
       subtitle:'Rift, Turkana, Awash y Olduvai',
       accent:'#0e7f65',
       land:'#d8c9a3',
@@ -17,7 +17,7 @@
       labels:[['Turkana',190,145],['Awash',224,258],['Olduvai',205,374]]
     },
     south_africa: {
-      title:'Africa austral',
+      title:'África austral',
       subtitle:'Karst sudafricano y sur continental',
       accent:'#b26900',
       land:'#d6c1a2',
@@ -30,8 +30,8 @@
       labels:[['Sterkfontein',222,262],['Taung',284,346],['Malapa',238,304]]
     },
     mediterranean: {
-      title:'Mediterraneo y Europa',
-      subtitle:'Magreb, Europa occidental, Italia y Caucaso',
+      title:'Mediterráneo y Europa',
+      subtitle:'Magreb, Europa occidental, Italia y Cáucaso',
       accent:'#2258a8',
       land:'#d9caa4',
       high:'#989d78',
@@ -43,8 +43,8 @@
       labels:[['Atapuerca',230,222],['Dmanisi',452,164],['Jebel Irhoud',116,304]]
     },
     asia_pacific: {
-      title:'Asia y Pacifico',
-      subtitle:'Siberia, China y Sudeste Asiatico insular',
+      title:'Asia y Pacífico',
+      subtitle:'Siberia, China y Sudeste Asiático insular',
       accent:'#5b6fb0',
       land:'#d6c6a2',
       high:'#8d986e',
@@ -96,7 +96,7 @@
       img.classList.remove('pb-v50-media-fallback-img');
       img.dataset.pbMapLensFixed = 'true';
       img.dataset.pbMapLensId = lensId;
-      img.alt = 'Mapa fisico simplificado: ' + (LENS_META[lensId].title || lensId);
+      img.alt = 'Mapa físico simplificado: ' + (LENS_META[lensId].title || lensId);
       if (img.getAttribute('src') !== url) img.setAttribute('src', url);
       img.onerror = function(){
         this.classList.add('is-map-lens-hidden');

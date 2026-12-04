@@ -32,21 +32,21 @@
   ].join(',');
 
   const ACTION_LABELS = {
-    abrirBiblio: 'Abrir bibliografia',
-    abrirEstadisticas: 'Abrir estadisticas',
-    exportBuilderSvg: 'Descargar arbol construido en SVG',
-    exportPhyloSvg: 'Descargar arbol filogenetico en SVG',
+    abrirBiblio: 'Abrir bibliografía',
+    abrirEstadisticas: 'Abrir estadísticas',
+    exportBuilderSvg: 'Descargar árbol construido en SVG',
+    exportPhyloSvg: 'Descargar árbol filogenético en SVG',
     exportToCSV: 'Exportar datos a CSV',
     openCompare: 'Abrir comparador',
-    openGlobalSearch: 'Abrir busqueda global',
+    openGlobalSearch: 'Abrir búsqueda global',
     openGlossary: 'Abrir glosario',
     openMatrix: 'Abrir matriz de evidencia',
-    openPresentation: 'Abrir modo presentacion',
-    openSessionSynthesis: 'Abrir sintesis de la sesion',
-    openStudentGuide: 'Abrir guia del alumnado',
+    openPresentation: 'Abrir modo presentación',
+    openSessionSynthesis: 'Abrir síntesis de la sesión',
+    openStudentGuide: 'Abrir guía del alumnado',
     printFicha: 'Imprimir ficha',
     scrollToTop: 'Volver al inicio',
-    startExam: 'Abrir autoevaluacion'
+    startExam: 'Abrir autoevaluación'
   };
 
   const ACTION_TARGETS = {
@@ -100,7 +100,7 @@
     const modal = id ? document.getElementById(id) : null;
     const title = getModalTitle(modal);
     if (title) return `Abrir ${title}`;
-    return id ? `Abrir dialogo ${id}` : 'Abrir dialogo';
+    return id ? `Abrir diálogo ${id}` : 'Abrir diálogo';
   }
 
   function inferControlLabel(el){
@@ -116,8 +116,8 @@
     if (modalId) return inferModalLabel(modalId);
     const viewId = el.dataset && (el.dataset.view || el.dataset.pbV50View);
     if (viewId) return `Abrir vista ${viewId}`;
-    if (el.classList && el.classList.contains('modal-back-btn')) return 'Cerrar dialogo y volver';
-    if (el.classList && (el.classList.contains('close-btn') || el.classList.contains('modal-close'))) return 'Cerrar dialogo';
+    if (el.classList && el.classList.contains('modal-back-btn')) return 'Cerrar diálogo y volver';
+    if (el.classList && (el.classList.contains('close-btn') || el.classList.contains('modal-close'))) return 'Cerrar diálogo';
     return '';
   }
 
@@ -210,12 +210,12 @@
         if (heading) {
           setAttr(modal, 'aria-labelledby', ensureId(heading, 'pb-modal-title'));
         } else {
-          setAttr(modal, 'aria-label', modal.id ? `Dialogo ${modal.id}` : 'Dialogo');
+          setAttr(modal, 'aria-label', modal.id ? `Diálogo ${modal.id}` : 'Dialogo');
         }
       }
 
       modal.querySelectorAll('[data-modal-back],.modal-back-btn,.modal-close,.close-btn,[data-close]').forEach(close => {
-        if (!hasAccessibleName(close)) setAttr(close, 'aria-label', 'Cerrar dialogo');
+        if (!hasAccessibleName(close)) setAttr(close, 'aria-label', 'Cerrar diálogo');
       });
     });
   }

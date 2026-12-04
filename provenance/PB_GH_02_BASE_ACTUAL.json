@@ -677,7 +677,8 @@
       "git_blob_sha1": "095b66ad170c799e5fc1cc263dd8f3b09d4e1441",
       "sha256": "f15c60c9765b228a18fdd3e97d010a24052e41aa35e569c21a3de1eefa67253f",
       "retained_paths": [
-        "atlas/assets/js/00-core/083-view-orientation-sync.js"
+        "atlas/assets/js/00-core/083-view-orientation-sync.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/083-view-orientation-sync.js.snapshot"
       ]
     },
     {
@@ -703,7 +704,8 @@
       "git_blob_sha1": "eb2ab8a02ca70d93336455c3926354cf3cfee6c8",
       "sha256": "8e864046d75080be0d19e1d1d61ccdf47679647ccecbea37fc95cf846575c288",
       "retained_paths": [
-        "atlas/assets/js/10-legacy-ui/009-paleobot-v35-separated-design-layer.js"
+        "atlas/assets/js/10-legacy-ui/009-paleobot-v35-separated-design-layer.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/009-paleobot-v35-separated-design-layer.js.snapshot"
       ]
     },
     {
@@ -879,7 +881,8 @@
       "git_blob_sha1": "8499787446c1fcfe6dbea1772e5ae6fbadfe16b9",
       "sha256": "46df47ccb2ca7657d0f1c47dd2b52abcc840fede84f8ac5f794a2480ab3fa8ea",
       "retained_paths": [
-        "atlas/assets/js/20-navigation/071-paleobot-v88-floating-menu-final.js"
+        "atlas/assets/js/20-navigation/071-paleobot-v88-floating-menu-final.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/20-navigation/071-paleobot-v88-floating-menu-final.js.snapshot"
       ]
     },
     {
@@ -921,7 +924,8 @@
       "git_blob_sha1": "cd3d54c1f3756508b268322c1d286379d85bcbd6",
       "sha256": "6353fa3ea172bbafd7f7e6d5c43b377ac65808152f5a237527b163269bd1c67f",
       "retained_paths": [
-        "atlas/assets/js/30-search/050-paleobot-v70-global-search-open-repair.js"
+        "atlas/assets/js/30-search/050-paleobot-v70-global-search-open-repair.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/30-search/050-paleobot-v70-global-search-open-repair.js.snapshot"
       ]
     },
     {
@@ -989,7 +993,8 @@
       "git_blob_sha1": "4ea4c49fe92db58f0409ac07455e4005c5364060",
       "sha256": "de733cf65fc6820f5019b8e288f53950711650088a4ccb2c37bbb989e5167b54",
       "retained_paths": [
-        "atlas/assets/js/40-media/065-paleobot-v80-map-lens-image-repair.js"
+        "atlas/assets/js/40-media/065-paleobot-v80-map-lens-image-repair.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/065-paleobot-v80-map-lens-image-repair.js.snapshot"
       ]
     },
     {
@@ -997,7 +1002,8 @@
       "git_blob_sha1": "80de031ee31d3dda40febe5301fd2996dfa7e3a1",
       "sha256": "cc87fec6d1abe2e701ed1f9e5cadcd774aaf940e7e0202b9cdfeedde6f002593",
       "retained_paths": [
-        "atlas/assets/js/40-media/066-paleobot-v81-map-and-species-media-repair.js"
+        "atlas/assets/js/40-media/066-paleobot-v81-map-and-species-media-repair.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/066-paleobot-v81-map-and-species-media-repair.js.snapshot"
       ]
     },
     {
@@ -1013,7 +1019,8 @@
       "git_blob_sha1": "65978b5e37c4720e6ee291b2b1bcc3ba9abb993c",
       "sha256": "6f0217b796f25ef750d36b0d1fb23c6561cc4c039344ff407e2c870733c99273",
       "retained_paths": [
-        "atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js"
+        "atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js.snapshot"
       ]
     },
     {
@@ -1158,7 +1165,8 @@
       "git_blob_sha1": "1c40987b374aaff87bd66bfe8ce53ead8baefef9",
       "sha256": "45906238e1068bd1961254c451b4448853e741be17de65bcf7c067128faa31ef",
       "retained_paths": [
-        "atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js"
+        "atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js.snapshot"
       ]
     },
     {
@@ -1303,7 +1311,8 @@
       "git_blob_sha1": "aa020d363af239255dedbd998353b07147a391ce",
       "sha256": "ca533ac5b9befe5e049b3b49fb23494c420516fdd33f6e999f32039af7ab7572",
       "retained_paths": [
-        "atlas/assets/js/90-guards/079-paleobot-privacy-ai-guard.js"
+        "atlas/assets/js/90-guards/079-paleobot-privacy-ai-guard.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/90-guards/079-paleobot-privacy-ai-guard.js.snapshot"
       ]
     },
     {
@@ -1413,7 +1422,8 @@
       "git_blob_sha1": "b75edbcd54f8de388ff88618201c419608d3ae6a",
       "sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
       "retained_paths": [
-        "atlas/data/taxones.json"
+        "atlas/data/taxones.json",
+        "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot"
       ]
     },
     {

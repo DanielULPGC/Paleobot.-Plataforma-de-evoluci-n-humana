@@ -338,7 +338,7 @@
         (button.matches('.scroll-top-btn') && button.classList.contains('is-visible')) ||
         expanded
       );
-      if (expected && !visible) issues.push(label + ': oculto cuando deberia estar disponible');
+      if (expected && !visible) issues.push(label + ': oculto cuando debería estar disponible');
       if (visible && (rect.left < 0 || rect.top < 0 || rect.right > innerWidth || rect.bottom > innerHeight)) {
         issues.push(label + ': fuera del viewport');
       }
@@ -406,7 +406,7 @@
     showStatus('Archivo preparado: ' + filename);
   });
   document.addEventListener('paleobot:print-requested', function(){
-    showStatus('Impresion preparada');
+    showStatus('Impresión preparada');
   });
 
   window.openCompare = function(){ return openModal('compareModal'); };

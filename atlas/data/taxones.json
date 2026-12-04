@@ -5,8 +5,8 @@
     "estado": "piloto_compatible_no_runtime",
     "fechaGeneracion": "2026-07-08",
     "origen": "recorrido/datos.js::AtlasPaleo.taxones",
-    "descripcion": "Primer desacoplamiento progresivo de la entidad taxones. La aplicacion aun no consume este JSON en tiempo de ejecucion.",
-    "advertencia": "Los campos nivelEvidencia y gradoConsenso son normalizaciones iniciales y deben revisarse contra bibliografia primaria antes de usarse como criterio cientifico definitivo. La region procede del mapeo existente en recorrido/datos.js cuando esta disponible."
+    "descripcion": "Primer desacoplamiento progresivo de la entidad taxones. La aplicación aún no consume este JSON en tiempo de ejecución.",
+    "advertencia": "Los campos nivelEvidencia y gradoConsenso son normalizaciones iniciales y deben revisarse contra bibliografía primaria antes de usarse como criterio científico definitivo. La región procede del mapeo existente en recorrido/datos.js cuando está disponible."
   },
   "taxones": [
     {

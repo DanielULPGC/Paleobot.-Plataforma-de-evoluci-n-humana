@@ -241,7 +241,7 @@
       const missing = [];
       if (!document.body.classList.contains('v35-separated-blocks')) missing.push('modo visual separado');
       if (portals.length < 4) missing.push('cuatro bloques con portada');
-      if (portals.some(portal => !portal.querySelector('.v35-block-cover img'))) missing.push('imagenes de portada');
+      if (portals.some(portal => !portal.querySelector('.v35-block-cover img'))) missing.push('imágenes de portada');
       if (!window.PALEOBOT_V35_CLOSE_READY) missing.push('guardas de cierre');
       report.splice(3,0,{
         label:'Estructura visual profesional',
