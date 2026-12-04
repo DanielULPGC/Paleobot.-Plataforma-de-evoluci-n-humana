@@ -245,7 +245,7 @@
       <button type="button" data-v34-dispersal-speed="4" class="${dispersalState.speed===4?'active':''}">×4</button>
       <label style="flex:1;min-width:220px">Tiempo: <strong id="v34DispersalKa">${Math.round(dispersalState.ka)} ka</strong><input class="sim-range" type="range" min="0" max="315" step="5" aria-label="Tiempo en ka" value="${dispersalState.ka}" data-dispersal-time></label>
     </div>
-    <div class="v34-dispersal-board"><div class="v34-dispersal-map"><svg id="v34DispersalSvg" viewBox="0 0 1000 500" role="img" aria-label="Animación Out of Africa 315 ka-presente"></svg></div><aside class="sim-info" id="v34DispersalInfo"></aside></div>`;
+    <div class="v34-dispersal-board"><div class="v34-dispersal-map"><svg id="v34DispersalSvg" viewBox="0 0 1000 500" role="img" aria-label="Animación Out of África 315 ka-presente"></svg></div><aside class="sim-info" id="v34DispersalInfo"></aside></div>`;
     updateDispersalFrame();
   };
   setDispersalTime = function(value){ dispersalState.ka = Math.max(0, Math.min(315, Number(value))); updateDispersalFrame(); };
@@ -421,7 +421,7 @@
   function exportPresentationTaxon(){
     const sp = (typeof presSpecies !== 'undefined' && presSpecies[presIndex]) || currentSpecies || DB[0];
     const refs = (sp.experto?.referencias || []).slice(0,4);
-    const terms = ['capacidad craneal','prognatismo','datacion absoluta','filogenia'].map(t=>`<li><strong>${t}</strong>: ${escapeHtmlText(getGlossaryDefinition(t))}</li>`).join('');
+    const terms = ['capacidad craneal','prognatismo','datación absoluta','filogenia'].map(t=>`<li><strong>${t}</strong>: ${escapeHtmlText(getGlossaryDefinition(t))}</li>`).join('');
     const html = `<!doctype html><html><head><meta charset="utf-8"><title>${escapeHtmlText(sp.nombre)} · ficha presentación</title><link rel="stylesheet" href="assets/css/00-core/003-style.css"></head><body><section class="page"><h1>${escapeHtmlText(sp.nombre)}</h1><div class="hero"><img src="${getSpeciesImage(sp)}" alt="${escapeHtmlAttr(sp.nombre)}"><div><p>${escapeHtmlText(sp.descripcion||'')}</p><p class="kpi">${escapeHtmlText(sp.anos)}</p><p class="kpi">${escapeHtmlText(sp.ubicacion)}</p><p class="kpi">${sp.cc||'s/d'} cc</p></div></div></section><section><h2>Glosario y debate</h2><ul>${terms}</ul><h3>Preguntas</h3><ol><li>¿Qué evidencia sostiene la clasificación?</li><li>¿Qué parte de la ficha es inferencia y cuál dato directo?</li><li>¿Qué comparación anatómica sería más informativa?</li></ol><h3>Referencias DOI</h3><ul class="refs">${refs.map(r=>`<li>${escapeHtmlText(r.a||'Referencia')} (${escapeHtmlText(String(r.y||''))}). ${r.d?escapeHtmlText(r.d):'sin DOI cargado'}</li>`).join('')}</ul></section></body></html>`;
     const w = window.open('', '_blank'); if (w) { w.document.write(html); w.document.close(); /* PB-GH-11: print() desde la ventana que abre (sin <script> en línea; CSP sin unsafe-inline) */ w.print(); }
   }

@@ -13,13 +13,13 @@
       accent: '#b86a00',
       soft: '#fff1d3',
       title: 'Primeros homininos',
-      motif: 'mandibula y esmalte'
+      motif: 'mandíbula y esmalte'
     },
     australo: {
       accent: '#087451',
       soft: '#ddf5ea',
       title: 'Australopitecinos',
-      motif: 'bipedestacion y mosaico craneodental'
+      motif: 'bipedestación y mosaico craneodental'
     },
     paran: {
       accent: '#a62626',
@@ -30,8 +30,8 @@
     homo: {
       accent: '#2258a8',
       soft: '#e4edff',
-      title: 'Genero Homo',
-      motif: 'craneo, cultura y dispersion'
+      title: 'Género Homo',
+      motif: 'cráneo, cultura y dispersión'
     }
   };
 
@@ -131,7 +131,7 @@
     img.style.display = '';
     img.style.opacity = '';
     img.style.visibility = '';
-    img.alt = img.alt || `Lamina visual provisional de ${text(sp?.nombre, 'taxon')}`;
+    img.alt = img.alt || `Lámina visual provisional de ${text(sp?.nombre, 'taxon')}`;
     img.src = respaldoLocal(img, sp);
     cleanLegacyPlaceholder(img);
     return true;

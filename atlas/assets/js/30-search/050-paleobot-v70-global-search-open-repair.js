@@ -92,7 +92,7 @@
       if (typeof result.action === 'function') result.action();
       return true;
     } catch(err) {
-      console.warn('[PB70] Resultado de busqueda no activable:', err);
+      console.warn('[PB70] Resultado de búsqueda no activable:', err);
       return false;
     }
   }

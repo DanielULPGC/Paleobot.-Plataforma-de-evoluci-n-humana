@@ -30,7 +30,7 @@
     }).sort(function(){ return Math.random() - 0.5; }).slice(0, 3);
     var options = [answer].concat(distractors).sort(function(){ return Math.random() - 0.5; });
     return [
-      '<p class="exam-question-title">Que opcion se asocia mejor con <strong>' + escapeHtml(sp.nombre || sp.nombreCorto) + '</strong>?</p>',
+      '<p class="exam-question-title">¿Qué opción se asocia mejor con <strong>' + escapeHtml(sp.nombre || sp.nombreCorto) + '</strong>?</p>',
       '<div class="exam-options">',
       options.map(function(opt){
         return '<button type="button" class="exam-opt" data-pb-v91-answer="' + (opt === answer ? '1' : '0') + '">' + escapeHtml(opt) + '</button>';
@@ -44,17 +44,17 @@
   function buildGenerativeFallback(sp){
     var name = sp.nombre || sp.nombreCorto || 'la especie seleccionada';
     var place = sp.ubicacion || 'su yacimiento';
-    var age = sp.anos || sp.holo || 'su cronologia';
+    var age = sp.anos || sp.holo || 'su cronología';
     return [
       '<p class="exam-question-title">Pregunta guiada local</p>',
-      '<p><strong>' + escapeHtml(name) + '</strong>: formula una hipotesis breve que conecte <strong>' + escapeHtml(place) + '</strong> con <strong>' + escapeHtml(age) + '</strong>.</p>',
+      '<p><strong>' + escapeHtml(name) + '</strong>: formula una hipótesis breve que conecte <strong>' + escapeHtml(place) + '</strong> con <strong>' + escapeHtml(age) + '</strong>.</p>',
       '<label class="sr-only" for="pb-v91-free-answer">Respuesta del alumnado</label>',
       '<textarea id="pb-v91-free-answer" class="exam-free-answer" rows="4" placeholder="Dato observado, inferencia y cautela..."></textarea>',
       '<div class="exam-action-row">',
-      '<button type="button" class="exam-btn accent" data-pb-v91-reveal>Ver orientacion</button>',
+      '<button type="button" class="exam-btn accent" data-pb-v91-reveal>Ver orientación</button>',
       '<button type="button" class="exam-btn" data-quiz-back="intro">Volver</button>',
       '</div>',
-      '<p class="exam-feedback" data-pb-v91-feedback hidden>Una buena respuesta distingue localizacion, datacion y cautela: la proximidad geografica no demuestra parentesco directo.</p>'
+      '<p class="exam-feedback" data-pb-v91-feedback hidden>Una buena respuesta distingue localización, datación y cautela: la proximidad geográfica no demuestra parentesco directo.</p>'
     ].join('');
   }
 
@@ -103,7 +103,7 @@
     var feedback = host.querySelector('[data-pb-v91-feedback]');
     if (feedback) {
       feedback.hidden = false;
-      feedback.textContent = ok ? 'Correcto: la asociacion es coherente con la ficha.' : 'Revise la ficha y distingue dato observado de inferencia.';
+      feedback.textContent = ok ? 'Correcto: la asociación es coherente con la ficha.' : 'Revise la ficha y distingue dato observado de inferencia.';
     }
     return true;
   }
@@ -133,7 +133,7 @@
       var sub = document.getElementById('presMapModalSub');
       var foot = document.getElementById('presMapModalFoot');
       if (title) title.textContent = 'Mapa ampliado';
-      if (sub) sub.textContent = document.getElementById('presLocLabel')?.textContent || 'Contexto geografico del yacimiento';
+      if (sub) sub.textContent = document.getElementById('presLocLabel')?.textContent || 'Contexto geográfico del yacimiento';
       if (body) {
         body.innerHTML = '';
         if (source) {
@@ -142,10 +142,10 @@
           clone.classList.add('pres-map-dot-overlay-expanded');
           body.appendChild(clone);
         } else {
-          body.innerHTML = '<div class="pres-map-fallback">Mapa ampliado disponible al abrir una ficha de presentacion.</div>';
+          body.innerHTML = '<div class="pres-map-fallback">Mapa ampliado disponible al abrir una ficha de presentación.</div>';
         }
       }
-      if (foot) foot.textContent = 'Lectura: localizar el yacimiento y contrastar region, relieve y proximidad.';
+      if (foot) foot.textContent = 'Lectura: localizar el yacimiento y contrastar región, relieve y proximidad.';
       modal.classList.add('active');
       modal.setAttribute('aria-hidden', 'false');
     }

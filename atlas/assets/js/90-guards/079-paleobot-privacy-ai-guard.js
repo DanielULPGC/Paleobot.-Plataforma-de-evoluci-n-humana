@@ -58,7 +58,7 @@
     if (!isExplicitlyEnabled()) {
       window.PALEOBOT_CLAUDE_ENDPOINT = '';
       document.documentElement.dataset.paleobotExternalAi = 'blocked';
-      console.warn('[PaleoBot privacidad] Endpoint IA externo bloqueado por defecto. Use un proxy institucional same-origin o active explicitamente PALEOBOT_EXTERNAL_AI_ENABLED.');
+      console.warn('[PaleoBot privacidad] Endpoint IA externo bloqueado por defecto. Use un proxy institucional same-origin o active explícitamente PALEOBOT_EXTERNAL_AI_ENABLED.');
       return;
     }
     document.documentElement.dataset.paleobotExternalAi = 'direct-enabled';

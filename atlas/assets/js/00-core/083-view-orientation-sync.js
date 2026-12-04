@@ -3,9 +3,9 @@
 
   const familyLabels = {
     explorar: ['Explorar', 'Vista troncal'],
-    interpretar: ['Interpretar', 'Vista analitica'],
+    interpretar: ['Interpretar', 'Vista analítica'],
     investigar: ['Investigar', 'Vista avanzada'],
-    aprender: ['Aprender', 'Vista didactica']
+    aprender: ['Aprender', 'Vista didáctica']
   };
 
   let syncQueued = false;

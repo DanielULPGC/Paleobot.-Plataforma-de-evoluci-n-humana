@@ -139,7 +139,7 @@
         <button type="button" data-v34-dispersal-speed="4" class="${dispersalState.speed===4?'active':''}">×4</button>
         <label style="flex:1;min-width:220px">Tiempo: <strong id="m12DispersalKa">${Math.round(dispersalState.ka)} ka</strong><input class="sim-range" type="range" min="0" max="315" step="5" aria-label="Tiempo en ka" value="${dispersalState.ka}" data-dispersal-time></label>
       </div>
-      <div class="v34-dispersal-board"><div class="v34-dispersal-map"><svg id="m12DispersalSvg" viewBox="0 0 1000 500" role="img" aria-label="Animación Out of Africa 315 ka-presente"></svg></div><aside class="sim-info" id="m12DispersalInfo"></aside></div>`;
+      <div class="v34-dispersal-board"><div class="v34-dispersal-map"><svg id="m12DispersalSvg" viewBox="0 0 1000 500" role="img" aria-label="Animación Out of África 315 ka-presente"></svg></div><aside class="sim-info" id="m12DispersalInfo"></aside></div>`;
       updateDispersalFrame();
     };
     updateDispersalFrame = function(){

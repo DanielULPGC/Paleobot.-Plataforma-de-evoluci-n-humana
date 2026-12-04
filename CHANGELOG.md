@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## Ortografía de los textos del atlas · 04/12/2026
+
+Decisión de la titular («Auditoría. Corregimos textos»).
+- **Auditoría:** muchos textos del atlas, heredados sin tildes, se revisan en todas las cadenas visibles (literales y plantillas JS, texto y atributos accesibles del HTML, valores JSON). Se restituyen tildes y eñes en unas 900 palabras de 17 archivos del atlas («población», «según», «datación», «mandíbula», «chimpancés», «tamaño»…) y los signos de apertura de seis interrogativas («¿Cómo…?», «¿Qué…?», «¿Cuándo…?»).
+- **Método:** frecuencia léxica del español (wordfreq) con exclusiones: nombres científicos y propios (*Proconsul*, Dali, Hostalets de Pierola, Guérin Nicolas), títulos bibliográficos en inglés, clases CSS, formas verbales que no llevan tilde (*formula*, *critica*, *publica*, *interprete*, *limitara*), «aun» con valor de «incluso» y «guion» (Ortografía de 2010). El tokenizador acorn confirma que solo cambian cadenas: ningún identificador, clase ni lógica.
+- **Glosario:** sus claves se acentúan junto con los textos («industria lítica», «datación absoluta»…), para que el marcado automático de términos siga encontrándolos; `dea/glosario.js` se regenera con `scripts/generar_glosario_dea.cjs` (mismos 359 términos) y su huella protegida se actualiza en `PB_GH_10_CORRECCIONES.json` con el estado anterior archivado.
+- **Sin tocar:** créditos de imágenes (`MANIFIESTO.json` y los archivos que genera) y referencias bibliográficas.
+- Estados previos en `docs/historial/PB_GH_11za/` y `docs/historial/BASE_4D320EE/`.
+
 ## Aparato visual: ficha de museo, interior del atlas unificado y suelo de 13 px · 04/12/2026
 
 Decisión de la titular («adelante con todo»).

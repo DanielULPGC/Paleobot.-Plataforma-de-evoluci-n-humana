@@ -4,11 +4,11 @@
 
   const GENERIC_RE = /(No_image_available|fallback|Australopithecus_africanus_%28Sts_5_cast%29|Proconsul_heseloni_Tubingen|Paranthropus_boisei_skull|Olduvai_Gorge_or_Oldupai_Gorge|Homo_sapiens_skull_-_Skhul_5|data:image\/svg)/i;
   const INTRO = {
-    nea_to_eur_asia: ['Neandertal -> Eurasia', 'ADN antiguo', 'Europa occidental', 'senal 1-2%'],
-    den_to_melanesia: ['Denisova -> Oceania', 'genomas comparados', 'Altai / Melanesia', 'senal elevada'],
+    nea_to_eur_asia: ['Neandertal -> Eurasia', 'ADN antiguo', 'Europa occidental', 'señal 1-2%'],
+    den_to_melanesia: ['Denisova -> Oceanía', 'genomas comparados', 'Altai / Melanesia', 'señal elevada'],
     den_to_tibet: ['EPAS1 tibetano', 'adaptacion', 'meseta tibetana', 'hipoxia'],
-    nea_to_africa: ['Retorno a Africa', 'inferencia poblacional', 'norte de Africa', 'cautela'],
-    arcaic_afr_to_afr: ['Linajes africanos', 'estructura profunda', 'Africa subsahariana', 'registro incompleto']
+    nea_to_africa: ['Retorno a África', 'inferencia poblacional', 'norte de África', 'cautela'],
+    arcaic_afr_to_afr: ['Linajes africanos', 'estructura profunda', 'África subsahariana', 'registro incompleto']
   };
 
   function esc(value){
@@ -66,14 +66,14 @@
     const name = esc(safe.nombre || 'Taxon hominino');
     const years = esc(safe.anos || 'rango pendiente');
     const site = esc(safe.holo || safe.ubicacion || 'registro fragmentario');
-    const method = esc(safe.datacion || 'contexto estratigrafico');
-    const location = esc(safe.ubicacion || 'localizacion discutida');
+    const method = esc(safe.datacion || 'contexto estratigráfico');
+    const location = esc(safe.ubicacion || 'localización discutida');
     const h = hash((safe.id || name) + years);
     const hue = cladeHue(safe.clado, h);
     const brow = 168 + (h % 60);
     const face = 54 + ((h >> 9) % 34);
     const jaw = 46 + ((h >> 13) % 34);
-    const cc = safe.cc ? esc(String(safe.cc) + ' cc') : 'sin estimacion craneal';
+    const cc = safe.cc ? esc(String(safe.cc) + ' cc') : 'sin estimación craneal';
     const caution = safe.estado ? esc('taxon ' + safe.estado) : 'evidencia contextual';
     const w = compact ? 240 : 920;
     const vh = compact ? 240 : 560;
@@ -92,7 +92,7 @@
         '<text x="610" y="225" font-size="13" font-weight="800" fill="#7a5330">LECTURA</text>'+
         '<text x="610" y="256" font-size="15" fill="#102027">'+cc+'</text>'+
         '<text x="610" y="285" font-size="15" fill="#102027">'+caution+'</text>'+
-        '<text x="610" y="313" font-size="13" fill="#53645f">lamina generada desde datos del atlas</text>'+
+        '<text x="610" y="313" font-size="13" fill="#53645f">lámina generada desde datos del atlas</text>'+
       '</g>';
     const compactText = compact ?
       '<text x="18" y="28" font-family="Arial,sans-serif" font-size="'+titleSize+'" font-weight="800" fill="#102027">'+name+'</text>'+
@@ -187,7 +187,7 @@
   }
 
   function introgPlate(id){
-    const meta = INTRO[id] || ['Evento de introgresion', 'evidencia comparada', 'registro disperso', 'hipotesis'];
+    const meta = INTRO[id] || ['Evento de introgresión', 'evidencia comparada', 'registro disperso', 'hipotesis'];
     const h = hash(id);
     const svg =
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-label="'+esc(meta[0])+'">'+
@@ -199,7 +199,7 @@
       '<circle cx="'+(150 + h%80)+'" cy="150" r="32" fill="#f7f1e4" opacity=".88"/><circle cx="'+(420 + h%90)+'" cy="224" r="25" fill="#efc36b" opacity=".9"/><circle cx="'+(560 + h%70)+'" cy="154" r="18" fill="#66c2a8" opacity=".9"/>'+
       '<text x="44" y="56" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#f7f1e4">'+esc(meta[0])+'</text>'+
       '<text x="46" y="356" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#102027">'+esc(meta[1])+' - '+esc(meta[2])+'</text>'+
-      '<text x="46" y="382" font-family="Arial,sans-serif" font-size="14" fill="#102027">'+esc(meta[3])+'; lectura probabilistica, no flecha literal.</text>'+
+      '<text x="46" y="382" font-family="Arial,sans-serif" font-size="14" fill="#102027">'+esc(meta[3])+'; lectura probabilística, no flecha literal.</text>'+
       '</svg>';
     return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
   }
@@ -211,7 +211,7 @@
       if (!id || img.dataset.pbV92SciencePlate === '1') return;
       img.src = introgPlate(id);
       img.dataset.pbV92SciencePlate = '1';
-      img.alt = (INTRO[id] && INTRO[id][0]) || img.alt || 'Evento de introgresion';
+      img.alt = (INTRO[id] && INTRO[id][0]) || img.alt || 'Evento de introgresión';
     });
   }
 
