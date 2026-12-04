@@ -1,0 +1,78 @@
+/* PB-GH-11 · Paleta «Azul profundo y arena» (26-11-2026), capa final y aditiva.
+   Los tokens de la paleta están en assets/paleobot-base.css; aquí solo se devuelve a ella la portada del atlas
+   (#pb-hub, 051), que pintaba en línea un verde azulado y un dorado propios.
+   Contrastes (WCAG 2.x): tinta #0d1b2e sobre papel #f6f1e6 = 15,4:1; acento #0a5568 sobre papel = 7,4:1;
+   texto blanco sobre acento = 8,4:1; ocre #6a4700 sobre #fbf0cf = 7,3:1. */
+:root:root:root body #pb-hub { color: var(--tinta) !important; background: var(--papel) !important; }
+:root:root:root body #pb-hub .pb-landing-cta.primary {
+  color: var(--pizarra) !important; background: var(--pizarra-acento) !important; border-color: var(--pizarra-acento) !important;
+}
+:root:root:root body #pb-hub .pb-landing-cta.primary:hover { background: #b5e2ee !important; border-color: #b5e2ee !important; }
+:root:root:root body #pb-hub .pb-landing-kicker { color: #9fd3e1; }
+:root:root:root body #pb-hub .pb-landing-subtitle { color: #cfeaf2; }
+/* Barra «Ir directamente al atlas interactivo»: pizarra y acento claro en lugar del dorado heredado. */
+:root:root:root body #pb-skip-intro-bar { background: var(--pizarra) !important; border-bottom-color: var(--pizarra-acento) !important; }
+:root:root:root body #pb-skip-intro-bar > span[aria-hidden="true"] { background: var(--pizarra-acento) !important; color: var(--pizarra) !important; }
+
+/* Identidad «Estrato» (02-12-2026), capa final y aditiva. Titulares y nombres de especie en Source Serif 4, fechas y
+   rótulos de dato en IBM Plex Mono (fuentes locales, SIL OFL 1.1, ../../../../assets/fuentes/), y portada del atlas en la
+   banda «noche» de la portada principal (atlas/recorrido/portada-estrato.html). La paleta no cambia.
+   Contrastes sobre #3d4d3c: #ffffff 15,9:1; #f2f3ef 13,9:1; #d5dbd2 9,4:1. */
+@font-face { font-family: "Source Serif 4"; src: url("../../../../assets/fuentes/source-serif-4-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("../../../../assets/fuentes/source-serif-4-latin-wght-italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../../../../assets/fuentes/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../../../../assets/fuentes/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+:root {
+  --f-display: "Source Serif 4", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --f-dato: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+/* Titulares de portada, de vista y de ficha; nombres de especie. */
+:root:root:root body :is(h1, h2, .sp-details h3, .detail-name, .detail-title, .pb-hub-card h3) { font-family: var(--f-display) !important; letter-spacing: -.005em !important; }
+:root:root:root body :is(h1, h2) { font-weight: 600 !important; }
+:root:root:root body #main-content i, :root:root:root body .tree-item > div > div:first-child, :root:root:root body [style*="Playfair Display"] { font-family: var(--f-display) !important; }
+/* Datos: rangos en Ma, años del árbol y rótulos con monoespaciada heredada. */
+:root:root:root body :is(.sp-tag, .tree-item > div > div:nth-child(2), .pb-landing-kicker, .pb-landing-facts dd) { font-family: var(--f-dato) !important; }
+:root:root:root body [style*="JetBrains Mono"] { font-family: var(--f-dato) !important; }
+/* Portada del atlas: banda «noche» con la foto como fondo atenuado. */
+:root:root:root body #pb-hub .pb-landing-hero { background: #3d4d3c !important; }
+:root:root:root body #pb-hub .pb-landing-hero::after { background: linear-gradient(90deg, rgba(37, 49, 37, .94) 0%, rgba(37, 49, 37, .82) 45%, rgba(37, 49, 37, .55) 100%) !important; }
+:root:root:root body #pb-hub .pb-landing-hero h1 { color: #ffffff !important; font-weight: 560 !important; }
+:root:root:root body #pb-hub .pb-landing-kicker { color: #d5dbd2 !important; letter-spacing: .04em !important; text-transform: none !important; }
+:root:root:root body #pb-hub .pb-landing-subtitle { color: #f2f3ef !important; font-family: var(--f-display) !important; font-style: italic !important; font-weight: 500 !important; }
+:root:root:root body #pb-hub .pb-landing-lead { color: #f2f3ef !important; }
+:root:root:root body #pb-hub .pb-landing-cta.primary { color: #3d4d3c !important; background: #f2f3ef !important; border-color: #f2f3ef !important; }
+:root:root:root body #pb-hub .pb-landing-cta.primary:hover { background: #ffffff !important; border-color: #ffffff !important; }
+:root:root:root body #pb-hub .pb-landing-cta:not(.primary) { color: #f2f3ef !important; background: transparent !important; border-color: #d5dbd2 !important; }
+:root:root:root body #pb-skip-intro-bar { background: #3d4d3c !important; border-bottom-color: rgba(242, 243, 239, .18) !important; }
+:root:root:root body #pb-skip-intro-bar > span[aria-hidden="true"] { background: #f2f3ef !important; color: #3d4d3c !important; }
+:root:root:root body #pb-hub .pb-landing-hero h1, :root:root:root body #main-content :is(h1, h2, .sp-details h3, .view-hero h2, .view-hero h1) { font-family: var(--f-display) !important; letter-spacing: -.005em !important; }
+:root:root:root body #main-content .sp-details h3 { font-weight: 600 !important; }
+:root:root:root body #main-content .sp-tag { font-family: var(--f-dato) !important; font-weight: 500 !important; }
+:root:root:root body #pb-hub :is(h2, h3) { font-family: var(--f-display) !important; letter-spacing: -.005em !important; }
+:root:root:root body #main-content .view-section .species-item .sp-tags .sp-tag { font-family: var(--f-dato) !important; }
+/* Portada del atlas: un solo acento en tarjetas y pastillas de icono (antes verde, azul y oliva propios de cada bloque). */
+:root:root:root body #pb-hub .pb-hub-card { border-top-color: var(--acento) !important; }
+:root:root:root body #pb-hub :is(.pb-hub-card > div > span:first-child, .pb-learning-outcome > span:first-child) { background: var(--hundido) !important; color: var(--acento) !important; }
+
+/* Auditoría visual (02-12-2026), V-5, V-6 y V-8.
+   V-5: suelo de 13 px en insignias, metadatos y rótulos HTML de África, clima y mapa (antes 9,9-12,5 px). */
+:root:root:root body #main-content :is(
+  .africa-map-legend span, .africa-region-title span, .africa-consensus-badge, .africa-didactic-item strong, .africa-route-question strong,
+  .africa-route-output strong, .africa-question-open, .africa-learning-badge, .africa-session-meta span, .africa-rubric-level,
+  .africa-question-meta span, .africa-question-focus strong, .africa-taxon-btn,
+  .clima-source-pill, .clima-kpi strong, .clima-scale-label, .clima-scale-btn, .clima-toggle, .clima-legend-item, .clima-footer, .clima-footer *,
+  .map-region-pill-count, .map-legend-item, .map-shortcuts, .shortcut-kbd, .map-selection-badges .pt-badge, .map-kpi label, .map-list-header span,
+  .map-learning-kicker, .map-learning-metric span, .map-lens-count, .pt-lbl
+) { font-size: .8125rem !important; }
+/* Rótulos SVG del clima: 12 unidades como mínimo (antes 8-11). */
+:root:root:root body #main-content svg.clima-svg text { font-size: max(12px, 1em) !important; }
+/* V-6: en teléfono, el mapa regional de África muestra solo el número de cada marcador, más grande; los nombres
+   de región están en las tarjetas de la lista que lo acompaña. */
+@media (max-width: 47.99rem) {
+  :root:root:root body .africa-region-marker text + text { display: none; }
+  :root:root:root body .africa-region-marker text { font-size: 34px !important; font-weight: 700; }
+}
+/* V-8: una sola etiqueta de incertidumbre por tarjeta: «Debatida» basta; se ocultan «Evidencia Debate» y «DEBATIDO»
+   cuando la tarjeta ya la muestra (navegadores con :has; en los demás se ven las tres, como antes). */
+:root:root:root body .sp-tags:has(.badge-debatida) :is(.evidence-debated, .v34-debated-badge) { display: none !important; }
+@media (max-width: 47.99rem) { :root:root:root body .africa-map-svg text:not(.africa-region-marker text) { display: none; } }

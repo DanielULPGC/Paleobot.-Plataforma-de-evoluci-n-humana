@@ -63,11 +63,65 @@
     var t = (document.getElementById('detailViewTitle') || {}).textContent || '';
     if (t !== ultimoTitulo) { ultimoTitulo = t; panel.scrollTop = 0; }
   }
+  // Identidad «Estrato» (04-12-2026): ficha como etiqueta de museo. Bajo la cabecera, una barra de rango temporal
+  // con la escala de la portada (logarítmica, 23 Ma → presente) leída de la pastilla de fechas que ya pinta 002; si
+  // la fecha no se puede leer, no se dibuja. Y coma decimal (norma RAE) en las fechas de la cabecera y de las listas.
+  var ESCALA = [[23, '23 Ma'], [7, '7 Ma'], [2, '2 Ma'], [0.5, '500 ka'], [0.1, '100 ka'], [0, 'hoy']];
+  function posicion(ma) { // 0 = 23 Ma (izquierda) … 100 = presente (derecha)
+    var f = function (x) { return Math.log10(x + 0.05); };
+    return Math.max(0, Math.min(100, 100 * (f(23) - f(ma)) / (f(23) - f(0))));
+  }
+  function leerRango(texto, id) {
+    var t = String(texto || '').toLowerCase().replace(/,/g, '.').replace(/[–—−]/g, '-').replace(/\(.*?\)/g, '');
+    var re = /(\d+(?:\.\d+)?)\s*(ma|ka)?/g, m, nums = [];
+    while ((m = re.exec(t))) nums.push([parseFloat(m[1]), m[2] || '']);
+    if (!nums.length) return null;
+    var unidadFinal = nums[nums.length - 1][1] || (/ka/.test(t) ? 'ka' : 'ma');
+    var aMa = function (n) { var u = n[1] || unidadFinal; return u === 'ka' ? n[0] / 1000 : n[0]; };
+    var a = aMa(nums[0]), b = nums.length > 1 ? aMa(nums[1]) : a;
+    if (/sapiens$/.test(id || '') || /presente|actual/.test(t)) b = 0;
+    if (!(a >= 0 && a <= 30)) return null;
+    return { desde: Math.max(a, b), hasta: Math.min(a, b), aproximado: /[~≈≥]/.test(t) };
+  }
+  function comaDecimal(raiz) {
+    (raiz || document).querySelectorAll('.sp-tag, .sp-tags span').forEach(function (e) {
+      if (e.children.length) return;
+      var t = e.textContent;
+      if (/\d\.\d/.test(t) && /(ma|ka)\b/i.test(t)) { var n = t.replace(/(\d)\.(\d)/g, '$1,$2'); if (n !== t) e.textContent = n; }
+    });
+  }
+  function barraRango() {
+    var meta = panel.querySelector('.panel-header-meta');
+    if (!meta) return;
+    var pastilla = meta.querySelector('.sp-tag');
+    var titulo = (panel.querySelector('.panel-header h2') || {}).textContent || '';
+    var debatida = !!meta.querySelector('.badge-debatida, .badge-revision');
+    var r = pastilla ? leerRango(pastilla.textContent, /sapiens$/i.test(titulo.trim()) ? 'sapiens' : '') : null;
+    var caja = panel.querySelector('.pb-ficha-rango');
+    var clave = r ? [r.desde, r.hasta, debatida].join('|') : '';
+    if (!r) { if (caja) caja.remove(); return; }
+    if (caja && caja.getAttribute('data-clave') === clave) return;
+    if (!caja) { caja = document.createElement('figure'); caja.className = 'pb-ficha-rango'; meta.insertAdjacentElement('afterend', caja); }
+    caja.setAttribute('data-clave', clave);
+    var x0 = posicion(r.desde), x1 = posicion(r.hasta), punto = Math.abs(x1 - x0) < 1.2;
+    var marcas = ESCALA.map(function (e) { return '<span class="pb-ficha-rango-marca" style="left:' + posicion(e[0]).toFixed(2) + '%">' + e[1] + '</span>'; }).join('');
+    caja.innerHTML = '<figcaption>Lugar en el tiempo <span>(escala logarítmica)</span></figcaption>' +
+      '<div class="pb-ficha-rango-eje" aria-hidden="true">' + marcas +
+      '<span class="pb-ficha-rango-barra' + (debatida ? ' es-debatida' : '') + (punto ? ' es-punto' : '') + '" style="left:' +
+      (punto ? x0 : x0).toFixed(2) + '%;width:' + (punto ? 0 : (x1 - x0)).toFixed(2) + '%"></span></div>';
+    var txt = (pastilla.textContent || '').trim();
+    caja.setAttribute('aria-label', 'Lugar en el tiempo: ' + txt + (debatida ? ', atribución en debate' : '') + '.');
+    caja.setAttribute('role', 'img');
+  }
+
   function ajustar() {
     programado = false;
+    comaDecimal(document.getElementById('main-content'));
     if (!panel || !panel.classList.contains('active')) { ultimoTitulo = ''; return; }
     if (!panel.classList.contains('pb-ficha')) panel.classList.add('pb-ficha');
     imagenPrimero();
+    comaDecimal(panel);
+    barraRango();
     alternativaMapa();
     telefono();
   }
@@ -80,6 +134,11 @@
     panel = document.getElementById('detailView');
     if (!panel) return;
     new MutationObserver(programar).observe(panel, { attributes: true, attributeFilter: ['class'], childList: true, subtree: true });
+    var main = document.getElementById('main-content'), comaProg = false;
+    if (main) new MutationObserver(function () {
+      if (comaProg) return; comaProg = true;
+      setTimeout(function () { comaProg = false; comaDecimal(main); }, 120);
+    }).observe(main, { childList: true, subtree: true });
     // Teléfono: al cambiar de pestaña con la ficha desplazada, las pestañas quedan arriba y el contenido nuevo
     // empieza a la vista (burbuja; la pestaña la sigue cambiando 017).
     panel.addEventListener('click', function (e) {

@@ -314,3 +314,22 @@ body:has(> #detailView.detail-panel.active.pb-ficha) :is(.scroll-top-btn, #pb-mo
 @media print {
   body:has(> #detailView.detail-panel.active.pb-ficha)::after { display: none !important; }
 }
+
+/* ---------- Identidad «Estrato» (04-12-2026): la ficha como etiqueta de museo ----------
+   Nombre en Source Serif 4 cursiva, cabecera sobre papel hundido con filete de acento, fechas en IBM Plex Mono y
+   barra de rango temporal con la escala de la portada (la pinta ficha.js). */
+:root:root body #detailView.pb-ficha.active .panel-header { background: var(--hundido) !important; border-top: 4px solid var(--acento) !important; }
+:root:root body #detailView.pb-ficha.active #detailViewTitle { font-family: var(--f-display, "Source Serif 4", Georgia, serif) !important; font-style: italic !important; font-weight: 600 !important; font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem) !important; letter-spacing: -.01em !important; line-height: 1.1 !important; color: var(--tinta) !important; }
+:root:root body #detailView.pb-ficha.active .panel-header-meta .sp-tag:first-child { font-family: var(--f-dato, "IBM Plex Mono", monospace) !important; font-weight: 500 !important; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango { margin: .9rem 0 .2rem; padding: 0; flex: 1 1 100%; min-width: 0; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango figcaption { font-size: .875rem; color: var(--tinta-2); margin: 0 0 .35rem; font-weight: 600; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango figcaption span { font-weight: 400; color: var(--tinta-3); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-eje { position: relative; height: 2.6rem; margin-inline: .6rem; border-top: 2px solid var(--borde-control); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-marca { position: absolute; top: .55rem; transform: translateX(-50%); font-family: var(--f-dato, "IBM Plex Mono", monospace); font-size: .8125rem; color: var(--tinta-3); white-space: nowrap; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-marca::before { content: ""; position: absolute; left: 50%; top: -.75rem; width: 1px; height: .45rem; background: var(--borde-control); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-marca:first-child { transform: none; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-marca:last-child { transform: translateX(-100%); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-barra { position: absolute; top: -7px; height: 12px; min-width: 6px; border-radius: 6px; background: var(--acento); box-shadow: 0 0 0 2px var(--superficie); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-barra.es-punto { width: 12px !important; transform: translateX(-50%); }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-barra.es-debatida { background: repeating-linear-gradient(90deg, var(--acento) 0 6px, transparent 6px 10px); outline: 2px solid var(--acento); outline-offset: -2px; }
+:root:root body #detailView.pb-ficha.active .pb-ficha-rango-barra.es-debatida.es-punto { background: var(--superficie); }
