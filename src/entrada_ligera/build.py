@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import base64
 import hashlib
 import html
 import json
@@ -332,6 +333,7 @@ def build() -> None:
     digest = hashlib.sha256(raw).hexdigest()
     page = f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{CSP_PLANTILLA}}">
 <title>PaleoBot · Consulta ligera</title><link rel="stylesheet" href="estilos.css"></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="hero"><div class="wrap"><p class="kicker">PaleoBot · Consulta ligera</p>
@@ -366,16 +368,31 @@ def build() -> None:
 <p>Si alguna falla, su ficha conserva el enlace a la fuente. El resultado indica qué ocurre en este navegador, no acredita por sí solo la causa de un fallo de red.</p></section></details>
 </main><footer><div class="wrap">PaleoBot · Material experimental A3 · Integración docente pendiente de validación. La consulta básica funciona sin JavaScript.</div></footer>
 <script src="interaccion.js" defer></script></body></html>'''
-    OUT.write_text(page, encoding="utf-8")
     css = (ROOT / "estilos.css").read_text(encoding="utf-8")
     js = (ROOT / "interaccion.js").read_text(encoding="utf-8")
     assert "</style" not in css.lower() and "</script" not in js.lower()
-    standalone = page.replace(
+
+    # Política de seguridad de contenidos: archivos propios en la página con recursos
+    # externos; huellas SHA-256 del CSS y del JS incrustados en la versión autónoma.
+    def huella(texto: str) -> str:
+        return "'sha256-" + base64.b64encode(hashlib.sha256(texto.encode("utf-8")).digest()).decode() + "'"
+
+    def politica(script: str, style: str) -> str:
+        return (f"default-src 'self'; script-src {script}; style-src {style}; font-src 'self'; "
+                "img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; "
+                "base-uri 'self'; form-action 'none'")
+
+    plantilla = page
+    page = plantilla.replace("{CSP_PLANTILLA}", politica("'self'", "'self'"), 1)
+    OUT.write_text(page, encoding="utf-8")
+    standalone = plantilla.replace(
+        "{CSP_PLANTILLA}", politica(huella('\n' + js + '\n'), huella('\n' + css + '\n')), 1
+    ).replace(
         '<link rel="stylesheet" href="estilos.css">', '<style>\n' + css + '\n</style>', 1
     ).replace(
         '<script src="interaccion.js" defer></script>', '<script>\n' + js + '\n</script>', 1
     )
-    assert standalone != page
+    assert standalone != page and "{CSP_PLANTILLA}" not in standalone
     OUT_SINGLE.write_text(standalone, encoding="utf-8")
     print(f"{len(records)} fichas · {len(region_groups)} localidades · {len(page.encode())} bytes HTML · catálogo SHA-256 {digest}")
 

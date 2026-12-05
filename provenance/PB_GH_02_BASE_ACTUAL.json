@@ -738,7 +738,8 @@
       "git_blob_sha1": "0594bc1df3b1570644cf8863856ffcd7731e172c",
       "sha256": "c32f32a632c7b9ae2f2c5260b939ee7fb052bbf2e8f2a0b1c6cdaf8a749cbd63",
       "retained_paths": [
-        "atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js"
+        "atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js.snapshot"
       ]
     },
     {
