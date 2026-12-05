@@ -11,12 +11,17 @@
   function openDoi(url){
     const target = normalizeDoiUrl(url);
     if (!target || !/^https:\/\/doi\.org\//i.test(target)) return false;
-    const opened = window.open(target, '_blank');
-    if (opened) {
-      try { opened.opener = null; } catch(err) { /* recuperable: err suprimido intencionalmente */ }
-      return true;
-    }
-    window.location.href = target;
+    // PB-GH-11: enlace temporal con rel="noopener noreferrer" en lugar de window.open,
+    // para que la página externa nunca reciba acceso a window.opener.
+    const a = document.createElement('a');
+    a.href = target;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.hidden = true;
+    a.dataset.pbDoiTmp = '1';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
     return true;
   }
   function installDoiLinks(){
@@ -24,7 +29,7 @@
     document.body.dataset.v39DoiLinks = 'ready';
     document.addEventListener('click', function(e){
       const link = e.target.closest('a[href*="doi.org"], .bib-doi-link[href]');
-      if (!link) return;
+      if (!link || link.dataset.pbDoiTmp) return;
       e.preventDefault();
       e.stopImmediatePropagation();
       openDoi(link.getAttribute('href'));

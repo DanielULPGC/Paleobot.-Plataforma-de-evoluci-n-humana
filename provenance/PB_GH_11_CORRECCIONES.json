@@ -1660,6 +1660,32 @@
       "evidence": "Auditoría ortográfica de las cadenas visibles (literales y plantillas JS analizados con acorn, texto y atributos accesibles del HTML, valores JSON): restitución de tildes y eñes por frecuencia léxica del español (wordfreq), con exclusiones (nombres científicos y propios, títulos en inglés, clases CSS, formas verbales ambiguas como formula, critica, publica o interprete, y guion según la Ortografía de 2010) y revisión manual de interrogativas; el tokenizador acorn confirma que solo cambian tokens de cadena; vistas del atlas sin errores de página; verificar_repo.py y pruebas.",
       "impact": "Solo texto visible; ningún dato científico, fecha ni referencia bibliográfica cambia.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "455ce910808626807439321653bdd13b5eb97a15a30556b6f23a425754d2684a",
+      "previous_snapshot": "docs/historial/PB_GH_11zb/ligera/index.html.snapshot",
+      "corrected_sha256": "9c7281fa9602eb48a18070cafbe7af05124638882b49b698c68eb39e4b086e9d",
+      "change": "Política de seguridad de contenidos (T-1): default-src 'self', script-src y style-src limitados a las huellas SHA-256 del JS y el CSS incrustados, img-src 'self' data:, sin conexiones, marcos, objetos ni formularios. Generada por src/entrada_ligera/build.py.",
+      "reason": "Hoja de ruta del 05-12-2026, fase 0 (cierre técnico menor), aprobada por la titular («1»).",
+      "evidence": "Navegador sin conexión (Playwright/Chromium): sin violaciones de CSP ni errores de consola; leyenda con sus cinco colores; filtro y fotografías de la consulta ligera operativos. construir.py --check sin diferencias.",
+      "impact": "Ningún cambio visible; impide ejecutar scripts o estilos no previstos.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js",
+      "import_sha256": "c32f32a632c7b9ae2f2c5260b939ee7fb052bbf2e8f2a0b1c6cdaf8a749cbd63",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js.snapshot",
+      "previous_sha256": "c32f32a632c7b9ae2f2c5260b939ee7fb052bbf2e8f2a0b1c6cdaf8a749cbd63",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/013-paleobot-v39-doi-links.js.snapshot",
+      "corrected_sha256": "526aa45d4c47d82f23b4d6f1d7e138c0bac38bc9eb22f1d97578ccbda130f51f",
+      "change": "Los enlaces DOI se abren con un enlace temporal rel=\"noopener noreferrer\" en lugar de window.open (A4), con guarda para no reentrar en el propio manejador.",
+      "reason": "Hoja de ruta del 05-12-2026, fase 0 (cierre técnico menor), aprobada por la titular («1»).",
+      "evidence": "Navegador: el clic en un DOI de Recursos abre doi.org en pestaña nueva con window.opener = null; la página de origen no cambia; sin errores.",
+      "impact": "Mismo comportamiento para el usuario; la página externa ya no recibe acceso a la ventana del atlas.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

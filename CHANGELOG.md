@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Fase 0 de la hoja de ruta: cierre técnico menor · 05/12/2026
+
+Decisión de la titular («1», hoja de ruta del 05-12-2026).
+- **CSP en la portada y en la consulta ligera (T-1):** `atlas/recorrido/portada-estrato.html` declara `default-src 'self'` sin estilos ni scripts en línea; la leyenda de grupos pasa a colorearse por CSSOM (`estrato.js`). La consulta ligera (`ligera/index.html`) limita `script-src` y `style-src` a las huellas SHA-256 del JS y el CSS incrustados, que `src/entrada_ligera/build.py` calcula al generar. Comprobado en navegador: sin violaciones ni errores, leyenda con sus colores, filtro y fotografías operativos; axe sin incidencias a 390 y 1366 px.
+- **Enlaces DOI sin `window.opener` (A4):** `013-paleobot-v39-doi-links.js` abre doi.org con un enlace temporal `rel="noopener noreferrer"` en lugar de `window.open`. Las tres ventanas de impresión o exportación que usan `document.write` se mantienen: son `about:blank` del propio origen, con el contenido escapado.
+- **Sin cambios, comprobado:** créditos de imágenes (`MANIFIESTO.json` y `catalog.json` ya llevaban tildes; lo señalado el 04-12 era un falso positivo) y `<h1>` del atlas (el árbol de accesibilidad expone uno solo en inicio y en las vistas medidas). Pages publica `effb248` con las cinco entradas operativas.
+- Estado previo en `docs/historial/PB_GH_11zb/` y `docs/historial/BASE_4D320EE/`.
+
 ## Ortografía de los textos del atlas · 04/12/2026
 
 Decisión de la titular («Auditoría. Corregimos textos»).

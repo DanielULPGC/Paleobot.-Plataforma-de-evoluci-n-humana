@@ -23,8 +23,12 @@
   // Leyenda (siempre, también sin WebGL).
   if (leyenda) {
     leyenda.innerHTML = ORDEN.map(function (c) {
-      return '<li><span class="muestra" style="background:' + COLOR[c] + '"></span>' + NOMBRES[c] + '</li>';
+      return '<li><span class="muestra" data-grupo="' + c + '"></span>' + NOMBRES[c] + '</li>';
     }).join('') + '<li><span class="muestra punteada"></span>Atribución en debate</li>';
+    // Color por CSSOM (compatible con style-src 'self').
+    Array.prototype.forEach.call(leyenda.querySelectorAll('.muestra[data-grupo]'), function (m) {
+      m.style.background = COLOR[m.getAttribute('data-grupo')];
+    });
   }
 
   var reducido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
