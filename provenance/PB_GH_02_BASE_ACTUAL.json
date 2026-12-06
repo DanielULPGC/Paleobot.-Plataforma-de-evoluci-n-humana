@@ -1494,7 +1494,8 @@
       "git_blob_sha1": "6076f7ec31751bd9c16748ed8aad02bcdf2bbf21",
       "sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
       "retained_paths": [
-        "atlas/recorrido/datos.js"
+        "atlas/recorrido/datos.js",
+        "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot"
       ]
     },
     {
