@@ -636,3 +636,20 @@ i { font-family: var(--f-display); }
   .cabecera { background: none; border-bottom-color: var(--borde); }
   .antetitulo, .marca { color: var(--tinta); }
 }
+
+/* Gama tierra «Estrato» (06-12-2026, decisión de la titular: «añade una gama de colores tierra, no solo verde»).
+   El verde (--acento) queda para la acción principal, los enlaces y el estado; los tonos tierra, para los datos y
+   la numeración. Solo tokens de assets/paleobot-base.css. */
+.sesion .numero, .reloj-dia .num { color: var(--terracota); }
+.sesion .contenido { border-left-color: var(--ocre); }
+.itinerario-rapido { border-left-color: var(--terracota); }
+.barra { background: var(--terracota); }
+.barra.debatida { background: repeating-linear-gradient(45deg, var(--terracota) 0 var(--e-1), var(--arcilla-suave) var(--e-1) var(--e-2)); }
+.reloj-dia .hito { background: var(--terracota); }
+.mapas .punto .marca, .mapas .punto-rift, .mapas .posicion { fill: var(--terracota); }
+.dia ol li::marker { color: var(--ocre); }
+.letra-glosario, .indice a strong { color: var(--siena); }
+.continuar { background: var(--tierra-profunda); color: var(--sobre-tierra); }
+.continuar .boton { background: var(--sobre-tierra); border-color: var(--sobre-tierra); color: var(--tierra-profunda); }
+.continuar .boton:hover { background: var(--arena); border-color: var(--arena); color: var(--tierra-profunda); }
+.continuar :focus-visible { outline-color: var(--sobre-tierra); }

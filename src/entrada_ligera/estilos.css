@@ -34,6 +34,15 @@
   --borde: #d8d0bd;          /* solo separadores decorativos (1,4:1) */
   --borde-control: #6c7768;  /* contorno de campos y botones (≥ 3:1 sobre papel y hundido) */
   --foco: #9a4f00;           /* anillo de foco ocre oscuro (distinto del acento verde): 5,3:1 sobre papel; 4,7:1 sobre hundido */
+  /* Gama tierra «Estrato» (06-12-2026): acompaña al verde en datos, rótulos e identidad de bloque.
+     Texto ≥ 4,5:1 sobre papel, superficie, hundido, arena y arcilla suave. */
+  --ocre: #855619;           /* 5,6:1 sobre papel */
+  --terracota: #9a4527;      /* 5,7:1 sobre papel */
+  --siena: #6f4a2c;          /* 6,9:1 sobre papel */
+  --arena: #e9dcc4;          /* fondo cálido de resalte */
+  --arcilla-suave: #f3e4d8;  /* fondo de resalte terracota */
+  --tierra-profunda: #5b3a24; /* fondo pardo de bloques destacados; #ffffff encima 10,6:1 */
+  --sobre-tierra: #ffffff;    /* texto sobre --tierra-profunda */
   /* Cartografía (mapa y pistas) */
   --tierra: #e6dcc4;
   --mar: #d3e3ea;
@@ -108,6 +117,13 @@
     --borde: #3b4a3c;
     --borde-control: #869484;
     --foco: #f2b04a;
+    --ocre: #e0b56e;
+    --terracota: #e69a7c;
+    --siena: #d1ab88;
+    --arena: #3a3226;
+    --arcilla-suave: #3d2a22;
+    --tierra-profunda: #4a3020;
+    --sobre-tierra: #f7f1e8;
     --tierra: #2e3c30;
     --mar: #16252b;
     --sombra-flotante: 0 4px 16px rgba(0, 0, 0, .5);

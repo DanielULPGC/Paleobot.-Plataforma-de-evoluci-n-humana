@@ -30,6 +30,18 @@ Decisión de la titular: «Antes debemos revisar el aspecto visual. Sigue siendo
 - **Barra de las tarjetas de Cronología** (`95-sistema/cronologia.js`): la barra heredada pintaba un porcentaje sin base en ningún dato, (inicio − fin) / inicio acotado al 18-90 %, y lo presentaba como «evidencia directa / extensión inferida». Se oculta y se sustituye por el lugar real del intervalo en la escala logarítmica de 23 Ma a hoy, la misma de la portada y de la ficha. Es discontinua si la atribución está en debate. La leyenda «Qué significan las etiquetas» se actualiza.
 - **Coma decimal** también en las fechas del cladograma («2,5 Ma»).
 
+- **Gama tierra** (decisión de la titular: «Mejor añade una gama de colores tierra, no solo verde»). Tokens nuevos en la hoja base y en la ligera, con texto ≥ 4,5:1 en claro y oscuro:
+  - `--ocre` `#855619`, `--terracota` `#9a4527` y `--siena` `#6f4a2c`;
+  - `--arena` `#e9dcc4`, `--arcilla-suave` `#f3e4d8`, `--tierra-profunda` `#5b3a24` y `--sobre-tierra`.
+
+  Reparto:
+  - verde para la barra, la acción principal y el estado aceptado;
+  - terracota para el dato temporal (barras de «Lugar en el tiempo» y línea del tiempo del DEA) y el realce al pasar el puntero;
+  - ocre para antetítulos y rótulos;
+  - arena y siena para etiquetas neutras e insignias de vista;
+  - un tono tierra por bloque en la portada del atlas;
+  - la tarjeta «Para empezar» del DEA, en pardo (10,1:1).
+
 **Comprobación:**
 - axe: 0 incidencias en 12 páginas a 390 y 1366 px; se corrigió el contraste de la ruta de la barra, de 4,4:1 a 6,9:1;
 - verificar_repo 91/91, construir --check y 101 pruebas.

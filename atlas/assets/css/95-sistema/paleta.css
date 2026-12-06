@@ -278,3 +278,40 @@
 :root:root:root body #main-content .map-hover-label { background: rgba(28, 38, 29, .92) !important; }
 /* Ruta de la barra («Explorar evidencias › Cronología»): #d5dbd2 sobre la banda #3d4d3c, 6,9:1 (antes #c3cbbf, 4,4:1). */
 :root:root:root body #pbV50Blocks :is(#pbBarraDonde, #pbBarraDonde *) { color: var(--estrato-sobre-2) !important; }
+
+/* ---------- Gama tierra «Estrato» (06-12-2026) ----------
+   Decisión de la titular: «Mejor añade una gama de colores tierra, no solo verde». Tokens en assets/paleobot-base.css:
+   --ocre #855619, --terracota #9a4527, --siena #6f4a2c (texto ≥ 4,5:1), --arena #e9dcc4, --arcilla-suave #f3e4d8.
+   Reparto: verde = barra, acción principal y estado («aceptada», «evidencia alta»); terracota = dato temporal (barras
+   de «Lugar en el tiempo») y realce al pasar el puntero; ocre = rótulos y antetítulos; siena y arena = etiquetas
+   neutras y fondos cálidos; cada bloque de la portada del atlas, con su tono. */
+:root:root:root body #main-content .pb-cv-pregunta strong,
+:root:root:root body #pb-hub :is(.pb-landing-index-head > p:first-child, .pb-evidence-lab-head > p:first-child, .pb-pathways-head > p:first-child, [class*="kicker"]:not(.pb-landing-kicker), .pb-evidence-item header p, .pb-evidence-item > div > p:first-child),
+:root:root:root body #main-content :is(.africa-kicker, .map-learning-kicker, [class*="-kicker"]) { color: var(--ocre) !important; }
+:root:root:root body #main-content .view-hero-badge { background: var(--arena) !important; border-color: transparent !important; color: var(--siena) !important; }
+/* Dato temporal en terracota. */
+:root:root:root body #main-content .pb-tarjeta-rango-barra:not(.es-debatida),
+:root:root:root body .pb-ficha-rango-barra:not(.es-debatida) { background: var(--terracota) !important; }
+#view-timeline .pb-leyenda-muestra.pb-directa { background: var(--terracota) !important; }
+:root:root:root body #main-content #timelineList .species-item > .pb-tarjeta-rango { background: var(--arena) !important; }
+/* Realce al pasar el puntero. */
+:root:root:root body #main-content :is(#timelineList .species-item, #view-tree .tree-item, .builder-species-btn):hover,
+:root:root:root body #pb-hub :is(.pb-hub-card, .pb-landing-index-link):hover { border-color: var(--terracota) !important; }
+/* Etiquetas neutras en arena y siena; las de estado aceptado siguen en verde, la incertidumbre en ámbar. */
+:root:root:root body #main-content .evidence-badge:is(.evidence-medium, .evidence-low) { background: var(--arena) !important; color: var(--siena) !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-img-thumb { background: var(--arena) !important; }
+/* Cladograma: columnas sobre arena clara. */
+:root:root:root body #view-tree .clade-column { background: color-mix(in srgb, var(--arena) 45%, var(--papel)) !important; }
+/* Portada del atlas: un tono tierra por bloque (tarjetas e índice). */
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+1), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+1) { border-top-color: var(--ocre) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+2), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+2) { border-top-color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+3), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+3) { border-top-color: var(--acento) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+4), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+4) { border-top-color: var(--siena) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+5), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+5) { border-top-color: #b07a3c !important; }
+:root:root:root body #pb-hub :is(.pb-hub-card > div > span:first-child, .pb-learning-outcome > span:first-child) { background: var(--arena) !important; color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-landing-steps span:first-child { color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-landing-index-link small { background: var(--arcilla-suave) !important; color: var(--terracota) !important; }
+/* Barra superior: el botón activo y el selector de vistas, con un filo ocre. */
+:root:root:root body #pbV50Blocks #pbBarraVistasBoton { border-color: rgba(224, 181, 110, .55) !important; }
+/* Antetítulos dentro de paneles oscuros: ocre claro (#e0b56e sobre #1c261d, 8,2:1). */
+:root:root:root body #main-content :is(.dark, .teaching-actions, .teaching-audit-panel, .map-learning-panel.dark, .primate-caution, .v34-dispersal-map, .teaching-route) [class*="-kicker"] { color: #e0b56e !important; }
