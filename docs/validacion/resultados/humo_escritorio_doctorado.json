@@ -1,0 +1,3274 @@
+{
+ "fecha": "2026-12-06T11:53:59.776Z",
+ "base": "http://localhost:8991",
+ "viewport": "escritorio",
+ "terceros": false,
+ "nivel": "doctorado",
+ "vistas": {
+  "timeline": {
+   "vista": "timeline",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4497,
+    "controles": 55,
+    "texto": 4735,
+    "textoCabecera": 1271,
+    "encabezados": [
+     "Cronología",
+     "Proconsul",
+     "Morotopithecus bishopi",
+     "Dryopithecus",
+     "Pierolapithecus catalaunicus",
+     "Anoiapithecus brevirostris",
+     "Nakalipithecus nakayamai",
+     "Chororapithecus abyssinicus",
+     "Graecopithecus freybergi",
+     "Sahelanthropus tchadensis",
+     "Orrorin tugenensis",
+     "Ardipithecus kadabba",
+     "Ardipithecus ramidus",
+     "Au. anamensis",
+     "Au. afarensis",
+     "Au. deyiremeda",
+     "Au. bahrelghazali",
+     "Kenyanthropus platyops",
+     "Au. africanus",
+     "Au. prometheus",
+     "Au. garhi",
+     "Au. sediba",
+     "P. aethiopicus",
+     "P. boisei",
+     "P. robustus",
+     "Homo habilis",
+     "Homo rudolfensis",
+     "Homo ergaster",
+     "Homo georgicus",
+     "Homo erectus",
+     "Homo antecessor",
+     "Homo cepranensis",
+     "H. heidelbergensis",
+     "Homo bodoensis",
+     "H. rhodesiensis",
+     "Homo helmei",
+     "Homo daliensis",
+     "Homo juluensis",
+     "H. erectus soloensis",
+     "Homo sp. (Penghu 1)",
+     "Homo gautengensis",
+     "Homo naledi",
+     "H. sapiens (Jebel Irhoud)",
+     "H. sapiens (Omo I)",
+     "H. s. idaltu",
+     "H. neanderthalensis",
+     "Linaje denisovano",
+     "Homo floresiensis",
+     "Homo luzonensis",
+     "Homo longi",
+     "Homo sapiens"
+    ],
+    "svg": 51,
+    "canvas": 0,
+    "imgs": 51,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "tree": {
+   "vista": "tree",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3720,
+    "controles": 53,
+    "texto": 3764,
+    "textoCabecera": 1262,
+    "encabezados": [
+     "Cladograma"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 51,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "phylo": {
+   "vista": "phylo",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 2095,
+    "controles": 76,
+    "texto": 3328,
+    "textoCabecera": 1303,
+    "encabezados": [
+     "Filogenia",
+     "Cladograma filogenético ramificado",
+     "Hominini basal"
+    ],
+    "svg": 2,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "contexto": {
+   "vista": "contexto",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3647,
+    "controles": 57,
+    "texto": 4446,
+    "textoCabecera": 1286,
+    "encabezados": [
+     "Contexto",
+     "Línea de tiempo comparada Homo / contexto geológico"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "clima": {
+   "vista": "clima",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3735,
+    "controles": 78,
+    "texto": 5450,
+    "textoCabecera": 1249,
+    "encabezados": [
+     "Clima PAGES2k",
+     "Línea de tiempo climática comparada — PAGES2k / NOAA / LR04"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "paleoecologia": {
+   "vista": "paleoecologia",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 2008,
+    "controles": 138,
+    "texto": 3457,
+    "textoCabecera": 1191,
+    "encabezados": [
+     "Paleoecología",
+     "Paleoecología integrada por bioma y período"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "continentes": {
+   "vista": "continentes",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 6770,
+    "controles": 58,
+    "texto": 6148,
+    "textoCabecera": 1249,
+    "encabezados": [
+     "Continentes",
+     "Proceso de hominización por continentes",
+     "África",
+     "Europa",
+     "Asia",
+     "América"
+    ],
+    "svg": 2,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "africa": {
+   "vista": "africa",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 14247,
+    "controles": 117,
+    "texto": 23181,
+    "textoCabecera": 1308,
+    "encabezados": [
+     "África",
+     "África: archivo principal de la hominización",
+     "Mapa regional interpretativo",
+     "Afar, Middle Awash y bajo Omo",
+     "Interpretación paleoantropológica",
+     "Yacimientos principales",
+     "Datación y control estratigráfico",
+     "Paleoambiente",
+     "Actividad didáctica de investigación",
+     "Taxones vinculados",
+     "Laguna de investigación",
+     "Fuentes primarias para África",
+     "Rutas didácticas de lectura del registro africano",
+     "Del bosque al bipedismo",
+     "Diversidad australopitecina",
+     "Primer Homo y cultura material",
+     "Origen panafricano de sapiens",
+     "Cómo leer la evidencia africana",
+     "Fósil directo",
+     "Datación",
+     "Estratigrafía",
+     "Industria lítica",
+     "Tafonomía",
+     "Genética e inferencia",
+     "Secuencias docentes listas para usar",
+     "¿Dónde empieza el bipedismo?",
+     "África no es una línea recta",
+     "Tecnología: asociación o autoría",
+     "Rúbrica rápida de evaluación",
+     "Banco de preguntas para clase y examen",
+     "¿Por qué Chad cambió el mapa del origen humano?",
+     "¿Qué hace fuerte a Afar como archivo evolutivo?",
+     "¿Puede una herramienta tener autor sin esqueleto asociado?",
+     "¿Qué enseña Sterkfontein sobre cronología y debate?",
+     "¿Qué significa realmente “origen panafricano”?",
+     "¿Qué no debemos afirmar todavía sobre Homo naledi?"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "america": {
+   "vista": "america",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4100,
+    "controles": 17,
+    "texto": 5974,
+    "textoCabecera": 1341,
+    "encabezados": [
+     "América",
+     "América: cuándo llegó Homo sapiens y qué evidencia lo sostiene",
+     "Rutas de entrada y expansión",
+     "Beringia y entrada norte",
+     "Ruta costera del Pacífico",
+     "Corredor interior libre de hielo",
+     "Casos de estudio",
+     "Bluefish Caves",
+     "White Sands",
+     "Cooper’s Ferry",
+     "Monte Verde II",
+     "Clovis",
+     "Qué aporta",
+     "Actividad graduada por nivel",
+     "Secundaria",
+     "Bachillerato",
+     "Universidad",
+     "Bibliografía mínima verificada"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "asia": {
+   "vista": "asia",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4695,
+    "controles": 22,
+    "texto": 8386,
+    "textoCabecera": 1443,
+    "encabezados": [
+     "Asia",
+     "Asia: corredores, persistencias arcaicas y diversidad insular",
+     "Problemas de dispersión asiática",
+     "Salida temprana por el corredor caucásico",
+     "Persistencia de Homo erectus en Asia oriental e insular",
+     "Mosaico chino del Pleistoceno medio",
+     "Sudeste asiático e islas de Wallacea",
+     "Casos de estudio",
+     "Dmanisi y la primera salida",
+     "Homo erectus en Java y China",
+     "Flores y Luzón",
+     "Hualongdong, Xujiayao y Juluren",
+     "Denisovanos: Altai, Tíbet y Harbin",
+     "Qué enseña",
+     "Actividad graduada por nivel",
+     "Secundaria",
+     "Bachillerato",
+     "Universidad",
+     "Bibliografía reciente verificada"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "europe": {
+   "vista": "europe",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4716,
+    "controles": 20,
+    "texto": 7865,
+    "textoCabecera": 1417,
+    "encabezados": [
+     "Europa",
+     "Europa: Atapuerca, neandertales y contacto con Homo sapiens",
+     "Problemas europeos que sí merecen aula",
+     "Hominoideos miocenos europeos",
+     "Puerta caucásica hacia Eurasia",
+     "Atapuerca y el poblamiento temprano occidental",
+     "Raíz neandertal del Pleistoceno medio",
+     "Contacto sapiens-neandertal",
+     "Casos de estudio",
+     "Hominoideos miocenos mediterráneos",
+     "Dmanisi como bisagra afroeurasiática",
+     "Atapuerca: TE7 y Gran Dolina",
+     "Pleistoceno medio europeo",
+     "Neandertales, sapiens y mezcla",
+     "Qué enseña",
+     "Actividad graduada por nivel",
+     "Secundaria",
+     "Bachillerato",
+     "Universidad",
+     "Bibliografía verificada para Europa"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "map": {
+   "vista": "map",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4204,
+    "controles": 78,
+    "texto": 9384,
+    "textoCabecera": 1332,
+    "encabezados": [
+     "Mapa",
+     "Atlas geográfico de yacimientos",
+     "Proconsul",
+     "Convierte el mapa en una hipótesis, no en una lista de puntos.",
+     "Protocolo de análisis en tres pasos",
+     "Lentes regionales sincronizadas",
+     "Fauna asociada por yacimiento",
+     "Olduvai Gorge"
+    ],
+    "svg": 19,
+    "canvas": 0,
+    "imgs": 5,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "yacimientos": {
+   "vista": "yacimientos",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 8185,
+    "controles": 57,
+    "texto": 17588,
+    "textoCabecera": 1351,
+    "encabezados": [
+     "Yacimientos",
+     "Fichas de yacimiento",
+     "Koru / Rusinga",
+     "Moroto II",
+     "Saint-Gaudens y cuencas europeas",
+     "Abocador de Can Mata / Els Hostalets de Pierola",
+     "Nakali",
+     "Formación Chorora",
+     "Pyrgos / Azmaka",
+     "Toros-Menalla",
+     "Tugen Hills",
+     "Middle Awash",
+     "Kanapoi / Allia Bay",
+     "Hadar / Dikika",
+     "Ledi-Geraru",
+     "Sterkfontein",
+     "Woranso-Mille",
+     "Koro Toro",
+     "Lomekwi / Turkana occidental",
+     "Bouri",
+     "Omo / Olduvai / Peninj",
+     "Koobi Fora / Nariokotome",
+     "Sangiran / Ngandong",
+     "Sima del Elefante TE7",
+     "Malapa",
+     "Swartkrans / Kromdraai",
+     "Dmanisi",
+     "Atapuerca, Gran Dolina",
+     "Mauer",
+     "Bodo D'ar",
+     "Ceprano",
+     "Valle de Neander",
+     "Rising Star / Dinaledi",
+     "Jebel Irhoud",
+     "Broken Hill / Kabwe",
+     "Blombos Cave",
+     "Omo Kibish",
+     "Florisbad",
+     "Dali",
+     "Cueva Denisova",
+     "Harbin",
+     "Liang Bua",
+     "Cueva Callao"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "debates": {
+   "vista": "debates",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3352,
+    "controles": 14,
+    "texto": 8951,
+    "textoCabecera": 1219,
+    "encabezados": [
+     "Debate activo",
+     "Modo debate activo",
+     "Posición filogenética de Homo naledi",
+     "¿Es válida la especie Homo bodoensis?",
+     "Origen de Homo sapiens: población única o red africana estructurada",
+     "Primer poblamiento de Europa occidental",
+     "Naturaleza biológica de los denisovanos",
+     "Origen del bipedismo"
+    ],
+    "svg": 10,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "socratico": {
+   "vista": "socratico",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3593,
+    "controles": 25,
+    "texto": 9426,
+    "textoCabecera": 1159,
+    "encabezados": [
+     "Debate socrático",
+     "Debate socrático guiado",
+     "Posición filogenética de Homo naledi",
+     "¿Es válida la especie Homo bodoensis?",
+     "Origen de Homo sapiens: población única o red africana estructurada",
+     "Primer poblamiento de Europa occidental",
+     "Naturaleza biológica de los denisovanos",
+     "Origen del bipedismo"
+    ],
+    "svg": 10,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "estratigrafia": {
+   "vista": "estratigrafia",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 1822,
+    "controles": 15,
+    "texto": 2513,
+    "textoCabecera": 1579,
+    "encabezados": [
+     "Estratigrafía",
+     "Laboratorio de estratigrafía"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "tafonomia": {
+   "vista": "tafonomia",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 2313,
+    "controles": 22,
+    "texto": 3498,
+    "textoCabecera": 1613,
+    "encabezados": [
+     "Tafonomía",
+     "Simulador de sesgo tafonómico",
+     "Interpretación del registro"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "introgresion": {
+   "vista": "introgresion",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 1886,
+    "controles": 10,
+    "texto": 2719,
+    "textoCabecera": 1595,
+    "encabezados": [
+     "Introgresión",
+     "Mapa de introgresión arcaica"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 6,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "genomica": {
+   "vista": "genomica",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3442,
+    "controles": 8,
+    "texto": 4996,
+    "textoCabecera": 1374,
+    "encabezados": [
+     "Paleogenómica",
+     "Paleogenómica: ADN antiguo y genómica comparada",
+     "Cómo leer la evidencia paleogenómica",
+     "H. neanderthalensis",
+     "Linaje denisovano",
+     "Homo sapiens",
+     "Homo longi",
+     "Actualización bibliográfica mínima"
+    ],
+    "svg": 5,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "paleoproteomica": {
+   "vista": "paleoproteomica",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 2076,
+    "controles": 4,
+    "texto": 3853,
+    "textoCabecera": 0,
+    "encabezados": [
+     "Paleoproteómica: proteínas antiguas más allá del ADN",
+     "1 · En qué se diferencia del ADN antiguo",
+     "2 · Hasta dónde llega cada técnica en el tiempo",
+     "3 · Casos que cambiaron el mapa",
+     "4 · Qué se puede inferir y qué no"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 0,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "holotipos": {
+   "vista": "holotipos",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 5257,
+    "controles": 54,
+    "texto": 10154,
+    "textoCabecera": 1212,
+    "encabezados": [
+     "Holotipos",
+     "Galería de holotipos y especímenes guía",
+     "Proconsul",
+     "Morotopithecus bishopi",
+     "Dryopithecus",
+     "Pierolapithecus catalaunicus",
+     "Anoiapithecus brevirostris",
+     "Nakalipithecus nakayamai",
+     "Chororapithecus abyssinicus",
+     "Graecopithecus freybergi",
+     "Sahelanthropus tchadensis",
+     "Orrorin tugenensis",
+     "Ardipithecus kadabba",
+     "Ardipithecus ramidus",
+     "Au. anamensis",
+     "Au. afarensis",
+     "Au. deyiremeda",
+     "Au. bahrelghazali",
+     "Kenyanthropus platyops",
+     "Au. africanus",
+     "Au. prometheus",
+     "Au. garhi",
+     "Au. sediba",
+     "P. aethiopicus",
+     "P. boisei",
+     "P. robustus",
+     "Homo habilis",
+     "Homo rudolfensis",
+     "Homo ergaster",
+     "Homo georgicus",
+     "Homo erectus",
+     "Homo antecessor",
+     "Homo cepranensis",
+     "H. heidelbergensis",
+     "Homo bodoensis",
+     "H. rhodesiensis",
+     "Homo helmei",
+     "Homo daliensis",
+     "Homo juluensis",
+     "H. erectus soloensis",
+     "Homo sp. (Penghu 1)",
+     "Homo gautengensis",
+     "Homo naledi",
+     "H. sapiens (Jebel Irhoud)",
+     "H. sapiens (Omo I)",
+     "H. s. idaltu",
+     "H. neanderthalensis",
+     "Linaje denisovano",
+     "Homo floresiensis",
+     "Homo luzonensis",
+     "Homo longi",
+     "Homo sapiens"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 51,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "coexistencias": {
+   "vista": "coexistencias",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3334,
+    "controles": 12,
+    "texto": 5734,
+    "textoCabecera": 1309,
+    "encabezados": [
+     "Coexistencias",
+     "Vista de coexistencias temporales"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "revisiones": {
+   "vista": "revisiones",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 5707,
+    "controles": 3,
+    "texto": 9596,
+    "textoCabecera": 1281,
+    "encabezados": [
+     "Revisiones",
+     "Historial de revisiones taxonómicas",
+     "Proconsul",
+     "Morotopithecus bishopi",
+     "Dryopithecus",
+     "Pierolapithecus catalaunicus",
+     "Anoiapithecus brevirostris",
+     "Nakalipithecus nakayamai",
+     "Chororapithecus abyssinicus",
+     "Graecopithecus freybergi",
+     "Sahelanthropus tchadensis",
+     "Orrorin tugenensis",
+     "Ardipithecus kadabba",
+     "Ardipithecus ramidus",
+     "Au. anamensis",
+     "Au. afarensis",
+     "Au. deyiremeda",
+     "Au. bahrelghazali",
+     "Kenyanthropus platyops",
+     "Au. africanus",
+     "Au. prometheus",
+     "Au. garhi",
+     "Au. sediba",
+     "P. aethiopicus",
+     "P. boisei",
+     "P. robustus",
+     "Homo habilis",
+     "Homo rudolfensis",
+     "Homo ergaster",
+     "Homo georgicus",
+     "Homo erectus",
+     "Homo antecessor",
+     "Homo cepranensis",
+     "H. heidelbergensis",
+     "Homo bodoensis",
+     "H. rhodesiensis",
+     "Homo helmei",
+     "Homo daliensis",
+     "Homo juluensis",
+     "H. erectus soloensis",
+     "Homo sp. (Penghu 1)",
+     "Homo gautengensis",
+     "Homo naledi",
+     "H. sapiens (Jebel Irhoud)",
+     "H. sapiens (Omo I)",
+     "H. s. idaltu",
+     "H. neanderthalensis",
+     "Linaje denisovano",
+     "Homo floresiensis",
+     "Homo luzonensis",
+     "Homo longi",
+     "Homo sapiens"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "dispersal": {
+   "vista": "dispersal",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 1631,
+    "controles": 8,
+    "texto": 1743,
+    "textoCabecera": 1219,
+    "encabezados": [
+     "Simulador",
+     "Simulador de dispersión Out of Africa",
+     "Out of Africa por MIS MIS 9"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "constructor": {
+   "vista": "constructor",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 2805,
+    "controles": 70,
+    "texto": 5219,
+    "textoCabecera": 1300,
+    "encabezados": [
+     "Constructor",
+     "Constructor de árboles filogenéticos",
+     "Cómo se construye una hipótesis filogenética",
+     "Árbol filogenético de referencia",
+     "Lectura comparativa",
+     "Especies",
+     "Comparación"
+    ],
+    "svg": 8,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "datacion": {
+   "vista": "datacion",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 1408,
+    "controles": 9,
+    "texto": 1948,
+    "textoCabecera": 1220,
+    "encabezados": [
+     "Datación",
+     "Laboratorio de datación virtual",
+     "Yacimiento",
+     "Elija un método"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "primatologia": {
+   "vista": "primatologia",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 4198,
+    "controles": 23,
+    "texto": 10737,
+    "textoCabecera": 1447,
+    "encabezados": [
+     "Primatología",
+     "Grandes simios vivos como modelos parciales, no como ancestros",
+     "Modelos comparativos principales",
+     "Chimpancé común",
+     "Bonobo",
+     "Gorila",
+     "Orangutan",
+     "Matriz de rasgos comparados",
+     "Trabajo de campo y método",
+     "Jane Goodall",
+     "Dian Fossey",
+     "Birute Galdikas",
+     "Primatología contemporánea",
+     "Diseño de investigación",
+     "1Pregunta observable",
+     "2Unidad de muestreo",
+     "3Variable operacional",
+     "4Control de sesgos",
+     "5Puente paleoantropologico",
+     "Protocolo de analogía responsable",
+     "Semáforo de inferencias",
+     "Herramientas y Olduvayense",
+     "Nudilleo y ancestro común",
+     "Bonobos y cooperación",
+     "Gestos y lenguaje",
+     "Referencias recientes del atlas"
+    ],
+    "svg": 5,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 1,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "aula": {
+   "vista": "aula",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 14528,
+    "controles": 108,
+    "texto": 50233,
+    "textoCabecera": 1267,
+    "encabezados": [
+     "Centro docente",
+     "Materiales, banco de datos y rutas de investigación",
+     "50",
+     "16",
+     "156",
+     "18",
+     "Diagnóstico técnico rápido",
+     "Verificación global",
+     "Ciencia, didáctica y diseño se revisan juntas.",
+     "Ciencia",
+     "Didáctica",
+     "Diseño",
+     "Protocolo de verificación científica",
+     "¿Qué frase exacta quiero comprobar?",
+     "¿Procede de un artículo primario, síntesis, nota de prensa o reconstrucción?",
+     "¿Qué técnica sostiene la afirmación?",
+     "¿Cuántos restos, individuos o yacimientos sostienen la inferencia?",
+     "¿Es consenso, hipótesis fuerte, propuesta reciente o debate abierto?",
+     "¿Qué puede aprenderse sin exagerar?",
+     "Matriz de riesgo de afirmaciones",
+     "Auditoría didáctica por partes",
+     "Materiales por nivel",
+     "Dossier comparado de taxones y evidencia",
+     "Situación de aprendizaje competencial",
+     "Estado de la cuestión y vacíos de investigación",
+     "Secuencia didáctica breve",
+     "Sesión 1: Pregunta motriz",
+     "Sesión 2: Contraste de evidencias",
+     "Sesión 3: Argumentación",
+     "Sesión 4: Producto transferible",
+     "Rutina AERC de argumentación científica",
+     "Afirmación",
+     "Evidencia",
+     "Razonamiento",
+     "Cautela",
+     "Semáforo de ideas previas",
+     "“Los humanos venimos del mono actual.”",
+     "“La evolución humana es una línea de progreso.”",
+     "“Más cerebro significa más evolucionado.”",
+     "“Si no hay ADN, no sabemos nada.”",
+     "“Un punto del mapa equivale al territorio de una especie.”",
+     "“Una reconstrucción facial es una fotografía del pasado.”",
+     "Tickets de salida metacognitivos",
+     "Dato, inferencia, límite",
+     "Pregunta que mejora la investigación",
+     "Coevaluación rápida entre pares",
+     "Evidencia localizada",
+     "Inferencia justificada",
+     "Cautela científica",
+     "Claridad comunicativa",
+     "Revisión final",
+     "Banco de actividades evaluables",
+     "Mapa con hipótesis y cautela",
+     "África no es un único escenario",
+     "Debate con evidencia incompleta",
+     "Del fósil al criterio de evaluación",
+     "Pregunta investigable desde un yacimiento",
+     "Analogías primatológicas bajo control",
+     "Comparador de hipótesis científicas",
+     "Modelo lineal clásico",
+     "Árbol ramificado africano",
+     "Modelo de introgresión",
+     "Hipótesis insular",
+     "Analogía primatológica controlada",
+     "Andamiajes y adaptaciones",
+     "Lectura inicial o vocabulario frágil",
+     "Alta capacidad o alumnado avanzado",
+     "Dificultad visuoespacial o mapas complejos",
+     "Debate oral o ansiedad comunicativa",
+     "Trabajo cooperativo heterogéneo",
+     "Rúbrica competencial",
+     "Plantillas descargables",
+     "Ficha de lectura de fósil",
+     "Guía de análisis de yacimiento",
+     "Rúbrica de debate científico",
+     "Plantilla AERC de argumento científico",
+     "Plantilla de pregunta TFG/TFM",
+     "Plantilla de comparación primatologica",
+     "Cuaderno de observación primatologica",
+     "Rúbrica competencial de evolución humana",
+     "Itinerarios de investigación",
+     "África como laboratorio evolutivo",
+     "Bipedismo: evidencia y cautelas",
+     "Paleogenómica y morfología",
+     "Yacimiento como unidad de análisis",
+     "Primatología sin escalera evolutiva",
+     "Banco de datos visible",
+     "Analítica local del alumnado",
+     "Vistas más visitadas (sesión actual)",
+     "Historial del quiz adaptativo"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 5,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "recursos": {
+   "vista": "recursos",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 7370,
+    "controles": 93,
+    "texto": 13375,
+    "textoCabecera": 1307,
+    "encabezados": [
+     "Banco de recursos",
+     "Nutcracker Man: lecturas atribuidas",
+     "Nutcracker Man",
+     "Archivo de fósiles",
+     "Archivo de yacimientos",
+     "Arte y cuevas",
+     "Archivo de recursos",
+     "Archivo de reflexiones",
+     "Bioarqueología del cuidado e Index of Care",
+     "Índice del Cuidado para la enseñanza",
+     "Little Foot: especie y preguntas abiertas",
+     "Australopithecus deyiremeda y coexistencia",
+     "Paranthropus y Australopithecus: repertorios distintos",
+     "Bipedalismo hominino en dos pasos",
+     "Adaptaciones de las manos en Australopithecus y Homo",
+     "Nuevo esqueleto parcial de Homo habilis",
+     "Posible Homo erectus en Eurasia occidental",
+     "Kocabaş en el registro hominino",
+     "Wonderwerk y la gestión del fuego",
+     "Producción de fuego en Barnham",
+     "Caza colectiva en Schöningen",
+     "Diversidad genética de neandertales tardíos",
+     "Continuidad cultural en el Levante",
+     "Huella dactilar neandertal",
+     "Proteínas dentales de Homo naledi",
+     "Prado Vargas y determinación sexual",
+     "Harbin, denisovanos y nombre de especie",
+     "Skhul 1 y posibles rasgos en mosaico",
+     "Novedades del segundo trimestre de 2026",
+     "Protocolo de lectura crítica",
+     "Enlaces recomendados",
+     "Modelos 3D",
+     "Instituciones",
+     "Divulgación y tecnología",
+     "Perspectiva crítica",
+     "Materiales internos",
+     "Centro docente",
+     "Itinerarios guiados",
+     "Bibliografía verificada 2023-2026",
+     "Exportación de datos visibles",
+     "Verificación global del atlas",
+     "Actividades didácticas",
+     "Debate con tesis enfrentadas",
+     "Ficha de yacimiento",
+     "Comparación paleogenómica",
+     "Dispersión asiática de Homo",
+     "Europa: Atapuerca y neandertales",
+     "Laboratorio de datación",
+     "Fuentes primarias recientes",
+     "Ledi-Geraru 2025",
+     "Sima del Elefante TE7 2025",
+     "Sterkfontein y dieta 2025",
+     "Denisovanos y Asia 2024-2025",
+     "Origen africano estructurado",
+     "Evaluación",
+     "Examen rápido",
+     "Constructor de hipótesis"
+    ],
+    "svg": 0,
+    "canvas": 0,
+    "imgs": 9,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "itinerarios": {
+   "vista": "itinerarios",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 1903,
+    "controles": 12,
+    "texto": 2359,
+    "textoCabecera": 1180,
+    "encabezados": [
+     "Itinerarios",
+     "Itinerarios filogenéticos guiados",
+     "Itinerarios didácticos por perfil",
+     "Futuro docente",
+     "Profesorado universitario",
+     "Usuario general"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 1,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  },
+  "biogeo": {
+   "vista": "biogeo",
+   "via": "chip",
+   "clicError": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "activa": true,
+   "ok": true,
+   "datos": {
+    "alto": 3866,
+    "controles": 67,
+    "texto": 5981,
+    "textoCabecera": 1267,
+    "encabezados": [
+     "Biogeografía",
+     "Cronología de los primeros homininos según una base biogeográfica"
+    ],
+    "svg": 1,
+    "canvas": 0,
+    "imgs": 29,
+    "tablas": 0,
+    "imgsRotas": 0,
+    "pintada": true
+   }
+  }
+ },
+ "funciones": {
+  "accesibilidad": {
+   "paso": "accesibilidad",
+   "items": {
+    "aumentar": true,
+    "restablecer": true,
+    "contraste": true
+   },
+   "inicio": {
+    "fs": "16px",
+    "cls": "pb-v74-font-100"
+   },
+   "amas": {
+    "fs": "17.6px",
+    "cls": "pb-v74-font-110"
+   },
+   "reset": {
+    "fs": "16px",
+    "cls": "pb-v74-font-100"
+   },
+   "contraste": {
+    "fs": "16px",
+    "cls": "pb-v74-font-100 pb-v74-high-contrast"
+   },
+   "ok": true,
+   "ms": 10529,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "aula.exportaciones": {
+   "paso": "aula.exportaciones",
+   "items": {
+    "dataset": true,
+    "guide": true,
+    "template:ficha-fosil": true,
+    "template:yacimiento": true,
+    "template:debate": true,
+    "template:argumento-aerc": true,
+    "template:proyecto": true,
+    "template:primatologia": true,
+    "template:observacion-primates": true,
+    "template:rubrica-competencial": true
+   },
+   "archivos": {
+    "dataset": "paleobot_banco_datos_docente_2026-12-06.csv",
+    "guide": "paleobot_guia_docente_2026-12-06.txt",
+    "template:ficha-fosil": "paleobot_plantilla_ficha-fosil_2026-12-06.txt",
+    "template:yacimiento": "paleobot_plantilla_yacimiento_2026-12-06.txt",
+    "template:debate": "paleobot_plantilla_debate_2026-12-06.txt",
+    "template:argumento-aerc": "paleobot_plantilla_argumento-aerc_2026-12-06.txt",
+    "template:proyecto": "paleobot_plantilla_proyecto_2026-12-06.txt",
+    "template:primatologia": "paleobot_plantilla_primatologia_2026-12-06.txt",
+    "template:observacion-primates": "paleobot_plantilla_observacion-primates_2026-12-06.txt",
+    "template:rubrica-competencial": "paleobot_plantilla_rubrica-competencial_2026-12-06.txt"
+   },
+   "total": 10,
+   "ok": true,
+   "ms": 17450,
+   "excepcionesPagina": [],
+   "erroresConsola": 16,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 16,
+   "localesFallidas": []
+  },
+  "aula.sa": {
+   "paso": "aula.sa",
+   "exportarVisible": false,
+   "items": {
+    "generar": false,
+    "exportarTXT": false
+   },
+   "ok": false,
+   "ms": 12970,
+   "excepcionesPagina": [],
+   "erroresConsola": 16,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 16,
+   "localesFallidas": []
+  },
+  "barra.vistas": {
+   "paso": "barra.vistas",
+   "items": {
+    "timeline": true,
+    "map": true,
+    "continentes": true,
+    "africa": true,
+    "asia": true,
+    "europe": true,
+    "america": true,
+    "yacimientos": true,
+    "biogeo": true,
+    "contexto": true,
+    "paleoecologia": true,
+    "tree": true,
+    "phylo": true,
+    "clima": true,
+    "coexistencias": true,
+    "primatologia": true,
+    "constructor": true,
+    "revisiones": true,
+    "genomica": true,
+    "paleoproteomica": true,
+    "datacion": true,
+    "debates": true,
+    "estratigrafia": true,
+    "tafonomia": true,
+    "introgresion": true,
+    "holotipos": true,
+    "dispersal": true,
+    "aula": true,
+    "recursos": true,
+    "itinerarios": true,
+    "socratico": true
+   },
+   "barra": {
+    "alto": 56,
+    "topTrasDesplazar": 0,
+    "fija": true
+   },
+   "alcanzables": 31,
+   "ok": true,
+   "ms": 132280,
+   "excepcionesPagina": [],
+   "erroresConsola": 107,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 107,
+   "localesFallidas": []
+  },
+  "bibliografia": {
+   "paso": "bibliografia",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "biblioModal-title",
+    "texto": 6059
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "doi": 226
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.pb-v50-tool",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[abrirBiblio].pb-v50-tool",
+   "disparador": "button[abrirBiblio].pb-v50-tool",
+   "focoVuelve": true,
+   "ms": 7495,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "bloques": {
+   "paso": "bloques",
+   "chips": {
+    "explorar": [
+     "timeline",
+     "map",
+     "continentes",
+     "africa",
+     "asia",
+     "europe",
+     "america",
+     "yacimientos",
+     "biogeo",
+     "contexto",
+     "paleoecologia"
+    ],
+    "interpretar": [
+     "tree",
+     "phylo",
+     "clima",
+     "coexistencias",
+     "primatologia",
+     "constructor"
+    ],
+    "investigar": [
+     "revisiones",
+     "genomica",
+     "paleoproteomica",
+     "datacion",
+     "debates",
+     "estratigrafia",
+     "tafonomia",
+     "introgresion",
+     "holotipos",
+     "dispersal"
+    ],
+    "aprender": [
+     "aula",
+     "recursos",
+     "itinerarios",
+     "socratico"
+    ]
+   },
+   "totalVistasEnChips": 31,
+   "items": {
+    "timeline": true,
+    "tree": true,
+    "phylo": true,
+    "contexto": true,
+    "clima": true,
+    "paleoecologia": true,
+    "continentes": true,
+    "africa": true,
+    "america": true,
+    "asia": true,
+    "europe": true,
+    "map": true,
+    "yacimientos": true,
+    "debates": true,
+    "socratico": true,
+    "estratigrafia": true,
+    "tafonomia": true,
+    "introgresion": true,
+    "genomica": true,
+    "paleoproteomica": true,
+    "holotipos": true,
+    "coexistencias": true,
+    "revisiones": true,
+    "dispersal": true,
+    "constructor": true,
+    "datacion": true,
+    "primatologia": true,
+    "aula": true,
+    "recursos": true,
+    "itinerarios": true,
+    "biogeo": true
+   },
+   "ok": true,
+   "ms": 7170,
+   "excepcionesPagina": [],
+   "erroresConsola": 15,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 15,
+   "localesFallidas": []
+  },
+  "buscador.barra": {
+   "paso": "buscador.barra",
+   "visible": true,
+   "atajoBarra": "searchInput",
+   "resultado": {
+    "modalBusqueda": false,
+    "itemsCronologiaVisibles": 8,
+    "contador": "8 / 50 registros"
+   },
+   "items": {
+    "atajo": true,
+    "filtra": true
+   },
+   "ok": true,
+   "ms": 5342,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "buscador.intro": {
+   "paso": "buscador.intro",
+   "items": {
+    "una coincidencia abre la ficha": true,
+    "varias abren la búsqueda global": true,
+    "con el término escrito": true,
+    "búsqueda global con título visible": true
+   },
+   "medidas": {
+    "r1": {
+     "ficha": true,
+     "titulo": "Au. afarensis"
+    },
+    "r2": {
+     "modal": true,
+     "termino": "homo",
+     "resultados": 18,
+     "titulo": "Buscar en todo el atlas",
+     "tituloVisible": true
+    }
+   },
+   "ok": true,
+   "ms": 10722,
+   "excepcionesPagina": [],
+   "erroresConsola": 12,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 12,
+   "localesFallidas": []
+  },
+  "busqueda.global": {
+   "paso": "busqueda.global",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "gsInput",
+    "texto": 218
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "resultados": 3
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "gsOpenBtn.pb-a11y-btn",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "gsOpenBtn[openGlobalSearch].pb-a11y-btn",
+   "disparador": "gsOpenBtn[openGlobalSearch].pb-a11y-btn",
+   "focoVuelve": true,
+   "ms": 10401,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "cls": {
+   "paso": "cls",
+   "medidas": {
+    "carga": 0.012,
+    "aula": 0,
+    "debates": 0,
+    "socratico": 0.001,
+    "estratigrafia": 0,
+    "revisiones": 0,
+    "constructor": 0,
+    "datacion": 0.001,
+    "primatologia": 0,
+    "coexistencias": 0.011,
+    "africa": 0,
+    "tree": 0
+   },
+   "items": {
+    "carga < 0,1": true,
+    "aula < 0,1": true,
+    "debates < 0,1": true,
+    "socratico < 0,1": true,
+    "estratigrafia < 0,1": true,
+    "revisiones < 0,1": true,
+    "constructor < 0,1": true,
+    "datacion < 0,1": true,
+    "primatologia < 0,1": true,
+    "coexistencias < 0,1": true,
+    "africa < 0,1": true,
+    "tree < 0,1": true
+   },
+   "ok": true,
+   "ms": 70785,
+   "excepcionesPagina": [],
+   "erroresConsola": 101,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 101,
+   "localesFallidas": []
+  },
+  "comparar": {
+   "paso": "comparar",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "compareModal-title",
+    "texto": 3660
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "contador": "3 / 6 seleccionadas"
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openCompare].fab",
+   "disparador": "button[openCompare].fab",
+   "focoVuelve": true,
+   "ms": 18492,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "constructor": {
+   "paso": "constructor",
+   "nodosSvg": 136,
+   "items": {
+    "anade": false
+   },
+   "ok": true,
+   "ms": 11395,
+   "excepcionesPagina": [],
+   "erroresConsola": 9,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 9,
+   "localesFallidas": []
+  },
+  "daltonismo": {
+   "paso": "daltonismo",
+   "items": {
+    "normal": true,
+    "deuteranopia": true,
+    "protanopia": true,
+    "achromatopsia": true,
+    "highcontrast": true
+   },
+   "estados": {
+    "normal": "pb-v74-font-100||none|none||",
+    "deuteranopia": "pb-v74-font-100|pb-v74-color-deuteranopia|none|none||",
+    "protanopia": "pb-v74-font-100|pb-v74-color-protanopia|none|none||",
+    "achromatopsia": "pb-v74-font-100|pb-v74-color-achromatopsia|none|none||",
+    "highcontrast": "pb-v74-font-100 pb-v74-high-contrast||none|none||"
+   },
+   "ok": true,
+   "ms": 9869,
+   "excepcionesPagina": [],
+   "erroresConsola": 2,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 2,
+   "localesFallidas": []
+  },
+  "datacion": {
+   "paso": "datacion",
+   "cambiaTexto": true,
+   "ok": true,
+   "ms": 13251,
+   "excepcionesPagina": [],
+   "erroresConsola": 15,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 15,
+   "localesFallidas": []
+  },
+  "diagnostico": {
+   "paso": "diagnostico",
+   "informeVisible": true,
+   "dialogos": [],
+   "ok": true,
+   "ms": 7845,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "enlaces.profundos": {
+   "paso": "enlaces.profundos",
+   "items": {
+    "timeline": true,
+    "tree": true,
+    "phylo": true,
+    "contexto": true,
+    "clima": true,
+    "paleoecologia": true,
+    "continentes": true,
+    "africa": true,
+    "america": true,
+    "asia": true,
+    "europe": true,
+    "map": true,
+    "yacimientos": true,
+    "debates": true,
+    "socratico": true,
+    "estratigrafia": true,
+    "tafonomia": true,
+    "introgresion": true,
+    "genomica": true,
+    "paleoproteomica": true,
+    "holotipos": true,
+    "coexistencias": true,
+    "revisiones": true,
+    "dispersal": true,
+    "constructor": true,
+    "datacion": true,
+    "primatologia": true,
+    "aula": true,
+    "recursos": true,
+    "itinerarios": true,
+    "biogeo": true,
+    "posición timeline: título a la vista bajo la barra": true,
+    "posición timeline con #main-content: título a la vista bajo la barra": true,
+    "posición africa: título a la vista bajo la barra": true,
+    "posición africa con #main-content: título a la vista bajo la barra": true,
+    "posición biogeo: título a la vista bajo la barra": true,
+    "posición biogeo con #main-content: título a la vista bajo la barra": true,
+    "posición constructor: título a la vista bajo la barra": true,
+    "posición constructor con #main-content: título a la vista bajo la barra": true
+   },
+   "posicion": {
+    "timeline": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 156
+    },
+    "timeline#main-content": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 87
+    },
+    "africa": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 156
+    },
+    "africa#main-content": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 87
+    },
+    "biogeo": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 156
+    },
+    "biogeo#main-content": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 87
+    },
+    "constructor": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 156
+    },
+    "constructor#main-content": {
+     "activa": true,
+     "entrado": true,
+     "barra": 0,
+     "titulo": 87
+    }
+   },
+   "ok": true,
+   "ms": 160453,
+   "excepcionesPagina": [],
+   "erroresConsola": 32,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 32,
+   "localesFallidas": []
+  },
+  "estadisticas": {
+   "paso": "estadisticas",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "statsModal-title",
+    "texto": 301
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[abrirEstadisticas].fab",
+   "disparador": "button[abrirEstadisticas].fab",
+   "focoVuelve": true,
+   "ms": 7950,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "examen": {
+   "paso": "examen",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "examModal-title",
+    "texto": 269
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "opciones": 4
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[startExam].fab",
+   "disparador": "button[startExam].fab",
+   "focoVuelve": true,
+   "ms": 11207,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "exportar.csv": {
+   "paso": "exportar.csv",
+   "archivo": "paleobot_2026-12-06.csv",
+   "ok": true,
+   "ms": 6288,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "exportar.svg.constructor": {
+   "paso": "exportar.svg.constructor",
+   "archivo": "paleobot-arbol-hipotesis-20261206.svg",
+   "ok": true,
+   "ms": 13963,
+   "excepcionesPagina": [],
+   "erroresConsola": 11,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 11,
+   "localesFallidas": []
+  },
+  "exportar.svg.filogenia": {
+   "paso": "exportar.svg.filogenia",
+   "archivo": "paleobot-cladograma-20261206.svg",
+   "ok": true,
+   "ms": 10902,
+   "excepcionesPagina": [],
+   "erroresConsola": 10,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 10,
+   "localesFallidas": []
+  },
+  "ficha": {
+   "paso": "ficha",
+   "ok": true,
+   "clicError": "TimeoutError: elementHandle.click: Timeout 3000ms exceeded.",
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "button.panel-back-btn",
+    "texto": 20144
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "titulo": "Au. afarensis",
+    "pestanas": [
+     "General",
+     "Anatomía",
+     "Ecología",
+     "Paleogenómica",
+     "Investigación"
+    ],
+    "imgs": 10,
+    "leaflet": true
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "div.species-item",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "div.species-item",
+   "disparador": "div.species-item",
+   "focoVuelve": true,
+   "ms": 15903,
+   "excepcionesPagina": [],
+   "erroresConsola": 22,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 22,
+   "localesFallidas": []
+  },
+  "ficha.lagunas": {
+   "paso": "ficha.lagunas",
+   "ok": true,
+   "clicError": "TimeoutError: elementHandle.click: Timeout 3000ms exceeded.",
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "researchGapModal-title",
+    "texto": 705
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.research-gap-btn",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button.research-gap-btn",
+   "disparador": "button.research-gap-btn",
+   "focoVuelve": true,
+   "ms": 18625,
+   "excepcionesPagina": [],
+   "erroresConsola": 22,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 22,
+   "localesFallidas": []
+  },
+  "ficha.manual": {
+   "paso": "ficha.manual",
+   "items": {
+    "abre": true,
+    "cabecera con nombre, intervalo y estado": true,
+    "volver, ‹ n/50 › y cerrar visibles": true,
+    "imagen principal local": true,
+    "minimapa con alternativa textual": true,
+    "panel lateral en escritorio o pantalla completa en teléfono": true
+   },
+   "medidas": {
+    "ancho": 640,
+    "vw": 1366,
+    "titulo": "Au. afarensis",
+    "intervalo": true,
+    "estado": "Aceptada",
+    "acciones": true,
+    "imgLocal": true,
+    "imgCargada": true,
+    "imagenPrimero": true,
+    "mapaNombre": "Minimapa del yacimiento: África Oriental (Etiopía, Tanzania, Kenia), 11.1°N, 40.6°E",
+    "mapaAlt": "Ubicación del yacimiento: África Oriental (Etiopía, Tanzania, Kenia) · coordenadas 11.1°N, 40.6°E (latitud, longitud). Sin conexión con OpenStreetMap, el fondo es un contorno local de costas (Natural Earth, dominio público)."
+   },
+   "ok": true,
+   "ms": 14085,
+   "excepcionesPagina": [],
+   "erroresConsola": 23,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 23,
+   "localesFallidas": []
+  },
+  "ficha.pestanas": {
+   "paso": "ficha.pestanas",
+   "items": {
+    "General": true,
+    "Anatomía": true,
+    "Ecología": true,
+    "Paleogenómica": true,
+    "Investigación": true
+   },
+   "flechaDerecha": "tab-anat.tab-item",
+   "ok": true,
+   "ms": 14866,
+   "excepcionesPagina": [],
+   "erroresConsola": 22,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 22,
+   "localesFallidas": []
+  },
+  "filtros.clado": {
+   "paso": "filtros.clado",
+   "antes": 50,
+   "homo": 26,
+   "homo2Ma": 3,
+   "trasLimpiar": 50,
+   "items": {
+    "clado": true,
+    "tiempo": true,
+    "limpiar": true
+   },
+   "ok": true,
+   "ms": 11227,
+   "excepcionesPagina": [],
+   "erroresConsola": 5,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 5,
+   "localesFallidas": []
+  },
+  "flotantes.tapan": {
+   "paso": "flotantes.tapan",
+   "medidas": {
+    "timeline": 0,
+    "phylo": 0,
+    "paleoecologia": 0,
+    "tafonomia": 0,
+    "paleoproteomica": 0,
+    "continentes": 0,
+    "bibliografia": 0
+   },
+   "items": {
+    "timeline: ningún fijo tapa texto": true,
+    "phylo: ningún fijo tapa texto": true,
+    "paleoecologia: ningún fijo tapa texto": true,
+    "tafonomia: ningún fijo tapa texto": true,
+    "paleoproteomica: ningún fijo tapa texto": true,
+    "continentes: ningún fijo tapa texto": true,
+    "bibliografía: ningún fijo tapa texto": true
+   },
+   "ok": true,
+   "ms": 48322,
+   "excepcionesPagina": [],
+   "erroresConsola": 39,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 39,
+   "localesFallidas": []
+  },
+  "glosario": {
+   "paso": "glosario",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "glossaryModal-title",
+    "texto": 2229
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "tarjetas": 8
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.pb-v50-tool",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openGlossary].pb-v50-tool",
+   "disparador": "button[openGlossary].pb-v50-tool",
+   "focoVuelve": true,
+   "ms": 9443,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "guia": {
+   "paso": "guia",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "sg-modal-title",
+    "texto": 1766
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openStudentGuide].fab",
+   "disparador": "button[openStudentGuide].fab",
+   "focoVuelve": true,
+   "ms": 9125,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "guia.pestanas": {
+   "paso": "guia.pestanas",
+   "items": {
+    "inicio": true,
+    "vistas": true,
+    "preguntas": true,
+    "glosario": true,
+    "rubrica": true
+   },
+   "ok": true,
+   "ms": 9995,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "imprimir": {
+   "paso": "imprimir",
+   "llamadas": 1,
+   "ok": true,
+   "ms": 5619,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "itinerario": {
+   "paso": "itinerario",
+   "cambia": true,
+   "ok": true,
+   "ms": 15573,
+   "excepcionesPagina": [],
+   "erroresConsola": 16,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 16,
+   "localesFallidas": []
+  },
+  "lightbox": {
+   "paso": "lightbox",
+   "ok": true,
+   "clicError": "TimeoutError: elementHandle.click: Timeout 3000ms exceeded.",
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "button.lightbox-close-btn",
+    "texto": 1
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.panel-back-btn",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button.panel-back-btn",
+   "disparador": "button.panel-back-btn",
+   "focoVuelve": true,
+   "ms": 18836,
+   "excepcionesPagina": [],
+   "erroresConsola": 22,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 22,
+   "localesFallidas": []
+  },
+  "mapa.costas": {
+   "paso": "mapa.costas",
+   "items": {
+    "trazado de costas": true,
+    "Dmanisi en tierra": true,
+    "Olduvai en tierra": true,
+    "golfo de Guinea en el mar": true,
+    "Pacífico en el mar": true,
+    "marcador de georgicus en tierra": true
+   },
+   "medidas": {
+    "trazados": 1,
+    "anillos": 129,
+    "dmanisi": true,
+    "olduvai": true,
+    "golfoGuinea": false,
+    "pacifico": false,
+    "marcadorGeorgicus": true
+   },
+   "ok": true,
+   "ms": 5939,
+   "excepcionesPagina": [],
+   "erroresConsola": 2,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 2,
+   "localesFallidas": []
+  },
+  "mapa.lentes": {
+   "paso": "mapa.lentes",
+   "items": {
+    "all": true,
+    "east_africa": true,
+    "south_africa": true,
+    "mediterranean": true,
+    "asia_pacific": true
+   },
+   "ok": true,
+   "ms": 26085,
+   "excepcionesPagina": [],
+   "erroresConsola": 4,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 4,
+   "localesFallidas": []
+  },
+  "mapa.yacimiento": {
+   "paso": "mapa.yacimiento",
+   "items": {
+    "[data-map-zoom]": true,
+    "[data-map-layer]": true,
+    "[data-map-toggle]": true
+   },
+   "puntosVisibles": 98,
+   "error": "Error: elementHandle.click: Element is not attached to the DOM",
+   "ok": true,
+   "ms": 12649,
+   "excepcionesPagina": [],
+   "erroresConsola": 5,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 5,
+   "localesFallidas": []
+  },
+  "matriz": {
+   "paso": "matriz",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "matrixModal-title",
+    "texto": 4646
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "filas": 51
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openMatrix].fab",
+   "disparador": "button[openMatrix].fab",
+   "focoVuelve": true,
+   "ms": 8411,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "minimapa.capas": {
+   "paso": "minimapa.capas",
+   "items": {
+    "Mapa": true,
+    "Topográfico": true,
+    "Satélite": true
+   },
+   "leaflet": true,
+   "ok": true,
+   "ms": 14363,
+   "excepcionesPagina": [],
+   "erroresConsola": 40,
+   "violacionesCSP": 6,
+   "cspMuestras": [
+    "PB-CSP img-src https://c.tile.opentopomap.org/6/33/20.png :0",
+    "PB-CSP img-src https://a.tile.opentopomap.org/6/33/21.png :0",
+    "PB-CSP img-src https://b.tile.opentopomap.org/6/32/20.png :0",
+    "PB-CSP img-src https://a.tile.opentopomap.org/6/34/20.png :0",
+    "PB-CSP img-src https://c.tile.opentopomap.org/6/32/21.png :0",
+    "PB-CSP img-src https://b.tile.opentopomap.org/6/34/21.png :0"
+   ],
+   "peticionesExternas": 28,
+   "localesFallidas": []
+  },
+  "modo.clase": {
+   "paso": "modo.clase",
+   "visible": false,
+   "activa": false,
+   "trasSegundoClic": false,
+   "items": {
+    "activa": false,
+    "desactiva": false
+   },
+   "ok": false,
+   "ms": 7450,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "navegacion.teclado": {
+   "paso": "navegacion.teclado",
+   "items": {
+    "map · foco en el chip": true,
+    "map · aria-current": true,
+    "map · vista activa": true,
+    "tree · foco en el chip": true,
+    "tree · aria-current": true,
+    "tree · vista activa": true,
+    "datacion · foco en el chip": true,
+    "datacion · aria-current": true,
+    "datacion · vista activa": true,
+    "aula · foco en el chip": true,
+    "aula · aria-current": true,
+    "aula · vista activa": true
+   },
+   "focos": {
+    "map": {
+     "foco": "map",
+     "actual": "page",
+     "activa": true
+    },
+    "tree": {
+     "foco": "tree",
+     "actual": "page",
+     "activa": true
+    },
+    "datacion": {
+     "foco": "datacion",
+     "actual": "page",
+     "activa": true
+    },
+    "aula": {
+     "foco": "aula",
+     "actual": "page",
+     "activa": true
+    }
+   },
+   "ok": true,
+   "ms": 13555,
+   "excepcionesPagina": [],
+   "erroresConsola": 28,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 28,
+   "localesFallidas": []
+  },
+  "nivel": {
+   "paso": "nivel",
+   "universitario": 11,
+   "basico": 11,
+   "valorBasico": "basico",
+   "doctorado": 11,
+   "ok": true,
+   "ms": 7437,
+   "excepcionesPagina": [],
+   "erroresConsola": 2,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 2,
+   "localesFallidas": []
+  },
+  "paleolab": {
+   "paso": "paleolab",
+   "ok": true,
+   "clicError": "TimeoutError: elementHandle.click: Timeout 3000ms exceeded.",
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "splSearch",
+    "texto": 3668
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.pb-landing-index-link",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openPaleoLab].pb-landing-index-link",
+   "disparador": "button[openPaleoLab].pb-landing-index-link",
+   "focoVuelve": true,
+   "ms": 12031,
+   "excepcionesPagina": [],
+   "erroresConsola": 4,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 4,
+   "localesFallidas": []
+  },
+  "panel.lectura": {
+   "paso": "panel.lectura",
+   "items": {
+    "abrir con clic: posición de lectura conservada (±4 px)": true,
+    "cerrar con Escape: posición de lectura conservada (±4 px)": true,
+    "cerrar con «Cerrar»: posición de lectura conservada (±4 px)": true,
+    "foco devuelto a «Vistas»: posición de lectura conservada (±4 px)": true,
+    "glosario y volver: posición de lectura conservada (±4 px)": true
+   },
+   "medidas": {
+    "inicio": 5980,
+    "abrir con clic": 5980,
+    "cerrar con Escape": 5980,
+    "cerrar con «Cerrar»": 5980,
+    "foco devuelto a «Vistas»": 5980,
+    "glosario y volver": 5980
+   },
+   "ok": true,
+   "ms": 20917,
+   "excepcionesPagina": [],
+   "erroresConsola": 4,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 4,
+   "localesFallidas": []
+  },
+  "portada.bloque": {
+   "paso": "portada.bloque",
+   "error": "TimeoutError: page.click: Timeout 3000ms exceeded.",
+   "herramientas": [
+    "Cronología →",
+    "Árbol de consenso →",
+    "Filogenia →",
+    "Coexistencias →",
+    "Holotipos →",
+    "Revisiones →",
+    "Primatología →"
+   ],
+   "ok": true,
+   "ms": 12279,
+   "excepcionesPagina": [],
+   "erroresConsola": 0,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 0,
+   "localesFallidas": []
+  },
+  "portada.indice": {
+   "paso": "portada.indice",
+   "enlaces": 32,
+   "destinos": [
+    "timeline|Cronología",
+    "tree|Árbol de consenso",
+    "phylo|Filogenia",
+    "coexistencias|Coexistencias",
+    "holotipos|Holotipos",
+    "revisiones|Revisiones",
+    "primatologia|Primatología",
+    "map|Mapa",
+    "continentes|Continentes",
+    "africa|África",
+    "asia|Asia",
+    "europe|Europa",
+    "america|América",
+    "yacimientos|Yacimientos",
+    "biogeo|Biogeografía",
+    "dispersal|Dispersión",
+    "clima|Clima",
+    "contexto|Contexto",
+    "paleoecologia|Paleoecología",
+    "genomica|Paleogenómica",
+    "paleoproteomica|Paleoproteómica\nNUEVO",
+    "datacion|Datación",
+    "estratigrafia|Estratigrafía",
+    "tafonomia|Tafonomía",
+    "introgresion|Introgresión",
+    "constructor|Constructor\nNUEVO",
+    "debates|Debates",
+    "socratico|Socrático",
+    "aula|Aula",
+    "recursos|Recursos",
+    "itinerarios|Itinerarios",
+    "|PaleoLab 50\nNUEVO"
+   ],
+   "ok": true,
+   "ms": 3119,
+   "excepcionesPagina": [],
+   "erroresConsola": 0,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 0,
+   "localesFallidas": []
+  },
+  "presentacion": {
+   "paso": "presentacion",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "button.pres-floating-back",
+    "texto": 1611
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "extra": {
+    "avanzaConFlecha": true
+   },
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button[openPresentation].fab",
+   "disparador": "button[openPresentation].fab",
+   "focoVuelve": true,
+   "ms": 10474,
+   "excepcionesPagina": [],
+   "erroresConsola": 5,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 5,
+   "localesFallidas": []
+  },
+  "presentacion.ampliarMapa": {
+   "paso": "presentacion.ampliarMapa",
+   "ok": true,
+   "clicError": "TimeoutError: elementHandle.click: Timeout 3000ms exceeded.",
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "button.pres-map-floating-back",
+    "texto": 1186
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "div.pres-map-mini",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "div.pres-map-mini",
+   "disparador": "div.pres-map-mini",
+   "focoVuelve": true,
+   "ms": 13462,
+   "excepcionesPagina": [],
+   "erroresConsola": 7,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 7,
+   "localesFallidas": []
+  },
+  "presentacion.controles": {
+   "paso": "presentacion.controles",
+   "items": {
+    "soloCC": true,
+    "auto": true
+   },
+   "ok": true,
+   "ms": 10020,
+   "excepcionesPagina": [],
+   "erroresConsola": 7,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 7,
+   "localesFallidas": []
+  },
+  "recortes.vistas": {
+   "paso": "recortes.vistas",
+   "items": {
+    "timeline: nada recortado sin región desplazable": true,
+    "tree: nada recortado sin región desplazable": true,
+    "phylo: nada recortado sin región desplazable": true,
+    "contexto: nada recortado sin región desplazable": true,
+    "clima: nada recortado sin región desplazable": true,
+    "paleoecologia: nada recortado sin región desplazable": true,
+    "continentes: nada recortado sin región desplazable": true,
+    "africa: nada recortado sin región desplazable": true,
+    "america: nada recortado sin región desplazable": true,
+    "asia: nada recortado sin región desplazable": true,
+    "europe: nada recortado sin región desplazable": true,
+    "map: nada recortado sin región desplazable": true,
+    "yacimientos: nada recortado sin región desplazable": true,
+    "debates: nada recortado sin región desplazable": true,
+    "socratico: nada recortado sin región desplazable": true,
+    "estratigrafia: nada recortado sin región desplazable": true,
+    "tafonomia: nada recortado sin región desplazable": true,
+    "introgresion: nada recortado sin región desplazable": true,
+    "genomica: nada recortado sin región desplazable": true,
+    "paleoproteomica: nada recortado sin región desplazable": true,
+    "holotipos: nada recortado sin región desplazable": true,
+    "coexistencias: nada recortado sin región desplazable": true,
+    "revisiones: nada recortado sin región desplazable": true,
+    "dispersal: nada recortado sin región desplazable": true,
+    "constructor: nada recortado sin región desplazable": true,
+    "datacion: nada recortado sin región desplazable": true,
+    "primatologia: nada recortado sin región desplazable": true,
+    "aula: nada recortado sin región desplazable": true,
+    "recursos: nada recortado sin región desplazable": true,
+    "itinerarios: nada recortado sin región desplazable": true,
+    "biogeo: nada recortado sin región desplazable": true
+   },
+   "medidas": {
+    "timeline": {
+     "recortados": 0,
+     "ej": []
+    },
+    "tree": {
+     "recortados": 0,
+     "ej": []
+    },
+    "phylo": {
+     "recortados": 0,
+     "ej": []
+    },
+    "contexto": {
+     "recortados": 0,
+     "ej": []
+    },
+    "clima": {
+     "recortados": 0,
+     "ej": []
+    },
+    "paleoecologia": {
+     "recortados": 0,
+     "ej": []
+    },
+    "continentes": {
+     "recortados": 0,
+     "ej": []
+    },
+    "africa": {
+     "recortados": 0,
+     "ej": []
+    },
+    "america": {
+     "recortados": 0,
+     "ej": []
+    },
+    "asia": {
+     "recortados": 0,
+     "ej": []
+    },
+    "europe": {
+     "recortados": 0,
+     "ej": []
+    },
+    "map": {
+     "recortados": 0,
+     "ej": []
+    },
+    "yacimientos": {
+     "recortados": 0,
+     "ej": []
+    },
+    "debates": {
+     "recortados": 0,
+     "ej": []
+    },
+    "socratico": {
+     "recortados": 0,
+     "ej": []
+    },
+    "estratigrafia": {
+     "recortados": 0,
+     "ej": []
+    },
+    "tafonomia": {
+     "recortados": 0,
+     "ej": []
+    },
+    "introgresion": {
+     "recortados": 0,
+     "ej": []
+    },
+    "genomica": {
+     "recortados": 0,
+     "ej": []
+    },
+    "paleoproteomica": {
+     "recortados": 0,
+     "ej": []
+    },
+    "holotipos": {
+     "recortados": 0,
+     "ej": []
+    },
+    "coexistencias": {
+     "recortados": 0,
+     "ej": []
+    },
+    "revisiones": {
+     "recortados": 0,
+     "ej": []
+    },
+    "dispersal": {
+     "recortados": 0,
+     "ej": []
+    },
+    "constructor": {
+     "recortados": 0,
+     "ej": []
+    },
+    "datacion": {
+     "recortados": 0,
+     "ej": []
+    },
+    "primatologia": {
+     "recortados": 0,
+     "ej": []
+    },
+    "aula": {
+     "recortados": 0,
+     "ej": []
+    },
+    "recursos": {
+     "recortados": 0,
+     "ej": []
+    },
+    "itinerarios": {
+     "recortados": 0,
+     "ej": []
+    },
+    "biogeo": {
+     "recortados": 0,
+     "ej": []
+    }
+   },
+   "ok": true,
+   "ms": 189622,
+   "excepcionesPagina": [],
+   "erroresConsola": 195,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 195,
+   "localesFallidas": []
+  },
+  "recursos.copiarEnlace": {
+   "paso": "recursos.copiarEnlace",
+   "copiado": [
+    "https://sketchfab.com/MUVHN/collections/human-evolution-collection-from-the-muvhn-1a2243edab284e3a8296be2fb9851c66"
+   ],
+   "rotuloCambia": true,
+   "ok": true,
+   "ms": 12367,
+   "excepcionesPagina": [],
+   "erroresConsola": 17,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 17,
+   "localesFallidas": []
+  },
+  "recursos.filtros": {
+   "paso": "recursos.filtros",
+   "items": {
+    "all": true,
+    "3D": true,
+    "Primatología": true,
+    "Tecnología": true,
+    "Investigación": true,
+    "Divulgación": true,
+    "Perspectiva crítica": true
+   },
+   "visibles": {
+    "all": 8,
+    "3D": 2,
+    "Primatología": 1,
+    "Tecnología": 1,
+    "Investigación": 2,
+    "Divulgación": 1,
+    "Perspectiva crítica": 1
+   },
+   "ok": true,
+   "ms": 36217,
+   "excepcionesPagina": [],
+   "erroresConsola": 17,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 17,
+   "localesFallidas": []
+  },
+  "regiones.foco": {
+   "paso": "regiones.foco",
+   "medidas": {
+    "clima": {
+     "desplazables": 1,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "contexto": {
+     "desplazables": 1,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "coexistencias": {
+     "desplazables": 1,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "primatologia": {
+     "desplazables": 0,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "aula": {
+     "desplazables": 2,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "constructor": {
+     "desplazables": 3,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "paleoecologia": {
+     "desplazables": 1,
+     "sinFoco": 0,
+     "sinNombre": 0
+    },
+    "climaScrollLeft": 240
+   },
+   "items": {
+    "clima: regiones con foco y nombre": true,
+    "contexto: regiones con foco y nombre": true,
+    "coexistencias: regiones con foco y nombre": true,
+    "primatologia: regiones con foco y nombre": true,
+    "aula: regiones con foco y nombre": true,
+    "constructor: regiones con foco y nombre": true,
+    "paleoecologia: regiones con foco y nombre": true,
+    "clima: flecha derecha desplaza el gráfico enfocado": true
+   },
+   "ok": true,
+   "ms": 64548,
+   "excepcionesPagina": [],
+   "erroresConsola": 62,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 62,
+   "localesFallidas": []
+  },
+  "salto.destino": {
+   "paso": "salto.destino",
+   "items": {
+    "barra arriba (0 ±2 px)": true,
+    "consulta justo bajo la franja (±8 px)": true,
+    "sin resto de portada a la vista": true,
+    "foco en la navegación del atlas": true
+   },
+   "medidas": {
+    "enlace": "Saltar al contenido principal",
+    "barra": 0,
+    "franjaAlto": 56,
+    "consulta": 56,
+    "portadaVisibleHasta": -44,
+    "foco": "pbBarraVistasBoton",
+    "focoEnBarra": true
+   },
+   "ok": true,
+   "ms": 10230,
+   "excepcionesPagina": [],
+   "erroresConsola": 2,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 2,
+   "localesFallidas": []
+  },
+  "simulador": {
+   "paso": "simulador",
+   "excepciones": [],
+   "excepcionesPlay": [],
+   "ok": true,
+   "ms": 13501,
+   "excepcionesPagina": [],
+   "erroresConsola": 19,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 19,
+   "localesFallidas": []
+  },
+  "sinjs": {
+   "paso": "sinjs",
+   "medidas": {
+    "h1": 1,
+    "enlaces": [
+     "../ligera/index.html",
+     "../dea/"
+    ],
+    "bodyVisible": true
+   },
+   "items": {
+    "un solo h1 visible": true,
+    "enlace a la consulta ligera": true,
+    "enlace a la entrada DEA": true,
+    "página visible sin JavaScript": true
+   },
+   "ok": true,
+   "ms": 6850,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "sintesis": {
+   "paso": "sintesis",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "button.close-modal",
+    "texto": 948
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "pb-ssm-fab.fab",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "pb-ssm-fab[openSessionSynthesis].fab",
+   "disparador": "pb-ssm-fab[openSessionSynthesis].fab",
+   "focoVuelve": true,
+   "ms": 9990,
+   "excepcionesPagina": [],
+   "erroresConsola": 1,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 1,
+   "localesFallidas": []
+  },
+  "socratico": {
+   "paso": "socratico",
+   "ok": true,
+   "abierto": {
+    "existe": true,
+    "visible": true,
+    "activa": true,
+    "ariaHidden": "false",
+    "ariaHiddenEfectivo": false,
+    "focoDentro": true,
+    "foco": "socraticCloseBtn.socratic-close",
+    "texto": 790
+   },
+   "abre": true,
+   "focoEntra": true,
+   "ariaHiddenAbierto": false,
+   "tabFuera": 0,
+   "trasEscape": {
+    "existe": true,
+    "visible": false,
+    "activa": false,
+    "ariaHidden": "true",
+    "ariaHiddenEfectivo": true,
+    "focoDentro": false,
+    "foco": "button.socratic-toggle-btn",
+    "texto": 0
+   },
+   "cierraConEscape": true,
+   "focoTrasCerrar": "button.socratic-toggle-btn",
+   "disparador": "button.socratic-toggle-btn",
+   "focoVuelve": true,
+   "ms": 14895,
+   "excepcionesPagina": [],
+   "erroresConsola": 17,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 17,
+   "localesFallidas": []
+  },
+  "tafonomia": {
+   "paso": "tafonomia",
+   "valor": "62",
+   "items": {
+    "deslizador": true
+   },
+   "ok": true,
+   "ms": 12480,
+   "excepcionesPagina": [],
+   "erroresConsola": 14,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 14,
+   "localesFallidas": []
+  },
+  "vista.posicion": {
+   "paso": "vista.posicion",
+   "items": {
+    "timeline · barra arriba": true,
+    "timeline · título en el primer tercio": true,
+    "timeline · primer dato en el primer pantallazo": true,
+    "map · barra arriba": true,
+    "map · título en el primer tercio": true,
+    "map · primer dato en el primer pantallazo": true,
+    "africa · barra arriba": true,
+    "africa · título en el primer tercio": true,
+    "africa · primer dato en el primer pantallazo": true
+   },
+   "medidas": {
+    "timeline": {
+     "alto": 800,
+     "barra": 0,
+     "titulo": 156,
+     "dato": 478,
+     "activa": true
+    },
+    "map": {
+     "alto": 800,
+     "barra": 0,
+     "titulo": 156,
+     "dato": 601,
+     "activa": true
+    },
+    "africa": {
+     "alto": 800,
+     "barra": 0,
+     "titulo": 156,
+     "dato": 745,
+     "activa": true
+    }
+   },
+   "ok": true,
+   "ms": 26610,
+   "excepcionesPagina": [],
+   "erroresConsola": 8,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 8,
+   "localesFallidas": []
+  },
+  "volver": {
+   "paso": "volver",
+   "visible": false,
+   "vista": "view-timeline",
+   "ok": true,
+   "ms": 15052,
+   "excepcionesPagina": [],
+   "erroresConsola": 7,
+   "violacionesCSP": 0,
+   "cspMuestras": [],
+   "peticionesExternas": 7,
+   "localesFallidas": []
+  }
+ },
+ "vistasMeta": {
+  "paso": "vistas",
+  "ok": true,
+  "entrar": {
+   "paso": "entrar",
+   "entrado": true,
+   "foco": "main-content",
+   "ok": true
+  },
+  "mutacionesReposo3s": 1024,
+  "reposo": {
+   "mutaciones5s": 6,
+   "porSegundo": 1.2,
+   "principales": [
+    [
+     "pb-v74-font-100:attributes:data-paleobot-wcag22-a11y",
+     2
+    ],
+    [
+     "pb-didactic-banner pb-banner-exit:attributes:data-dismissed",
+     1
+    ],
+    [
+     "pb-didactic-banner pb-banner-exit:attributes:class",
+     1
+    ],
+    [
+     "pb-v74-font-100:attributes:data-pb-modal-state",
+     1
+    ],
+    [
+     "view-timeline:childList:",
+     1
+    ]
+   ]
+  },
+  "barra": {
+   "alto": 56
+  },
+  "localesFallidas": [],
+  "ms": 224974,
+  "excepcionesPagina": [],
+  "erroresConsola": 188,
+  "violacionesCSP": 0,
+  "cspMuestras": [],
+  "peticionesExternas": 188
+ },
+ "red": {
+  "localesFallidas": [],
+  "externasTotales": 1176
+ },
+ "duracionMs": 787033,
+ "violacionesCSP": 6,
+ "resumen": {
+  "violacionesCSP": 6,
+  "vistasOk": 31,
+  "vistas": 31,
+  "funcionesOk": 58,
+  "funciones": 60
+ }
+}

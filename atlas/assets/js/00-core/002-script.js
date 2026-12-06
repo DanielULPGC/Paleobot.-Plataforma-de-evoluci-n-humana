@@ -8584,7 +8584,7 @@ function renderTimeBoxedLearningPath(sp, expert = getSpeciesExpert(sp)) {
       goal: 'Entender la ficha sin perderse.',
       steps: [
         'Lea “Lectura clara”: cuándo, dónde y cuidado principal.',
-        'Mire una imagen y di qué tipo de documento es: fósil, reconstrucción o mapa.',
+        'Mire una imagen y diga qué tipo de documento es: fósil, reconstrucción o mapa.',
         `Escriba una frase: “${sp.nombre} se sitúa en…”`
       ],
       product: 'Producto: una frase correcta + una duda.'
@@ -9056,7 +9056,7 @@ const VIEW_HERO_META = {
   america: { kicker: 'Poblamiento reciente', badge: 'Dispersión sapiens', question: 'La utilidad de América es enseñar cómo se prueba una llegada humana temprana sin inventar nuevos linajes locales.', steps: ['Distingue taxón y dispersión.', 'Compare pre-Clovis y Clovis.', 'Evalúa cada caso con el semáforo de consenso.'], pills: ['Homo sapiens', 'Pre-Clovis', 'Rutas y evidencias'] },
   yacimientos: { kicker: 'Método arqueológico', badge: 'Trabajo con evidencia', question: 'Esta vista enseña a pensar desde el sitio, la estratigrafía y la datación, no solo desde el nombre de la especie.', steps: ['Lea primero el valor metodológico.', 'Comprueba estratigrafía y técnicas.', 'Relaciona taxones y contexto.'], pills: ['Sitios y capas', 'Datación', 'Investigación guiada'] },
   tree: { kicker: 'Filogenia básica', badge: 'Interpretación inicial', question: 'Funciona mejor como puerta de entrada a las relaciones evolutivas antes de pasar a debates cladísticos más finos.', steps: ['Siga ramas principales.', 'Reconoce grupos mayores.', 'Abra fichas para matizar excepciones.'], pills: ['Clados principales', 'Lectura rápida', 'Buena para aula'] },
-  phylo: { kicker: 'Hipótesis relacionales', badge: 'Nivel medio-avanzado', question: 'Aquí importa menos memorizar especies y más comprender afinidades, discontinuidades y nodos inciertos.', steps: ['Lea de izquierda a derecha.', 'Fíjate en ramas y agrupaciones.', 'Interpreta la incertidumbre como parte del análisis.'], pills: ['Razonamiento filogenético', 'Lectura comparada', 'Más analítica'] },
+  phylo: { kicker: 'Hipótesis relacionales', badge: 'Nivel medio-avanzado', question: 'Aquí importa menos memorizar especies y más comprender afinidades, discontinuidades y nodos inciertos.', steps: ['Lea de izquierda a derecha.', 'Fíjese en ramas y agrupaciones.', 'Interpreta la incertidumbre como parte del análisis.'], pills: ['Razonamiento filogenético', 'Lectura comparada', 'Más analítica'] },
   biogeo: { kicker: 'Espacio y tiempo', badge: 'Relación de escalas', question: 'La utilidad didáctica está en relacionar distribución, cronología y persistencia regional.', steps: ['Cruza región y edad.', 'Busque continuidades y vacíos.', 'Relaciona expansión y aislamiento.'], pills: ['Biogeografía', 'Secuencias regionales', 'Lectura histórica'] },
   contexto: { kicker: 'Pensamiento sistémico', badge: 'Relación ambiente-evolución', question: 'Esta vista es clave para explicar que los taxones no son islas: responden a clima, tectónica y paisaje.', steps: ['Sitúa el evento ambiental.', 'Cruza con taxones visibles.', 'Explica la respuesta evolutiva con cautela.'], pills: ['Clima y geología', 'Presiones ambientales', 'Lectura integrada'] },
   clima: { kicker: 'Paleoambiente', badge: 'Lectura de proxies', question: 'No la leas como gráfico aislado: úsala para enmarcar taxones, coexistencias y cambios de fondo.', steps: ['Elija escala temporal.', 'Observe eventos clave.', 'Cruza con especies filtradas.'], pills: ['Series climáticas', 'Eventos', 'Filtro temporal'] },
@@ -9074,7 +9074,7 @@ const VIEW_HERO_META = {
   constructor:   { kicker: 'Aprender construyendo',  badge: 'Práctica guiada',        question: 'Esta vista funciona mejor si el usuario entiende antes que un árbol es una hipótesis justificable, no un dibujo libre.',                                                                              steps: ['Seleccione pocos taxones al inicio.', 'Conecta ramas con criterio.', 'Compare su resultado con hipótesis publicadas.'],                                                            pills: ['Trabajo activo', 'Hipótesis', 'Cladística aplicada'] },
   /* ── Vistas de la familia investigar — añadidas v33 ───────── */
   estratigrafia: { kicker: 'Registro fósil en capas', badge: 'Método estratigráfico',   question: 'Un perfil estratigráfico no es un dibujo de capas: es un argumento temporal. Léelo como si cada estrato fuera una oración en una historia que puede tener páginas arrancadas.',                   steps: ['Elija un yacimiento y observe el perfil completo.', 'Active el Modo inferencia y razona el orden antes de revelar edades.', 'Relaciona la litología y la fauna con el método de datación aplicado.'], pills: ['Yacimientos clave', 'Modo inferencia', 'Datación integrada', 'Pensamiento temporal'] },
-  tafonomia:     { kicker: 'Epistemología del fósil', badge: 'Sesgo y preservación',    question: 'El registro fósil no es una fotografía del pasado: es lo que sobrevivió a un filtro tafonómico. Manipula las variables y pregunta qué inferencias serían válidas con ese registro.',                steps: ['Ajuste las condiciones de preservación.', 'Observe qué elementos esqueléticos sobreviven.', 'Formule qué conclusiones serían válidas y cuáles no con ese registro.'],                  pills: ['Sesgo de muestreo', 'Supervivencia esquelética', 'Metacognición científica'] },
+  tafonomia:     { kicker: 'Epistemología del fósil', badge: 'Sesgo y preservación',    question: 'El registro fósil no es una fotografía del pasado: es lo que sobrevivió a un filtro tafonómico. Manipule las variables y pregúntese qué inferencias serían válidas con ese registro.',                steps: ['Ajuste las condiciones de preservación.', 'Observe qué elementos esqueléticos sobreviven.', 'Formule qué conclusiones serían válidas y cuáles no con ese registro.'],                  pills: ['Sesgo de muestreo', 'Supervivencia esquelética', 'Metacognición científica'] },
   introgresion:  { kicker: 'Genómica de la mezcla',  badge: 'Flujo génico documentado', question: 'La introgresión arcaica no es una anomalía: es parte de la historia evolutiva de Homo sapiens. Cada flecha del diagrama representa un hallazgo con DOI publicado, no una especulación.',         steps: ['Pulse cada evento para leer su evidencia.', 'Distingue certeza (porcentaje documentado) de incertidumbre (PROVISIONAL).', 'Relaciona el rasgo adaptativo con el contexto ecológico del receptor.'], pills: ['ADN antiguo', 'Rasgos adaptativos', 'Evidencia documentada', 'Flujo génico'] }
 };
 
@@ -18899,7 +18899,7 @@ function builderSelectNode(id) {
   if (!treeBuilderState.selected) {
     treeBuilderState.selected = id;
     const sp = DB_INDEX[id];
-    _builderMsg(sp ? `Origen: ${shortTaxonName(sp.nombre)}. Ahora haz clic en el nodo destino.` : '');
+    _builderMsg(sp ? `Origen: ${shortTaxonName(sp.nombre)}. Ahora pulse el nodo de destino.` : '');
   } else if (treeBuilderState.selected !== id) {
     const key = edgeKey(treeBuilderState.selected, id);
     const exists = treeBuilderState.edges.some(e => e.key === key);

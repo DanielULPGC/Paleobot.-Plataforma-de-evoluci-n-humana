@@ -87,6 +87,22 @@ async function abrir(browser, o = {}) {
     javaScriptEnabled: o.js !== false, reducedMotion: o.reducido ? 'reduce' : 'no-preference',
     hasTouch: !!o.tactil, isMobile: !!o.movil, acceptDownloads: true,
   });
+  // 06-12-2026: desde el 03-12 el atlas arranca en «Nivel Básico», que desactiva a propósito las vistas avanzadas.
+  // `o.nivel` (o PB_NIVEL, o --nivel) fija el selector como lo haría la persona (valor + evento «change») al
+  // terminar la carga, para medir en un nivel concreto; la línea base de PB-GH-11 se midió en «doctorado».
+  const nivel = o.nivel || process.env.PB_NIVEL || arg('--nivel');
+  if (nivel) {
+    await ctx.addInitScript((nv) => {
+      window.addEventListener('load', () => {
+        let n = 0;
+        const t = setInterval(() => {
+          const sel = document.getElementById('nivelEducativo');
+          if (sel || ++n > 40) clearInterval(t);
+          if (sel && sel.value !== nv) { sel.value = nv; sel.dispatchEvent(new Event('change', { bubbles: true })); }
+        }, 100);
+      });
+    }, nivel);
+  }
   if (o.almacen === false) {
     await ctx.addInitScript(() => {
       const thrower = { get() { throw new DOMException('bloqueado', 'SecurityError'); } };

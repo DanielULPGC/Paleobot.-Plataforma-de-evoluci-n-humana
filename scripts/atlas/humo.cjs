@@ -3,9 +3,10 @@
 // (página recién cargada, almacenamiento vacío) para que el resultado no dependa del orden ni de la anterior.
 //
 // Uso:
-//   node scripts/atlas/humo.cjs [--base URL] [--vp escritorio|telefono|tableta] [--sin-terceros]
+//   node scripts/atlas/humo.cjs [--base URL] [--vp escritorio|telefono|tableta] [--sin-terceros] [--nivel basico|universitario|doctorado]
 //        [--salida humo.json] [--paralelo 2] [--solo f1,f2] [--sin-vistas]
 //   node scripts/atlas/humo.cjs --comparar A.json B.json [--inestables inestables.json] [--inventario 02_inventario.json]
+//        [--decisiones retiradas_por_decision.json]
 // --comparar lista PÉRDIDAS (vista que deja de pintarse o de activarse, encabezado que desaparece, función o
 // elemento de función que deja de responder, diálogo que deja de abrir o empeora en foco/Escape/aria-hidden,
 // recurso local que deja de cargar), MEJORAS (lo inverso) y OTRAS diferencias; sale con código 1 si hay pérdidas.
@@ -25,7 +26,10 @@ const CAMPOS_DIALOGO = ['abre', 'focoEntra', 'cierraConEscape', 'focoVuelve'];
 // tipográficos admitidos (flechas, ✓, ✗, ✕) no se retiran. Se aplica igual a A y a B y al inventario.
 const PICTO = /(?:\p{Extended_Pictographic}|[\u{1F1E6}-\u{1F1FF}])(?:\uFE0F|\u20E3|\u200D\p{Extended_Pictographic}|[\u{1F3FB}-\u{1F3FF}])*/gu;
 const ADMITIDO = /^[\u2190-\u21FF\u2713-\u2718\u00B7\u2022\u25E6]$/u;
-function claveEnc(h) { return String(h).replace(PICTO, (m) => (ADMITIDO.test(m) ? m : '')).replace(/\s+/g, ' ').trim().slice(0, 80); }
+// 06-12-2026: tampoco cuentan las tildes, la diéresis ni los signos de apertura (¿ ¡): la corrección ortográfica
+// de la PR n.º 46 cambió «Africa» por «África» sin cambiar el encabezado. La «ñ» se conserva como letra.
+function sinTildes(t) { return t.replace(/ñ/g, '\u0001').replace(/Ñ/g, '\u0002').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u0001/g, 'n').replace(/\u0002/g, 'N').replace(/[¿¡]/g, ''); }
+function claveEnc(h) { return sinTildes(String(h).replace(PICTO, (m) => (ADMITIDO.test(m) ? m : ''))).replace(/\s+/g, ' ').trim().slice(0, 80); }
 
 // ---------- Firma estable (lo único que se compara) ----------
 function firma(R) {
@@ -52,6 +56,13 @@ function comparar(a, b, opts = {}) {
   const clavesInest = new Set(datosInest.claves || []);
   const patrones = (datosInest.patrones || []).map((p) => new RegExp(p));
   const inest = { has: (k) => clavesInest.has(k) || patrones.some((r) => r.test(k)) };
+  // 06-12-2026: --decisiones {claves, patrones, motivo}: lo retirado por decisión de la titular (p. ej., «Modo
+  // clase» y el generador de SA, 26-11-2026) se lista aparte como «retiradas por decisión» y no cuenta como pérdida.
+  const datosDec = opts.decisiones ? JSON.parse(fs.readFileSync(opts.decisiones, 'utf8')) : {};
+  const clavesDec = new Set(datosDec.claves || []);
+  const patronesDec = (datosDec.patrones || []).map((p) => new RegExp(p));
+  const decid = { has: (k) => clavesDec.has(k) || patronesDec.some((r) => r.test(k)) };
+  const retiradasPorDecision = [];
   const fa = firma(A); const fb = firma(B);
   const perdidas = []; const mejoras = []; const otras = []; const inestables = [];
   const claves = [...new Set([...Object.keys(fa), ...Object.keys(fb)])].sort();
@@ -68,6 +79,7 @@ function comparar(a, b, opts = {}) {
     else tipo = 'otra';
     const linea = `${k}: ${x === undefined ? '—' : x} → ${y === undefined ? '—' : y}`;
     if (inest.has(k)) inestables.push(linea);
+    else if (tipo === 'perdida' && decid.has(k)) retiradasPorDecision.push(linea);
     else if (tipo === 'perdida') perdidas.push(linea);
     else if (tipo === 'mejora') mejoras.push(linea);
     else otras.push(linea);
@@ -77,9 +89,9 @@ function comparar(a, b, opts = {}) {
   for (const [k, v] of Object.entries(A.vistas || {})) {
     const w = (B.vistas || {})[k]; if (!v.datos || !w || !w.datos) continue;
     const kt = `vista ${k}: texto alcanzable`; const kc = `vista ${k}: controles visibles`;
-    if (w.datos.texto < v.datos.texto * 0.97) (inest.has(kt) ? inestables : perdidas).push(`${kt}: ${v.datos.texto} → ${w.datos.texto} car.`);
+    if (w.datos.texto < v.datos.texto * 0.97) (inest.has(kt) ? inestables : decid.has(kt) ? retiradasPorDecision : perdidas).push(`${kt}: ${v.datos.texto} → ${w.datos.texto} car.`);
     else if (w.datos.texto > v.datos.texto * 1.03) otras.push(`${kt}: ${v.datos.texto} → ${w.datos.texto} car.`);
-    if (w.datos.controles < v.datos.controles) (inest.has(kc) ? inestables : perdidas).push(`${kc}: ${v.datos.controles} → ${w.datos.controles}`);
+    if (w.datos.controles < v.datos.controles) (inest.has(kc) ? inestables : decid.has(kc) ? retiradasPorDecision : perdidas).push(`${kc}: ${v.datos.controles} → ${w.datos.controles}`);
     // PB-GH-11 (T3): texto alcanzable de la cabecera de vista (hero + tarjeta de Bloom). Solo si ambos lo
     // midieron (la línea base de la T1 no lo tiene: se compara la ejecución «antes» de la T3 con la «después»).
     if (typeof v.datos.textoCabecera === 'number' && typeof w.datos.textoCabecera === 'number') {
@@ -102,7 +114,7 @@ function comparar(a, b, opts = {}) {
       }
     }
   }
-  return { a, b, perdidas, mejoras, otras, inestables, inventarioAusente, resumen: { perdidas: perdidas.length, mejoras: mejoras.length, otras: otras.length, inestables: inestables.length } };
+  return { a, b, perdidas, mejoras, otras, inestables, retiradasPorDecision, inventarioAusente, resumen: { perdidas: perdidas.length, mejoras: mejoras.length, otras: otras.length, inestables: inestables.length, retiradasPorDecision: retiradasPorDecision.length } };
 }
 
 // ---------- Ejecución ----------
@@ -136,7 +148,7 @@ async function tarea(browser, nombre, fn, o) {
 async function main() {
   if (process.argv.includes('--comparar')) {
     const i = process.argv.indexOf('--comparar');
-    const res = comparar(process.argv[i + 1], process.argv[i + 2], { inestables: arg('--inestables'), inventario: arg('--inventario') });
+    const res = comparar(process.argv[i + 1], process.argv[i + 2], { inestables: arg('--inestables'), inventario: arg('--inventario'), decisiones: arg('--decisiones') });
     const sal = arg('--salida');
     if (sal) fs.writeFileSync(sal, JSON.stringify(res, null, 1));
     console.log(JSON.stringify(res, null, 1));
@@ -149,10 +161,11 @@ async function main() {
   const terceros = !process.argv.includes('--sin-terceros');
   const paralelo = Math.max(1, +arg('--paralelo', 2));
   const solo = arg('--solo') ? arg('--solo').split(',') : null;
-  const o = { base, vp: VIEWPORTS[vpn], terceros };
+  const nivel = arg('--nivel', process.env.PB_NIVEL || '');
+  const o = { base, vp: VIEWPORTS[vpn], terceros, nivel };
   const b = await chromium.launch();
   const t0 = Date.now();
-  const res = { fecha: new Date().toISOString(), base, viewport: vpn, terceros, vistas: {}, funciones: {} };
+  const res = { fecha: new Date().toISOString(), base, viewport: vpn, terceros, nivel: nivel || 'por defecto', vistas: {}, funciones: {} };
 
   const tareas = [];
   // 1 · Vistas: una sola página, como el alumnado (portada → entrar → chips de bloque)

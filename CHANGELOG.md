@@ -1,5 +1,25 @@
 # Registro de cambios
 
+## Fase 1 de la hoja de ruta: prueba de humo y materiales de validación · 06/12/2026
+
+Decisión de la titular («avanzamos», 06-12-2026).
+- **Prueba de humo (F1-1):** las 31 vistas y 60 funciones del atlas, en escritorio y teléfono y sin red de terceros. Informe y evidencias en `docs/validacion/resultados/`.
+  - En «Doctorado» se activan 31/31 vistas, sin pérdidas frente a la línea base salvo una diferencia de texto en Paleoecología, en escritorio, que no aparece al abrir la vista directamente.
+  - En «Nivel Básico» (arranque por defecto) se activan 16/31: las otras 15 las desactiva el propio nivel, no es un fallo. El DEA no enlaza con ninguna de ellas.
+- **Arnés (`scripts/atlas/`):**
+  - `--nivel` / `PB_NIVEL` fija el nivel del atlas tras cargar;
+  - `humo.cjs --comparar --decisiones` separa lo retirado por decisión de la titular (`docs/diseno/atlas/linea-base/retiradas_por_decision.json`: «Modo clase», generador de SA y capa ESO/Bachillerato/Primaria del 26-11; «Elija un método») de las regresiones;
+  - los encabezados se comparan sin tildes ni signos de apertura.
+- **Corregido:**
+  - Tafonomía en el teléfono recortaba 37 elementos desde la letra mínima de 13 px (PR n.º 45): `95-sistema/vistas.css`, una columna flexible bajo 740 px; ahora 0 recortes y axe sin incidencias;
+  - cuatro restos de tuteo en `002-script.js` («Manipule… pregúntese…», «Fíjese…», «diga…», «pulse el nodo de destino»).
+- **Pendiente de decisión:** la CSP del atlas bloquea las teselas de OpenTopoMap, de modo que la capa «Topográfico» del mapa sale vacía con conexión. Admitirla relajaría la CSP fijada por el verificador; se probó y se revirtió.
+- **Pendiente:** la página se desplaza al cargar en el teléfono (CLS 0,159), algo anterior a esta serie.
+- **Materiales (F1-2 y F1-3):**
+  - `docs/validacion/GUIA_DISPOSITIVOS.md`: matriz, recorrido, lector de pantalla y hoja de incidencias;
+  - `docs/validacion/PILOTO_DEA_MATERIALES.md`: información y consentimiento por validar, guion, hoja del observador, SUS con la adaptación española validada (Castilla et al., 2023, https://doi.org/10.1080/10447318.2023.2209840), cuestionario y vaciado.
+- Estado previo de `002-script.js` en `docs/historial/PB_GH_11zc/`.
+
 ## Fase 0 de la hoja de ruta: cierre técnico menor · 05/12/2026
 
 Decisión de la titular («1», hoja de ruta del 05-12-2026).

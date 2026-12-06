@@ -1686,6 +1686,19 @@
       "evidence": "Navegador: el clic en un DOI de Recursos abre doi.org en pestaña nueva con window.opener = null; la página de origen no cambia; sin errores.",
       "impact": "Mismo comportamiento para el usuario; la página externa ya no recibe acceso a la ventana del atlas.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "dbe7599713dd5b9a5336e3972f76d068cf3126ee9655efdef24c6e75e91e8fc8",
+      "previous_snapshot": "docs/historial/PB_GH_11zc/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "4da56c2ce215c3805f70d8ca0a3e8547e6ac3f7cd77e46f7875e8aa0b4f5487b",
+      "change": "Restos de tuteo pasan a usted: «Manipule las variables y pregúntese…» (Tafonomía), «Fíjese en ramas…» (Filogenia), «diga qué tipo de documento…», «pulse el nodo de destino» (Constructor).",
+      "reason": "Hoja de ruta del 05-12-2026, fase 1, tarea F1-1 (prueba de humo); decisión de la titular «avanzamos» (06-12-2026).",
+      "evidence": "Vistos en las capturas de la prueba de humo; búsqueda de imperativos y pronombres de segunda persona en 002-script.js y 95-sistema. node --check correcto.",
+      "impact": "Solo texto visible; coherencia con el trato de usted (PR n.º 36).",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
