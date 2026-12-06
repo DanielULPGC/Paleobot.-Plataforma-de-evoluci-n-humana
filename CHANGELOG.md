@@ -1,5 +1,20 @@
 # Registro de cambios
 
+## Autoría del recurso · 06/12/2026
+
+Decisión de la titular: «Añadimos autoría, Daniel Becerra Romero», solo junto a los créditos del recurso con la ULPGC y la Facultad de Ciencias de la Educación.
+- **Línea visible** «Autoría: Daniel Becerra Romero», unida al crédito institucional (Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria), en:
+  - el pie de la portada «Estrato»;
+  - la cabecera de la portada del atlas;
+  - el pie del recorrido;
+  - el pie de la entrada DEA;
+  - el pie de la consulta ligera, a través de `build.py`.
+- `<meta name="author">` en las cinco páginas y la autoría en el `README.md`.
+- En el teléfono, la autoría y el crédito de la foto de la portada del atlas pasan al flujo de la página para no solaparse (`95-sistema/paleta.css`).
+- Las imágenes conservan sus créditos individuales.
+- axe sin incidencias en 24 mediciones.
+- Procedencia en PB_GH_10 y PB_GH_11; estados previos en `docs/historial/PB_GH_11zg/`.
+
 ## Novedades científicas 2025-2026 incorporadas · 06/12/2026
 
 Decisión de la titular: «¿Podemos incorporarlo?», sobre el informe de prueba del observatorio de novedades (proyecto: `paleobot/observatorio-novedades-prueba-2026-12-06.md`). Cada DOI se confirmó en al menos dos fuentes independientes. Los cambios son aditivos: no cambia ninguna fecha ni se retira texto.

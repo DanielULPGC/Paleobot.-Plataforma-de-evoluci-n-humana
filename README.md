@@ -1,5 +1,7 @@
 # PaleoBot
 
+**Autoría:** Daniel Becerra Romero (Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria).
+
 Recurso educativo para consultar y comparar evidencias de la evolución humana.
 Incluye un catálogo de 50 fichas, cronología tipada, referencias y recursos visuales
 documentados, junto con las fuentes del Atlas y su expediente de revisión.

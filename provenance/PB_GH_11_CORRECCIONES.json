@@ -1764,6 +1764,45 @@
       "evidence": "Cada DOI confirmado en al menos dos fuentes independientes (repositorio institucional, PubMed, editorial o nota de la institución) el 06-12-2026. Lectura de resúmenes y notas institucionales, no del texto completo. Cambios aditivos: no se modifica ninguna fecha ni se retira texto.",
       "impact": "Pestaña de investigación de cinco fichas y campo de dieta de una.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "c23534a59d0de38288ef6fa47b9a5dd7abd7a23b64fbb93fa645dca76b7efcb0",
+      "previous_snapshot": "docs/historial/PB_GH_11zg/atlas/index.html.snapshot",
+      "corrected_sha256": "3f578e940cf8193478d3c3bea3e4c9e8badd6a40aa6e45f5ea5587d3c81c3404",
+      "change": "Cabecera de la portada del atlas: línea «Autoría: Daniel Becerra Romero · Facultad de Ciencias de la Educación, ULPGC» y <meta name=\"author\">.",
+      "reason": "Decisión de la titular (06-12-2026): «Añadimos autoría, Daniel Becerra Romero».",
+      "evidence": "Texto de autoría visible en cada entrada y <meta name=\"author\">; comprobado en navegador a 390 y 1440 px sin solapes.",
+      "impact": "Solo créditos de autoría; ningún contenido cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/index.html",
+      "import_sha256": "69d4ba4b67dd6330ac26c432521ee9b346552ed921da2168d091b3ce81195f8b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/index.html.snapshot",
+      "previous_sha256": "85cee56c15faa445b24ff99be9680c9b1fd09cdb0d914b0ae7ca767371df2454",
+      "previous_snapshot": "docs/historial/PB_GH_11zg/atlas/recorrido/index.html.snapshot",
+      "corrected_sha256": "c729187da06c7e420f8d16242c2f0557cee9f48a2192074b908de130349e0886",
+      "change": "Pie del recorrido: «Autoría: Daniel Becerra Romero» y <meta name=\"author\">. La autoría figura junto al crédito institucional (Facultad de Ciencias de la Educación, ULPGC), como pidió la titular.",
+      "reason": "Decisión de la titular (06-12-2026): «Añadimos autoría, Daniel Becerra Romero».",
+      "evidence": "Texto de autoría visible en cada entrada y <meta name=\"author\">; comprobado en navegador a 390 y 1440 px sin solapes.",
+      "impact": "Solo créditos de autoría; ningún contenido cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "0cd9820e89d19c597b2c8502d610af926a39177390a90706603bb34795d93e66",
+      "previous_snapshot": "docs/historial/PB_GH_11zg/ligera/index.html.snapshot",
+      "corrected_sha256": "99191e460eb07b17dc000caa43fe7d7aaeedf365e2cfbb905d91cd0ba82fa1e4",
+      "change": "Regenerada con build.py: autoría en el pie y <meta name=\"author\">; las huellas de la CSP no cambian (mismo CSS y JS). La autoría figura junto al crédito institucional (Facultad de Ciencias de la Educación, ULPGC), como pidió la titular.",
+      "reason": "Decisión de la titular (06-12-2026): «Añadimos autoría, Daniel Becerra Romero».",
+      "evidence": "Texto de autoría visible en cada entrada y <meta name=\"author\">; comprobado en navegador a 390 y 1440 px sin solapes.",
+      "impact": "Solo créditos de autoría; ningún contenido cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
