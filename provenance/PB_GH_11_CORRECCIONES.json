@@ -2336,6 +2336,71 @@
       "evidence": "DLE, s. v. «taxón o taxon».",
       "impact": "Una palabra.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "2565be7dca171c10b2e3e25d7d189c2d6a0dfac27417d6dc0cd88d83c051be27",
+      "previous_snapshot": "docs/historial/PB_GH_11zm/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "d1907a7777d8e7680ef011d88aa2f80d81199ef37930d26cfad3575d93773106",
+      "change": "Coma decimal en origen en cuatro textos (A. kadabba «entre 5,8 y 5,5 Ma», A. deyiremeda «entre 3,3 y 3,5 Ma», H. ergaster «~1,8 m», H. erectus «1,8 millones», H. heidelbergensis «>1,8 m») y «réplica museística» con tilde.",
+      "reason": "Segunda verificación independiente (commit dc2ea52; docs/validacion/resultados/2026-12-06_verificacion_dc2ea52.md). Riesgos 1, 2 y 4.",
+      "evidence": "Informe del verificador: «entre 5.8 y 5,5 Ma» y «entre 3.3 y 3,5 Ma» quedaban mezclados tras el commit dc2ea52.",
+      "impact": "Grafía de cifras y una tilde; ningún valor cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/040-script.js",
+      "import_sha256": "e4af0837a37d4143f1d7f877adb8e2492e29e54ebadb387d76f0bead41ac07c5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/040-script.js.snapshot",
+      "previous_sha256": "b8f82378ecf6ec3ff9acb625dd02e320bbe8cd1d49244823a8e3e9f40125c11b",
+      "previous_snapshot": "docs/historial/PB_GH_11zm/atlas/assets/js/80-features/040-script.js.snapshot",
+      "corrected_sha256": "c9788666f946f5ac1f014d05b6ad5efae38bd8efc81a7282da8d1dea4978f71f",
+      "change": "Glosario: «Ma / ka» (símbolo «ka» en minúscula) y la entrada «Hominino» precisa que la cursiva corresponde a los grupos género y especie, incluidos subgénero y subespecie (CINZ, apéndice B, rec. 6).",
+      "reason": "Segunda verificación independiente (commit dc2ea52; docs/validacion/resultados/2026-12-06_verificacion_dc2ea52.md). Recomendación 3 y riesgo 4.",
+      "evidence": "CINZ, apéndice B, recomendación 6: https://code.iczn.org/appendices/appendix-b-general-recommendations/",
+      "impact": "Dos definiciones del glosario.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "762aa0b0d206db219436dcb861b8be47d747134d2f2481789fb9ac901d98a6e8",
+      "previous_snapshot": "docs/historial/PB_GH_11zm/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "80540177c2e080f24ad0181e2f25a3341e71d108cf56323f6f7b4f331776d521",
+      "change": "Nota de H. naledi: «datación en 335-236 ka» (orden del resto del atlas) y «Pleistoceno medio» con la misma grafía que las demás notas del recorrido.",
+      "reason": "Segunda verificación independiente (commit dc2ea52; docs/validacion/resultados/2026-12-06_verificacion_dc2ea52.md). Riesgo 4.",
+      "evidence": "Coherencia interna del recorrido.",
+      "impact": "Una nota; ningún rango cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "1642688d5e7f10afc3a65df605a1b61261a1c8743c4e2e1e010aee1478219964",
+      "previous_snapshot": "docs/historial/PB_GH_11zm/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "9f5cc0e1cee104cfcdbe7aa51b6ec1d7c106d89ecf992fea1a302c8d2b4812a7",
+      "change": "Misma nota de H. naledi que en datos.js.",
+      "reason": "Segunda verificación independiente (commit dc2ea52; docs/validacion/resultados/2026-12-06_verificacion_dc2ea52.md). Riesgo 4.",
+      "evidence": "Coherencia con datos.js.",
+      "impact": "Una nota.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "8ea92fa7098f3021dd720709ac3211902c409e8c666fb5403692700b2a5ab364",
+      "previous_snapshot": "docs/historial/PB_GH_11zm/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "a6ef0dcf6d9585a1ab42b0147b9d3f08c9f2ff650571b80f903c6d43410297ce",
+      "change": "La paginación «Anterior / Siguiente» aplica la misma cursiva que el título (solo el nombre científico); los rangos de un solo valor se muestran una vez («7,2 Ma», no «7,2 Ma a 7,2 Ma»).",
+      "reason": "Segunda verificación independiente (commit dc2ea52; docs/validacion/resultados/2026-12-06_verificacion_dc2ea52.md). Recomendación 2 y riesgo 4.",
+      "evidence": "Informe del verificador: «Linaje denisovano», «(Omo I)» y «sp.» en cursiva en la paginación; «7,2 Ma a 7,2 Ma» en el índice.",
+      "impact": "Presentación.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -72,6 +72,7 @@ a{color:var(--acento)}
 .paginacion{display:flex;justify-content:space-between;gap:var(--e-4);border-top:1px solid var(--borde);padding-top:var(--e-5);margin-top:var(--e-6)}
 .paginacion a{text-decoration:none;color:var(--tinta);font-weight:600;max-width:45%}
 .paginacion a:hover{color:var(--acento)}
+.paginacion .nom{display:block}
 .paginacion .et{display:block;font-size:var(--t-xs);color:var(--tinta-suave);text-transform:uppercase;letter-spacing:.08em}
 
 /* Índice */
@@ -129,7 +130,7 @@ a{color:var(--acento)}
   const params = new URLSearchParams(location.search);
   const id = params.get('id');
   const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(0) + ' ka';
-  const rango = (t) => `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
+  const rango = (t) => t.desde === t.hasta ? fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const citar = (t) => t.fuentes.map(fid => { const f = D.fuentes[fid]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
 
@@ -150,7 +151,8 @@ a{color:var(--acento)}
       const nombre = m[1].split(' ').map(p => /^(sp|cf|aff|spp)\.$/.test(p) ? esc(p) : `<i>${esc(p)}</i>`).join(' ');
       return nombre.replace(/<\/i> <i>/g, ' ') + (m[2] ? esc(m[2]) : '');
     };
-    const titulo = t.id === 'denisovanos' ? esc(t.n) : cursivaCientifica(t.n);
+    const nombreFicha = (x) => x.id === 'denisovanos' ? esc(x.n) : cursivaCientifica(x.n);
+    const titulo = nombreFicha(t);
 
     main.innerHTML = `
       <article class="ficha">
@@ -172,8 +174,8 @@ a{color:var(--acento)}
         </div>
         <div class="bloque-texto"><h2>Fuentes</h2><p class="fuentes">${citar(t)}</p></div>
         <nav class="paginacion" aria-label="Navegación entre fichas">
-          ${prev ? `<a href="ficha.html?id=${prev.id}"><span class="et">Anterior</span><em>${esc(prev.n)}</em></a>` : '<span></span>'}
-          ${next ? `<a href="ficha.html?id=${next.id}" style="text-align:right"><span class="et">Siguiente</span><em>${esc(next.n)}</em></a>` : '<span></span>'}
+          ${prev ? `<a href="ficha.html?id=${prev.id}"><span class="et">Anterior</span><span class="nom">${nombreFicha(prev)}</span></a>` : '<span></span>'}
+          ${next ? `<a href="ficha.html?id=${next.id}" style="text-align:right"><span class="et">Siguiente</span><span class="nom">${nombreFicha(next)}</span></a>` : '<span></span>'}
         </nav>
       </article>`;
   } else {

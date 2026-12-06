@@ -19,3 +19,6 @@
   razonamiento del autor, y su informe acompaña a la PR
   (`docs/validacion/VERIFICACION_INDEPENDIENTE.md`; decisión de la titular, 06-12-2026).
   La fusión sigue dependiendo solo de la autorización explícita de la titular.
+- Nombres de los agentes: Estratígrafo (auditoría), Excavador (cambios y PR),
+  Datador (verificación independiente) y Prospector (observatorio de novedades).
+  Funciones y límites, en `docs/validacion/VERIFICACION_INDEPENDIENTE.md`.

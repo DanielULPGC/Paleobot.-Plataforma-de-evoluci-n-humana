@@ -1,6 +1,19 @@
 # Verificación independiente de las PR de contenido
 
-**Decisión de la titular (06-12-2026).** Cada PR que cambie **contenido científico o didáctico** lleva la revisión de un agente aparte. El agente revisa el cambio **sin ver el razonamiento de quien lo hizo**: solo el resultado (el diff) y las fuentes declaradas. Su informe acompaña a la PR.
+**Decisión de la titular (06-12-2026).** Cada PR que cambie **contenido científico o didáctico** lleva la revisión de un agente aparte, el **Datador**. El agente revisa el cambio **sin ver el razonamiento de quien lo hizo**: solo el resultado (el diff) y las fuentes declaradas. Su informe acompaña a la PR.
+
+## Los agentes y sus nombres
+
+Cada función tiene un nombre fijo, para recordarlos y citarlos en las PR y en los informes (decisión de la titular, 06-12-2026).
+
+| Nombre | Función | Qué ve | Qué entrega |
+|---|---|---|---|
+| **Estratígrafo** | Audita el recurso capa a capa: científica, didáctica, visual y técnica. | Todo el recurso y los informes anteriores. | Informe de auditoría con hallazgos numerados y su nivel (L1, L2, L3). |
+| **Excavador** | Hace los cambios: rama, corrección, procedencia, comprobaciones y PR. | Los hallazgos aprobados y las instrucciones de la titular. | La PR con motivo, evidencia, impacto y retorno. |
+| **Datador** | Verificación independiente: data y contrasta cada cambio con sus fuentes. | **Solo** el diff y las fuentes declaradas. No ve el razonamiento del Excavador ni el informe del Estratígrafo. | Informe de verificación adjunto a la PR. |
+| **Prospector** | Observatorio de novedades: busca estudios revisados por pares que afecten al recurso. | La literatura publicada y los datos del recurso. | Informe de novedades con propuestas numeradas para la revisión experta. |
+
+El Estratígrafo, el Excavador y el Prospector son la sesión principal de trabajo. El Datador es siempre un agente aparte, lanzado para cada verificación. Ninguno fusiona: la fusión depende solo del sí explícito de la titular.
 
 ## Cuándo se aplica
 
@@ -14,7 +27,7 @@
 
 **No:** cambios solo técnicos o visuales (rendimiento, estilos, navegación, metadatos, accesibilidad) que no alteran lo que se afirma. Si una PR mezcla ambos tipos, se verifica la parte de contenido.
 
-## Qué recibe el agente verificador
+## Qué recibe el Datador
 
 - El diff de los archivos de contenido, sin `provenance/` ni `docs/historial/`.
 - La lista de fuentes que el autor declara.

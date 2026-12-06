@@ -1,4 +1,4 @@
-> Informe del agente verificador independiente, según el protocolo de `docs/validacion/VERIFICACION_INDEPENDIENTE.md`. El agente recibió solo el diff del commit 2620b1c y las fuentes declaradas; no vio el razonamiento del autor. Se reproduce sin cambios de fondo. Al final figura la respuesta del autor.
+> Informe del **Datador** (agente verificador independiente), según el protocolo de `docs/validacion/VERIFICACION_INDEPENDIENTE.md`. El agente recibió solo el diff del commit 2620b1c y las fuentes declaradas; no vio el razonamiento del autor. Se reproduce sin cambios de fondo. Al final figura la respuesta del autor.
 
 # Verificación independiente · PR n.º 56
 
@@ -62,7 +62,7 @@
 
 ---
 
-## Respuesta del autor (06-12-2026)
+## Respuesta del Excavador (06-12-2026)
 
 Se aceptan todas las recomendaciones. Las correcciones van en la PR siguiente, que vuelve a pasar por verificación independiente:
 

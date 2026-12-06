@@ -105,7 +105,7 @@
     while ((nodo = w.nextNode())) nodos.push(nodo);
     /* Corrección tras la verificación independiente (PR n.º 56, C8): solo la cifra unida a la unidad, o un intervalo
        que termina en ella («1.85-1.78 Ma»); los separadores de millares («3.280 m», «100.000 años») no se tocan. */
-    var cifraConUnidad = /(\d+)\.(\d+)(?=(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b|\s*°)/g;
+    var cifraConUnidad = /(\d+)\.(\d+)(?=(?:\s*(?:[-–]|y|a)\s*\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b|\s*°)/g;
     nodos.forEach(function (n) { var nuevo = n.data.replace(cifraConUnidad, '$1,$2'); if (nuevo !== n.data) n.data = nuevo; });
   }
   function barraRango() {
