@@ -1,0 +1,31 @@
+{
+ "descripcion": "Claves de humo.cjs que la línea base (c971001, 13-11-2026) tenía en true y que desaparecen por decisión expresa de la titular, no por regresión. humo.cjs --comparar las lista como «retiradas por decisión» con --decisiones y no las cuenta como pérdidas.",
+ "decisiones": [
+  {
+   "fecha": "26-11-2026",
+   "decision": "El atlas deja de ofrecer «Modo clase» y todo lo dirigido a Primaria y a ESO/Bachillerato (capa atlas/assets/js/95-sistema/sin-capa-no-universitaria.js, commits b7962f9 y c60132b).",
+   "afecta": "funciones modo.clase y aula.sa; encabezados de Aula de nivel «ESO / Bachillerato» (3-2-1 de evidencia, Evolución humana como investigación…, Instantánea hace 2 Ma, Generador de Situaciones de Aprendizaje); tarjeta «Educación Primaria» de Itinerarios; el texto y los controles que esas piezas aportaban a Aula e Itinerarios."
+  },
+  {
+   "fecha": "28-11-2026",
+   "decision": "Trato de usted en todo el atlas (PR n.º 36): «Elige un método» pasa a «Elija un método».",
+   "afecta": "encabezado de Datación."
+  }
+ ],
+ "claves": [
+  "función modo.clase: responde",
+  "función modo.clase · activa",
+  "función aula.sa: responde",
+  "función aula.sa · generar",
+  "función aula.sa · exportarTXT",
+  "vista aula: encabezado «3-2-1 de evidencia»",
+  "vista aula: encabezado «Evolucion humana como investigacion, no como escalera»",
+  "vista aula: encabezado «Generador de Situaciones de Aprendizaje»",
+  "vista aula: encabezado «Instantanea hace 2 Ma»",
+  "vista itinerarios: encabezado «Educacion Primaria»",
+  "vista datacion: encabezado «Elige un metodo»"
+ ],
+ "patrones": [
+  "^vista (aula|itinerarios): (texto alcanzable|controles visibles)"
+ ]
+}

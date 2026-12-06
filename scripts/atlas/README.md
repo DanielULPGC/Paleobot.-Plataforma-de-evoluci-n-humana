@@ -25,6 +25,7 @@ publicado ni de `scripts/verificar_repo.py` (necesita un navegador).
 | `PB_REPO` | raíz del repositorio (manifiesto de imágenes) | dos carpetas por encima de `scripts/atlas/` |
 | `PB_TERCEROS` | `node_modules` con `@fontsource/*` (y `leaflet@1.9.4` solo para medir versiones anteriores a la T2) | `<repo>/local-results/atlas-terceros/node_modules` |
 | `PB_AXE` | ruta de `axe.min.js` | `require.resolve('axe-core/axe.min.js')` si existe |
+| `PB_NIVEL` | nivel del atlas que el arnés fija tras cargar (también `--nivel`): `basico`, `universitario` o `doctorado`. Desde el 03-12-2026 el atlas arranca en «Nivel Básico», que desactiva a propósito 15 vistas avanzadas; para comparar con la línea base (medida con todo visible) use `doctorado` | sin fijar (arranque del atlas) |
 
 Simulación de terceros (`arnes.cjs`; desde la T2 solo afecta a versiones anteriores en Leaflet y fuentes): Leaflet 1.9.4 desde npm (el SRI de `index.html` es el del minificado de
 cdnjs, así que el arnés quita `integrity` solo de esas dos etiquetas en la respuesta), Google Fonts desde
@@ -54,7 +55,7 @@ cuentan. Todo lo demás externo se aborta.
 ## Humo y comparación («no se elimina nada»)
 
 ```
-node scripts/atlas/humo.cjs --vp escritorio --salida humo_escritorio.json            # con terceros simulados
+node scripts/atlas/humo.cjs --vp escritorio --nivel doctorado --salida humo_escritorio.json   # con terceros simulados
 node scripts/atlas/humo.cjs --vp telefono --sin-terceros --salida humo_telefono.json  # sin red de terceros
 node scripts/atlas/humo.cjs --comparar docs/diseno/atlas/linea-base/humo_escritorio_terceros.json humo_escritorio.json \
      --inventario docs/diseno/atlas/linea-base/02_inventario.json --inestables docs/diseno/atlas/linea-base/inestables.json
