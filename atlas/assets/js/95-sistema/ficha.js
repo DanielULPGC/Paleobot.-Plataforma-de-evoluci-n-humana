@@ -89,6 +89,21 @@
       var t = e.textContent;
       if (/\d\.\d/.test(t) && /(ma|ka)\b/i.test(t)) { var n = t.replace(/(\d)\.(\d)/g, '$1,$2'); if (n !== t) e.textContent = n; }
     });
+    /* 06-12-2026 · Auditoría (CI-9): el mapa (coordenadas, focos, lista de yacimientos) y la filogenia (nodos) mostraban
+       punto decimal mientras el resto del atlas usa coma. Se recorre el texto visible y se cambia el punto por la coma
+       solo en cifras que acompañan a Ma, ka o grados; nunca en DOI, direcciones ni campos de formulario. */
+    var raizTexto = raiz || document.body;
+    if (!raizTexto || !document.createTreeWalker) return;
+    var w = document.createTreeWalker(raizTexto, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (nodo) {
+        var p = nodo.parentElement;
+        if (!p || p.closest('script, style, textarea, input, select, [contenteditable], a[href*="doi"], .references, .bibliography')) return NodeFilter.FILTER_REJECT;
+        return /\d\.\d/.test(nodo.data) && /(\d\s*(Ma|ka)\b|\d°)/.test(nodo.data) && !/(doi|https?:|\d\.\d+\/)/i.test(nodo.data) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    var nodos = [], nodo;
+    while ((nodo = w.nextNode())) nodos.push(nodo);
+    nodos.forEach(function (n) { var nuevo = n.data.replace(/(\d)\.(\d)/g, '$1,$2'); if (nuevo !== n.data) n.data = nuevo; });
   }
   function barraRango() {
     var meta = panel.querySelector('.panel-header-meta');

@@ -3,7 +3,7 @@
 
    Corpus centralizado y reutilizable por todas las vistas del atlas (línea del
    tiempo, cladograma, fichas, etc.). Las referencias están NORMALIZADAS: cada
-   táxon apunta a identificadores de la tabla `fuentes`, de modo que una cita se
+   taxón apunta a identificadores de la tabla `fuentes`, de modo que una cita se
    corrige en un único lugar y la trazabilidad queda garantizada.
 
    RIGOR DE DATOS. Los rangos temporales (en millones de años, Ma) son
@@ -216,7 +216,7 @@
     homo:    { nombre: 'Homo', color: 'var(--c-homo)' }
   };
 
-  // Táxones. desde = límite más antiguo; hasta = más reciente (0 = presente).
+  // Taxones. desde = límite más antiguo; hasta = más reciente (0 = presente).
   // fuentes = lista de identificadores de la tabla `fuentes`.
   var taxones = [
     { id:'proconsul', n:'Proconsul', c:'basales', desde:23.0, hasta:14.0, debatido:true,
@@ -244,7 +244,7 @@
       nota:'Hominoideo del Mioceno final de Grecia y Bulgaria. Su propuesta como posible hominino es muy discutida y no constituye un consenso.',
       fuentes:['bohme2017','fuss2017'] },
     { id:'sahelanthropus', n:'Sahelanthropus tchadensis', c:'basales', desde:7.2, hasta:6.8, debatido:true,
-      nota:'Uno de los táxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate.',
+      nota:'Uno de los taxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate.',
       fuentes:['brunet2002'] },
     { id:'orrorin', n:'Orrorin tugenensis', c:'basales', desde:6.1, hasta:5.7,
       nota:'Restos del Mioceno superior de Kenia, con indicios de bipedismo temprano.',
@@ -277,7 +277,7 @@
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
     { id:'naledi', n:'Homo naledi', c:'homo', desde:0.335, hasta:0.236, debatido:true,
-      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 236-335 ka revela que un homínino de morfología primitiva persistió hasta el Pleistoceno tardío. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
+      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 236-335 ka revela que un hominino de morfología primitiva persistió hasta el final del Pleistoceno Medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
       fuentes:['dirks2017','martinonTorres2023'] },
     { id:'neanderthalensis', n:'Homo neanderthalensis', c:'homo', desde:0.43, hasta:0.04,
       nota:'Neandertales. El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',
@@ -383,7 +383,7 @@
   };
 
   // Dimensión geográfica. ESCALA REGIONAL, no de yacimiento: las coordenadas son
-  // centroides aproximados de la región principal de cada táxon, no ubicaciones
+  // centroides aproximados de la región principal de cada taxón, no ubicaciones
   // de excavación. Sirven para orientar, no como dato posicional preciso.
   var regiones = {
     victoria:  { nombre: 'Cuenca del lago Victoria, Kenia', lat: -0.5, lon: 34.5 },
@@ -504,9 +504,9 @@
   taxones.forEach(function (t) { if (etimologia[t.id]) t.etimologia = etimologia[t.id]; });
 
   // Nombres históricos y sinónimos menores. La historia de la disciplina ha
-  // propuesto numerosos géneros y especies hoy considerados sinónimos de táxones
+  // propuesto numerosos géneros y especies hoy considerados sinónimos de taxones
   // válidos. Se recogen aquí, con su equivalencia actual, por su valor histórico
-  // y para explicar por qué el recuento de "nombres" supera al de táxones válidos.
+  // y para explicar por qué el recuento de "nombres" supera al de taxones válidos.
   var sinonimos = [
     { nombre: 'Pithecanthropus erectus', autor: 'Dubois, 1894', equivale: 'Homo erectus' },
     { nombre: 'Sinanthropus pekinensis', autor: 'Black, 1927', equivale: 'Homo erectus pekinensis' },

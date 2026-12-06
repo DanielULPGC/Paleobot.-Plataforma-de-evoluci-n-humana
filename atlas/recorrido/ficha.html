@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   Lectura didáctica: ficha del corpus del Atlas de paleoantropología. Consolida
-  para cada táxon sus dimensiones cronológica, filogenética y territorial, más
+  para cada taxón sus dimensiones cronológica, filogenética y territorial, más
   una glosa etimológica (Filología), y remite a las vistas interactivas. Sin
   parámetro de identidad, muestra el índice del corpus. Diales: VARIANZA_VISUAL
   4 / INTENSIDAD_ANIMACION 1 / DENSIDAD_CONTENIDO 7.
@@ -141,17 +141,18 @@ a{color:var(--acento)}
     const reg = D.regiones[t.region];
     const idx = D.taxones.indexOf(t);
     const prev = D.taxones[idx - 1], next = D.taxones[idx + 1];
-    const epiteto = t.id === 'denisovanos' ? t.n : (t.n.split(' ').slice(1).join(' ') || t.n);
+    /* 06-12-2026 · Auditoría (VI-1): el título era el epíteto suelto («naledi»), que no se usa solo en nomenclatura;
+       ahora es el nombre completo, en cursiva salvo el linaje denisovano, que no es un nombre científico. */
+    const titulo = t.id === 'denisovanos' ? esc(t.n) : `<i>${esc(t.n)}</i>`;
 
     main.innerHTML = `
       <article class="ficha">
         <div class="cabecera-f">
           <span class="badge" style="background:${cl.color}">${cl.nombre}</span>${t.debatido ? ' <span class="pb-etiqueta">Debatida</span>' : ''}
-          <h1>${esc(epiteto)}</h1>
-          <div class="binomial">${esc(t.n)}</div>
+          <h1>${titulo}</h1>
         </div>
         <div class="campos">
-          <div class="campo"><h2>Cronología</h2><p>${rango(t)}</p><p class="sub">Rango aproximado en millones de años, revisable.</p></div>
+          <div class="campo"><h2>Cronología</h2><p>${rango(t)}</p><p class="sub">Rango aproximado y revisable.</p></div>
           <div class="campo"><h2>Territorio</h2><p>${reg ? esc(reg.nombre) : 'Región no asignada'}</p>${t.geoNota ? `<p class="sub">${esc(t.geoNota)}</p>` : ''}</div>
           <div class="campo"><h2>Clado</h2><p>${cl.nombre}</p></div>
         </div>

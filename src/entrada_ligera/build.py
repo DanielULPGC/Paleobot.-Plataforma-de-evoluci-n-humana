@@ -94,6 +94,23 @@ def chronology_type(entry: dict) -> str:
     }.get(entry.get("kind"), "Tipo pendiente de revisión")
 
 
+# 06-12-2026 · Auditoría didáctica, visual y científica (CI-5): catalog.json guarda estos campos como códigos en inglés
+# (se conserva intacto); aquí se traducen solo para mostrarlos.
+ENTIDAD = {"specimen": "espécimen", "taxon": "taxón", "population": "población", "lineage": "linaje"}
+RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mixta"}
+
+# 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
+# fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
+CORRECCIONES_DESCRIPCION = {
+    # CI-1: A. kadabba se describió en 2001 como subespecie de A. ramidus y se elevó a especie en 2004
+    # (Haile-Selassie, Suwa y White, 2004, Science, 303[5663], 1503-1505).
+    "kadabba": (
+        "Ardipithecus kadabba es la subespecie más primitiva del género Ardipithecus,",
+        "Ardipithecus kadabba es la especie más antigua del género Ardipithecus (descrita en 2001 como subespecie de A. ramidus y elevada a especie en 2004),",
+    ),
+}
+
+
 # Copias locales verificadas de las imágenes (PB-GH-08): img/taxones/ y su MANIFIESTO.json. Las claves son las de
 # image_audit.json (mismas 47 claves; misma ficha de origen en Commons). Se escriben aquí porque scripts/construir.py
 # construye en una carpeta temporal sin acceso a img/; si el manifiesto está a mano (construcción desde src/), se
@@ -196,6 +213,8 @@ def aviso_doi(doi: str) -> str:
 def prosa(value: object) -> str:
     """Texto escapado; si menciona un DOI señalado, añade la nota justo detrás sin tocar el texto."""
     text = e(value)
+    # 06-12-2026 · Auditoría (CI-8): grafía única «hominino», la del resto del recurso; catalog.json no se modifica.
+    text = text.replace("homínin", "hominin").replace("Homínin", "Hominin")
     for doi in DOI_COMPROBADOS:
         if doi in text:
             text = text.replace(doi, doi + aviso_doi(doi))
@@ -285,7 +304,13 @@ def build() -> None:
             )
         else:
             figure = '<p>La ficha no dispone de una imagen enlazada.</p>'
-        description = prosa(sp.get("descripcion") or "Descripción no disponible")
+        texto_descripcion = sp.get("descripcion") or "Descripción no disponible"
+        if sp.get("id") in CORRECCIONES_DESCRIPCION:
+            antes, despues = CORRECCIONES_DESCRIPCION[sp["id"]]
+            if antes not in texto_descripcion:
+                raise SystemExit(f"Corrección de {sp['id']}: el texto original ya no está en catalog.json")
+            texto_descripcion = texto_descripcion.replace(antes, despues, 1)
+        description = prosa(texto_descripcion)
         detail = sp.get("experto") or {}
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
@@ -297,9 +322,9 @@ def build() -> None:
             f'<summary><strong>{e(sp["nombre"])}</strong><span{incierta(age)}>{chronology_type(age)}</span></summary>'
             f'<div class=species-body>{figure}<p>{description}</p>'
             f'<p><strong>Localidad del catálogo:</strong> {e(region)}. <strong>Dato cronológico revisado:</strong> {e(age.get("display") or "Indeterminado")}.</p>'
-            f'<p><strong>Tipo de evidencia:</strong> {chronology_type(age)}; {e(age.get("entity_type") or "entidad no indicada")}. '
+            f'<p><strong>Tipo de evidencia:</strong> {chronology_type(age)}; {e(ENTIDAD.get(age.get("entity_type"), age.get("entity_type")) or "entidad no indicada")}. '
             f'<strong>Método:</strong> {e(age.get("method") or "No indicado")}. '
-            f'<strong>Relación de la datación:</strong> {e(age.get("dating_relation") or "No indicada")}.</p>'
+            f'<strong>Relación de la datación:</strong> {e(RELACION_DATACION.get(age.get("dating_relation"), age.get("dating_relation")) or "No indicada")}.</p>'
             f'{specialist}<h3>Referencias del catálogo</h3>{bibliography(sp)}</div></details>'
         )
 
