@@ -1803,6 +1803,32 @@
       "evidence": "Texto de autoría visible en cada entrada y <meta name=\"author\">; comprobado en navegador a 390 y 1440 px sin solapes.",
       "impact": "Solo créditos de autoría; ningún contenido cambia.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "25bb8189e77f958166a5364e589d40a0da02c2ceb759a2e200db5b4b3295b5cd",
+      "previous_snapshot": "docs/historial/PB_GH_11zh/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "ee6822d93fdfbd8bcfa53b0120814d5b4a5bd0b893ae64e4bb5780b20d58d44b",
+      "change": "Navegación común del recorrido: un único botón «Volver» (página anterior del sitio o, si se entró directamente, índice del recorrido o portada), «Bloque n de 5», tira con los cinco bloques del índice y las tres vistas del bloque 01 (línea del tiempo, parentesco, fichas), accesos fijos «Índice» y «Atlas completo» en la barra, y «Anterior / Siguiente» al final de cada página. El enlace flotante «Atlas completo» queda solo en la portada y la introducción.",
+      "reason": "Decisión de la titular (06-12-2026): «Hay que mejorar los recorridos. Ahora son un poco caóticos. Añadir un botón de regreso».",
+      "evidence": "Capturas a 1440 y 390 px de las páginas del recorrido antes y después: el regreso tenía cuatro rótulos distintos, los enlaces de la barra variaban por página y no había secuencia ni indicación de posición.",
+      "impact": "Solo navegación; ningún texto de contenido, dato, crédito ni aviso cambia. Los enlaces antiguos de la barra siguen en el documento, ocultos.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "edfb1ab0189a5586a97c6015c6bef245143527af785a6cf90e3f7397d1fdda5a",
+      "previous_snapshot": "docs/historial/PB_GH_11zh/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "29f1e9ff71d083c7f780e768ba11bbf55d2f9235c187b8aa584742fde9d791e7",
+      "change": "Estilos de la navegación común del recorrido (barra, tira de bloques, vistas del bloque 01, anterior/siguiente y «Volver» de la portada), con su variante de teléfono e impresión.",
+      "reason": "Decisión de la titular (06-12-2026): «Hay que mejorar los recorridos. Ahora son un poco caóticos. Añadir un botón de regreso».",
+      "evidence": "Capturas a 1440 y 390 px; axe sin incidencias en las páginas del recorrido.",
+      "impact": "Solo presentación de la navegación; contenido intacto.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
