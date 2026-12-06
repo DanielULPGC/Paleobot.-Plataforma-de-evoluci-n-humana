@@ -160,6 +160,31 @@
       cita: 'Tsutaya, T., et al. (2025). A male Denisovan mandible from Pleistocene Taiwan. Science.',
       doi: '10.1126/science.ads3888'
     },
+    // Observatorio de novedades (06-12-2026): DOI comprobados en dos fuentes independientes cada uno.
+    fu2025proteoma: {
+      cita: 'Fu, Q., et al. (2025). The proteome of the late Middle Pleistocene Harbin individual. Science, 389(6761), 704.',
+      doi: '10.1126/science.adu9677'
+    },
+    fu2025adnmt: {
+      cita: 'Fu, Q., et al. (2025). Denisovan mitochondrial DNA from dental calculus of the >146,000-year-old Harbin cranium. Cell.',
+      doi: '10.1016/j.cell.2025.05.040'
+    },
+    huguet2025: {
+      cita: 'Huguet, R., Rodríguez-Álvarez, X. P., Martinón-Torres, M., et al. (2025). The earliest human face of Western Europe. Nature, 640, 707-713.',
+      doi: '10.1038/s41586-025-08681-0'
+    },
+    alemseged2026: {
+      cita: 'Alemseged, Z., Spoor, F., Reed, D., Barr, W. A., Geraads, D., Bobe, R., y Wynn, J. G. (2026). First Afar Paranthropus fossil expands the distribution of a versatile genus. Nature.',
+      doi: '10.1038/s41586-025-09826-x'
+    },
+    mongle2025: {
+      cita: 'Mongle, C. S., Orr, C. M., Tocheri, M. W., et al. (2025). New fossils reveal the hand of Paranthropus boisei. Nature, 647.',
+      doi: '10.1038/s41586-025-09594-8'
+    },
+    madupe2025: {
+      cita: 'Madupe, P. P., Koenig, C., Patramanis, I., et al. (2025). Enamel proteins reveal biological sex and genetic variability in southern African Paranthropus. Science, 388(6750), 969-973.',
+      doi: '10.1126/science.adt9539'
+    },
     mcdougall2005: {
       cita: 'McDougall, I., Brown, F. H., y Fleagle, J. G. (2005). Stratigraphic placement and age of modern humans from Kibish, Ethiopia. Nature, 433, 733-736.',
       doi: '10.1038/nature03258'
@@ -237,11 +262,11 @@
       nota:'Primer australopiteco descrito (Taung, Sudáfrica).',
       fuentes:['woodBoyle2016'] },
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
-      nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
+      fuentes:['woodBoyle2016','mongle2025'] },
     { id:'robustus', n:'Paranthropus robustus', c:'paran', desde:2.0, hasta:1.2,
-      nota:'Forma robusta sudafricana, coetánea de los primeros Homo.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.',
+      fuentes:['woodBoyle2016','madupe2025'] },
     { id:'habilis', n:'Homo habilis', c:'homo', desde:2.4, hasta:1.5,
       nota:'Asociado a las primeras industrias líticas olduvayenses.',
       fuentes:['woodBoyle2016'] },
@@ -279,8 +304,8 @@
       nota:'De Malapa (Sudáfrica); mosaico de rasgos de Australopithecus y de Homo, con datación en torno a 1,98 Ma.',
       fuentes:['woodBoyle2016'] },
     { id:'aethiopicus', n:'Paranthropus aethiopicus', c:'paran', desde:2.7, hasta:2.3,
-      nota:'Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana. En 2026 se describió en Mille-Logya (Afar, Etiopía) una mandíbula de Paranthropus de ~2,6 Ma, la primera de la región y 1000 km al norte de los hallazgos anteriores; las fuentes consultadas la asignan al género, no a una especie.',
+      fuentes:['woodBoyle2016','alemseged2026'] },
     { id:'rudolfensis', n:'Homo rudolfensis', c:'homo', desde:2.4, hasta:1.8,
       nota:'Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate.',
       fuentes:['woodBoyle2016'] },
@@ -288,14 +313,14 @@
       nota:'Homo temprano africano de cuerpo moderno; con frecuencia se considera la forma africana de H. erectus.',
       fuentes:['woodBoyle2016'] },
     { id:'antecessor', n:'Homo antecessor', c:'homo', desde:1.2, hasta:0.8,
-      nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. El extremo antiguo del intervalo (~1,2 Ma) procede de restos de la Sima del Elefante que hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus: pendiente de revisión experta.',
+      fuentes:['woodBoyle2016','huguet2025'] },
     { id:'luzonensis', n:'Homo luzonensis', c:'homo', desde:0.067, hasta:0.05,
       nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados hacia 67 ka. Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
       fuentes:['detroit2019'] },
     { id:'longi', n:'Homo longi', c:'homo', desde:0.309, hasta:0.146, debatido:true,
-      nota:'Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. Su denominación es discutida y se ha planteado su vínculo con los denisovanos.',
-      fuentes:['ji2021'] },
+      nota:'Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.',
+      fuentes:['ji2021','fu2025proteoma','fu2025adnmt'] },
     { id:'daliensis', n:'Homo daliensis', c:'homo', desde:0.30, hasta:0.25, debatido:true,
       nota:'Nombre propuesto para el cráneo de Dali (China). Su combinación de rasgos arcaicos y derivados es informativa, pero Homo daliensis no cuenta con aceptación taxonómica general.',
       fuentes:['wuAthreya2013','athreyaWu2017'] },

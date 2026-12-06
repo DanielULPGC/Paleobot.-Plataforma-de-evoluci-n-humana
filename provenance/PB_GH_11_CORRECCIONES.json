@@ -1738,6 +1738,32 @@
       "evidence": "construir.py --check sin diferencias; tokens sincronizados con assets/paleobot-base.css y contrastes comprobados por verificar_repo.py.",
       "impact": "Solo aspecto: mismo contenido, mismas fotografías y misma lógica.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "6b9798245036cd4b25254c7b72073f5779e39c42ed4a9b56560f00f66dfe516f",
+      "change": "Seis fuentes nuevas (fu2025proteoma, fu2025adnmt, huguet2025, alemseged2026, mongle2025, madupe2025) y notas ampliadas: H. longi (proteoma y ADN mitocondrial de Harbin vinculados al linaje denisovano; el nombre sigue en discusión), H. antecessor (el extremo de ~1,2 Ma procede de restos de la Sima del Elefante hoy atribuidos a Homo sp. y Homo aff. erectus, pendiente de revisión experta), P. aethiopicus (mandíbula de Paranthropus de ~2,6 Ma en Mille-Logya, asignada solo al género), P. boisei (mano y pie de KNM-ER 101000) y P. robustus (proteínas del esmalte: sexo y variabilidad).",
+      "reason": "Decisión de la titular (06-12-2026): «¿Podemos incorporarlo?», sobre el informe de prueba del observatorio de novedades (proyecto: paleobot/observatorio-novedades-prueba-2026-12-06.md).",
+      "evidence": "Cada DOI confirmado en al menos dos fuentes independientes (repositorio institucional, PubMed, editorial o nota de la institución) el 06-12-2026. Lectura de resúmenes y notas institucionales, no del texto completo. Cambios aditivos: no se modifica ninguna fecha ni se retira texto.",
+      "impact": "Recorrido y entrada DEA: notas de cinco taxones y seis referencias; sin cambios de fechas.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "a5af6290c6f94592a626e88c8ca28f729d34e24afe117eb3b0152426953f1354",
+      "previous_snapshot": "docs/historial/PB_GH_11zf/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "bc63fba7ddc3ac88754d26e0807bc1e1ae9fd3e0364e8345f46c9ac29d997f73",
+      "change": "Fichas: referencias nuevas en P. boisei (Mongle et al., 2025), P. robustus (Madupe et al., 2025), P. aethiopicus (Alemseged et al., 2026), H. antecessor (Huguet et al., 2025) y H. rhodesiensis (Miedzianogora, Shipton y Pope, 2025); «dieta: Canibal» de H. antecessor pasa a «Omnívora (canibalismo documentado en TD6)» (faltaba la tilde y el canibalismo no es una dieta; el nicho ecológico derivado sigue siendo «omnívoro»).",
+      "reason": "Decisión de la titular (06-12-2026): «¿Podemos incorporarlo?», sobre el informe de prueba del observatorio de novedades (proyecto: paleobot/observatorio-novedades-prueba-2026-12-06.md).",
+      "evidence": "Cada DOI confirmado en al menos dos fuentes independientes (repositorio institucional, PubMed, editorial o nota de la institución) el 06-12-2026. Lectura de resúmenes y notas institucionales, no del texto completo. Cambios aditivos: no se modifica ninguna fecha ni se retira texto.",
+      "impact": "Pestaña de investigación de cinco fichas y campo de dieta de una.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

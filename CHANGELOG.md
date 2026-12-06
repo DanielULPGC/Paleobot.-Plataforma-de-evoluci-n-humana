@@ -1,5 +1,24 @@
 # Registro de cambios
 
+## Novedades científicas 2025-2026 incorporadas · 06/12/2026
+
+Decisión de la titular: «¿Podemos incorporarlo?», sobre el informe de prueba del observatorio de novedades (proyecto: `paleobot/observatorio-novedades-prueba-2026-12-06.md`). Cada DOI se confirmó en al menos dos fuentes independientes. Los cambios son aditivos: no cambia ninguna fecha ni se retira texto.
+
+- **Recorrido y entrada DEA** (`atlas/recorrido/datos.js`): seis fuentes nuevas y notas ampliadas en cinco taxones.
+  - *H. longi*: en 2025, el proteoma y el ADN mitocondrial del cráneo de Harbin lo vinculan al linaje denisovano; el nombre sigue en discusión (Fu et al., 2025, *Science* y *Cell*).
+  - *H. antecessor*: el extremo de ~1,2 Ma procede de restos de la Sima del Elefante hoy atribuidos a *Homo* sp. y a *Homo* aff. *erectus*. Queda pendiente de revisión experta y la fecha no se cambia (Huguet et al., 2025).
+  - *P. aethiopicus*: mandíbula de *Paranthropus* de ~2,6 Ma en Mille-Logya (Afar), asignada solo al género (Alemseged et al., 2026).
+  - *P. boisei*: mano y pie de KNM-ER 101000; pudo usar herramientas, lo que no prueba que las fabricara (Mongle et al., 2025).
+  - *P. robustus*: las proteínas del esmalte permiten distinguir el sexo y la variabilidad (Madupe et al., 2025).
+- **Fichas del atlas** (`002-script.js`):
+  - las mismas referencias en cinco fichas, y además Miedzianogora, Shipton y Pope (2025) en *H. rhodesiensis*;
+  - la «dieta: Canibal» de *H. antecessor* pasa a «Omnívora (canibalismo documentado en TD6)».
+- **Consulta ligera:** sin cambios en esta ronda. Su catálogo es otra fuente de datos (pendiente A5).
+- **Procedencia:**
+  - PB_GH_11;
+  - huella protegida de `datos.js` actualizada en PB_GH_10;
+  - estados previos en `docs/historial/BASE_4D320EE/` y `docs/historial/PB_GH_11zf/`.
+
 ## «Estrato» unificado: un solo aspecto en todo el recurso · 06/12/2026
 
 Decisión de la titular: «Antes debemos revisar el aspecto visual. Sigue siendo muy pobre».
