@@ -2401,6 +2401,58 @@
       "evidence": "Informe del verificador: «Linaje denisovano», «(Omo I)» y «sp.» en cursiva en la paginación; «7,2 Ma a 7,2 Ma» en el índice.",
       "impact": "Presentación.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/006-script.js",
+      "import_sha256": "9fb11cbea15e41b6c91b40163c8c804814fca04f02ab13858d00e69e7838b9c4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/006-script.js.snapshot",
+      "previous_sha256": "64d95025173a6066eac1856643ba15510be3360d1d3ef3b6456daf3416255a73",
+      "previous_snapshot": "docs/historial/PB_GH_11zn/atlas/assets/js/00-core/006-script.js.snapshot",
+      "corrected_sha256": "5ddf9bef4cecc62a8e54920654e3be7dad48dda763c8eea119f0ab44d6dea594",
+      "change": "Símbolo «ka» en minúscula en los textos visibles de la vista climática (eventos de Heinrich, etiquetas de escala, último máximo glacial, Jebel Irhoud), en coherencia con el glosario («Ma / ka»).",
+      "reason": "Tercera pasada del Datador (commit c28012e; docs/validacion/resultados/2026-12-06_verificacion_c28012e.md). Observación sobre el glosario.",
+      "evidence": "25 apariciones de «Ka» (p. ej., «~20 Ka BP», «~315 Ka», H1-H6); el símbolo del kiloaño es «ka».",
+      "impact": "Solo el símbolo; ningún valor ni identificador (maxKa, minKa) cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "d1907a7777d8e7680ef011d88aa2f80d81199ef37930d26cfad3575d93773106",
+      "previous_snapshot": "docs/historial/PB_GH_11zn/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "bd966d6e29194ee6ea689a88c21da09d283e6ebb0657db92aa5c316af58cd7b8",
+      "change": "A. kadabba: «datados entre 5,8 y 5,2 Ma», el intervalo del conjunto de la especie (material de 2001 y dientes de 2004), como en el recorrido; 5,8-5,5 Ma correspondía solo a los dientes de 2004.",
+      "reason": "Tercera pasada del Datador (commit c28012e; docs/validacion/resultados/2026-12-06_verificacion_c28012e.md). Recomendación 3.",
+      "evidence": "Nota de prensa de UC Berkeley (2004): material de 2001 datado en 5,2-5,8 Ma; dientes de 2004, 5,54-5,77 Ma. Haile-Selassie, Suwa y White (2004), Science, 303(5663), 1503-1505, https://doi.org/10.1126/science.1092978.",
+      "impact": "Un intervalo en una descripción.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "a6ef0dcf6d9585a1ab42b0147b9d3f08c9f2ff650571b80f903c6d43410297ce",
+      "previous_snapshot": "docs/historial/PB_GH_11zn/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "031cb8eedf030fb806299ff44647191e4de4a3294353e1cd4558bdd932b6ce97",
+      "change": "Los extremos distintos que se redondean igual se muestran con dos decimales (Graecopithecus: «7,24 Ma a 7,18 Ma»); un valor idéntico, una vez.",
+      "reason": "Tercera pasada del Datador (commit c28012e; docs/validacion/resultados/2026-12-06_verificacion_c28012e.md). Veredicto ERRÓNEO (incompleto) sobre los rangos de un solo valor.",
+      "evidence": "Antes: «7,2 Ma a 7,2 Ma» en la ficha y el índice; después, 0 duplicados en el índice.",
+      "impact": "Presentación; datos sin cambios.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "1d0e9c6680b4b07b0860f8ef01ac3effc2ad83ef4986d33b39a0e92240e8a6e4",
+      "previous_snapshot": "docs/historial/PB_GH_11zn/ligera/index.html.snapshot",
+      "corrected_sha256": "631ba687ddd48a05353f271cd03b6434793f8e8d1d55f53b51de3359c126af20",
+      "change": "Regenerada: A. kadabba «datados entre 5,8 y 5,2 Ma».",
+      "reason": "Tercera pasada del Datador (commit c28012e; docs/validacion/resultados/2026-12-06_verificacion_c28012e.md). Recomendación 3.",
+      "evidence": "Mismas fuentes que la ficha del atlas.",
+      "impact": "Presentación; catalog.json no se modifica.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

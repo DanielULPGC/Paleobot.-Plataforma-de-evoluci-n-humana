@@ -130,7 +130,14 @@ a{color:var(--acento)}
   const params = new URLSearchParams(location.search);
   const id = params.get('id');
   const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(0) + ' ka';
-  const rango = (t) => t.desde === t.hasta ? fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
+  const fmt2 = (ma) => ma >= 1 ? ma.toFixed(2).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(1).replace('.', ',') + ' ka';
+  /* Tercera pasada del Datador: si dos extremos distintos se redondean igual («7,2 Ma a 7,2 Ma»), se muestran con
+     dos decimales («7,24 Ma a 7,18 Ma»); si el valor es el mismo, una sola vez. */
+  const rango = (t) => {
+    if (t.desde === t.hasta) return fmt(t.desde);
+    const fin = t.hasta === 0 ? 'presente' : fmt(t.hasta);
+    return fmt(t.desde) === fin ? `${fmt2(t.desde)} a ${fmt2(t.hasta)}` : `${fmt(t.desde)} a ${fin}`;
+  };
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const citar = (t) => t.fuentes.map(fid => { const f = D.fuentes[fid]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
 

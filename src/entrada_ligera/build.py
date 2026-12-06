@@ -104,10 +104,14 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 CORRECCIONES_DESCRIPCION = {
     # CI-1: A. kadabba se describió en 2001 como subespecie de A. ramidus y se elevó a especie en 2004
     # (Haile-Selassie, Suwa y White, 2004, Science, 303[5663], 1503-1505).
-    "kadabba": (
-        "Ardipithecus kadabba es la subespecie más primitiva del género Ardipithecus,",
-        "Ardipithecus kadabba es la especie más antigua del género Ardipithecus (descrita en 2001 como subespecie de A. ramidus y elevada a especie en 2004),",
-    ),
+    "kadabba": [
+        (
+            "Ardipithecus kadabba es la subespecie más primitiva del género Ardipithecus,",
+            "Ardipithecus kadabba es la especie más antigua del género Ardipithecus (descrita en 2001 como subespecie de A. ramidus y elevada a especie en 2004),",
+        ),
+        # Tercera pasada del Datador: 5,8-5,5 Ma corresponde a los dientes de 2004; el conjunto, 5,8-5,2 Ma, como el recorrido.
+        ("datados entre 5.8 y 5.5 Ma", "datados entre 5,8 y 5,2 Ma"),
+    ],
 }
 
 
@@ -306,10 +310,10 @@ def build() -> None:
             figure = '<p>La ficha no dispone de una imagen enlazada.</p>'
         texto_descripcion = sp.get("descripcion") or "Descripción no disponible"
         if sp.get("id") in CORRECCIONES_DESCRIPCION:
-            antes, despues = CORRECCIONES_DESCRIPCION[sp["id"]]
-            if antes not in texto_descripcion:
-                raise SystemExit(f"Corrección de {sp['id']}: el texto original ya no está en catalog.json")
-            texto_descripcion = texto_descripcion.replace(antes, despues, 1)
+            for antes, despues in CORRECCIONES_DESCRIPCION[sp["id"]]:
+                if antes not in texto_descripcion:
+                    raise SystemExit(f"Corrección de {sp['id']}: el texto original ya no está en catalog.json")
+                texto_descripcion = texto_descripcion.replace(antes, despues, 1)
         description = prosa(texto_descripcion)
         detail = sp.get("experto") or {}
         specialist = "".join(
