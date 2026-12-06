@@ -103,7 +103,7 @@
    * (Toulmin, 1958; adaptación didáctica LOMLOE STEM).
    */
   const SG_QUESTIONS = [
-    { icon: '🕒', q: '¿Cuándo apareció el primer homínino bípedo?',    hint: 'Vista recomendada: Cronología → busca Sahelanthropus o Ardipithecus', view: 'timeline' },
+    { icon: '🕒', q: '¿Cuándo apareció el primer hominino bípedo?',    hint: 'Vista recomendada: Cronología → busca Sahelanthropus o Ardipithecus', view: 'timeline' },
     { icon: '🌍', q: '¿En qué continente se han encontrado más fósiles?', hint: 'Vista recomendada: Mapa → observa la densidad por regiones', view: 'map' },
     { icon: '🤝', q: '¿Cuántas especies humanas coexistieron hace 300 Ka?', hint: 'Vista recomendada: Coexistencias → filtra el intervalo temporal', view: 'coexistencias' },
     { icon: '🧬', q: '¿Cómo se relacionan los neandertales y Homo sapiens?', hint: 'Vista recomendada: Paleogenómica o Introgresión', view: 'genomica' },
@@ -119,7 +119,7 @@
    * DOI: https://doi.org/10.1046/j.1469-7580.2000.19710019.x
    */
   const SG_GLOSSARY_ESSENTIAL = [
-    { term: 'Homínino',        def: 'Miembro de la tribu Hominini: incluye el linaje humano desde la divergencia con los chimpancés (≈ 7 Ma). Escrito en cursiva cuando forma parte de una taxonomía formal.' },
+    { term: 'Hominino',        def: 'Miembro de la tribu Hominini: incluye el linaje humano desde la divergencia con los chimpancés (≈ 7 Ma). Escrito en cursiva cuando forma parte de una taxonomía formal.' },
     { term: 'Taxón (pl. taxones)', def: 'Unidad de clasificación biológica: especie, género, familia, etc. En PaleoBot, los 46+ taxones corresponden principalmente a nivel de especie o subespecie.' },
     { term: 'Ma / Ka',         def: 'Millones de años (Ma) y miles de años (Ka). Unidades estándar en paleoantropología para dataciones absolutas y relativas. Siempre se indica la fuente del dato cronológico.' },
     { term: 'Holotipo',        def: 'Espécimen fósil concreto designado oficialmente como referencia para definir una especie. El nombre científico de una especie "ancla" en ese ejemplar físico.' },

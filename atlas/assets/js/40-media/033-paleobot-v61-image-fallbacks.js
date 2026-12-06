@@ -80,7 +80,7 @@
     var name = (sp && sp.nombre) || label || 'Taxón';
     var clado = sp && sp.clado;
     var base = CLADE_COL[clado] || '#5d6b63';
-    var kicker = CLADE_LBL[clado] || 'Homínino';
+    var kicker = CLADE_LBL[clado] || 'Hominino';
     var meta = [sp && sp.anos, (sp && sp.cc) ? sp.cc+' cc' : ''].filter(Boolean).join('   ·   ');
     var ini = initialsOf(name);
     var lines = wrapName(name);

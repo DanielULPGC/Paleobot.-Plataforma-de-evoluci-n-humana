@@ -977,7 +977,8 @@
       "git_blob_sha1": "dc4bd5e1e2f4cc5227c0b438e77cf44496df24d9",
       "sha256": "07f8aa5db7d1bce309712376206a021371b8f54b1aaa897a08fa7ecc65cf054b",
       "retained_paths": [
-        "atlas/assets/js/40-media/033-paleobot-v61-image-fallbacks.js"
+        "atlas/assets/js/40-media/033-paleobot-v61-image-fallbacks.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/033-paleobot-v61-image-fallbacks.js.snapshot"
       ]
     },
     {

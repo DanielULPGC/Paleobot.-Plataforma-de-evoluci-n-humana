@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <!--
   Lectura didáctica: bloque de territorio del Atlas de paleoantropología. Sitúa
-  los táxones en su región principal sobre un esquema geográfico, para evidenciar
+  los taxones en su región principal sobre un esquema geográfico, para evidenciar
   la centralidad de África en la evolución humana. Diales: VARIANZA_VISUAL 5 /
   INTENSIDAD_ANIMACION 2 / DENSIDAD_CONTENIDO 6.
 
   HONESTIDAD EPISTÉMICA. Las posiciones son APROXIMADAS y de ESCALA REGIONAL, no
   coordenadas de yacimiento. El fondo es un esquema (proyección equirectangular)
   con retícula de latitud y longitud, SIN costas, para orientar sin fabricar
-  límites geográficos. Cada táxon se sitúa en su región principal; su
-  distribución más amplia se indica en el detalle. Fuente de táxones y regiones:
+  límites geográficos. Cada taxón se sitúa en su región principal; su
+  distribución más amplia se indica en el detalle. Fuente de taxones y regiones:
   compilación de Wood y Boyle (2016, https://doi.org/10.1002/ajpa.22902) y
   estudios primarios citados en la línea del tiempo.
 
@@ -127,7 +127,7 @@ th{color:var(--acento);font-weight:600}
 
 <div class="aviso" role="region" aria-label="Nota sobre las posiciones">
   <div class="caja">
-    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud, sin costas, para orientar sin fabricar límites. Cada táxon se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica en el detalle.
+    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud, sin costas, para orientar sin fabricar límites. Cada taxón se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica en el detalle.
   </div>
 </div>
 
@@ -140,16 +140,16 @@ th{color:var(--acento);font-weight:600}
   <div class="panel" id="panel">
     <h2>Seleccione una región</h2>
     <p class="meta">Explore el mapa</p>
-    <p>Pulse cualquier marcador (o navegue con el tabulador y pulse Intro) para ver qué táxones se documentan en esa región.</p>
+    <p>Pulse cualquier marcador (o navegue con el tabulador y pulse Intro) para ver qué taxones se documentan en esa región.</p>
   </div>
 </section>
 
 <section class="tabla-sec" id="tabla" aria-labelledby="tit-tabla">
   <h2 id="tit-tabla">Tabla de regiones</h2>
-  <p>Alternativa textual del mapa: cada región con los táxones que se le asocian.</p>
+  <p>Alternativa textual del mapa: cada región con los taxones que se le asocian.</p>
   <div class="pb-tabla-desplazable" tabindex="0" role="region" aria-label="Tabla de regiones (desplazable)">
   <table>
-    <thead><tr><th scope="col">Región (aproximada)</th><th scope="col">Táxones</th></tr></thead>
+    <thead><tr><th scope="col">Región (aproximada)</th><th scope="col">Taxones</th></tr></thead>
     <tbody id="cuerpo-tabla"></tbody>
   </table>
   </div>
@@ -158,7 +158,7 @@ th{color:var(--acento);font-weight:600}
 <footer class="pie">
   Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
   Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>.
-  Fuente de táxones y regiones: Wood y Boyle (2016), <a href="https://doi.org/10.1002/ajpa.22902" target="_blank" rel="noopener">https://doi.org/10.1002/ajpa.22902</a>, y estudios primarios citados en la línea del tiempo.
+  Fuente de taxones y regiones: Wood y Boyle (2016), <a href="https://doi.org/10.1002/ajpa.22902" target="_blank" rel="noopener">https://doi.org/10.1002/ajpa.22902</a>, y estudios primarios citados en la línea del tiempo.
 </footer>
 
 <script src="datos.js"></script>
@@ -198,7 +198,7 @@ th{color:var(--acento);font-weight:600}
     const t = el('text', { class: 'cont-lbl', x: xFor(lon), y: yFor(lat), 'text-anchor': 'middle' }); t.textContent = txt; svg.appendChild(t);
   });
 
-  // Agrupar táxones por región
+  // Agrupar taxones por región
   const porRegion = {};
   D.taxones.forEach(t => { (porRegion[t.region] = porRegion[t.region] || []).push(t); });
 
@@ -212,12 +212,12 @@ th{color:var(--acento);font-weight:600}
     document.querySelectorAll('.region').forEach(g => g.setAttribute('aria-pressed', String(g.dataset.rid === rid)));
   }
 
-  // Marcadores de región (tamaño según número de táxones)
+  // Marcadores de región (tamaño según número de taxones)
   Object.keys(porRegion).forEach(rid => {
     const r = D.regiones[rid]; if (!r) return;
     const x = xFor(r.lon), y = yFor(r.lat), n = porRegion[rid].length, radio = 6 + n * 2;
     const g = el('g', { class: 'region', tabindex: '0', role: 'button', 'aria-pressed': 'false',
-      'aria-label': `${r.nombre}. ${n} ${n === 1 ? 'táxon' : 'táxones'}.` });
+      'aria-label': `${r.nombre}. ${n} ${n === 1 ? 'taxón' : 'taxones'}.` });
     g.dataset.rid = rid;
     g.appendChild(el('circle', { class: 'aro', cx: x, cy: y, r: radio + 6 }));
     g.appendChild(el('circle', { class: 'punto', cx: x, cy: y, r: radio }));
@@ -233,7 +233,7 @@ th{color:var(--acento);font-weight:600}
   const cuerpo = document.getElementById('cuerpo-tabla');
   Object.keys(porRegion).forEach(rid => {
     const r = D.regiones[rid];
-    // PB-GH-10: cada táxon enlaza a su ficha (alternativa equivalente a los marcadores del mapa)
+    // PB-GH-10: cada taxón enlaza a su ficha (alternativa equivalente a los marcadores del mapa)
     const lista = porRegion[rid].map(t => `<a href="ficha.html?id=${t.id}">${t.n}</a>`).join(', ');
     const tr = document.createElement('tr');
     tr.innerHTML = `<td>${r.nombre}</td><td>${lista}</td>`;
