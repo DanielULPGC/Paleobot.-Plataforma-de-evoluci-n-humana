@@ -23,7 +23,7 @@ class CifrasCronologicas(unittest.TestCase):
 
     def test_cifras_revisadas_visibles(self):
         # Valores que el catálogo original da distintos (400 ka, 195 ka, 50 ka) y que el sitio debe mostrar revisados.
-        # 06-12-2026: intervalos con guion, según la RAE (OLE 2010, cap. VIII; decisión de la titular). Mismas cifras.
+        # 06-12-2026: intervalos con guion, según la RAE (OLE 2010, cap. III, § 4.1.1.3.1; decisión de la titular). Mismas cifras.
         revisadas = {"rhodesiensis": "299 ± 25 ka", "omo_i": "233 ± 22 ka", "flores": "~100-60 ka"}
         original = {"rhodesiensis": "400 ka", "omo_i": "195 ka", "flores": "50 ka"}
         for k, texto in revisadas.items():

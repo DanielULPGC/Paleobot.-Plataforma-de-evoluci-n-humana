@@ -215,13 +215,15 @@ def aviso_doi(doi: str) -> str:
 
 
 # 06-12-2026 · Ortografía de la RAE en el texto mostrado (catalog.json no se modifica). Decisión de la titular:
-# «Ortografía siguiendo siempre la RAE». OLE (2010), cap. VIII, y DPD, s. v. «números»: sin punto en los millares
+# «Ortografía siguiendo siempre la RAE». OLE (2010), cap. III, § 4.1.1.3.1, y cap. VIII, § 5; DPD, s. v. «números»: sin punto en los millares
 # (espacio fino a partir de cinco cifras); guion como conector de intervalos numéricos; coma decimal, la del recurso.
 _NNBSP = "\u202f"
 _MILLARES = re.compile(r"(?<![\d./])([1-9]\d{0,2})((?:\.\d{3})+)(?![\d.,/]|\s?(?:Ma|ka|px|°)\b)")
 _SEMIRRAYA = re.compile(r"(?<=[\d%~])\s?–\s?(?=[\d~])|(?<=\b(?:Ma|ka))\s?–\s?(?=[\d~])")
-_DECIMAL_UNIDAD = re.compile(r"(\d+)\.(\d+)(?=(?:\s*-\s*\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b)")
-_PLEISTOCENO = re.compile(r"\b(Pleistoceno )(Inferior|Medio|Superior)\b((?: y (?:Inferior|Medio|Superior)\b)?)")
+# Se aplica después de quitar el punto de los millares: las cifras con punto que quedan son decimales. Incluye intervalos
+# con guion, «y» o «a» («entre 3.3 y 3.5 Ma», «0.78 a 0.4 Ma»), para no mezclar punto y coma en una misma expresión.
+_DECIMAL_UNIDAD = re.compile(r"(\d+)\.(\d+)(?=(?:(?:\s*-\s*|\s+(?:y|a)\s+)\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b)")
+_PLEISTOCENO = re.compile(r"\b(Pleistoceno )(Inferior|Medio|Superior)\b((?:(?: y | o |-)(?:Inferior|Medio|Superior)\b)?)")
 
 
 def _millares(m: "re.Match[str]") -> str:
