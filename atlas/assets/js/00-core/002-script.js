@@ -16443,9 +16443,13 @@ function initDetailLeaflet(divId, lat, lng, dotColor, nombre) {
         attribution: '© <a href="https://openstreetmap.org/copyright" rel="noopener noreferrer">OpenStreetMap</a>',
         maxZoom: 19
     });
-    const topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
-        attribution: '© <a href="https://opentopomap.org" rel="noopener noreferrer">OpenTopoMap</a>',
-        maxZoom: 17
+    // PB-GH-11 (06-12-2026, decisión de la titular): OpenTopoMap no está admitido en la CSP del atlas y la capa
+    // salía vacía; se sustituye por el relieve sombreado de Esri, servido desde el mismo servidor ya admitido
+    // (server.arcgisonline.com). Caché hasta el nivel 13; por encima se amplían esas teselas.
+    const topo = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
+        attribution: 'Relieve © Esri',
+        maxNativeZoom: 13,
+        maxZoom: 19
     });
     // Satellite via ESRI (free, no key)
     const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
@@ -16454,7 +16458,7 @@ function initDetailLeaflet(divId, lat, lng, dotColor, nombre) {
     });
 
     osm.addTo(map);
-    L.control.layers({ 'Mapa': osm, 'Topográfico': topo, 'Satélite': sat }, {}, { position: 'topright', collapsed: false }).addTo(map);
+    L.control.layers({ 'Mapa': osm, 'Relieve': topo, 'Satélite': sat }, {}, { position: 'topright', collapsed: false }).addTo(map);
 
     // Custom colored marker
     const icon = L.divIcon({

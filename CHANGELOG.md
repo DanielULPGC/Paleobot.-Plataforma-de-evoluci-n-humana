@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## Capa «Relieve» en el minimapa de la ficha · 06/12/2026
+
+Decisión de la titular: «Sustituirla por el relieve de ArcGIS», opción (c) de la prueba de humo del 06-12.
+- **Qué falla:** la capa «Topográfico» del minimapa usaba OpenTopoMap, que la CSP del atlas no admite, y salía vacía con conexión.
+- **Cambio:** pasa a llamarse «Relieve» y usa el relieve sombreado de Esri (`World_Shaded_Relief`), servido desde `server.arcgisonline.com`, que ya está admitido. Tiene caché hasta el nivel 13 y se amplía hasta el 19; la atribución es «Relieve © Esri».
+- **Lo que no cambia:** la CSP y el verificador.
+- **Comprobación:** `minimapa.capas` en escritorio y teléfono: Mapa, Relieve y Satélite seleccionables y 0 violaciones de CSP (antes, 6 y 4). Al elegir «Relieve», las teselas se piden al servicio de Esri.
+- **Aviso:** Esri mantiene este servicio en soporte maduro, sin actualizaciones.
+- Estado previo en `docs/historial/PB_GH_11zd/`.
+
 ## Fase 1 de la hoja de ruta: prueba de humo y materiales de validación · 06/12/2026
 
 Decisión de la titular («avanzamos», 06-12-2026).

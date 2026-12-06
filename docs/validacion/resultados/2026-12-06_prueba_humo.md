@@ -80,7 +80,7 @@ Comprobado en el navegador: al pasar a «Doctorado», las cinco vistas de muestr
 ## 5. Pendiente
 
 - CLS de carga en el teléfono (0,161), anterior a esta serie: localizar qué se desplaza al cargar.
-- **Decisión de la titular: capa «Topográfico»**, bloqueada por la CSP. Hay tres opciones:
+- ~~**Decisión de la titular: capa «Topográfico»**~~ **Resuelto el 06-12-2026:** la titular eligió la opción (c). La capa pasa a llamarse «Relieve» y usa el relieve sombreado de Esri (World_Shaded_Relief) desde el servidor ya admitido; `minimapa.capas` queda sin violaciones de CSP en escritorio y teléfono. Las opciones eran:
   - (a) admitir `*.tile.opentopomap.org` en la CSP y en el verificador. Se relaja la política y un tercero más recibe la IP; entra en la decisión D4.
   - (b) retirar esa opción del control de capas y dejar «Mapa» y «Satélite».
   - (c) sustituirla por el relieve sombreado de ArcGIS, que ya está admitido.
