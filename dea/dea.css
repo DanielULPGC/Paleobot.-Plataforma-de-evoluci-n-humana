@@ -653,3 +653,6 @@ i { font-family: var(--f-display); }
 .continuar .boton { background: var(--sobre-tierra); border-color: var(--sobre-tierra); color: var(--tierra-profunda); }
 .continuar .boton:hover { background: var(--arena); border-color: var(--arena); color: var(--tierra-profunda); }
 .continuar :focus-visible { outline-color: var(--sobre-tierra); }
+
+/* 06-12-2026 · Auditoría de mejora (M-9): en el teléfono, «· ULPGC» quedaba sola en la segunda línea del antetítulo. */
+.antetitulo { text-wrap: balance; }
