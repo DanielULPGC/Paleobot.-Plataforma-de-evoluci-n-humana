@@ -333,6 +333,7 @@ def build() -> None:
     digest = hashlib.sha256(raw).hexdigest()
     page = f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Daniel Becerra Romero">
 <meta http-equiv="Content-Security-Policy" content="{{CSP_PLANTILLA}}">
 <title>PaleoBot · Consulta ligera</title><link rel="stylesheet" href="estilos.css"></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -366,7 +367,7 @@ def build() -> None:
 <p id="image-status" role="status">Aún no se han solicitado imágenes en esta sesión.</p>
 <p id="image-security">Todavía no se ha detectado un bloqueo de imágenes por la política de seguridad del navegador.</p>
 <p>Si alguna falla, su ficha conserva el enlace a la fuente. El resultado indica qué ocurre en este navegador, no acredita por sí solo la causa de un fallo de red.</p></section></details>
-</main><footer><div class="wrap">PaleoBot · Material experimental A3 · Integración docente pendiente de validación. La consulta básica funciona sin JavaScript.</div></footer>
+</main><footer><div class="wrap">PaleoBot · Autoría: Daniel Becerra Romero · Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria · Material experimental A3 · Integración docente pendiente de validación. La consulta básica funciona sin JavaScript.</div></footer>
 <script src="interaccion.js" defer></script></body></html>'''
     css = (ROOT / "estilos.css").read_text(encoding="utf-8")
     js = (ROOT / "interaccion.js").read_text(encoding="utf-8")
