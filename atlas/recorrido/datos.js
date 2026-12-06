@@ -277,7 +277,7 @@
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
     { id:'naledi', n:'Homo naledi', c:'homo', desde:0.335, hasta:0.236, debatido:true,
-      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 236-335 ka revela que un hominino de morfología primitiva persistió hasta el final del Pleistoceno Medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
+      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
       fuentes:['dirks2017','martinonTorres2023'] },
     { id:'neanderthalensis', n:'Homo neanderthalensis', c:'homo', desde:0.43, hasta:0.04,
       nota:'Neandertales. El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',

@@ -53,10 +53,10 @@ const LR04 = [
 // Menviel, L.C. et al. (2020). An ice-climate oscillatory framework for
 // Dansgaard-Oeschger cycles. Nature Reviews Earth & Environment 1:677-693. DOI: 10.1038/s43017-020-00106-y
 // Unidades: °C respecto a media del último milenio CE 1000-1850.
-// Rango: 0 – 800 Ka BP. Positivo = más cálido; negativo = más frío.
+// Rango: 0 – 800 ka BP. Positivo = más cálido; negativo = más frío.
 // ────────────────────────────────────────────────────────────────────────
 const EPICA = [
-  // [Ka BP, Î”T °C] — ordenado de más antiguo a más reciente
+  // [ka BP, Î”T °C] — ordenado de más antiguo a más reciente
   [800,-9.0],[790,-6.5],[780,-4.8],[770,-7.2],[760,-8.8],
   [750,-4.2],[740,-5.5],[730,-3.5],[720,-7.8],[710,-8.6],
   [700,-4.0],[690,-2.8],[680,-6.5],[670,-7.9],[660,-3.2],
@@ -108,7 +108,7 @@ const PAGES2K = [
 // substages for the last 1.0 million years.
 // Quaternary Science Reviews 111:94-106. DOI: 10.1016/j.quascirev.2015.01.012
 // stage: número del MIS. warm: true = interglaciar.
-// start/end en Ka BP (antes del presente).
+// start/end en ka BP (antes del presente).
 // ────────────────────────────────────────────────────────────────────────
 const MIS_STAGES = [
   // Cuaternario principal (MIS 1–22)
@@ -148,14 +148,14 @@ const MIS_STAGES = [
 // DATASET 5: Eventos climáticos clave
 // ────────────────────────────────────────────────────────────────────────
 const CLIMA_EVENTS = [
-  // [Ka BP, etiqueta, color, y_offset_hint]
+  // [ka BP, etiqueta, color, y_offset_hint]
   { ka: 0.000,   label: 'Hoy',               color: '#1c2b3a', type: 'reference' },
   { ka: 11.7,    label: 'Inicio Holoceno',    color: '#16a34a', type: 'warm' },
-  { ka: 20,      label: 'LGM',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 Ka BP' },
+  { ka: 20,      label: 'LGM',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 ka BP' },
   { ka: 74,      label: 'Toba',              color: '#dc2626', type: 'event', note: 'Supervolcán Toba — posible cuello de botella en H. sapiens' },
   { ka: 125,     label: 'MIS 5e',            color: '#16a34a', type: 'warm', note: 'Último interglaciar (Eemiense) — T media ~1-2°C sobre hoy' },
   { ka: 257,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la Transición del Pleistoceno Medio (~900 ka)' },
-  { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 Ka)' },
+  { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 ka)' },
   { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Máximo interglaciar — ≥2°C sobre hoy; nivel del mar +6-13 m' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'H. bodoensis / H. heidelbergensis — plena glaciación media' },
   { ka: 780,     label: 'Brunhes–Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
@@ -184,13 +184,13 @@ const CLIMA_EVENTS = [
 // DOI: 10.1126/science.abm4033
 // ────────────────────────────────────────────────────────────────────────
 const HEINRICH_EVENTS = [
-  { name:'H1', ka:17,  note:'~17 Ka BP — último evento Heinrich antes del Holoceno; colapso Laurentide' },
-  { name:'H2', ka:24,  note:'~24 Ka BP — durante LGM; reducción AMOC documentada' },
-  { name:'H3', ka:31,  note:'~31 Ka BP — enfriamiento súbito en el Atlántico Norte' },
-  { name:'H4', ka:38,  note:'~38 Ka BP — coincide con pico de erupción Campano-Flegreana' },
-  { name:'H5', ka:45,  note:'~45 Ka BP — transición a período Denisovano tardío' },
-  { name:'H5a',ka:52,  note:'~52 Ka BP — evento frío menor; estadio MIS 3' },
-  { name:'H6', ka:60,  note:'~60 Ka BP — período de expansión de H. sapiens fuera de África' },
+  { name:'H1', ka:17,  note:'~17 ka BP — último evento Heinrich antes del Holoceno; colapso Laurentide' },
+  { name:'H2', ka:24,  note:'~24 ka BP — durante LGM; reducción AMOC documentada' },
+  { name:'H3', ka:31,  note:'~31 ka BP — enfriamiento súbito en el Atlántico Norte' },
+  { name:'H4', ka:38,  note:'~38 ka BP — coincide con pico de erupción Campano-Flegreana' },
+  { name:'H5', ka:45,  note:'~45 ka BP — transición a período Denisovano tardío' },
+  { name:'H5a',ka:52,  note:'~52 ka BP — evento frío menor; estadio MIS 3' },
+  { name:'H6', ka:60,  note:'~60 ka BP — período de expansión de H. sapiens fuera de África' },
 ];
 
 // ────────────────────────────────────────────────────────────────────────
@@ -228,8 +228,8 @@ const CLIMA_SCALES = {
   full:     { maxKa: 23000, minKa: 0,   label: '23 Ma',   dataset: 'lr04' },
   plio:     { maxKa: 5300,  minKa: 0,   label: '5,3 Ma',  dataset: 'lr04' },
   pleisto:  { maxKa: 2600,  minKa: 0,   label: '2,6 Ma',  dataset: 'lr04' },
-  late:     { maxKa: 800,   minKa: 0,   label: '800 Ka',  dataset: 'epica' },
-  holocene: { maxKa: 12,    minKa: 0,   label: '12 Ka',   dataset: 'pages2k' },
+  late:     { maxKa: 800,   minKa: 0,   label: '800 ka',  dataset: 'epica' },
+  holocene: { maxKa: 12,    minKa: 0,   label: '12 ka',   dataset: 'pages2k' },
 };
 
 /**
@@ -355,7 +355,7 @@ function renderClimaView() {
 
   const plotW = W - PAD_L - PAD_R;
 
-  /** Convierte Ka BP a coordenada X en el SVG */
+  /** Convierte ka BP a coordenada X en el SVG */
   function xKa(ka) {
     return PAD_L + ((sc.maxKa - ka) / (sc.maxKa - sc.minKa)) * plotW;
   }
@@ -417,13 +417,13 @@ function renderClimaView() {
     if (ka > sc.maxKa || ka < sc.minKa) return;
     const x = xKa(ka);
     html += `<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${TOTAL_H-PAD_B}" stroke="#ddd8d0" stroke-width="0.8" stroke-dasharray="3 4"/>`;
-    const label = ka === 0 ? 'Hoy' : ka >= 1000 ? `${(ka/1000).toFixed(ka%1000===0?0:1)} Ma` : `${ka} Ka`;
+    const label = ka === 0 ? 'Hoy' : ka >= 1000 ? `${(ka/1000).toFixed(ka%1000===0?0:1)} Ma` : `${ka} ka`;
     html += `<text x="${x}" y="${TOTAL_H - PAD_B + 16}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="#9aa0ab">${label}</text>`;
   });
 
   // Eje de tiempo inferior
   html += `<line x1="${PAD_L}" y1="${TOTAL_H-PAD_B}" x2="${PAD_L+plotW}" y2="${TOTAL_H-PAD_B}" stroke="#c8c0b4" stroke-width="1.2"/>`;
-  html += `<text x="${PAD_L + plotW/2}" y="${TOTAL_H - 10}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="#9aa0ab">← Más antiguo · Tiempo (Ka antes del presente) · Más reciente →</text>`;
+  html += `<text x="${PAD_L + plotW/2}" y="${TOTAL_H - 10}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="#9aa0ab">← Más antiguo · Tiempo (ka antes del presente) · Más reciente →</text>`;
 
   // ── MIS — Estadios Isotópicos Marinos ─────────────────────────────
   if (_climaLayers.mis && H_MIS > 0) {
@@ -497,7 +497,7 @@ function renderClimaView() {
         const px = xKa(ma * 1000);
         const py = yD18oVal(v);
         const ka = ma * 1000;
-        const label = ka >= 1000 ? `${(ka/1000).toFixed(1)} Ma` : `${Math.round(ka)} Ka`;
+        const label = ka >= 1000 ? `${(ka/1000).toFixed(1)} Ma` : `${Math.round(ka)} ka`;
         html += `<circle cx="${px}" cy="${py}" r="3.5" fill="white" stroke="#2563eb" stroke-width="1.5"
                  style="cursor:crosshair"
                  ${climaTooltipAttrs(`δ¹⁸O LR04 · ${label}`, `${v.toFixed(2)} ‰ VPDB`, v > 4.0 ? '❄ Período glaciar' : v < 3.2 ? '🌿 Período cálido' : 'Transición climática')}/>`;
@@ -512,7 +512,7 @@ function renderClimaView() {
     // Datos según escala
     let tempData;
     if (_climaScale === 'holocene') {
-      // Usar PAGES 2k para Holoceno — convertir año CE a Ka BP
+      // Usar PAGES 2k para Holoceno — convertir año CE a ka BP
       tempData = PAGES2K.map(([ce, dt]) => [12 - ce/1000, dt]);
     } else {
       tempData = EPICA.filter(([ka]) => ka >= sc.minKa && ka <= sc.maxKa);
@@ -559,7 +559,7 @@ function renderClimaView() {
 
       // Puntos interactivos
       tempData.filter((_,i) => i % 4 === 0).forEach(([ka,t]) => {
-        const label = ka >= 1 ? `${ka.toFixed(0)} Ka BP` : `${(ka*1000).toFixed(0)} años BP`;
+        const label = ka >= 1 ? `${ka.toFixed(0)} ka BP` : `${(ka*1000).toFixed(0)} años BP`;
         const desc  = t >  1.5 ? '🌡 Período significativamente cálido'
                     : t < -6   ? '❄ Glacial intenso'
                     : t < -3   ? '❄ Período glacial'
@@ -586,14 +586,14 @@ function renderClimaView() {
       html += `<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${yEVENTS+H_EVENTS-2}" stroke="${ev.color}" stroke-width="1" stroke-dasharray="2 3" opacity="0.6"/>`;
       html += `<circle cx="${x}" cy="${yEVENTS+18}" r="5" fill="${ev.color}" opacity="0.85"
                style="cursor:pointer"
-               ${climaTooltipAttrs(ev.label, ev.ka >= 1000 ? (ev.ka/1000).toFixed(1)+' Ma BP' : ev.ka+' Ka BP', ev.note || '')}/>`;
+               ${climaTooltipAttrs(ev.label, ev.ka >= 1000 ? (ev.ka/1000).toFixed(1)+' Ma BP' : ev.ka+' ka BP', ev.note || '')}/>`;
       if (eventsInRange.length < 10) {
         html += `<text x="${x}" y="${yEVENTS+32}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="${ev.color}" font-weight="700">${ev.label.substring(0,12)}</text>`;
       }
     });
   }
 
-  // ── Heinrich y D-O — sólo visible en escala 'late' (≤800 Ka) ───────
+  // ── Heinrich y D-O — sólo visible en escala 'late' (≤800 ka) ───────
   if (_climaLayers.events && sc.maxKa <= 800 && H_EVENTS > 0) {
     // Eventos Heinrich
     HEINRICH_EVENTS.filter(ev => ev.ka >= sc.minKa && ev.ka <= sc.maxKa).forEach(ev => {
@@ -601,7 +601,7 @@ function renderClimaView() {
       html += `<rect x="${x-2}" y="${yTEMP}" width="4" height="${H_TEMP}" fill="#1e3a5f" opacity="0.25"/>`;
       html += `<text x="${x}" y="${yTEMP - 4}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="#1e3a5f" font-weight="800"
                style="cursor:pointer"
-               ${climaTooltipAttrs(`Evento Heinrich ${ev.name}`, `${ev.ka} Ka BP`, ev.note)}>${ev.name}</text>`;
+               ${climaTooltipAttrs(`Evento Heinrich ${ev.name}`, `${ev.ka} ka BP`, ev.note)}>${ev.name}</text>`;
     });
 
     // Eventos D-O — triángulos pequeños en el eje de temperatura
@@ -610,7 +610,7 @@ function renderClimaView() {
         const x = xKa(ev.ka);
         html += `<polygon points="${x},${yTEMP + 2} ${x-4},${yTEMP + 12} ${x+4},${yTEMP + 12}" fill="#f59e0b" opacity="0.7"
                  style="cursor:pointer"
-                 ${climaTooltipAttrs(`D-O ${ev.id}`, `${ev.ka} Ka BP`, ev.note)}/>`;
+                 ${climaTooltipAttrs(`D-O ${ev.id}`, `${ev.ka} ka BP`, ev.note)}/>`;
       });
     }
   }

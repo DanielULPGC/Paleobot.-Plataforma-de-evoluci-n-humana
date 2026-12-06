@@ -119,9 +119,9 @@
    * DOI: https://doi.org/10.1046/j.1469-7580.2000.19710019.x
    */
   const SG_GLOSSARY_ESSENTIAL = [
-    { term: 'Hominino',        def: 'Miembro de la tribu Hominini: incluye el linaje humano desde la divergencia con los chimpancés (≈ 7 Ma). Escrito en cursiva cuando forma parte de una taxonomía formal.' },
+    { term: 'Hominino',        def: 'Miembro de la tribu Hominini: incluye el linaje humano desde la divergencia con los chimpancés (≈ 7 Ma). No se escribe en cursiva: en nomenclatura zoológica la cursiva se reserva a los nombres de los grupos género y especie (incluidos subgénero y subespecie); los taxones superiores, como la tribu Hominini, van en redonda (CINZ, apéndice B, rec. 6).' },
     { term: 'Taxón (pl. taxones)', def: 'Unidad de clasificación biológica: especie, género, familia, etc. En PaleoBot, los 46+ taxones corresponden principalmente a nivel de especie o subespecie.' },
-    { term: 'Ma / Ka',         def: 'Millones de años (Ma) y miles de años (Ka). Unidades estándar en paleoantropología para dataciones absolutas y relativas. Siempre se indica la fuente del dato cronológico.' },
+    { term: 'Ma / ka',         def: 'Millones de años (Ma) y miles de años (ka). Unidades estándar en paleoantropología para dataciones absolutas y relativas. Siempre se indica la fuente del dato cronológico.' },
     { term: 'Holotipo',        def: 'Espécimen fósil concreto designado oficialmente como referencia para definir una especie. El nombre científico de una especie "ancla" en ese ejemplar físico.' },
     { term: 'Cladograma',      def: 'Diagrama ramificado que representa hipótesis de parentesco evolutivo. No es un árbol genealógico definitivo: es una hipótesis sometida a revisión.' },
     { term: 'Carácter derivado', def: 'Rasgo evolutivo nuevo respecto al estado ancestral. Los caracteres derivados compartidos (sinapomorfias) definen grupos naturales (clados).' },
