@@ -16,10 +16,10 @@ html,body { max-width:100%; overflow-x:hidden; }
     --tinta: #eae6da;          /* 14,7:1 sobre papel; 13,1:1 sobre superficie */
     --tinta-2: #c3cbbf;        /* 9,4:1 / 8,3:1 */
     --tinta-3: #a6b0a2;        /* pies, créditos */
-    --acento: #7cc4d8;         /* terracota claro: 8,8:1 / 7,8:1 */
-    --acento-fuerte: #b5e2ee;  /* hover */
+    --acento: #a8c79a;         /* verde salvia «Estrato» (06-12-2026) */
+    --acento-fuerte: #c8dfbd;  /* hover */
     --sobre-acento: #1c261d;   /* 8,8:1 sobre el acento */
-    --acento-suave: #1f3a3c;   /* cajas de aviso */
+    --acento-suave: #2a3a2b;   /* cajas de aviso */
     --debatida: #f4d27a;       /* etiqueta de incertidumbre */
     --debatida-fondo: #3a3220;
     --bien: #8fd19e;

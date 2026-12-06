@@ -84,7 +84,7 @@
     return { desde: Math.max(a, b), hasta: Math.min(a, b), aproximado: /[~≈≥]/.test(t) };
   }
   function comaDecimal(raiz) {
-    (raiz || document).querySelectorAll('.sp-tag, .sp-tags span').forEach(function (e) {
+    (raiz || document).querySelectorAll('.sp-tag, .sp-tags span, .tree-item > div > div:nth-child(2)').forEach(function (e) {
       if (e.children.length) return;
       var t = e.textContent;
       if (/\d\.\d/.test(t) && /(ma|ka)\b/i.test(t)) { var n = t.replace(/(\d)\.(\d)/g, '$1,$2'); if (n !== t) e.textContent = n; }

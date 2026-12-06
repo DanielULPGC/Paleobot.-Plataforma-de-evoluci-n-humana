@@ -49,7 +49,7 @@ class DisenoPBGH10(unittest.TestCase):
         for nombre in NUEVAS:self.assertTrue(resultado[nombre],nombre)
 
     def test_rechaza_token_desincronizado(self):
-        self.editar('src/entrada_ligera/estilos.css','--acento: #0a5568;','--acento: #0a5569;')
+        self.editar('src/entrada_ligera/estilos.css','--acento: #3d5a3a;','--acento: #3d5a3b;')
         self.assertFalse(self.result(TOKENS))
 
     def test_rechaza_lexend_alterada(self):

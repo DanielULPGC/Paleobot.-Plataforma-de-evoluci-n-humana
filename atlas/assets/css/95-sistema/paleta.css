@@ -7,9 +7,9 @@
 :root:root:root body #pb-hub .pb-landing-cta.primary {
   color: var(--pizarra) !important; background: var(--pizarra-acento) !important; border-color: var(--pizarra-acento) !important;
 }
-:root:root:root body #pb-hub .pb-landing-cta.primary:hover { background: #b5e2ee !important; border-color: #b5e2ee !important; }
-:root:root:root body #pb-hub .pb-landing-kicker { color: #9fd3e1; }
-:root:root:root body #pb-hub .pb-landing-subtitle { color: #cfeaf2; }
+:root:root:root body #pb-hub .pb-landing-cta.primary:hover { background: #ffffff !important; border-color: #ffffff !important; }
+:root:root:root body #pb-hub .pb-landing-kicker { color: #d5dbd2; }
+:root:root:root body #pb-hub .pb-landing-subtitle { color: #f2f3ef; }
 /* Barra «Ir directamente al atlas interactivo»: pizarra y acento claro en lugar del dorado heredado. */
 :root:root:root body #pb-skip-intro-bar { background: var(--pizarra) !important; border-bottom-color: var(--pizarra-acento) !important; }
 :root:root:root body #pb-skip-intro-bar > span[aria-hidden="true"] { background: var(--pizarra-acento) !important; color: var(--pizarra) !important; }
@@ -105,3 +105,213 @@
 :root:root:root body #main-content .teaching-action-btn.primary { background: #f2f3ef !important; color: #1c261d !important; border-color: #f2f3ef !important; }
 :root:root:root body #main-content .teaching-action-btn.primary:hover { background: #ffffff !important; }
 :root:root:root body #main-content .continent-bar.pb-barra-corta { color: transparent !important; }
+
+/* ======================================================================================================
+   «Estrato» unificado (06-12-2026). Decisión de la titular: «Antes debemos revisar el aspecto visual. Sigue siendo
+   muy pobre». Capa final y aditiva: no cambia textos, orden ni funciones; solo el aspecto.
+   · Tres familias: Lexend (interfaz y lectura), Source Serif 4 (títulos y nombres) e IBM Plex Mono (fechas).
+     Source Sans 3, Playfair Display y JetBrains Mono, que seguían apareciendo, pasan a esas tres.
+   · Color: el acento ya es el verde de la portada (tokens en assets/paleobot-base.css). Grupos con los tonos de
+     la leyenda de la portada, oscurecidos para leerse sobre papel (todos ≥ 4,5:1 sobre #ffffff y sobre papel):
+     basales #8a4f1c, Australopithecus #6e5800, Paranthropus #2f6b5a, Homo #2b3a2c.
+   · Barra: banda verde de la portada; botones sin contorno, en píldora.
+   · Cabecera de vista compacta: título, insignia y pregunta guía en un bloque; los desplegables de ayuda en una
+     sola línea de enlaces discretos; el dato empieza antes.
+   · Tarjetas planas, sin sombra ni recuadro dentro de recuadro; insignias en un único estilo.
+   ====================================================================================================== */
+:root:root:root {
+  --c-basal: #8a4f1c !important; --c-australo: #6e5800 !important; --c-paran: #2f6b5a !important; --c-homo: #2b3a2c !important;
+  --estrato-banda: #3d4d3c; --estrato-banda-2: #34433a; --estrato-sobre: #f2f3ef; --estrato-sobre-2: #d5dbd2;
+}
+/* Tipografía: tres familias. */
+:root:root:root body :is([style*="Source Sans"], .pb-landing-lead, .pb-landing-cta, .pb-landing-credit, #pb-skip-intro-bar, .pb-pathways, .pb-learning-outcomes) { font-family: var(--f-titulo) !important; }
+:root:root:root body [style*="Playfair"] { font-family: var(--f-display) !important; }
+:root:root:root body #main-content, :root:root:root body #main-content :is(p, li, dd, td, th, label, summary, button, select, input) { font-family: var(--f-titulo); }
+
+/* ---------- Barra superior ---------- */
+:root:root:root body #pbV50Blocks.pb-barra { background: var(--estrato-banda) !important; border-radius: 14px !important; box-shadow: 0 1px 0 rgba(0,0,0,.04) !important; }
+:root:root:root body #pbV50Blocks .pb-v50-quick-tools :is(button, a),
+:root:root:root body #pbV50Blocks .pb-barra-flotantes :is(button, a) {
+  border: 0 !important; background: transparent !important; color: var(--estrato-sobre) !important; border-radius: 999px !important;
+  font-family: var(--f-titulo) !important; font-weight: 500 !important; letter-spacing: .01em !important; box-shadow: none !important;
+}
+:root:root:root body #pbV50Blocks .pb-v50-quick-tools :is(button, a):hover,
+:root:root:root body #pbV50Blocks .pb-barra-flotantes :is(button, a):hover { background: rgba(242, 243, 239, .12) !important; }
+:root:root:root body #pbV50Blocks #pbBarraVistasBoton { background: rgba(242, 243, 239, .08) !important; border: 1px solid rgba(242, 243, 239, .22) !important; border-radius: 999px !important; color: var(--estrato-sobre) !important; }
+:root:root:root body #pbV50Blocks #pbBarraVistasBoton:hover { background: rgba(242, 243, 239, .16) !important; }
+
+/* ---------- Fila de consulta y filtros ---------- */
+:root:root:root body .v36-workspace-shell > :first-child { background: transparent !important; }
+:root:root:root body .v36-workspace-shell :is(.search-box input, select#nivelEducativo, #pbConsultaMas) { border-radius: 999px !important; border-color: var(--borde) !important; background: var(--superficie) !important; box-shadow: none !important; }
+:root:root:root body .v36-workspace-shell .search-box input:focus-visible { border-color: var(--acento) !important; }
+:root:root:root body .v36-workspace-shell :is(.filter-reset-btn, .pb-v50-filter-toggle) { color: var(--tinta-2) !important; text-decoration-color: var(--borde) !important; }
+
+/* ---------- Panel de la vista y cabecera ---------- */
+:root:root:root body #main-content .view-section.active { border: 0 !important; border-radius: 18px !important; box-shadow: 0 1px 2px rgba(27, 36, 28, .05) !important; }
+:root:root:root body #main-content .view-hero.pb-cv { padding-bottom: .75rem !important; margin-bottom: .5rem !important; border-bottom: 1px solid var(--borde) !important; }
+:root:root:root body #main-content .view-hero-title-row h2 { font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.375rem) !important; font-weight: 600 !important; color: var(--tinta) !important; line-height: 1.1 !important; }
+:root:root:root body #main-content .view-hero-badge {
+  background: transparent !important; border: 1px solid var(--borde) !important; color: var(--tinta-3) !important;
+  font-family: var(--f-dato) !important; font-size: .8125rem !important; font-weight: 500 !important; letter-spacing: .02em !important; padding: .15rem .6rem !important;
+}
+:root:root:root body #main-content .pb-cv-pregunta { margin-top: .35rem !important; }
+:root:root:root body #main-content .pb-cv-pregunta strong { color: var(--tinta-3) !important; font-weight: 500 !important; font-size: .8125rem !important; letter-spacing: .06em !important; text-transform: uppercase !important; display: block !important; margin-bottom: .15rem !important; }
+:root:root:root body #main-content .pb-cv-pregunta p { font-family: var(--f-display) !important; font-style: italic !important; font-size: 1.125rem !important; color: var(--tinta-2) !important; max-width: 46rem !important; }
+:root:root:root body #main-content details.pb-cv-uso > summary.pb-cv-resumen { min-height: 2.25rem !important; font-size: .9375rem !important; }
+
+/* Ayudas plegables (actividad previa, etiquetas, módulos): una línea discreta, sin caja de color. */
+:root:root:root body #main-content .view-section > :is(details.classroom-task-card, details.pb-leyenda-etiquetas):not([open]) {
+  display: inline-block !important; vertical-align: top !important; margin: 0 .5rem .75rem 0 !important;
+  background: transparent !important; border: 1px solid var(--borde) !important; border-radius: 999px !important; box-shadow: none !important; padding: 0 !important;
+}
+:root:root:root body #main-content .view-section > :is(details.classroom-task-card, details.pb-leyenda-etiquetas):not([open]) > summary {
+  min-height: 2.25rem !important; padding: 0 1rem !important; color: var(--acento) !important; font-size: .9375rem !important; font-weight: 500 !important;
+}
+:root:root:root body #main-content .view-section > :is(details.classroom-task-card, details.pb-leyenda-etiquetas)[open] {
+  background: var(--papel) !important; border: 1px solid var(--borde) !important; border-radius: 14px !important; box-shadow: none !important;
+}
+:root:root:root body #main-content details.classroom-task-card > div > div { background: var(--superficie) !important; border-color: var(--borde) !important; }
+:root:root:root body #main-content details.classroom-task-card > div > div > p:first-child { color: var(--acento) !important; }
+
+/* ---------- Tarjetas de especie (Cronología y listas) ---------- */
+:root:root:root body #main-content #timelineList { gap: .625rem !important; }
+:root:root:root body #main-content #timelineList .species-item {
+  background: var(--superficie) !important; border: 1px solid var(--borde) !important; border-radius: 14px !important; box-shadow: none !important;
+  padding: .875rem 1rem .75rem !important; transition: border-color var(--m-rapido) var(--m-curva), transform var(--m-rapido) var(--m-curva) !important;
+}
+:root:root:root body #main-content #timelineList .species-item:hover { border-color: var(--acento) !important; transform: translateY(-1px); }
+:root:root:root body #main-content #timelineList .species-item .sp-img-thumb { border-radius: 10px !important; border: 0 !important; background: var(--hundido) !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-details h3 { font-size: 1.1875rem !important; font-weight: 600 !important; font-style: italic !important; color: var(--tinta) !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-tags { gap: .25rem .75rem !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-tags .sp-tag:first-child { color: var(--tinta) !important; font-size: .9375rem !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-tags > :not(:first-child):not(.badge-debatida):not(.badge-revision):not(.evidence-debated):not(.evidence-review):not(.v34-debated-badge) { color: var(--tinta-3) !important; font-weight: 500 !important; }
+/* Barra heredada (sin dato real) oculta; «Lugar en el tiempo» en su lugar (cronologia.js). */
+:root:root:root body #main-content #timelineList .species-item > .v34-timebar { display: none !important; }
+:root:root:root body #main-content #timelineList .species-item > .pb-tarjeta-rango {
+  grid-column: 1 / -1; position: relative; height: 4px; margin-top: .625rem; border-radius: 999px;
+  background: linear-gradient(90deg, var(--hundido), var(--hundido)) !important;
+}
+:root:root:root body #main-content .pb-tarjeta-rango-barra { position: absolute; top: 0; bottom: 0; min-width: 6px; border-radius: 999px; background: var(--acento); }
+:root:root:root body #main-content .pb-tarjeta-rango-barra.es-punto { width: 6px !important; margin-left: -3px; }
+:root:root:root body #main-content .pb-tarjeta-rango-barra.es-debatida { background: repeating-linear-gradient(90deg, var(--debatida) 0 5px, transparent 5px 8px); box-shadow: inset 0 0 0 1px var(--debatida); }
+#view-timeline .pb-leyenda-muestra.pb-directa { background: var(--acento) !important; }
+
+/* Insignias: un solo estilo (texto fuerte sobre fondo suave, píldora fina). */
+:root:root:root body #main-content :is(.evidence-badge, .badge-debatida, .badge-revision, .v34-debated-badge, .view-hero-badge + .evidence-badge) {
+  border-radius: 999px !important; border: 0 !important; box-shadow: none !important; font-family: var(--f-titulo) !important; font-weight: 600 !important; letter-spacing: 0 !important; text-transform: none !important;
+}
+:root:root:root body #main-content .evidence-badge.evidence-high { background: var(--acento-suave) !important; color: var(--acento-fuerte) !important; }
+:root:root:root body #main-content .evidence-badge:is(.evidence-medium, .evidence-low) { background: var(--hundido) !important; color: var(--tinta-2) !important; }
+:root:root:root body #main-content :is(.evidence-badge:is(.evidence-debated, .evidence-review), .badge-debatida, .badge-revision, .v34-debated-badge) { background: var(--debatida-fondo) !important; color: var(--debatida) !important; }
+
+/* ---------- Cladograma: columnas por grupo ---------- */
+:root:root:root body #view-tree .clade-column { background: var(--papel) !important; border: 0 !important; border-top: 3px solid var(--c-homo) !important; border-radius: 14px !important; box-shadow: none !important; }
+:root:root:root body #view-tree .clade-column.basal { border-top-color: var(--c-basal) !important; }
+:root:root:root body #view-tree .clade-column.australo { border-top-color: var(--c-australo) !important; }
+:root:root:root body #view-tree .clade-column.paran { border-top-color: var(--c-paran) !important; }
+:root:root:root body #view-tree .clade-header { border-bottom: 1px solid var(--borde) !important; font-family: var(--f-titulo) !important; font-weight: 600 !important; letter-spacing: .08em !important; font-size: .8125rem !important; }
+:root:root:root body #view-tree .tree-item { background: var(--superficie) !important; border: 1px solid var(--borde) !important; border-radius: 12px !important; box-shadow: none !important; }
+:root:root:root body #view-tree .tree-item:hover { border-color: var(--acento) !important; }
+:root:root:root body #view-tree .evidence-legend-panel { background: transparent !important; border: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
+
+/* ---------- Portada del atlas ---------- */
+:root:root:root body #pb-hub .pb-landing-hero h1 { font-family: var(--f-titulo) !important; font-weight: 300 !important; letter-spacing: -.02em !important; font-size: clamp(2.75rem, 2rem + 3vw, 4.5rem) !important; }
+:root:root:root body #pb-hub .pb-landing-kicker { font-family: var(--f-titulo) !important; font-size: .8125rem !important; letter-spacing: .14em !important; text-transform: uppercase !important; }
+:root:root:root body #pb-hub .pb-landing-subtitle { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.625rem) !important; }
+:root:root:root body #pb-hub .pb-landing-cta { border-radius: 999px !important; padding: .8rem 1.4rem !important; font-weight: 500 !important; }
+:root:root:root body #pb-hub .pb-landing-facts dt, :root:root:root body #pb-hub .pb-landing-facts dd { letter-spacing: .02em !important; }
+:root:root:root body #pb-skip-intro-bar { font-family: var(--f-titulo) !important; }
+
+/* ---------- Portada del atlas: secciones bajo la cabecera (tinta azulada y verdes azulados heredados → Estrato) --- */
+:root:root:root body #pb-hub :is(h2, h3, strong, .pb-hub-card, .pb-learning-outcome, .pb-landing-index-link) { color: var(--tinta) !important; }
+:root:root:root body #pb-hub :is(.pb-landing-steps, .pb-learning-outcome span, .pb-hub-card p, .pb-evidence-item p) { color: var(--tinta-2) !important; }
+:root:root:root body #pb-hub :is(.pb-hub-card, .pb-learning-outcome, .pb-evidence-item, .pb-landing-index-link, .pb-pathways-grid > *) {
+  border-color: var(--borde) !important; border-radius: 14px !important; box-shadow: none !important;
+}
+:root:root:root body #pb-hub .pb-hub-card { border-top: 3px solid var(--acento) !important; overflow: hidden !important; }
+:root:root:root body #pb-hub .pb-hub-card:hover, :root:root:root body #pb-hub .pb-landing-index-link:hover { border-color: var(--acento) !important; }
+:root:root:root body #pb-hub .pb-hub-card-media { background: var(--hundido) !important; }
+:root:root:root body #pb-hub :is(.pb-hub-card-media, .pb-evidence-item figure) figcaption { background: rgba(27, 36, 28, .78) !important; font-family: var(--f-titulo) !important; font-weight: 500 !important; }
+:root:root:root body #pb-hub .pb-evidence-item button { background: var(--acento) !important; border-color: var(--acento) !important; color: var(--sobre-acento) !important; border-radius: 999px !important; padding: .55rem 1rem !important; }
+:root:root:root body #pb-hub .pb-evidence-item button:hover { background: var(--acento-fuerte) !important; }
+:root:root:root body #pb-hub .pb-landing-index-group { border-top: 2px solid var(--acento) !important; }
+:root:root:root body #pb-hub .pb-landing-index-link { border-radius: 10px !important; font-weight: 500 !important; }
+:root:root:root body #pb-hub .pb-landing-index-link small { background: var(--acento-suave) !important; color: var(--acento-fuerte) !important; border-radius: 999px !important; padding: .05rem .45rem !important; font-weight: 600 !important; }
+:root:root:root body #pb-hub .pb-landing-steps span:first-child { color: var(--acento) !important; }
+
+/* ---------- Ajustes tras la primera revisión ---------- */
+/* Insignias con aire. */
+:root:root:root body #main-content :is(.evidence-badge, .badge-debatida, .badge-revision, .v34-debated-badge) { padding: .2rem .6rem !important; line-height: 1.2 !important; display: inline-flex !important; align-items: center !important; }
+/* Buscador: el rótulo de la tecla «/» dentro del campo, sin cortarse con la esquina redondeada. */
+:root:root:root body .v36-workspace-shell .search-box { position: relative !important; }
+:root:root:root body .v36-workspace-shell .search-box input { padding-right: 2.75rem !important; }
+:root:root:root body .v36-workspace-shell .search-box kbd { right: .9rem !important; border-radius: 6px !important; }
+/* Una sola etiqueta de incertidumbre por tarjeta (V-8): se repite aquí porque la regla de insignias anterior la anulaba. */
+:root:root:root body #main-content .sp-tags:has(.badge-debatida) :is(.evidence-debated, .v34-debated-badge) { display: none !important; }
+/* Cabecera de la portada del atlas: el texto destacado conserva el color claro de la banda. */
+:root:root:root body #pb-hub .pb-landing-hero :is(strong, b, em) { color: inherit !important; }
+
+/* ---------- Restos de azul heredado en las vistas (barrido del 06-12-2026, 31 vistas) ----------
+   Píldoras, enlaces, rellenos y bordes que usaban #1a4fa0, #234d86, #0067b1, #2563eb y tintas azuladas
+   (#132633, #172331, #1b2a38) pasan a los tokens. Se mantienen los colores que codifican series de datos en los
+   gráficos (Clima: δ18O, EPICA, MIS, eventos) y el agua de los mapas. */
+:root:root:root body #main-content :is(.site-method-pill, .biogeo-tag-link, .america-consensus, .doi-link, .coex-eco-pill, .resource-link-thumb, .clima-source-pill, .bib-ref-tag, .v34-mis-badge) {
+  background: var(--acento-suave) !important; color: var(--acento-fuerte) !important; border-color: transparent !important;
+}
+:root:root:root body #main-content .coexist-stat { background: var(--papel) !important; border-color: var(--borde) !important; }
+:root:root:root body #main-content .coexist-stat strong, :root:root:root body #main-content .coex-eco-pill { color: var(--acento-fuerte) !important; }
+:root:root:root body #main-content .biogeo-age-fill { background: var(--acento) !important; opacity: .55 !important; }
+:root:root:root body #main-content :is(.builder-species-btn, .biogeo-legend-sp, .biogeo-legend-group) { border-color: var(--borde) !important; }
+:root:root:root body #main-content .builder-species-btn:is(:hover, .active, [aria-pressed="true"]) { border-color: var(--acento) !important; }
+:root:root:root body #main-content :is(.view-section a:not([class]), .resource-link-row, .resource-link-title, .resource-link-flags) { color: var(--acento) !important; }
+:root:root:root body #main-content .debate-side-box { background: var(--papel) !important; border-color: var(--borde) !important; }
+:root:root:root body #main-content :is(.v34-paleo-cell, .aula-table th, table th[style*="background"]) { background-color: #243026 !important; }
+:root:root:root body #main-content #view-aula th { background-color: #243026 !important; }
+:root:root:root body #main-content :is(.view-hero-list, .context-guide-card p, .context-guide-card span, .introg-photo-card span, #view-paleoproteomica strong) { color: var(--tinta-2) !important; }
+:root:root:root body #main-content :is(.context-guide-card, .introg-photo-card) { border-color: var(--borde) !important; }
+:root:root:root body #main-content :is(#view-paleoproteomica article, #view-africa .africa-region-card, #view-africa [style*="1a4fa0"]) { border-color: var(--borde) !important; }
+:root:root:root body #main-content .primate-evidence { background: var(--acento-suave) !important; color: var(--acento-fuerte) !important; }
+:root:root:root body #main-content .africa-question-focus { border-color: var(--acento) !important; }
+:root:root:root body #main-content #view-continentes h3 { color: var(--tinta) !important; }
+:root:root:root body #main-content :is(.biogeo-region-header, .biogeo-legend-group-header) { background: var(--acento) !important; color: var(--sobre-acento) !important; }
+:root:root:root body #main-content .biogeo-legend-group { background: var(--papel) !important; }
+:root:root:root body #main-content .map-hover-label { background: rgba(28, 38, 29, .92) !important; }
+/* Ruta de la barra («Explorar evidencias › Cronología»): #d5dbd2 sobre la banda #3d4d3c, 6,9:1 (antes #c3cbbf, 4,4:1). */
+:root:root:root body #pbV50Blocks :is(#pbBarraDonde, #pbBarraDonde *) { color: var(--estrato-sobre-2) !important; }
+
+/* ---------- Gama tierra «Estrato» (06-12-2026) ----------
+   Decisión de la titular: «Mejor añade una gama de colores tierra, no solo verde». Tokens en assets/paleobot-base.css:
+   --ocre #855619, --terracota #9a4527, --siena #6f4a2c (texto ≥ 4,5:1), --arena #e9dcc4, --arcilla-suave #f3e4d8.
+   Reparto: verde = barra, acción principal y estado («aceptada», «evidencia alta»); terracota = dato temporal (barras
+   de «Lugar en el tiempo») y realce al pasar el puntero; ocre = rótulos y antetítulos; siena y arena = etiquetas
+   neutras y fondos cálidos; cada bloque de la portada del atlas, con su tono. */
+:root:root:root body #main-content .pb-cv-pregunta strong,
+:root:root:root body #pb-hub :is(.pb-landing-index-head > p:first-child, .pb-evidence-lab-head > p:first-child, .pb-pathways-head > p:first-child, [class*="kicker"]:not(.pb-landing-kicker), .pb-evidence-item header p, .pb-evidence-item > div > p:first-child),
+:root:root:root body #main-content :is(.africa-kicker, .map-learning-kicker, [class*="-kicker"]) { color: var(--ocre) !important; }
+:root:root:root body #main-content .view-hero-badge { background: var(--arena) !important; border-color: transparent !important; color: var(--siena) !important; }
+/* Dato temporal en terracota. */
+:root:root:root body #main-content .pb-tarjeta-rango-barra:not(.es-debatida),
+:root:root:root body .pb-ficha-rango-barra:not(.es-debatida) { background: var(--terracota) !important; }
+#view-timeline .pb-leyenda-muestra.pb-directa { background: var(--terracota) !important; }
+:root:root:root body #main-content #timelineList .species-item > .pb-tarjeta-rango { background: var(--arena) !important; }
+/* Realce al pasar el puntero. */
+:root:root:root body #main-content :is(#timelineList .species-item, #view-tree .tree-item, .builder-species-btn):hover,
+:root:root:root body #pb-hub :is(.pb-hub-card, .pb-landing-index-link):hover { border-color: var(--terracota) !important; }
+/* Etiquetas neutras en arena y siena; las de estado aceptado siguen en verde, la incertidumbre en ámbar. */
+:root:root:root body #main-content .evidence-badge:is(.evidence-medium, .evidence-low) { background: var(--arena) !important; color: var(--siena) !important; }
+:root:root:root body #main-content #timelineList .species-item .sp-img-thumb { background: var(--arena) !important; }
+/* Cladograma: columnas sobre arena clara. */
+:root:root:root body #view-tree .clade-column { background: color-mix(in srgb, var(--arena) 45%, var(--papel)) !important; }
+/* Portada del atlas: un tono tierra por bloque (tarjetas e índice). */
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+1), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+1) { border-top-color: var(--ocre) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+2), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+2) { border-top-color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+3), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+3) { border-top-color: var(--acento) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+4), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+4) { border-top-color: var(--siena) !important; }
+:root:root:root body #pb-hub .pb-hub-card:nth-of-type(5n+5), :root:root:root body #pb-hub .pb-landing-index-group:nth-of-type(5n+5) { border-top-color: #b07a3c !important; }
+:root:root:root body #pb-hub :is(.pb-hub-card > div > span:first-child, .pb-learning-outcome > span:first-child) { background: var(--arena) !important; color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-landing-steps span:first-child { color: var(--terracota) !important; }
+:root:root:root body #pb-hub .pb-landing-index-link small { background: var(--arcilla-suave) !important; color: var(--terracota) !important; }
+/* Barra superior: el botón activo y el selector de vistas, con un filo ocre. */
+:root:root:root body #pbV50Blocks #pbBarraVistasBoton { border-color: rgba(224, 181, 110, .55) !important; }
+/* Antetítulos dentro de paneles oscuros: ocre claro (#e0b56e sobre #1c261d, 8,2:1). */
+:root:root:root body #main-content :is(.dark, .teaching-actions, .teaching-audit-panel, .map-learning-panel.dark, .primate-caution, .v34-dispersal-map, .teaching-route) [class*="-kicker"] { color: #e0b56e !important; }

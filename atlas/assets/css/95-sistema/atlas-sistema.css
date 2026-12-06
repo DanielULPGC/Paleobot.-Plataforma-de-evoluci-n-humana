@@ -67,7 +67,7 @@ body.pb-v50-unified .modal-content .exam-btn:not(.linked) {
    Contrastes calculados con la fórmula WCAG 2.x (cr.py de la T2, ver informe). */
 :root:root {
   --pizarra: #1c261d; --pizarra-2: #243026; --pizarra-3: #2b382c;
-  --sobre-pizarra: #eae6da; --sobre-pizarra-2: #c3cbbf; --pizarra-acento: #7cc4d8;
+  --sobre-pizarra: #eae6da; --sobre-pizarra-2: #c3cbbf; --pizarra-acento: #c4dbb5;
   --pizarra-borde: #3b4a3c; --pizarra-borde-control: #869484; --foco-pizarra: #f2b04a;
   /* Escala de dato del atlas (DIRECCION § 2.6): rótulo de eje/leyenda y cifra destacada. */
   --t-dato: .8125rem;  /* 13 px (antes 12): mínimo de rótulos de dato, ejes, leyendas y celdas densas */
