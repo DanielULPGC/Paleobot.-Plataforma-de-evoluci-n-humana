@@ -97,13 +97,16 @@
     var w = document.createTreeWalker(raizTexto, NodeFilter.SHOW_TEXT, {
       acceptNode: function (nodo) {
         var p = nodo.parentElement;
-        if (!p || p.closest('script, style, textarea, input, select, [contenteditable], a[href*="doi"], .references, .bibliography')) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest('script, style, textarea, input, select, [contenteditable], a[href*="doi"], .references, .references-list, .debate-ref-list, .bibliography, [lang]:not([lang^="es"])')) return NodeFilter.FILTER_REJECT;
         return /\d\.\d/.test(nodo.data) && /(\d\s*(Ma|ka)\b|\d°)/.test(nodo.data) && !/(doi|https?:|\d\.\d+\/)/i.test(nodo.data) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
     });
     var nodos = [], nodo;
     while ((nodo = w.nextNode())) nodos.push(nodo);
-    nodos.forEach(function (n) { var nuevo = n.data.replace(/(\d)\.(\d)/g, '$1,$2'); if (nuevo !== n.data) n.data = nuevo; });
+    /* Corrección tras la verificación independiente (PR n.º 56, C8): solo la cifra unida a la unidad, o un intervalo
+       que termina en ella («1.85-1.78 Ma»); los separadores de millares («3.280 m», «100.000 años») no se tocan. */
+    var cifraConUnidad = /(\d+)\.(\d+)(?=(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b|\s*°)/g;
+    nodos.forEach(function (n) { var nuevo = n.data.replace(cifraConUnidad, '$1,$2'); if (nuevo !== n.data) n.data = nuevo; });
   }
   function barraRango() {
     var meta = panel.querySelector('.panel-header-meta');

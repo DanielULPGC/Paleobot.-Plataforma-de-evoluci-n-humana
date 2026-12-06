@@ -101,7 +101,7 @@ Algunas de las referencias incluidas documentan debates abiertos. En particular,
 las afirmaciones sobre comportamiento mortuorio y producción de grabados por
 *Homo naledi* (equipo de Rising Star) están contestadas en la literatura revisada
 por pares (Martinón-Torres et al., 2023). La actualización bibliográfica a 2026 es
-selectiva y no exhaustiva: se ha priorizado la datación primaria de los táxones y
+selectiva y no exhaustiva: se ha priorizado la datación primaria de los taxones y
 los debates de alto impacto directamente vinculados al contenido del atlas. Una
 revisión sistemática de la paleogenómica reciente y de los nuevos hallazgos de
 2024-2026 queda como vía de trabajo abierta.

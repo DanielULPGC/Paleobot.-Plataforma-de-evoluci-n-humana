@@ -14,3 +14,8 @@
   de corrección ni una aprobación del programa.
 - No adopte una licencia global, cambie la audiencia o publique por inferirlo
   de un resultado CI. Atienda las autorizaciones concretas del usuario.
+- Las PR que cambian contenido científico o didáctico llevan una verificación
+  independiente: un agente aparte revisa solo el diff y las fuentes, sin el
+  razonamiento del autor, y su informe acompaña a la PR
+  (`docs/validacion/VERIFICACION_INDEPENDIENTE.md`; decisión de la titular, 06-12-2026).
+  La fusión sigue dependiendo solo de la autorización explícita de la titular.

@@ -128,7 +128,7 @@ a{color:var(--acento)}
 
   const params = new URLSearchParams(location.search);
   const id = params.get('id');
-  const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') : (ma * 1000).toFixed(0) + ' ka';
+  const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(0) + ' ka';
   const rango = (t) => `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const citar = (t) => t.fuentes.map(fid => { const f = D.fuentes[fid]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
@@ -143,7 +143,14 @@ a{color:var(--acento)}
     const prev = D.taxones[idx - 1], next = D.taxones[idx + 1];
     /* 06-12-2026 · Auditoría (VI-1): el título era el epíteto suelto («naledi»), que no se usa solo en nomenclatura;
        ahora es el nombre completo, en cursiva salvo el linaje denisovano, que no es un nombre científico. */
-    const titulo = t.id === 'denisovanos' ? esc(t.n) : `<i>${esc(t.n)}</i>`;
+    /* Verificación independiente (PR n.º 56, C10): solo el nombre científico va en cursiva; «sp.», «cf.», «aff.» y el
+       paréntesis de yacimiento o espécimen, en redonda. */
+    const cursivaCientifica = (n) => {
+      const m = n.match(/^(.*?)(\s*\(.*\))?$/);
+      const nombre = m[1].split(' ').map(p => /^(sp|cf|aff|spp)\.$/.test(p) ? esc(p) : `<i>${esc(p)}</i>`).join(' ');
+      return nombre.replace(/<\/i> <i>/g, ' ') + (m[2] ? esc(m[2]) : '');
+    };
+    const titulo = t.id === 'denisovanos' ? esc(t.n) : cursivaCientifica(t.n);
 
     main.innerHTML = `
       <article class="ficha">

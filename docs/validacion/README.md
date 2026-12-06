@@ -7,6 +7,7 @@ La compuerta «uso docente» de `scripts/verificar_publicacion.py` sigue en **NO
 | `resultados/2026-12-06_prueba_humo.md` | Prueba de humo automatizada del atlas (31 vistas, 60 funciones, escritorio y teléfono) y su comparación con la línea base | Hecha (06-12-2026) |
 | `GUIA_DISPOSITIVOS.md` | Guion y hoja de registro para iPhone, Android, tableta, Firefox, proyector, lector de pantalla y teclado | Listo para aplicar |
 | `PILOTO_DEA_MATERIALES.md` | Hoja de información y consentimiento, guion literal, hoja del observador, SUS, cuestionario y vaciado del piloto con el DEA | Borrador; necesita las decisiones de la titular y la validación de protección de datos |
+| `VERIFICACION_INDEPENDIENTE.md` | Protocolo de verificación independiente de las PR de contenido científico o didáctico (decisión de la titular, 06-12-2026); los informes van a `resultados/` | En vigor desde la PR n.º 56 |
 
 **Protocolo de referencia:** «Protocolo de piloto de usabilidad · DEA», borrador del 27-11-2026, en el proyecto de la titular.
 

@@ -1451,7 +1451,8 @@
       "git_blob_sha1": "c2c4232f93d01f0b8434f7045e53a6cae2a09ad9",
       "sha256": "b21b615f9363ff5a22af53119b3c3bfd7c3b5863ace1285348e621ac87a3eab8",
       "retained_paths": [
-        "atlas/recorrido/BIBLIOGRAFIA.md"
+        "atlas/recorrido/BIBLIOGRAFIA.md",
+        "docs/historial/BASE_4D320EE/atlas/recorrido/BIBLIOGRAFIA.md.snapshot"
       ]
     },
     {

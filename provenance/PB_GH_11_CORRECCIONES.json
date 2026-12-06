@@ -2271,6 +2271,71 @@
       "evidence": "Antes: «indirect» 30, «direct» 2, «mixed» 18, «specimen» 22, «taxon» 18, «population» 9; después, 0.",
       "impact": "Presentación; catalog.json no se modifica.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "dc5e73e885671a2c0d883ca578cb792aa53adf3f19e755be363ed736ded52510",
+      "previous_snapshot": "docs/historial/PB_GH_11zl/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "8ea92fa7098f3021dd720709ac3211902c409e8c666fb5403692700b2a5ab364",
+      "change": "C3: los rangos en Ma llevan su unidad («5,8 Ma a 5,2 Ma»). C10: solo el nombre científico va en cursiva; «sp.» y el paréntesis de yacimiento o espécimen, en redonda.",
+      "reason": "Verificación independiente de la PR n.º 56 (docs/validacion/resultados/2026-12-06_verificacion_PR-56.md); protocolo aprobado por la titular el 06-12-2026. Hallazgos C3 (DUDOSO) y C10.",
+      "evidence": "Informe del verificador: «5,8 a 5,2» sin unidad; «<i>Homo sp. (Penghu 1)</i>». Comprobación posterior en el navegador.",
+      "impact": "Presentación; datos sin cambios.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "e754aef6d17b1cda8975a8ae336b053aa544dd183eec9f798f7ffde80e5b8015",
+      "previous_snapshot": "docs/historial/PB_GH_11zl/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "762aa0b0d206db219436dcb861b8be47d747134d2f2481789fb9ac901d98a6e8",
+      "change": "C2: H. naledi «persistió hasta la segunda mitad del Pleistoceno Medio» (antes, «el final»): 236 ka queda unos 107 ka antes del límite de 129 ka.",
+      "reason": "Verificación independiente de la PR n.º 56 (docs/validacion/resultados/2026-12-06_verificacion_PR-56.md); protocolo aprobado por la titular el 06-12-2026. Hallazgo C2.",
+      "evidence": "Dirks et al. (2017), eLife, 6, e24231, https://doi.org/10.7554/eLife.24231; Carta Cronoestratigráfica Internacional v2024/12.",
+      "impact": "Una nota; ningún rango ni fuente cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "3ed75a3003a05e7a3381415885de13a72d7bbfede5fd54bde09e96914933d1fa",
+      "previous_snapshot": "docs/historial/PB_GH_11zl/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "1642688d5e7f10afc3a65df605a1b61261a1c8743c4e2e1e010aee1478219964",
+      "change": "C2: la nota de H. naledi se iguala con datos.js («segunda mitad del Pleistoceno Medio»; antes, «Pleistoceno tardío»).",
+      "reason": "Verificación independiente de la PR n.º 56 (docs/validacion/resultados/2026-12-06_verificacion_PR-56.md); protocolo aprobado por la titular el 06-12-2026. Hallazgo C2.",
+      "evidence": "Mismas fuentes que datos.js.",
+      "impact": "Una nota; ningún dato cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/040-script.js",
+      "import_sha256": "e4af0837a37d4143f1d7f877adb8e2492e29e54ebadb387d76f0bead41ac07c5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/040-script.js.snapshot",
+      "previous_sha256": "6d9e2364ea9a9f9028b957c5f5c9ba2bcdfbc81eaf7922c55dbf5d594cfa9099",
+      "previous_snapshot": "docs/historial/PB_GH_11zl/atlas/assets/js/80-features/040-script.js.snapshot",
+      "corrected_sha256": "b8f82378ecf6ec3ff9acb625dd02e320bbe8cd1d49244823a8e3e9f40125c11b",
+      "change": "C7: la entrada «Hominino» del glosario ya no dice que se escribe en cursiva; en nomenclatura zoológica la cursiva se reserva al género y la especie.",
+      "reason": "Verificación independiente de la PR n.º 56 (docs/validacion/resultados/2026-12-06_verificacion_PR-56.md); protocolo aprobado por la titular el 06-12-2026. Hallazgo C7 (defecto previo señalado por el verificador).",
+      "evidence": "Código Internacional de Nomenclatura Zoológica: cursiva para nombres de género y especie.",
+      "impact": "Una definición del glosario.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/BIBLIOGRAFIA.md",
+      "import_sha256": "b21b615f9363ff5a22af53119b3c3bfd7c3b5863ace1285348e621ac87a3eab8",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/BIBLIOGRAFIA.md.snapshot",
+      "previous_sha256": "b21b615f9363ff5a22af53119b3c3bfd7c3b5863ace1285348e621ac87a3eab8",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/BIBLIOGRAFIA.md.snapshot",
+      "corrected_sha256": "918033c1c75d28853122ed80b0f70a2224b6a385c71ebda9c06692a0be9ecf61",
+      "change": "C6: «táxones» → «taxones», como en el resto del recurso.",
+      "reason": "Verificación independiente de la PR n.º 56 (docs/validacion/resultados/2026-12-06_verificacion_PR-56.md). Hallazgo C6.",
+      "evidence": "DLE, s. v. «taxón o taxon».",
+      "impact": "Una palabra.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
