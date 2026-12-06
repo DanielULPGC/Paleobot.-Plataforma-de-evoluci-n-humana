@@ -73,13 +73,24 @@
        conexiones IA directas. Para IA externa usar proxy institucional same-origin. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://upload.wikimedia.org https://commons.wikimedia.org https://maps.wikimedia.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self' blob:; media-src 'self' data: blob:; manifest-src 'self';">
 <title>PaleoBot — Atlas Paleoantropológico Interactivo (DEA · ULPGC)</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
+<meta property="og:title" content="PaleoBot — Atlas Paleoantropológico Interactivo (DEA · ULPGC)">
+<meta property="og:description" content="PaleoBot — Atlas Paleoantropológico Interactivo. Corpus integrado de 52 entradas taxonómicas y paleopoblacionales, con 50 fichas avanzadas y módulos de análisis. ULPGC 2026.">
+<meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/">
+<meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="Molde craneal de Australopithecus afarensis (Naturmuseum Senckenberg; fotografía de Daderot, CC0)">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="PaleoBot — Atlas Paleoantropológico Interactivo. Corpus integrado de 52 entradas taxonómicas y paleopoblacionales, con 50 fichas avanzadas y módulos de análisis. ULPGC 2026.">
 <meta name="author" content="Daniel Becerra Romero">
 <!-- PB-GH-11: sin Google Fonts. Lexend local (../assets/fuentes/, vía ../assets/paleobot-base.css) y pila de sistema; las tres familias remotas pasan a los tokens (assets/css/95-sistema/atlas-sistema.css). -->
 <!-- FIX M-12: meta theme-color para dispositivos móviles y PWA -->
 <meta name="theme-color" content="#1c2b3a">
 <!-- FIX M-12: favicon genérico (SVG inline vía data URI, sin dependencias externas) -->
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c2b3a'/><text y='24' x='4' font-size='20' font-family='serif'>🦴</text></svg>" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" type="image/svg+xml">
 <!-- Leaflet 1.9.4 alojado (PB-GH-11): copia del paquete npm leaflet@1.9.4 contrastada con el repositorio oficial;
      procedencia, huellas y auditoría en assets/vendor/leaflet/PROCEDENCIA.md. Con Subresource Integrity. -->
 <link rel="stylesheet"
@@ -950,7 +961,7 @@
       </div>
       <div class="search-box">
         <span class="ico" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-        <input type="text" id="searchInput" data-search-input placeholder="Buscar especie…" aria-label="Buscar en el atlas">
+        <input type="text" id="searchInput" data-search-input placeholder="Buscar…" aria-label="Buscar en el atlas">
         <kbd class="search-kbd" title="Pulse / para buscar" aria-hidden="true">/</kbd>
       </div>
       <button type="button" class="class-mode-btn" data-action="activateClassMode" aria-label="Activar modo clase">Modo clase</button>

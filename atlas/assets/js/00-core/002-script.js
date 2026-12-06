@@ -3498,7 +3498,7 @@ function getEvidenceProfile(sp) {
 
 function renderEvidenceBadge(sp) {
   const evidence = getEvidenceProfile(sp);
-  return `<span class="evidence-badge evidence-${escapeHtmlAttr(evidence.level)}" title="${escapeHtmlAttr(evidence.title)}">Evidencia ${escapeHtmlText(evidence.label)}</span>`;
+  return `<span class="evidence-badge evidence-${escapeHtmlAttr(evidence.level)}" title="${escapeHtmlAttr(evidence.title)}">Evidencia ${escapeHtmlText(String(evidence.label).toLocaleLowerCase('es'))}</span>`;
 }
 
 function normalizeVisualUrl(url) {

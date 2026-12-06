@@ -335,7 +335,14 @@ def build() -> None:
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Daniel Becerra Romero">
 <meta http-equiv="Content-Security-Policy" content="{{CSP_PLANTILLA}}">
-<title>PaleoBot · Consulta ligera</title><link rel="stylesheet" href="estilos.css"></head><body>
+<title>PaleoBot · Consulta ligera</title>
+<meta name="description" content="Consulta ligera de PaleoBot: fichas, cronología, localidades y referencias del catálogo en texto, sin JavaScript obligatorio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
+<meta property="og:title" content="PaleoBot · Consulta ligera"><meta property="og:description" content="Consulta ligera de PaleoBot: fichas, cronología, localidades y referencias del catálogo en texto, sin JavaScript obligatorio."><meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/ligera/">
+<meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg"><meta property="og:image:width" content="800"><meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="Molde craneal de Australopithecus afarensis (Naturmuseum Senckenberg; fotografía de Daderot, CC0)"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilos.css"></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="hero"><div class="wrap"><p class="kicker">PaleoBot · Consulta ligera</p>
 <h1>Explorar el registro de la evolución humana</h1>
