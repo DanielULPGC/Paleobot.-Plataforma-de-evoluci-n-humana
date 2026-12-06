@@ -48,7 +48,7 @@
   }
   function corto(t) {
     var f = function (v) { return v === 0 ? '0' : num(v, 3); };
-    return t.desde === t.hasta ? f(t.desde) + ' Ma' : f(t.desde) + '–' + f(t.hasta) + ' Ma';
+    return t.desde === t.hasta ? f(t.desde) + ' Ma' : f(t.desde) + '-' + f(t.hasta) + ' Ma';
   }
   // Recuentos en palabras para la prosa de la interfaz («Tres métodos…»); a partir de once, en cifras.
   function palabra(n, femenino) {

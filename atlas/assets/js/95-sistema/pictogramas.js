@@ -46,7 +46,7 @@
       // Nodo formado solo por pictogramas (icono suelto): queda vacío.
       if (!resto.trim()) nuevo = '';
     }
-    // Pictograma que abre un tramo tras el separador « · » («africa · ⏱ 1.4 Ma–2.3 Ma»): también decoración.
+    // Pictograma que abre un tramo tras el separador « · » («africa · ⏱ 1.4 Ma-2.3 Ma»): también decoración.
     nuevo = nuevo.replace(TRAS_SEPARADOR, function (todo, sep, racimo) { return ADMITIDOS.test(racimo) ? todo : sep; });
     if (nuevo !== t) { veces.set(n, k + 1); n.nodeValue = nuevo; retirados++; }
   }

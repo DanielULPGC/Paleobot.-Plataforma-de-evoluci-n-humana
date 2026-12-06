@@ -282,7 +282,7 @@
     },
 
     datacion: {
-      preguntaActivacion: '¿Qué método de datación usarías para fechar un yacimiento con material orgánico de 40.000 años? ¿Y para uno con basalto volcánico de 2 Ma? ¿Por qué no pueden intercambiarse?',
+      preguntaActivacion: '¿Qué método de datación usarías para fechar un yacimiento con material orgánico de 40 000 años? ¿Y para uno con basalto volcánico de 2 Ma? ¿Por qué no pueden intercambiarse?',
       objetivoCognitivo: 'Aplicar criterios de selección de métodos cronométricos según el material, el rango temporal y el margen de error admisible',
       nivelBloom: 3, // Aplicar
       prerequisitos: ['timeline'],

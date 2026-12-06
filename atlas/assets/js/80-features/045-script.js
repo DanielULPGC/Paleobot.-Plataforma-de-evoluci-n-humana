@@ -4,7 +4,7 @@
    ─────────────────────────────────────────────────────────────────────────
    Módulos:
    1. Modo daltonismo — filtros CSS SVG (deuteranopia, protanopia, achromatopsia)
-   2. Control de tamaño de fuente — escala rem base [80%–140%]
+   2. Control de tamaño de fuente — escala rem base [80%-140%]
    3. Buscador global cross-vistas — índice en memoria sobre DB + vistas
    ─────────────────────────────────────────────────────────────────────────
    WCAG: 1.4.1 (daltonismo), 1.4.4 (fuente redimensionable), 2.4.3 (búsqueda)

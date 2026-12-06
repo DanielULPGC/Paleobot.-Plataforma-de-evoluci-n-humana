@@ -214,9 +214,38 @@ def aviso_doi(doi: str) -> str:
     return AVISO_SIN_LOCALIZAR if doi in REFERENCIAS_SIN_LOCALIZAR else ""
 
 
+# 06-12-2026 · Ortografía de la RAE en el texto mostrado (catalog.json no se modifica). Decisión de la titular:
+# «Ortografía siguiendo siempre la RAE». OLE (2010), cap. VIII, y DPD, s. v. «números»: sin punto en los millares
+# (espacio fino a partir de cinco cifras); guion como conector de intervalos numéricos; coma decimal, la del recurso.
+_NNBSP = "\u202f"
+_MILLARES = re.compile(r"(?<![\d./])([1-9]\d{0,2})((?:\.\d{3})+)(?![\d.,/]|\s?(?:Ma|ka|px|°)\b)")
+_SEMIRRAYA = re.compile(r"(?<=[\d%~])\s?–\s?(?=[\d~])|(?<=\b(?:Ma|ka))\s?–\s?(?=[\d~])")
+_DECIMAL_UNIDAD = re.compile(r"(\d+)\.(\d+)(?=(?:\s*-\s*\d+(?:[.,]\d+)?)?\s*(?:Ma|ka)\b)")
+_PLEISTOCENO = re.compile(r"\b(Pleistoceno )(Inferior|Medio|Superior)\b((?: y (?:Inferior|Medio|Superior)\b)?)")
+
+
+def _millares(m: "re.Match[str]") -> str:
+    d = m.group(1) + m.group(2).replace(".", "")
+    if len(d) <= 4:
+        return d
+    grupos = []
+    while d:
+        grupos.insert(0, d[-3:])
+        d = d[:-3]
+    return _NNBSP.join(grupos)
+
+
+def rae(texto: str) -> str:
+    """Normas de la RAE para cifras e intervalos en el texto visible; no se aplica a la bibliografía ni a los DOI."""
+    texto = _MILLARES.sub(_millares, texto)
+    texto = _SEMIRRAYA.sub("-", texto)
+    texto = _DECIMAL_UNIDAD.sub(r"\1,\2", texto)
+    return _PLEISTOCENO.sub(lambda m: m.group(1) + m.group(2).lower() + m.group(3).lower(), texto)
+
+
 def prosa(value: object) -> str:
     """Texto escapado; si menciona un DOI señalado, añade la nota justo detrás sin tocar el texto."""
-    text = e(value)
+    text = e(rae(str(value)))
     # 06-12-2026 · Auditoría (CI-8): grafía única «hominino», la del resto del recurso; catalog.json no se modifica.
     text = text.replace("homínin", "hominin").replace("Homínin", "Hominin")
     for doi in DOI_COMPROBADOS:
@@ -325,9 +354,9 @@ def build() -> None:
             f'<details class="species" id="sp-{e(key)}" data-search="{e((sp["nombre"] + " " + region).casefold())}">'
             f'<summary><strong>{e(sp["nombre"])}</strong><span{incierta(age)}>{chronology_type(age)}</span></summary>'
             f'<div class=species-body>{figure}<p>{description}</p>'
-            f'<p><strong>Localidad del catálogo:</strong> {e(region)}. <strong>Dato cronológico revisado:</strong> {e(age.get("display") or "Indeterminado")}.</p>'
+            f'<p><strong>Localidad del catálogo:</strong> {e(region)}. <strong>Dato cronológico revisado:</strong> {e(rae(age.get("display") or "Indeterminado"))}.</p>'
             f'<p><strong>Tipo de evidencia:</strong> {chronology_type(age)}; {e(ENTIDAD.get(age.get("entity_type"), age.get("entity_type")) or "entidad no indicada")}. '
-            f'<strong>Método:</strong> {e(age.get("method") or "No indicado")}. '
+            f'<strong>Método:</strong> {e(rae(age.get("method") or "No indicado"))}. '
             f'<strong>Relación de la datación:</strong> {e(RELACION_DATACION.get(age.get("dating_relation"), age.get("dating_relation")) or "No indicada")}.</p>'
             f'{specialist}<h3>Referencias del catálogo</h3>{bibliography(sp)}</div></details>'
         )
@@ -337,7 +366,7 @@ def build() -> None:
     assert len(sup_records) == 2 and not {s["id"] for s in sup_records} & set(ids)
     fuente = FUENTE_SUBESPECIES
     subespecies = "".join(
-        f'<li id="sub-{e(s["id"])}"><strong>{e(s["nombre"])}</strong> · {s["desde_ma"]:g} a {s["hasta_ma"]:g} Ma (rango aproximado) · {e(s["region"])}. {e(s["nota"])}</li>'
+        f'<li id="sub-{e(s["id"])}"><strong>{e(s["nombre"])}</strong> · {rae(f"{s['desde_ma']:g} a {s['hasta_ma']:g} Ma")} (rango aproximado) · {e(s["region"])}. {e(rae(s["nota"]))}</li>'
         for s in sup_records
     )
     subespecies_html = (
@@ -349,7 +378,7 @@ def build() -> None:
     )
     ordered = sorted(records, key=lambda sp: chronology_key(chrono[sp["id"]]), reverse=True)
     timeline = "".join(
-        f'<li><a href="#sp-{e(sp["id"])}">{e(sp["nombre"])}</a><span>{e(chrono[sp["id"]].get("display") or "Indeterminado")}</span>'
+        f'<li><a href="#sp-{e(sp["id"])}">{e(sp["nombre"])}</a><span>{e(rae(chrono[sp["id"]].get("display") or "Indeterminado"))}</span>'
         f'<small>{chronology_type(chrono[sp["id"]])}</small></li>'
         for sp in ordered
     )

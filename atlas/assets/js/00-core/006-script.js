@@ -53,7 +53,7 @@ const LR04 = [
 // Menviel, L.C. et al. (2020). An ice-climate oscillatory framework for
 // Dansgaard-Oeschger cycles. Nature Reviews Earth & Environment 1:677-693. DOI: 10.1038/s43017-020-00106-y
 // Unidades: °C respecto a media del último milenio CE 1000-1850.
-// Rango: 0 – 800 ka BP. Positivo = más cálido; negativo = más frío.
+// Rango: 0-800 ka BP. Positivo = más cálido; negativo = más frío.
 // ────────────────────────────────────────────────────────────────────────
 const EPICA = [
   // [ka BP, Î”T °C] — ordenado de más antiguo a más reciente
@@ -86,7 +86,7 @@ const EPICA = [
 // Neukom, R. et al. (2019). No evidence for globally coherent warm and cold
 // periods over the preindustrial Common Era.
 // Nature 571:550-554. DOI: 10.1038/s41586-019-1401-2
-// Ref: CE 1961–1990. Resolución: ~10 años.
+// Ref: CE 1961-1990. Resolución: ~10 años.
 // Rango: CE 200 – CE 2000 (edición 2019 — mayor cobertura que 2013).
 // ────────────────────────────────────────────────────────────────────────
 const PAGES2K = [
@@ -111,7 +111,7 @@ const PAGES2K = [
 // start/end en ka BP (antes del presente).
 // ────────────────────────────────────────────────────────────────────────
 const MIS_STAGES = [
-  // Cuaternario principal (MIS 1–22)
+  // Cuaternario principal (MIS 1-22)
   { stage:1,  warm:true,  start:14,    end:0,    label:'MIS 1 — Holoceno' },
   { stage:2,  warm:false, start:29,    end:14,   label:'MIS 2 — Último glacial máximo' },
   { stage:3,  warm:true,  start:57,    end:29,   label:'MIS 3 — Interstadial' },
@@ -154,12 +154,12 @@ const CLIMA_EVENTS = [
   { ka: 20,      label: 'LGM',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 ka BP' },
   { ka: 74,      label: 'Toba',              color: '#dc2626', type: 'event', note: 'Supervolcán Toba — posible cuello de botella en H. sapiens' },
   { ka: 125,     label: 'MIS 5e',            color: '#16a34a', type: 'warm', note: 'Último interglaciar (Eemiense) — T media ~1-2°C sobre hoy' },
-  { ka: 257,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la Transición del Pleistoceno Medio (~900 ka)' },
+  { ka: 257,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la Transición del Pleistoceno medio (~900 ka)' },
   { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 ka)' },
   { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Máximo interglaciar — ≥2°C sobre hoy; nivel del mar +6-13 m' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'H. bodoensis / H. heidelbergensis — plena glaciación media' },
   { ka: 780,     label: 'Brunhes–Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
-  { ka: 900,     label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio Transición Pleistoceno Medio: ciclos de 41 ka→100 ka' },
+  { ka: 900,     label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio Transición Pleistoceno medio: ciclos de 41 ka→100 ka' },
   { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Subcrón Olduvai — coincide con primeros Homo fuera de África' },
   { ka: 2580,    label: 'Inicio glaciaciones NH', color: '#2563eb', type: 'cold', note: 'Instauración ciclos glaciales en hemisferio norte — ~2,58 Ma' },
   { ka: 3170,    label: 'Cierre istmo Panamá', color: '#8b5a2b', type: 'tectonica', note: 'Cierre istmo de Panamá — reorganización circulación oceánica global' },

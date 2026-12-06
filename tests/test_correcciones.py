@@ -44,7 +44,9 @@ class AtlasCorrections(unittest.TestCase):
 
     def test_rechaza_reintroducir_error_de_cronologia(self):
         target=self.repo/ATLAS_JS
-        t=target.read_text(encoding='utf-8').replace('anos: "~100–60 ka"','anos: "50 ka"',1)
+        # 06-12-2026: el intervalo se escribe con guion (RAE); la mutación sigue reintroduciendo el error «50 ka».
+        t=target.read_text(encoding='utf-8').replace('anos: "~100-60 ka"','anos: "50 ka"',1)
+        self.assertIn('anos: "50 ka"',t)
         target.write_text(t,encoding='utf-8')
         self.assertFalse(self.result('Atlas v1 sin los errores de cronología corregidos en PB-GH-04'))
 
