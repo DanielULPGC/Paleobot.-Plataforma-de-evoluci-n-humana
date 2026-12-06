@@ -104,8 +104,15 @@
       }
       barra.insertAdjacentElement('afterend',tira);
     }
+  }
+
+  /* 06-12-2026 · En las páginas con barra, este script se carga justo después de la barra (sin «defer») para que la
+     barra común y la tira de bloques existan antes del primer pintado: insertarlas después desplazaba la página
+     (CLS 0,199 en escritorio). Lo que depende del resto del documento espera a que termine de leerse. */
+  document.body.classList.add('pb-recorrido-esencial');
+  function alTerminar(){
     // Pie de página: anterior y siguiente (por bloques; las vistas del bloque 01 enlazan con su vista principal).
-    if(n>=0){
+    if(barra&&n>=0){
       const pag=crear('nav','pb-pager');
       pag.setAttribute('aria-label','Bloque anterior y siguiente');
       const indice={f:'atlas.html',t:'Índice del recorrido'};
@@ -123,34 +130,33 @@
       const pie=document.querySelector('footer.pie');
       if(pie)pie.parentNode.insertBefore(pag,pie);else document.body.appendChild(pag);
     }
-  }
+    // Portada del recorrido (sin barra): botón «Volver» al atlas, o a la página anterior del sitio.
+    if(page==='index.html'&&!barra){
+      const v=enlace('../index.html','volver pb-volver-flotante');
+      prepararVolver(v,'../index.html');
+      v.setAttribute('aria-label','Volver a la página anterior o al atlas');
+      document.body.insertBefore(v,document.body.firstChild);
+    }
 
-  // Portada del recorrido (sin barra): botón «Volver» al atlas, o a la página anterior del sitio.
-  if(page==='index.html'&&!barra){
-    const v=enlace('../index.html','volver pb-volver-flotante');
-    prepararVolver(v,'../index.html');
-    v.setAttribute('aria-label','Volver a la página anterior o al atlas');
-    document.body.insertBefore(v,document.body.firstChild);
+    // «Atlas completo» flotante solo donde no hay barra (portada e introducción).
+    if(!barra){
+      const nav=document.createElement('nav');
+      nav.className='pb-lab-nav';
+      nav.setAttribute('aria-label','Atlas completo');
+      const link=document.createElement('a');
+      link.className='pb-lab-link';
+      link.href=hrefAtlas;
+      link.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
+      link.innerHTML='<span>Atlas completo</span><span aria-hidden="true">→</span>';
+      nav.appendChild(link);
+      document.body.appendChild(nav);
+    }
+    // Letra agrandada (más de 20 px en la raíz): el enlace «Atlas completo» deja de ser fijo (integracion.css).
+    const raiz=document.documentElement;
+    const medirLetra=()=>raiz.classList.toggle('pb-letra-grande',parseFloat(getComputedStyle(raiz).fontSize)>20);
+    medirLetra();
+    if(window.MutationObserver) new MutationObserver(medirLetra).observe(raiz,{attributes:true,attributeFilter:['style']});
+    window.addEventListener('resize',medirLetra);
   }
-
-  // «Atlas completo» flotante solo donde no hay barra (portada e introducción).
-  if(!barra){
-    const nav=document.createElement('nav');
-    nav.className='pb-lab-nav';
-    nav.setAttribute('aria-label','Atlas completo');
-    const link=document.createElement('a');
-    link.className='pb-lab-link';
-    link.href=hrefAtlas;
-    link.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
-    link.innerHTML='<span>Atlas completo</span><span aria-hidden="true">→</span>';
-    nav.appendChild(link);
-    document.body.appendChild(nav);
-  }
-  document.body.classList.add('pb-recorrido-esencial');
-  // Letra agrandada (más de 20 px en la raíz): el enlace «Atlas completo» deja de ser fijo (integracion.css).
-  const raiz=document.documentElement;
-  const medirLetra=()=>raiz.classList.toggle('pb-letra-grande',parseFloat(getComputedStyle(raiz).fontSize)>20);
-  medirLetra();
-  if(window.MutationObserver) new MutationObserver(medirLetra).observe(raiz,{attributes:true,attributeFilter:['style']});
-  window.addEventListener('resize',medirLetra);
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',alTerminar);else alTerminar();
 })();

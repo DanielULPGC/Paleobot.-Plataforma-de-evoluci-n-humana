@@ -1,0 +1,156 @@
+(function(){
+  'use strict';
+  const page=(window.location.pathname.split('/').pop()||'index.html').toLowerCase();
+  const routes={
+    'cronologia.html':'timeline',
+    'parentesco.html':'phylo',
+    'territorio.html':'map',
+    'clima.html':'clima',
+    'metodos.html':'datacion',
+    'aula.html':'aula',
+    'ficha.html':'timeline'
+  };
+  const view=routes[page]||'';
+  const hrefAtlas='../index.html'+(view?'?view='+encodeURIComponent(view)+'#main-content':'');
+
+  /* 06-12-2026 · Navegación común del recorrido (decisión de la titular: «Hay que mejorar los recorridos. Ahora son
+     un poco caóticos. Añadir un botón de regreso»). Antes cada página tenía un botón de regreso con un nombre distinto
+     («Volver», «Volver a la portada», «Volver al atlas», que llevaba al índice del recorrido), enlaces a la derecha
+     sin criterio común, ningún «anterior / siguiente» y el enlace «Atlas completo» flotando sobre el contenido.
+     Ahora, en todas las páginas: un único «Volver» (regresa a la página anterior del sitio; si se entró
+     directamente, al índice del recorrido o a su portada), «Bloque n de 5» y una tira con los cinco bloques del índice
+     (en el bloque 01, sus vistas: línea del tiempo, parentesco y fichas), «Índice» y «Atlas
+     completo» en el mismo lugar de la barra, y «Anterior / Siguiente» al final. Los enlaces antiguos de la barra
+     siguen en el documento, ocultos (integracion.css); ningún texto de contenido cambia. */
+  // Los cinco bloques del índice (atlas.html); Parentesco y Fichas son vistas del bloque 01, como en el índice.
+  const PASOS=[
+    {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
+    {f:'territorio.html',t:'Territorio'},
+    {f:'clima.html',t:'Clima'},
+    {f:'metodos.html',t:'Métodos'},
+    {f:'aula.html',t:'Aula'}
+  ];
+  const n=PASOS.findIndex(p=>p.f===page||(p.sub||[]).some(s=>s.f===page));
+  const crear=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
+  const enlace=(href,cls,txt)=>{const a=crear('a',cls,txt);a.href=href;return a;};
+  const flecha='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  // Regreso: a la página anterior si se llegó desde este mismo sitio; si no, a su destino por defecto.
+  function vieneDelSitio(){
+    try{
+      if(!document.referrer||history.length<2)return false;
+      const r=new URL(document.referrer,location.href);
+      return r.origin===location.origin&&r.href!==location.href;
+    }catch(e){return false;}
+  }
+  function prepararVolver(a,destino){
+    a.innerHTML=flecha+'<span>Volver</span>';
+    a.setAttribute('href',destino);
+    a.setAttribute('aria-label','Volver a la página anterior');
+    a.classList.add('pb-volver');
+    a.addEventListener('click',ev=>{if(!ev.defaultPrevented&&vieneDelSitio()){ev.preventDefault();ev.stopImmediatePropagation();history.back();}},true);
+  }
+
+  const barra=document.querySelector('.barra');
+  if(barra){
+    const volver=barra.querySelector('.volver');
+    if(volver)prepararVolver(volver,page==='atlas.html'?'index.html':'atlas.html');
+    // Rótulo central: bloque actual.
+    const marca=barra.querySelector('.marca');
+    if(marca&&n>=0){
+      const paso=crear('span','pb-paso','Bloque '+(n+1)+' de '+PASOS.length);
+      marca.insertBefore(paso,marca.firstChild);
+      marca.insertBefore(document.createTextNode(' · '),paso.nextSibling);
+    }
+    // Derecha: siempre «Índice» (salvo en el propio índice) y «Atlas completo».
+    barra.classList.add('pb-barra-comun');
+    const dcha=crear('nav','pb-barra-dcha');
+    dcha.setAttribute('aria-label','Accesos del recorrido');
+    if(page==='atlas.html')dcha.appendChild(enlace('introduccion.html','pb-barra-enlace','Introducción'));
+    else dcha.appendChild(enlace('atlas.html','pb-barra-enlace','Índice'));
+    const ac=enlace(hrefAtlas,'pb-barra-enlace pb-barra-atlas','Atlas completo');
+    ac.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
+    dcha.appendChild(ac);
+    barra.appendChild(dcha);
+    // La tira de bloques se fija justo debajo de la barra, mida lo que mida (la barra cambia con la letra).
+    const medirBarra=()=>document.documentElement.style.setProperty('--pb-alto-barra',barra.offsetHeight+'px');
+    medirBarra();
+    if(window.ResizeObserver)new ResizeObserver(medirBarra).observe(barra);
+    // Tira de bloques bajo la barra y, en el bloque 01, sus tres vistas.
+    if(n>=0||page==='atlas.html'){
+      const tira=crear('nav','pb-pasos');
+      tira.setAttribute('aria-label','Bloques del recorrido');
+      const ol=crear('ol');
+      PASOS.forEach((p,i)=>{
+        const li=crear('li');
+        const a=enlace(p.f,'pb-paso-enlace');
+        a.appendChild(crear('span','pb-paso-num',String(i+1).padStart(2,'0')));
+        a.appendChild(crear('span','pb-paso-txt',p.t));
+        if(i===n){a.setAttribute('aria-current',p.f===page?'page':'step');li.className='es-actual';}
+        else if(n>=0&&i<n)li.className='es-hecho';
+        li.appendChild(a);ol.appendChild(li);
+      });
+      tira.appendChild(ol);
+      const actual=PASOS[n];
+      if(actual&&actual.sub){
+        const sub=crear('ul','pb-subvistas');
+        sub.setAttribute('aria-label','Vistas del bloque '+actual.t);
+        actual.sub.forEach(v=>{
+          const li=crear('li');const a=enlace(v.f,'pb-subvista',v.t);
+          if(v.f===page)a.setAttribute('aria-current','page');
+          li.appendChild(a);sub.appendChild(li);
+        });
+        tira.appendChild(sub);
+      }
+      barra.insertAdjacentElement('afterend',tira);
+    }
+    // Pie de página: anterior y siguiente (por bloques; las vistas del bloque 01 enlazan con su vista principal).
+    if(n>=0){
+      const pag=crear('nav','pb-pager');
+      pag.setAttribute('aria-label','Bloque anterior y siguiente');
+      const indice={f:'atlas.html',t:'Índice del recorrido'};
+      const esVista=PASOS[n].f!==page;
+      const ant=esVista?{f:PASOS[n].f,t:PASOS[n].t}:(n>0?PASOS[n-1]:indice);
+      const sig=n<PASOS.length-1?PASOS[n+1]:indice;
+      const bloque=(p,dir)=>{
+        const a=enlace(p.f,'pb-pager-'+dir);
+        a.appendChild(crear('span','pb-pager-rotulo',dir==='ant'?'Anterior':'Siguiente'));
+        a.appendChild(crear('span','pb-pager-titulo',p.t));
+        return a;
+      };
+      pag.appendChild(bloque(ant,'ant'));
+      pag.appendChild(bloque(sig,'sig'));
+      const pie=document.querySelector('footer.pie');
+      if(pie)pie.parentNode.insertBefore(pag,pie);else document.body.appendChild(pag);
+    }
+  }
+
+  // Portada del recorrido (sin barra): botón «Volver» al atlas, o a la página anterior del sitio.
+  if(page==='index.html'&&!barra){
+    const v=enlace('../index.html','volver pb-volver-flotante');
+    prepararVolver(v,'../index.html');
+    v.setAttribute('aria-label','Volver a la página anterior o al atlas');
+    document.body.insertBefore(v,document.body.firstChild);
+  }
+
+  // «Atlas completo» flotante solo donde no hay barra (portada e introducción).
+  if(!barra){
+    const nav=document.createElement('nav');
+    nav.className='pb-lab-nav';
+    nav.setAttribute('aria-label','Atlas completo');
+    const link=document.createElement('a');
+    link.className='pb-lab-link';
+    link.href=hrefAtlas;
+    link.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
+    link.innerHTML='<span>Atlas completo</span><span aria-hidden="true">→</span>';
+    nav.appendChild(link);
+    document.body.appendChild(nav);
+  }
+  document.body.classList.add('pb-recorrido-esencial');
+  // Letra agrandada (más de 20 px en la raíz): el enlace «Atlas completo» deja de ser fijo (integracion.css).
+  const raiz=document.documentElement;
+  const medirLetra=()=>raiz.classList.toggle('pb-letra-grande',parseFloat(getComputedStyle(raiz).fontSize)>20);
+  medirLetra();
+  if(window.MutationObserver) new MutationObserver(medirLetra).observe(raiz,{attributes:true,attributeFilter:['style']});
+  window.addEventListener('resize',medirLetra);
+})();
