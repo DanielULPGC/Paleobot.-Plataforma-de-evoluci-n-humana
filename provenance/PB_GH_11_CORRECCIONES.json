@@ -2453,6 +2453,32 @@
       "evidence": "Mismas fuentes que la ficha del atlas.",
       "impact": "Presentación; catalog.json no se modifica.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "baa8748a59905ab30e00868811bf75889683b6d66c2b79eb46dcbc87cd02f185",
+      "previous_snapshot": "docs/historial/PB_GH_11zo/atlas/index.html.snapshot",
+      "corrected_sha256": "f51e8cc6e9c036611deece53fff1980648437a73c52ecb22badb00da01f7cdf9",
+      "change": "Símbolo «ka» en minúscula en tres textos visibles de la vista climática («800 ka hacia atrás», «800 ka — Pl. tardío», «12 ka — Holoceno»).",
+      "reason": "Cuarta pasada del Datador (commit ec367ee; docs/validacion/resultados/2026-12-06_verificacion_ec367ee.md), recomendación 1.",
+      "evidence": "El Datador observó «Ka» y «ka» conviviendo en la misma vista tras ec367ee.",
+      "impact": "Solo el símbolo; ningún atributo ni identificador cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "bd966d6e29194ee6ea689a88c21da09d283e6ebb0657db92aa5c316af58cd7b8",
+      "previous_snapshot": "docs/historial/PB_GH_11zo/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "1c16d498ac0f4a8025d039258662d4326aa77420df90322bb22987da4ace19f3",
+      "change": "Símbolo «ka» en minúscula en las etiquetas de edad de la estratigrafía de Atapuerca («~300 ka», «~500 ka», «~850 ka», «~780 ka», «~900 ka»).",
+      "reason": "Cuarta pasada del Datador (commit ec367ee; docs/validacion/resultados/2026-12-06_verificacion_ec367ee.md), recomendación 1.",
+      "evidence": "Informe del Datador, riesgo R2.",
+      "impact": "Solo el símbolo; el analizador de edades trabaja en minúsculas y no depende de él.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
