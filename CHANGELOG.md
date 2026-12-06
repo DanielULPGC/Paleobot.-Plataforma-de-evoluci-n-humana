@@ -1,5 +1,41 @@
 # Registro de cambios
 
+## «Estrato» unificado: un solo aspecto en todo el recurso · 06/12/2026
+
+Decisión de la titular: «Antes debemos revisar el aspecto visual. Sigue siendo muy pobre».
+
+**Diagnóstico** (ocho pantallas, escritorio y teléfono):
+- convivían seis tipografías;
+- el color no tenía sistema: verde en la portada, azul petróleo en el DEA y en la ficha, rojo, azul y verde saturados en el cladograma;
+- en cada vista, el dato empezaba a media pantalla, tras cinco bloques de ayuda;
+- había recuadros dentro de recuadros;
+- la portada interna del atlas no compartía letra ni botones con la principal.
+
+**Cambios** (solo aspecto; textos, orden y funciones sin cambios):
+- **Tokens comunes** (`assets/paleobot-base.css`, sincronizados con `src/entrada_ligera/estilos.css`):
+  - el acento pasa del azul petróleo `#0a5568` al verde de la portada `#3d5a3a`;
+  - tinta verdinegra;
+  - Lexend como letra de lectura;
+  - en el tema oscuro, verde salvia.
+  
+  El verificador recalcula los contrastes en claro, oscuro y proyección (0 fallos). Llega a la entrada DEA, al recorrido (`atlas/recorrido/integracion.css`) y a la consulta ligera (regenerada).
+- **Atlas** (`95-sistema/paleta.css`, capa final):
+  - tres familias tipográficas;
+  - barra en la banda verde de la portada, con botones en píldora sin contorno;
+  - cabecera de vista compacta, con la pregunta guía en cursiva y las ayudas plegables en una sola línea;
+  - tarjetas planas e insignias en un único estilo;
+  - cladograma con los colores de grupo de la portada, oscurecidos para el papel;
+  - portada del atlas y sus secciones en la misma paleta;
+  - barrido de los azules heredados en las 31 vistas (se conservan los colores que codifican series en los gráficos de Clima y el agua de los mapas).
+- **Barra de las tarjetas de Cronología** (`95-sistema/cronologia.js`): la barra heredada pintaba un porcentaje sin base en ningún dato, (inicio − fin) / inicio acotado al 18-90 %, y lo presentaba como «evidencia directa / extensión inferida». Se oculta y se sustituye por el lugar real del intervalo en la escala logarítmica de 23 Ma a hoy, la misma de la portada y de la ficha. Es discontinua si la atribución está en debate. La leyenda «Qué significan las etiquetas» se actualiza.
+- **Coma decimal** también en las fechas del cladograma («2,5 Ma»).
+
+**Comprobación:**
+- axe: 0 incidencias en 12 páginas a 390 y 1366 px; se corrigió el contraste de la ruta de la barra, de 4,4:1 a 6,9:1;
+- verificar_repo 91/91, construir --check y 101 pruebas.
+
+Estados previos en `docs/historial/PB_GH_11ze/`.
+
 ## Capa «Relieve» en el minimapa de la ficha · 06/12/2026
 
 Decisión de la titular: «Sustituirla por el relieve de ArcGIS», opción (c) de la prueba de humo del 06-12.

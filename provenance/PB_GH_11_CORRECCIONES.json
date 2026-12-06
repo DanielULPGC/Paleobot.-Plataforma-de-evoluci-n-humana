@@ -1712,6 +1712,32 @@
       "evidence": "Prueba de humo minimapa.capas en escritorio y teléfono: Mapa, Relieve y Satélite seleccionables, 0 violaciones de CSP (antes, 6 y 4). Navegador: al elegir «Relieve» las teselas se piden a server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer y la atribución muestra «Relieve © Esri». Servicio descrito por Esri como relieve sombreado de la superficie, en soporte maduro (sin actualizaciones).",
       "impact": "La capa vuelve a funcionar con conexión sin relajar la CSP ni añadir terceros. OpenTopoMap deja de recibir peticiones.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "8d6f442e2eadf56b8a22a8ac4448a4ceaa695554f423317b124641f51558ac19",
+      "previous_snapshot": "docs/historial/PB_GH_11ze/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "edfb1ab0189a5586a97c6015c6bef245143527af785a6cf90e3f7397d1fdda5a",
+      "change": "Tema oscuro del recorrido: el acento cian (#7cc4d8, #b5e2ee, #1f3a3c) pasa al verde salvia de la identidad «Estrato» (#a8c79a, #c8dfbd, #2a3a2b), igual que en assets/paleobot-base.css.",
+      "reason": "Decisión de la titular (06-12-2026): «Antes debemos revisar el aspecto visual. Sigue siendo muy pobre».",
+      "evidence": "Mismos valores que el tema oscuro de la hoja base, cuyas parejas de contraste comprueba verificar_repo.py (0 fallos).",
+      "impact": "Solo color de acento en el tema oscuro del recorrido.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "9c7281fa9602eb48a18070cafbe7af05124638882b49b698c68eb39e4b086e9d",
+      "previous_snapshot": "docs/historial/PB_GH_11ze/ligera/index.html.snapshot",
+      "corrected_sha256": "74068ad2041733c873a51544dec408a5a06146c92a78c4561e02a4f926bc2c0f",
+      "change": "Regenerada con build.py tras pasar los tokens de src/entrada_ligera/estilos.css a la identidad «Estrato»: acento verde #3d5a3a (antes azul petróleo #0a5568), tinta verdinegra y Lexend como letra de lectura; las huellas SHA-256 de la CSP se recalculan.",
+      "reason": "Decisión de la titular (06-12-2026): «Antes debemos revisar el aspecto visual. Sigue siendo muy pobre».",
+      "evidence": "construir.py --check sin diferencias; tokens sincronizados con assets/paleobot-base.css y contrastes comprobados por verificar_repo.py.",
+      "impact": "Solo aspecto: mismo contenido, mismas fotografías y misma lógica.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
