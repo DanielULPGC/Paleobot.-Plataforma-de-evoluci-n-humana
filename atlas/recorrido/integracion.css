@@ -205,3 +205,90 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-recorrido :is(h1, h2, h3) { letter-spacing: -.005em; }
 .pb-recorrido .barra .marca { font-family: var(--f-display); }
 .pb-recorrido i { font-family: var(--f-display); }
+
+/* =====================================================================================================
+   Navegación común del recorrido (06-12-2026; integracion.js). Decisión de la titular: «Hay que mejorar los
+   recorridos. Ahora son un poco caóticos. Añadir un botón de regreso».
+   Barra: «Volver» · «Bloque n de 5 · página» · «Índice» y «Atlas completo». Debajo, tira de los cinco bloques (y vistas
+   del bloque 01); al final de cada página, «Anterior / Siguiente». Los enlaces de la barra anteriores (distintos en cada página) quedan ocultos.
+   ===================================================================================================== */
+.barra.pb-barra-comun { flex-wrap: wrap; row-gap: .5rem; }
+.barra.pb-barra-comun > nav:not(.pb-barra-dcha), .barra.pb-barra-comun > .intro-link { display: none !important; }
+.barra.pb-barra-comun .marca { flex: 1 1 auto; text-align: center; min-width: 0; }
+.barra .pb-paso { font-family: var(--f-titulo, inherit); font-weight: 600; color: var(--acento); letter-spacing: .02em; }
+.pb-barra-dcha { display: flex; gap: .5rem; align-items: center; }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace {
+  display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px;
+  border: 1px solid var(--borde-control, var(--borde)); color: var(--tinta); text-decoration: none; font-weight: 600; font-size: var(--t-s, .95rem);
+}
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace:hover { border-color: var(--acento); color: var(--acento); }
+.pb-barra-enlace:focus-visible, .pb-paso-enlace:focus-visible, .pb-pager a:focus-visible, .pb-volver-flotante:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas { background: var(--acento); border-color: var(--acento); color: var(--papel, #1c261d); }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas:hover { color: var(--papel, #1c261d); filter: brightness(1.08); }
+.volver.pb-volver { border-radius: 999px; }
+
+/* Tira de pasos */
+.pb-pasos { position: sticky; top: var(--pb-alto-barra, 4.25rem); z-index: 19; background: var(--papel); border-bottom: 1px solid var(--borde); padding: .5rem var(--margen, 1rem); overflow-x: auto; }
+.pb-pasos ol { list-style: none; margin: 0 auto; padding: 0; display: flex; gap: .25rem; max-width: 1150px; }
+.pb-pasos ol > li { flex: 1 1 0; min-width: 6.5rem; }
+.pb-paso-enlace {
+  display: flex; align-items: center; gap: .5rem; min-height: 2.5rem; padding: .25rem .5rem; border-radius: 10px;
+  color: var(--tinta-suave, var(--tinta)); text-decoration: none; font-size: var(--t-s, .95rem); font-weight: 500;
+  border-bottom: 3px solid var(--borde);
+}
+.pb-paso-enlace:hover { color: var(--tinta); border-bottom-color: var(--acento); }
+.pb-paso-num { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; flex: none; border-radius: 999px; border: 1px solid var(--borde-control, var(--borde)); font-weight: 600; font-size: .85rem; }
+.pb-pasos li.es-hecho .pb-paso-enlace { border-bottom-color: color-mix(in srgb, var(--acento) 55%, transparent); }
+.pb-pasos li.es-actual .pb-paso-enlace { color: var(--tinta); font-weight: 700; border-bottom-color: var(--acento); }
+.pb-pasos li.es-actual .pb-paso-num { background: var(--acento); border-color: var(--acento); color: var(--papel, #1c261d); }
+
+/* Vistas del bloque 01 */
+.pb-subvistas { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; max-width: 1150px; margin: .5rem auto 0; padding: 0; }
+.pb-subvista { display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 .85rem; border-radius: 999px; font-size: var(--t-s, .95rem); color: var(--tinta-suave, var(--tinta)); text-decoration: none; border: 1px solid var(--borde); }
+.pb-subvista:hover { color: var(--tinta); border-color: var(--acento); }
+.pb-subvista[aria-current="page"] { color: var(--tinta); font-weight: 700; border-color: var(--acento); background: color-mix(in srgb, var(--acento) 16%, transparent); }
+.pb-subvista:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
+
+/* Anterior / siguiente */
+.pb-pager { max-width: 1150px; margin: 3rem auto 2rem; padding: 0 var(--margen, 1rem); display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.pb-pager a {
+  display: grid; gap: .15rem; padding: 1rem 1.25rem; border-radius: 14px; border: 1px solid var(--borde-control, var(--borde));
+  color: var(--tinta); text-decoration: none; min-height: 4.5rem; align-content: center;
+}
+.pb-pager a:hover { border-color: var(--acento); }
+.pb-pager .pb-pager-sig { text-align: right; }
+.pb-pager-rotulo { font-size: var(--t-xs, .85rem); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave, var(--tinta)); }
+.pb-pager-titulo { font-family: var(--f-display, inherit); font-size: 1.25rem; font-weight: 600; }
+.pb-pager-ant .pb-pager-titulo::before { content: "← "; }
+.pb-pager-sig .pb-pager-titulo::after { content: " →"; }
+
+/* Portada del recorrido: «Volver» fijo arriba a la izquierda. */
+.pb-volver-flotante {
+  position: fixed; top: calc(1rem + env(safe-area-inset-top, 0px)); left: calc(1rem + env(safe-area-inset-left, 0px)); z-index: 30;
+  display: inline-flex; align-items: center; gap: .4rem; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--papel, #1c261d) 80%, transparent); border: 1px solid var(--borde-control, rgba(255,255,255,.35));
+  color: var(--tinta, #fff); text-decoration: none; font-weight: 600; backdrop-filter: blur(6px);
+}
+.pb-volver-flotante svg, .volver.pb-volver svg { width: 18px; height: 18px; }
+
+@media (max-width: 47.99rem) {
+  .barra.pb-barra-comun { padding-block: .6rem; }
+  .barra.pb-barra-comun .volver { order: 1; }
+  .barra.pb-barra-comun .pb-barra-dcha { order: 2; margin-left: auto; }
+  .barra.pb-barra-comun .marca { order: 3; flex-basis: 100%; text-align: left; font-size: .9rem; }
+  .barra.pb-barra-comun .volver, .barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace { min-height: 2.75rem; }
+  .pb-barra-dcha { gap: .35rem; }
+  .barra.pb-barra-comun { column-gap: .35rem; }
+  .barra.pb-barra-comun .volver { padding: 0 .75rem; font-size: .95rem; }
+  .barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace { padding: 0 .7rem; font-size: .9rem; }
+  .pb-pasos { position: static; }
+  .pb-paso-txt { display: none; }
+  .pb-pasos li.es-actual .pb-paso-txt { display: inline; }
+  .pb-pasos ol > li { min-width: 2.5rem; flex: 0 0 auto; }
+  .pb-pasos ol > li.es-actual { flex: 1 0 auto; min-width: max-content; }
+  .pb-pager { grid-template-columns: 1fr; }
+  .pb-pager .pb-pager-sig { text-align: left; }
+}
+@media print { .pb-pasos, .pb-pager, .pb-barra-dcha, .pb-volver-flotante { display: none !important; } }
+/* Algunas páginas dan a «.barra nav» anchura completa; el bloque de accesos ocupa solo lo que necesita. */
+.barra.pb-barra-comun > .pb-barra-dcha { flex: 0 0 auto; width: auto; margin-left: auto; }
