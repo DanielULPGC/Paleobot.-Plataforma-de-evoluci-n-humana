@@ -125,7 +125,7 @@
     { term: 'Holotipo',        def: 'Espécimen fósil concreto designado oficialmente como referencia para definir una especie. El nombre científico de una especie "ancla" en ese ejemplar físico.' },
     { term: 'Cladograma',      def: 'Diagrama ramificado que representa hipótesis de parentesco evolutivo. No es un árbol genealógico definitivo: es una hipótesis sometida a revisión.' },
     { term: 'Carácter derivado', def: 'Rasgo evolutivo nuevo respecto al estado ancestral. Los caracteres derivados compartidos (sinapomorfias) definen grupos naturales (clados).' },
-    { term: 'Introgresión',    def: 'Transferencia de genes entre linajes distintos por cruce fértil. Los sapiens actuales portamos ADN neandertal (≈1–4%) y denisovano como resultado de introgresión.' },
+    { term: 'Introgresión',    def: 'Transferencia de genes entre linajes distintos por cruce fértil. Los sapiens actuales portamos ADN neandertal (≈1-4%) y denisovano como resultado de introgresión.' },
     { term: 'Tafonomía',       def: 'Estudio de los procesos que transforman un organismo vivo en registro fósil. Explica qué se conserva, qué se pierde y qué sesgos tiene el registro.' },
     { term: 'Datación absoluta', def: 'Edad expresada en años o Ma con margen de error, obtenida por métodos radiométricos (14C, U-Th, ArAr). Distinta de la datación relativa (estratigráfica).' },
     { term: 'Inferencia',      def: 'Conclusión derivada de evidencia mediante razonamiento. En ciencia, se distingue siempre del dato directo. PaleoBot marca las inferencias con grados de certeza.' },
