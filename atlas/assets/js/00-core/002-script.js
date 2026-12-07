@@ -7688,7 +7688,7 @@ function renderArgumentScaffold(sp, expert = getSpeciesExpert(sp)) {
   const caution = status === 'debatida' || status === 'revision'
     ? 'No presente la clasificación como cerrada: formule alternativas y evidencia necesaria.'
     : /^(Ninguna|No)$/i.test(sp.herramientas || '')
-      ? 'No infieras cultura material o conducta compleja si la ficha no documenta asociación directa.'
+      ? 'No infiera cultura material o conducta compleja si la ficha no documenta asociación directa.'
       : 'No convierta proximidad temporal o espacial en ancestro directo sin una hipótesis filogenética explícita.';
 
   return `<section class="argument-scaffold-card" aria-label="Plantilla de argumento científico breve">
@@ -7833,7 +7833,7 @@ function renderLeveledInquiryCard(sp, expert = getSpeciesExpert(sp)) {
       label: 'Investigación',
       task: `Formule una prueba que pudiera mejorar o debilitar esta hipótesis: ${debateSeed}.`,
       product: 'Producto: pregunta investigable + evidencia necesaria + resultado que cambiaría la interpretación.',
-      caution: 'Incluye sesgo tafonómico, tamaño muestral y alternativa explicativa.'
+      caution: 'Incluya sesgo tafonómico, tamaño muestral y alternativa explicativa.'
     }
   ];
   const items = levels.map(level => `<article class="leveled-inquiry-item ${level.id === currentLevel ? 'active' : ''}" data-level="${escapeHtmlAttr(level.code)}">
@@ -7989,7 +7989,7 @@ function renderTaxonomicHypothesisPanel(sp, expert = getSpeciesExpert(sp)) {
       label: 'Base material',
       title: 'Qué sostiene el nombre',
       body: `${sp.holo || 'Material no indicado'} · módulos observables: ${knownParts.length ? knownParts.join(', ') : 'registro muy limitado'}.`,
-      check: 'Pregunta si el diagnóstico se apoya en cráneo, dientes, postcráneo, moléculas o solo contexto.'
+      check: 'Pregunte si el diagnóstico se apoya en cráneo, dientes, postcráneo, moléculas o solo contexto.'
     },
     {
       label: 'Diagnóstico',
@@ -8081,7 +8081,7 @@ function renderTaphonomyBiasPanel(sp, expert = getSpeciesExpert(sp)) {
       label: 'Muestra',
       title: `${knownCount}/4 módulos fósiles`,
       body: sampleRisk,
-      check: missingParts.length ? `No sobrerrepresentes lo que falta: ${missingParts.join(', ')}.` : 'Aun con buena muestra, revise cuántos individuos sostienen la interpretación.'
+      check: missingParts.length ? `No sobrerrepresente lo que falta: ${missingParts.join(', ')}.` : 'Aun con buena muestra, revise cuántos individuos sostienen la interpretación.'
     },
     {
       label: 'Ausencia',
@@ -8089,7 +8089,7 @@ function renderTaphonomyBiasPanel(sp, expert = getSpeciesExpert(sp)) {
       body: /ninguna|no documentada|no asociadas|posible/i.test(sp.herramientas || expert.cultura || '')
         ? 'La falta de herramientas asociadas no prueba por sí sola incapacidad técnica o conductual.'
         : 'La presencia de cultura o conducta debe separarse de la anatomía y del contexto del hallazgo.',
-      check: 'Pregunta si la asociación es directa, contextual o inferida.'
+      check: 'Pregunte si la asociación es directa, contextual o inferida.'
     },
     {
       label: 'Control',
@@ -8149,7 +8149,7 @@ function getDietEvidenceProfile(sp, expert = getSpeciesExpert(sp)) {
       label: 'Ecomorfología',
       title: diet,
       body: 'La dieta vegetal suele inferirse combinando dientes, tamaño corporal, locomoción y ambiente; no basta con imaginar el hábitat como un menú fijo.',
-      check: 'Pregunta qué parte de la anatomía sostiene la inferencia dietética.'
+      check: 'Pregunte qué parte de la anatomía sostiene la inferencia dietética.'
     };
   }
   if (/omn[ií]vor|mixta|generalista|amplia|variable/.test(text)) {
@@ -8184,14 +8184,14 @@ function getCultureEvidenceProfile(sp, expert = getSpeciesExpert(sp)) {
       label: 'Asociación cautelosa',
       title: tools,
       body: 'La cultura material aparece como posible o contextual. Conviene comprobar si los artefactos proceden del mismo nivel, del mismo yacimiento y de una relación temporal segura.',
-      check: 'No conviertas una cercanía espacial en autoría directa.'
+      check: 'No convierta una cercanía espacial en autoría directa.'
     };
   }
   return {
     label: 'Evidencia cultural',
     title: tools,
     body: 'La ficha recoge tecnología o conducta cultural documentada. La lectura científica debe atender a función, materias primas, cadena operativa y contexto arqueológico.',
-    check: 'Pregunta qué prueba conecta herramienta, especie, nivel y cronología.'
+    check: 'Pregunte qué prueba conecta herramienta, especie, nivel y cronología.'
   };
 }
 
@@ -8427,7 +8427,7 @@ function renderSpeciesExitTicket(sp, expert = getSpeciesExpert(sp)) {
       purpose: `Compare ${sp.nombre} con ${comparisonName}.`,
       prompts: [
         'Elija dos evidencias comparables: cronología, anatomía, cultura o moléculas.',
-        `Incluye una cautela: ${debateAnchor}.`,
+        `Incluya una cautela: ${debateAnchor}.`,
         'Formule qué dato nuevo cambiaría su interpretación.'
       ],
       criterion: 'Bien si compara criterios equivalentes y reconoce incertidumbre.'
@@ -8462,7 +8462,7 @@ function buildPrereadingConcepts(sp, expert = getSpeciesExpert(sp)) {
     { term: 'bipedismo', label: 'bipedismo', tag: 'anatomia', reason: 'Es clave para interpretar locomoción sin simplificar la evolución.', check: 'Busque qué parte del esqueleto permite discutir postura o marcha.', when: () => /b[ií]ped|locomoc|foramen|f[eé]mur|pelvis|pie|hallux|postcrane/i.test(context) },
     { term: 'capacidad craneal', label: 'capacidad craneal', tag: 'anatomia', reason: 'No equivale por sí sola a inteligencia: exige comparación cautelosa.', check: 'Compare volumen, cronología y contexto antes de sacar conclusiones.', when: () => !!sp.cc && String(sp.cc) !== '?' },
     { term: 'industria lítica', label: 'industria lítica', tag: 'tecnologia', reason: 'Conecte restos materiales con conducta, aprendizaje y transmisión cultural.', check: 'Separe herramienta asociada, tradición técnica e inferencia conductual.', when: () => /herramient|l[ií]tic|Olduvayense|Achelense|Musteriense|Levallois|bifaz|lascas?|modo\s*[1-5]/i.test(context) },
-    { term: 'paleogenómica', label: 'paleogenómica', tag: 'paleogenomica', reason: 'Permite estudiar parentesco y mezcla, pero depende de preservación.', check: 'Pregunta si la evidencia es ADN directo o comparación indirecta.', when: () => /adn|gen[oó]m|paleogen|denisov|neandertal|mitocondrial|nuclear|introgresi/i.test(context) },
+    { term: 'paleogenómica', label: 'paleogenómica', tag: 'paleogenomica', reason: 'Permite estudiar parentesco y mezcla, pero depende de preservación.', check: 'Pregunte si la evidencia es ADN directo o comparación indirecta.', when: () => /adn|gen[oó]m|paleogen|denisov|neandertal|mitocondrial|nuclear|introgresi/i.test(context) },
     { term: 'paleoproteomica', label: 'paleoproteómica', tag: 'paleogenomica', reason: 'Aporta evidencia molecular cuando el ADN antiguo no se conserva.', check: 'Identifique si se habla de proteínas, colágeno o esmalte dental.', when: () => /prote[oó]m|col[aá]geno|prote[ií]na|esmalte/i.test(context) },
     { term: 'clado', label: 'clado', tag: 'filogenia', reason: 'Evita leer la evolución como una escalera lineal.', check: 'Formule parentesco como hipótesis de ramas, no como ranking de progreso.', when: () => true },
     { term: 'mosaico', label: 'mosaico evolutivo', tag: 'filogenia', reason: 'Muchas especies combinan rasgos antiguos y derivados.', check: 'Busque un rasgo primitivo y otro derivado en la misma ficha.', when: () => /mosaico|primitiv|derivad|ancestral|moderno|arcaic/i.test(context) }
@@ -9069,7 +9069,7 @@ const VIEW_HERO_META = {
   holotipos: { kicker: 'Cultura material', badge: 'Base nomenclatural', question: 'Recuerde que cada nombre científico se ancla en un ejemplar concreto y en una historia institucional.', steps: ['Identifique el ejemplar.', 'Observe institución y catálogo.', 'Relacione tipo y taxón.'], pills: ['Ejemplares tipo', 'Museos', 'Documentación'] },
   aula: { kicker: 'Centro docente', badge: 'Materiales y datos', question: 'Esta vista convierte el atlas en un espacio de trabajo: banco de datos, tareas evaluables y rutas para investigar.', steps: ['Elija nivel educativo o seminario.', 'Exporte el banco de datos visible.', 'Cierre con un producto verificable y una reflexión metodológica.'], pills: ['Banco de datos', 'Guía docente', 'Investigación'] },
   recursos: { kicker: 'Banco de aula', badge: 'Recursos listos para usar', question: 'Elija primero el producto que quiere conseguir: debate, ficha, mapa, comparación, lectura crítica o actividad de evaluación.', steps: ['Seleccione una categoría.', 'Abra el recurso interno o la fuente primaria.', 'Asocie cada recurso a una tarea concreta.'], pills: ['Plantillas', 'Fuentes', 'Actividades', 'Evaluación'] },
-  itinerarios: { kicker: 'Secuencia docente', badge: 'Aula y exposición', question: 'La clave aquí es usar el atlas como recorrido guiado, no solo como base de consulte libre.', steps: ['Elija una ruta.', 'Siga regiones o taxones propuestos.', 'Cierre con un producto evaluable.'], pills: ['Guías de clase', 'Objetivos', 'Evaluación'] },
+  itinerarios: { kicker: 'Secuencia docente', badge: 'Aula y exposición', question: 'La clave aquí es usar el atlas como recorrido guiado, no solo como base de consulta libre.', steps: ['Elija una ruta.', 'Siga regiones o taxones propuestos.', 'Cierre con un producto evaluable.'], pills: ['Guías de clase', 'Objetivos', 'Evaluación'] },
   dispersal: { kicker: 'Simulación', badge: 'Aprendizaje visual', question: 'Sirve para transformar la dispersión en proceso observable y no en una lista de flechas aprendida de memoria.', steps: ['Active un linaje.', 'Pause en momentos clave.', 'Compare rutas y coexistencias.'], pills: ['Animación', 'Migraciones', 'Explicación oral'] },
   constructor:   { kicker: 'Aprender construyendo',  badge: 'Práctica guiada',        question: 'Esta vista funciona mejor si el usuario entiende antes que un árbol es una hipótesis justificable, no un dibujo libre.',                                                                              steps: ['Seleccione pocos taxones al inicio.', 'Conecte ramas con criterio.', 'Compare su resultado con hipótesis publicadas.'],                                                            pills: ['Trabajo activo', 'Hipótesis', 'Cladística aplicada'] },
   /* ── Vistas de la familia investigar — añadidas v33 ───────── */
@@ -10277,7 +10277,7 @@ function renderMultiComparison() {
   } catch (err) {
     Logger.error('renderMultiComparison', err);
     res.innerHTML = `<div class="cmp-status-msg"><strong>Error al renderizar la comparación</strong>
-      Revisa la consola con <code>window.__PALEOBOT_DEBUG = true</code> para más detalles.</div>`;
+      Revise la consola con <code>window.__PALEOBOT_DEBUG = true</code> para más detalles.</div>`;
   }
 }
 
@@ -10819,7 +10819,7 @@ function copySpeciesBibliography() {
 }
 
 function buildFacialPrompt(sp) {
-    return `Redacte una descripción científica de la morfología facial de ${sp.nombre} para nivel ${nivelActual}. Use solo estos datos de la ficha: ${sp.experto?.anatomia_craneal || ''} ${sp.experto?.descripcion_tecnica || ''}. Indica incertidumbres y evita reconstrucciones no documentadas.`;
+    return `Redacte una descripción científica de la morfología facial de ${sp.nombre} para nivel ${nivelActual}. Use solo estos datos de la ficha: ${sp.experto?.anatomia_craneal || ''} ${sp.experto?.descripcion_tecnica || ''}. Indique incertidumbres y evite reconstrucciones no documentadas.`;
 }
 
 function localFacialDescription(sp) {
@@ -11726,7 +11726,7 @@ const PRIMATE_ANALOGY_RULES = [
   },
   {
     title: '3. Valorar el tipo de similitud',
-    text: 'Pregunta si puede ser homología, convergencia funcional, plasticidad ecológica o simple analogía didáctica.'
+    text: 'Pregunte si puede ser homología, convergencia funcional, plasticidad ecológica o simple analogía didáctica.'
   },
   {
     title: '4. Declarar el límite',
@@ -12040,7 +12040,7 @@ const TEACHING_CLASS_SEQUENCE = [
     session: 'Sesión 1',
     focus: 'Pregunta motriz',
     teacher: 'Plantea un problema: ¿qué especies coexistían en África hace 2 Ma y qué evidencias lo sostienen?',
-    student: 'Explore cronología, mapa y fichas; seleccione 3 taxones con yacimiento documentado.',
+    student: 'Explora cronología, mapa y fichas; selecciona 3 taxones con yacimiento documentado.',
     evidence: 'Tabla inicial taxón-tiempo-región-evidencia.'
   },
   {
@@ -12142,7 +12142,7 @@ const TEACHING_EXIT_TICKETS = [
     title: '3-2-1 de evidencia',
     purpose: 'Cerrar una sesión comprobando comprensión sin examen formal.',
     prompts: [
-      '3 datos que has usado hoy: taxón, yacimiento o fecha.',
+      '3 datos que ha usado hoy: taxón, yacimiento o fecha.',
       '2 inferencias que puede defender con esos datos.',
       '1 duda o cautela que no debe desaparecer de la explicación.'
     ]
@@ -15136,7 +15136,7 @@ function renderMapLearningLab(visibleSpecies) {
     host.innerHTML = `
       <section class="map-learning-panel" aria-label="Laboratorio didáctico de mapas">
         <span class="map-learning-kicker">Lectura cartográfica guiada</span>
-        <h3>Convierte el mapa en una hipótesis, no en una lista de puntos.</h3>
+        <h3>Convierta el mapa en una hipótesis, no en una lista de puntos.</h3>
         <p>Use el mapa para relacionar territorio, tiempo y calidad de evidencia. La pregunta no es solo dónde aparece un fósil, sino qué permite inferir ese lugar cuando se combina con cronología, yacimiento y método.</p>
         <div class="map-learning-metrics">
           <div class="map-learning-metric"><strong>${escapeHtmlText(String(focusSpecies.length))}</strong><span>taxones en ${escapeHtmlText(lensLabel)}</span></div>
@@ -15658,7 +15658,7 @@ const PRES_CLADE_BG = {
 const PRES_CLADE_NM = {basal:'Basales / Mioceno',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
 const PRES_DIDACTIC_BY_CLADE = {
   basal: {
-    key: 'Sitúa el taxón dentro del problema del origen: no todo hominoideo temprano es hominino, pero todos ayudan a reconstruir el repertorio anatómico disponible.',
+    key: 'Sitúe el taxón dentro del problema del origen: no todo hominoideo temprano es hominino, pero todos ayudan a reconstruir el repertorio anatómico disponible.',
     question: '¿Qué rasgos permiten separar una semejanza primitiva de una auténtica señal de parentesco hominino?'
   },
   australo: {
@@ -15666,11 +15666,11 @@ const PRES_DIDACTIC_BY_CLADE = {
     question: '¿Qué evidencia demuestra bipedismo y qué rasgos impiden imaginar una transición directa hacia Homo?'
   },
   paran: {
-    key: 'Interpreta la robustez como especialización adaptativa, no como atraso evolutivo: mandíbula, dientes y dieta forman un paquete funcional.',
+    key: 'Interprete la robustez como especialización adaptativa, no como atraso evolutivo: mandíbula, dientes y dieta forman un paquete funcional.',
     question: '¿La especialización masticatoria indica éxito ecológico, callejón evolutivo o ambas cosas según la escala temporal?'
   },
   homo: {
-    key: 'Relaciona anatomía, tecnología y dispersión sin convertir cada coincidencia estratigráfica en causalidad directa.',
+    key: 'Relacione anatomía, tecnología y dispersión sin convertir cada coincidencia estratigráfica en causalidad directa.',
     question: '¿Qué datos permiten vincular cerebro, herramientas, movilidad y conducta social sin sobreinterpretar el registro?'
   }
 };
@@ -18844,7 +18844,7 @@ function renderTreeBuilder() {
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg>
         Limpiar lienzo
       </button>
-      <span class="builder-status-msg" id="builderStatusMsg">Añade especies · activa “Modo conectar” · origen → destino</span>
+      <span class="builder-status-msg" id="builderStatusMsg">Añada especies · active “Modo conectar” · origen → destino</span>
     </div>
     <div id="builderStats"></div>
     <div class="builder-layout">
@@ -18929,7 +18929,7 @@ function builderSelectNode(id) {
 function _builderMsg(txt) {
   const el = document.getElementById('builderStatusMsg');
   if (!el) return;
-  el.textContent = txt || 'Añade especies · activa “Modo conectar” · origen → destino';
+  el.textContent = txt || 'Añada especies · active “Modo conectar” · origen → destino';
 }
 
 function builderConnectSelected() {
@@ -18993,7 +18993,7 @@ function builderLoadReferenceModel(modelName) {
 
 function builderAutoLayout(showMessage = true) {
   if (!treeBuilderState.nodes.length) {
-    if (showMessage) _builderMsg('Añade nodos antes de ordenar el lienzo.');
+    if (showMessage) _builderMsg('Añada nodos antes de ordenar el lienzo.');
     return;
   }
   const canvas = document.getElementById('builderCanvas');

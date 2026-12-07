@@ -87,7 +87,7 @@
     }
     if (title) title.textContent = 'Mapa ampliado: ' + (sp?.nombre || 'taxón seleccionado');
     if (sub) sub.textContent = sp?.ubicacion || 'Localización no indicada';
-    if (foot) foot.innerHTML = '<strong>Lectura didáctica:</strong> ubica primero la región y después interpreta yacimiento, relieve y cautelas. La cercanía espacial no prueba parentesco directo.';
+    if (foot) foot.innerHTML = '<strong>Lectura didáctica:</strong> ubique primero la región y después interprete yacimiento, relieve y cautelas. La cercanía espacial no prueba parentesco directo.';
     modal.classList.add('active');
     modal.setAttribute('aria-hidden','false');
     document.body.dataset.v47MapExpand = 'fallback';

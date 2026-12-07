@@ -148,7 +148,7 @@
       return doc;
     } catch(error) {
       console.error('[PB83] SA generator fallback error', error);
-      if (status) status.textContent = 'Error al generar: ' + (error.message || 'revisa parámetros');
+      if (status) status.textContent = 'Error al generar: ' + (error.message || 'revise los parámetros');
       return null;
     }
   }

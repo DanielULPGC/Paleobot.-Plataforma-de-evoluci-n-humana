@@ -207,7 +207,7 @@
             ⬇ Exportar resultado (.html)
           </button>
         </div>
-        ${pct < 60 ? '<p style="margin-top:12px;font-size:0.82rem;color:var(--text-sec);text-align:center;">Repasa las especies con más errores en el panel de progreso.</p>' : ''}
+        ${pct < 60 ? '<p style="margin-top:12px;font-size:0.82rem;color:var(--text-sec);text-align:center;">Repase las especies con más errores en el panel de progreso.</p>' : ''}
       </div>`;
   }
   window.runExam = function(){

@@ -3051,6 +3051,97 @@
       "evidence": "Informe del Datador: unos 90 restos de tuteo y pantallas con trato mezclado tras c9d203f.",
       "impact": "Solo la forma de tratamiento; el contenido no cambia.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "bcfd95773fd7ec889b106ae5f2debe04c7553d62fc002b984489b3c03fed9002",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "ad69565af7d9c731af9b56ec38da564f4e97108578a53cf604b65437cb25de32",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/006-script.js",
+      "import_sha256": "9fb11cbea15e41b6c91b40163c8c804814fca04f02ab13858d00e69e7838b9c4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/006-script.js.snapshot",
+      "previous_sha256": "1412c006839775ea4b565351be7bd947e4c69b2476a2d4c041cb8dea65f1adc3",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/assets/js/00-core/006-script.js.snapshot",
+      "corrected_sha256": "854ccf9c4a4e1cbb356e95d6e1b392cfde3110ce363faea4fbacbeede7c27b88",
+      "change": "Nota de Brunhes-Matuyama: «y se sitúa 1,1 m por encima» y edad del GSSP con incertidumbre (774,1 ± 5,0 ka)",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js",
+      "import_sha256": "cb419e5be37ef4faf0c7076c7e2cb896fe8c238595f724244afb8015a208f06c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js.snapshot",
+      "previous_sha256": "933f066e8763b5f3de02c548792964a4c414afb50dceb86b6d866383fe016d4d",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js.snapshot",
+      "corrected_sha256": "ec257f00bdc29685ea3b2f0efb09edbf43a12b01a4dc00833f49907f4a2070d6",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js",
+      "import_sha256": "8596a4299cc371e8b4df191ab9eaa4bc45dcf1d3efd64508fba761f070e33899",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js.snapshot",
+      "previous_sha256": "8596a4299cc371e8b4df191ab9eaa4bc45dcf1d3efd64508fba761f070e33899",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js.snapshot",
+      "corrected_sha256": "870cd41f8dac3658b2bae57ba321aa54cbcf104c19450cab0c96086ebb6cea47",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/90-guards/021-paleobot-v47-special-button-repair.js",
+      "import_sha256": "c1381b1950f91c03c853d0742a035458af076073aba4a51de53a2c948c4de071",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/90-guards/021-paleobot-v47-special-button-repair.js.snapshot",
+      "previous_sha256": "d6f1552db7aecf4a7db54758c1661e25a912cf2de9915d7ea120e142707c9b9f",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/assets/js/90-guards/021-paleobot-v47-special-button-repair.js.snapshot",
+      "corrected_sha256": "0b1b6af47eab0d4c706e17bdd0a81d7fdf90a08a9fe42a21e2ce3a9d29acab51",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "22cdeeb27d9e78f0ffc7b6f3fcfe5364174f738228386ed87b1b70df8fbc5a0e",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/index.html.snapshot",
+      "corrected_sha256": "6aac1409cd1ba9ba97b7fd03a84631a69d188d60c305ec8ec7ab6ada119f2dd1",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "1d6dfc8c731404a817746ca8e566011fad1f7a02bbf4e026bb5b13d159844ca4",
+      "previous_snapshot": "docs/historial/PB_GH_11zw/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "7ce2325fd2d4972db8fad9941c574abe4c8218f0e36ea74acddc718d5d16861d",
+      "change": "Segunda pasada del trato de usted: restos de tuteo convertidos y sustantivo «consulta» restituido; nota de Brunhes-Matuyama precisada",
+      "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
+      "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
+      "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
