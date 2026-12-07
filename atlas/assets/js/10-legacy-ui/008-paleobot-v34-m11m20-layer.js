@@ -207,7 +207,7 @@
             ⬇ Exportar resultado (.html)
           </button>
         </div>
-        ${pct < 60 ? '<p style="margin-top:12px;font-size:0.82rem;color:var(--text-sec);text-align:center;">Repasa las especies con más errores en el panel de progreso.</p>' : ''}
+        ${pct < 60 ? '<p style="margin-top:12px;font-size:0.82rem;color:var(--text-sec);text-align:center;">Repase las especies con más errores en el panel de progreso.</p>' : ''}
       </div>`;
   }
   window.runExam = function(){
@@ -265,7 +265,7 @@
         const searchText = normalizeForSearch([term, def, learning.ejemplo].join(' '));
         return `<article class="glossary-card" id="${escapeHtmlAttr(safeId)}" data-gloss-tags="${escapeHtmlAttr(tags.join(','))}" data-gloss-search-text="${escapeHtmlAttr(searchText)}"><h3>${escapeHtmlText(term)}</h3><p>${escapeHtmlText(def)}</p><div class="glossary-card-tags">${tagHtml || `<span class="glossary-card-tag">${categoryLabels.metodologia}</span>`}</div><details class="glossary-evidence"><summary>Ejemplo y fuente</summary><p><strong>Ejemplo:</strong> ${escapeHtmlText(learning.ejemplo)}</p><p><strong>Equivalente en inglés:</strong> ${escapeHtmlText(term)}</p><p><strong>DOI de referencia:</strong> ${doi}</p></details></article>`;
       }).join('');
-      container.innerHTML = `<div class="glossary-top"><p><strong>Glosario científico.</strong> Consulta definiciones, categorías, ejemplos de uso y fuentes de referencia.</p><div class="glossary-total">${terms.length} términos en total</div><input class="glossary-search" type="search" data-gloss-search placeholder="Buscar concepto o definición..." aria-label="Buscar por concepto, definición o ejemplo"></div><div class="v34-gloss-filter" role="group" aria-label="Categorías del glosario">${filterCategories.map(c=>`<button type="button" data-gloss-theme="${c}" aria-pressed="${c === 'all'}">${escapeHtmlText(categoryLabels[c])}</button>`).join('')}</div><div class="glossary-grid">${cards}</div>`;
+      container.innerHTML = `<div class="glossary-top"><p><strong>Glosario científico.</strong> Consulte definiciones, categorías, ejemplos de uso y fuentes de referencia.</p><div class="glossary-total">${terms.length} términos en total</div><input class="glossary-search" type="search" data-gloss-search placeholder="Buscar concepto o definición..." aria-label="Buscar por concepto, definición o ejemplo"></div><div class="v34-gloss-filter" role="group" aria-label="Categorías del glosario">${filterCategories.map(c=>`<button type="button" data-gloss-theme="${c}" aria-pressed="${c === 'all'}">${escapeHtmlText(categoryLabels[c])}</button>`).join('')}</div><div class="glossary-grid">${cards}</div>`;
       window.PaleoBotGlossaryPagination?.refresh?.();
     };
   }

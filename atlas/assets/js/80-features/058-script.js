@@ -66,7 +66,7 @@
        ───────────────────────────────────────────────────────────────── */
 
     timeline: {
-      preguntaActivacion: '¿Cuántas especies de homininos han existido de forma simultánea? Elija dos taxones del atlas y comprueba si realmente coincidieron en el tiempo.',
+      preguntaActivacion: '¿Cuántas especies de homininos han existido de forma simultánea? Elija dos taxones del atlas y compruebe si realmente coincidieron en el tiempo.',
       objetivoCognitivo: 'Identificar y ordenar cronológicamente los principales taxones homininos situando apariciones, extinciones y solapamientos temporales',
       nivelBloom: 1, // Recordar → Comprender
       prerequisitos: [],
@@ -187,7 +187,7 @@
     },
 
     biogeo: {
-      preguntaActivacion: '¿Puede la distribución geográfica de un taxón extinción explicarse solo por el clima, o intervienen otros factores? Propón un ejemplo con datos del atlas.',
+      preguntaActivacion: '¿Puede la distribución geográfica de un taxón extinto explicarse solo por el clima, o intervienen otros factores? Proponga un ejemplo con datos del atlas.',
       objetivoCognitivo: 'Relacionar distribución espacial, cronología y persistencia regional de los taxones homininos en un marco biogeográfico',
       nivelBloom: 4, // Analizar
       prerequisitos: ['map', 'contexto', 'timeline'],
@@ -282,7 +282,7 @@
     },
 
     datacion: {
-      preguntaActivacion: '¿Qué método de datación usarías para fechar un yacimiento con material orgánico de 40 000 años? ¿Y para uno con basalto volcánico de 2 Ma? ¿Por qué no pueden intercambiarse?',
+      preguntaActivacion: '¿Qué método de datación usaría para fechar un yacimiento con material orgánico de 40 000 años? ¿Y para uno con basalto volcánico de 2 Ma? ¿Por qué no pueden intercambiarse?',
       objetivoCognitivo: 'Aplicar criterios de selección de métodos cronométricos según el material, el rango temporal y el margen de error admisible',
       nivelBloom: 3, // Aplicar
       prerequisitos: ['timeline'],
@@ -295,7 +295,7 @@
     },
 
     debates: {
-      preguntaActivacion: '¿Cuál es la diferencia entre una hipótesis fuerte y una especulación en ciencia? Elija una controversia del atlas y clasifica cada argumento.',
+      preguntaActivacion: '¿Cuál es la diferencia entre una hipótesis fuerte y una especulación en ciencia? Elija una controversia del atlas y clasifique cada argumento.',
       objetivoCognitivo: 'Evaluar argumentos científicos distinguiendo consenso, hipótesis robusta y especulación según el tipo y la cantidad de evidencia disponible',
       nivelBloom: 5, // Evaluar
       prerequisitos: ['phylo', 'revisiones'],
@@ -347,7 +347,7 @@
     },
 
     constructor: {
-      preguntaActivacion: '¿Podrías construir el árbol filogenético de los homininos usando solo datos morfológicos? ¿Qué cambiaría si usaras solo datos genómicos? ¿Coincidirían los árboles?',
+      preguntaActivacion: '¿Podría construir el árbol filogenético de los homininos usando solo datos morfológicos? ¿Qué cambiaría si usara solo datos genómicos? ¿Coincidirían los árboles?',
       objetivoCognitivo: 'Construir y defender una hipótesis filogenética propia a partir de caracteres morfológicos seleccionados, comparándola con hipótesis publicadas',
       nivelBloom: 6, // Crear
       prerequisitos: ['phylo', 'coexistencias', 'debates'],
@@ -373,7 +373,7 @@
     },
 
     tafonomia: {
-      preguntaActivacion: '¿Por qué encontramos tan pocos cráneos de homininos completos? Nombra tres factores que expliquen qué partes del esqueleto tienen mayor probabilidad de preservarse.',
+      preguntaActivacion: '¿Por qué encontramos tan pocos cráneos de homininos completos? Nombre tres factores que expliquen qué partes del esqueleto tienen mayor probabilidad de preservarse.',
       objetivoCognitivo: 'Comprender los sesgos tafonómicos del registro fósil y su impacto en la validez de las inferencias anatómicas y conductuales',
       nivelBloom: 2, // Comprender → Analizar
       prerequisitos: ['timeline'],
@@ -442,7 +442,7 @@
     },
 
     recursos: {
-      preguntaActivacion: '¿Cuál de los recursos del atlas usarías para preparar un debate sobre la extinción de los neandertales? ¿Y para preparar una ficha de yacimiento evaluable?',
+      preguntaActivacion: '¿Cuál de los recursos del atlas usaría para preparar un debate sobre la extinción de los neandertales? ¿Y para preparar una ficha de yacimiento evaluable?',
       objetivoCognitivo: 'Seleccionar y articular recursos del atlas con propósitos didácticos concretos diferenciando tipo de tarea y producto esperado',
       nivelBloom: 3, // Aplicar
       prerequisitos: ['aula'],

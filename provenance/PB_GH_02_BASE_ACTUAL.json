@@ -943,7 +943,8 @@
       "git_blob_sha1": "3889d266194aeab154b8a5bcd61a880f0836431a",
       "sha256": "8596a4299cc371e8b4df191ab9eaa4bc45dcf1d3efd64508fba761f070e33899",
       "retained_paths": [
-        "atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js"
+        "atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/30-search/068-paleobot-v83-search-sa-final-repair.js.snapshot"
       ]
     },
     {

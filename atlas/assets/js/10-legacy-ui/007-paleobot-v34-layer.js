@@ -155,7 +155,7 @@
       presControls.insertAdjacentHTML('afterbegin','<button type="button" class="v34-pres-export" data-pres-export>Exportar ficha</button>');
     }
     if (typeof VIEW_META !== 'undefined') VIEW_META.paleoecologia = { family:'interpretar', title:'Paleoecología', audience:'Útil para STEM, CCL y análisis ambiental', goal:'Pregunta principal: qué biomas ocuparon los taxones en cada período MIS', description:'Cruza biomas, periodos isotópicos marinos, yacimientos y taxones para leer paleoambiente como matriz de evidencias.' };
-    if (typeof VIEW_HERO_META !== 'undefined') VIEW_HERO_META.paleoecologia = { kicker:'Síntesis ecológica', badge:'v34', question:'Lea cada celda como una hipótesis paleoambiental: bioma, período, taxón y yacimiento deben sostenerse juntos.', steps:['Elija un bioma.', 'Compare periodos MIS.', 'Abra taxones y justifica el paleoambiente.'], pills:['Bioma × MIS','Paleoambiente','STEM + CCL'] };
+    if (typeof VIEW_HERO_META !== 'undefined') VIEW_HERO_META.paleoecologia = { kicker:'Síntesis ecológica', badge:'v34', question:'Lea cada celda como una hipótesis paleoambiental: bioma, período, taxón y yacimiento deben sostenerse juntos.', steps:['Elija un bioma.', 'Compare periodos MIS.', 'Abra taxones y justifique el paleoambiente.'], pills:['Bioma × MIS','Paleoambiente','STEM + CCL'] };
     if (typeof COMPLEXITY_MODES !== 'undefined') Object.values(COMPLEXITY_MODES).forEach(mode => { if (Array.isArray(mode.views) && !mode.views.includes('paleoecologia')) mode.views.splice(Math.max(0, mode.views.indexOf('clima') + 1), 0, 'paleoecologia'); });
   }
 
@@ -325,7 +325,7 @@
         '<div style="text-align:right;margin-bottom:8px;">',
         '  <button type="button" data-action="exportQuizProgress" style="background:transparent;border:1px solid var(--border);color:var(--text-hint);border-radius:999px;padding:5px 12px;font-size:0.72rem;cursor:pointer;font-family:var(--font-mono);font-weight:700;">⬇ Exportar mi progreso (.txt)</button>',
         '</div>',
-        '<p class="exam-intro-copy">Banco de preguntas: ' + QUESTION_BANK.length + ' preguntas sobre ' + (typeof DB !== 'undefined' ? DB.length : 46) + ' taxones.<br><strong>Las respuestas son solo para ti — no se guardan ni se envían.</strong></p>',
+        '<p class="exam-intro-copy">Banco de preguntas: ' + QUESTION_BANK.length + ' preguntas sobre ' + (typeof DB !== 'undefined' ? DB.length : 46) + ' taxones.<br><strong>Las respuestas son solo para usted: no se guardan ni se envían.</strong></p>',
         '<button type="button" class="exam-btn" data-quiz-next="classic">Comenzar clásico</button>',
         '<button type="button" class="exam-btn" data-action="runAdaptiveQuiz" style="background:#2c5f4a;">Quiz adaptativo 🧠 <small style="display:block;font-size:0.72rem;opacity:0.8">Se ajusta a sus errores anteriores</small></button>'
       ].join('');
@@ -409,7 +409,7 @@
     const host = document.getElementById('paleoecologyContent'); if (!host) return;
     const biomes = ['Sabana','Bosque','Montaña','Costa'];
     const cols = ['MIS 20-16','MIS 12-6','MIS 7-3','MIS 6-2','MIS 5-1'];
-    host.innerHTML = `<div class="v34-paleo-grid"><div class="v34-paleo-cell head">Bioma / MIS</div>${cols.map(c=>`<div class="v34-paleo-cell head">${c}</div>`).join('')}${biomes.map(b=>`<div class="v34-paleo-cell head">${b}</div>${cols.map(c=>{const cell=PALEOECOLOGY_MATRIX.find(x=>x.biome===b&&x.mis===c); return `<div class="v34-paleo-cell">${cell?cell.taxa.map(id=>`<button type="button" data-open-species="${escapeHtmlAttr(id)}">${escapeHtmlText(DB_INDEX[id]?.nombre||id)}</button>`).join('') + `<button type="button" data-v34-paleo-cell="${escapeHtmlAttr(cell.biome+'|'+cell.mis)}" style="margin-top:8px;font-weight:900">detalle ambiental</button>`:'<span style="color:var(--text-hint)">Sin registro cargado</span>'}</div>`}).join('')}`).join('')}</div><div class="v34-paleo-detail" id="v34PaleoDetail">Pulse “detalle ambiental” para ver condiciones climáticas y yacimientos clave; pulsa un taxón para abrir su ficha.</div>`;
+    host.innerHTML = `<div class="v34-paleo-grid"><div class="v34-paleo-cell head">Bioma / MIS</div>${cols.map(c=>`<div class="v34-paleo-cell head">${c}</div>`).join('')}${biomes.map(b=>`<div class="v34-paleo-cell head">${b}</div>${cols.map(c=>{const cell=PALEOECOLOGY_MATRIX.find(x=>x.biome===b&&x.mis===c); return `<div class="v34-paleo-cell">${cell?cell.taxa.map(id=>`<button type="button" data-open-species="${escapeHtmlAttr(id)}">${escapeHtmlText(DB_INDEX[id]?.nombre||id)}</button>`).join('') + `<button type="button" data-v34-paleo-cell="${escapeHtmlAttr(cell.biome+'|'+cell.mis)}" style="margin-top:8px;font-weight:900">detalle ambiental</button>`:'<span style="color:var(--text-hint)">Sin registro cargado</span>'}</div>`}).join('')}`).join('')}</div><div class="v34-paleo-detail" id="v34PaleoDetail">Pulse “detalle ambiental” para ver condiciones climáticas y yacimientos clave; pulse un taxón para abrir su ficha.</div>`;
   }
   function renderPaleoDetail(key){
     const [biome,mis] = String(key||'').split('|');

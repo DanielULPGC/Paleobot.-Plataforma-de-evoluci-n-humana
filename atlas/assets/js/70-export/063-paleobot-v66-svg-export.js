@@ -171,7 +171,7 @@
     if (!state) { warn('treeBuilderState no disponible'); return; }
 
     if (!state.nodes || state.nodes.length === 0) {
-      _flash('⚠ El lienzo está vacío. Añade taxones antes de exportar.');
+      _flash('⚠ El lienzo está vacío. Añada taxones antes de exportar.');
       return;
     }
 
@@ -285,7 +285,7 @@
     const hasStatus = ok + nWarn + bad > 0;
     const summaryText = hasStatus
       ? `Comparación: ${ok} consenso · ${nWarn} debatidas · ${bad} no documentadas`
-      : 'Sin comparación — pulsa "Comparar hipótesis" en el lienzo para añadir valoración';
+      : 'Sin comparación — pulse "Comparar hipótesis" en el lienzo para añadir valoración';
 
     /* ── Ensamblado final ────────────────────────────────────────────── */
     const out = [

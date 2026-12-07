@@ -153,7 +153,7 @@
      ══════════════════════════════════════════════════════════════════════ */
 
   const LEVEL_LABELS = {
-    sec:  { label: 'Secundaria',  color: '#0e7f65', hint: 'Explica sin memorizar: fecha, evidencia observable y una duda.' },
+    sec:  { label: 'Secundaria',  color: '#0e7f65', hint: 'Explique sin memorizar: fecha, evidencia observable y una duda.' },
     bach: { label: 'Bachillerato', color: '#1a4fa0', hint: 'Dato directo + inferencia + límite: qué no puede asegurar todavía.' },
     uni:  { label: 'Universitario', color: '#6b3faa', hint: 'Comparación crítica con otro taxón: criterios equivalentes e incertidumbre.' }
   };
@@ -241,7 +241,7 @@
     textarea.className = 'pb-iff-textarea';
     textarea.setAttribute('aria-label', `Respuesta al ticket de salida para ${_esc(spNombre)}`);
     textarea.setAttribute('aria-describedby', `pb-iff-hint-${domId}`);
-    textarea.setAttribute('placeholder', 'Escriba aquí su respuesta al nivel seleccionado…\n\nRecuerda: usa datos del atlas, no opiniones. Distingue dato, inferencia y límite.');
+    textarea.setAttribute('placeholder', 'Escriba aquí su respuesta al nivel seleccionado…\n\nRecuerde: use datos del atlas, no opiniones. Distinga dato, inferencia y límite.');
     textarea.setAttribute('rows', '5');
     textarea.value = text;
 

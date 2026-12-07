@@ -87,7 +87,7 @@
     }
     if (title) title.textContent = 'Mapa ampliado: ' + (sp?.nombre || 'taxón seleccionado');
     if (sub) sub.textContent = sp?.ubicacion || 'Localización no indicada';
-    if (foot) foot.innerHTML = '<strong>Lectura didáctica:</strong> ubica primero la región y después interpreta yacimiento, relieve y cautelas. La cercanía espacial no prueba parentesco directo.';
+    if (foot) foot.innerHTML = '<strong>Lectura didáctica:</strong> ubique primero la región y después interprete yacimiento, relieve y cautelas. La cercanía espacial no prueba parentesco directo.';
     modal.classList.add('active');
     modal.setAttribute('aria-hidden','false');
     document.body.dataset.v47MapExpand = 'fallback';
@@ -194,7 +194,7 @@
     const detail = document.getElementById('m19PaleoDetail') || document.getElementById('v34PaleoDetail');
     if (!detail) return false;
     const parts = String(value).split('|');
-    detail.innerHTML = `<h3>${esc(parts[0] || 'Bioma')} · ${esc(parts[1] || 'MIS')}</h3><p>Condiciones paleoclimáticas simplificadas para discusión didáctica. Úsalo como contexto de nicho ecológico, no como reconstrucción fina.</p><p>Contraste siempre con yacimientos, cronología, tafonomía y bibliografía.</p>`;
+    detail.innerHTML = `<h3>${esc(parts[0] || 'Bioma')} · ${esc(parts[1] || 'MIS')}</h3><p>Condiciones paleoclimáticas simplificadas para discusión didáctica. Úselo como contexto de nicho ecológico, no como reconstrucción fina.</p><p>Contraste siempre con yacimientos, cronología, tafonomía y bibliografía.</p>`;
     document.body.dataset.v47LastPaleoCell = datasetName;
     return true;
   }

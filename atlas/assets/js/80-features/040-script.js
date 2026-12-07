@@ -24,7 +24,7 @@
     {
       num: 1,
       title: 'Elija una pregunta de partida',
-      desc: 'Antes de navegar, formula una pregunta concreta: "¿Cuándo apareció X?", "¿Dónde se documenta Y?". El atlas tiene respuestas, pero necesitan una pregunta.',
+      desc: 'Antes de navegar, formule una pregunta concreta: "¿Cuándo apareció X?", "¿Dónde se documenta Y?". El atlas tiene respuestas, pero necesitan una pregunta.',
       action: null,
       view: null,
       btnLabel: '🔬 Ver preguntas guía',
@@ -33,7 +33,7 @@
     {
       num: 2,
       title: 'Empiece por la Cronología',
-      desc: 'La vista de Cronología es el punto de entrada recomendado. Sitúa primero el taxón en el tiempo antes de analizar su anatomía o su distribución geográfica.',
+      desc: 'La vista de Cronología es el punto de entrada recomendado. Sitúe primero el taxón en el tiempo antes de analizar su anatomía o su distribución geográfica.',
       action: null,
       view: 'timeline',
       btnLabel: '⏱ Abrir Cronología',
@@ -41,8 +41,8 @@
     },
     {
       num: 3,
-      title: 'Localiza en el Mapa',
-      desc: 'Después de ubicar el taxón en el tiempo, comprueba dónde se han encontrado sus restos. La geografía del hallazgo es parte del argumento.',
+      title: 'Localice en el Mapa',
+      desc: 'Después de ubicar el taxón en el tiempo, compruebe dónde se han encontrado sus restos. La geografía del hallazgo es parte del argumento.',
       action: null,
       view: 'map',
       btnLabel: '🗺 Abrir Mapa',
@@ -50,8 +50,8 @@
     },
     {
       num: 4,
-      title: 'Distingue dato, inferencia e incertidumbre',
-      desc: 'En cada ficha encontrarás información con distintos grados de certeza. Los marcadores [DEBATIDO] o [PROVISIONAL] indican que el consenso científico no está cerrado.',
+      title: 'Distinga dato, inferencia e incertidumbre',
+      desc: 'En cada ficha encontrará información con distintos grados de certeza. Los marcadores [DEBATIDO] o [PROVISIONAL] indican que el consenso científico no está cerrado.',
       action: 'openGlossary',
       view: null,
       btnLabel: '📚 Abrir glosario',
@@ -60,7 +60,7 @@
     {
       num: 5,
       title: 'Construya su argumento',
-      desc: 'Cuando tengas evidencia suficiente, usa el Constructor de hipótesis o la vista de Debates para defender una posición con razonamiento AERC: Afirmación, Evidencia, Razonamiento, Cautela.',
+      desc: 'Cuando tenga evidencia suficiente, use el Constructor de hipótesis o la vista de Debates para defender una posición con razonamiento AERC: Afirmación, Evidencia, Razonamiento, Cautela.',
       action: null,
       view: 'debates',
       btnLabel: '🧩 Ver debates activos',
@@ -68,8 +68,8 @@
     },
     {
       num: 6,
-      title: 'Cierra con un producto',
-      desc: 'El atlas no es un fin en sí mismo: es una fuente de evidencia. Cierra cada sesión con un producto: ficha, mapa conceptual, informe o ticket de salida reflexivo.',
+      title: 'Cierre con un producto',
+      desc: 'El atlas no es un fin en sí mismo: es una fuente de evidencia. Cierre cada sesión con un producto: ficha, mapa conceptual, informe o ticket de salida reflexivo.',
       action: null,
       view: 'aula',
       btnLabel: '🎓 Centro docente',
@@ -93,7 +93,7 @@
     { id: 'tafonomia', family: 'Investigar',  emoji: '🦴', title: 'Tafonomía',        desc: 'Por qué el registro fósil tiene la forma que tiene.' },
     { id: 'constructor', family: 'Aprender',  emoji: '🔧', title: 'Constructor',      desc: 'Construya su propia hipótesis filogenética.' },
     { id: 'itinerarios', family: 'Aprender',  emoji: '🛤️', title: 'Itinerarios',      desc: 'Secuencias guiadas de aprendizaje.' },
-    { id: 'socratico',  family: 'Aprender',   emoji: '🗣️', title: 'Debate socrático', desc: 'Defiende una hipótesis con argumentos y evidencia.' },
+    { id: 'socratico',  family: 'Aprender',   emoji: '🗣️', title: 'Debate socrático', desc: 'Defienda una hipótesis con argumentos y evidencia.' },
     { id: 'aula',       family: 'Aprender',   emoji: '🎓', title: 'Centro docente',   desc: 'Materiales y tareas evaluables.' }
   ];
 

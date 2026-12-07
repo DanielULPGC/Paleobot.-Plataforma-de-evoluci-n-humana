@@ -158,7 +158,7 @@ const CLIMA_EVENTS = [
   { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Máximo interglaciar — ≥2°C sobre hoy; nivel del mar +6-13 m' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'H. bodoensis / H. heidelbergensis — plena glaciación media' },
   { ka: 700,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 700 ka: dominan los ciclos glaciales de ~100 ka. Los límites son convencionales y varían según el autor y el indicador; dentro de la transición destaca el evento de ~900 ka (Clark et al., 2006)' },
-  { ka: 780,     label: 'Brunhes-Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
+  { ka: 772.9,   label: 'Brunhes-Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre: su punto medio tiene una edad astronómica de 772,9 ka y se sitúa 1,1 m por encima del GSSP del Chibaniense (774,1 ± 5,0 ka), según la Comisión Internacional de Estratigrafía (Suganuma et al., 2021) — referencia estratigráfica global' },
   { ka: 1250,    label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 1250 ka: los ciclos glaciales pasan de ~41 ka a ~100 ka (Clark et al., 2006)' },
   { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Subcrón Olduvai — coincide con primeros Homo fuera de África' },
   { ka: 2580,    label: 'Inicio glaciaciones NH', color: '#2563eb', type: 'cold', note: 'Instauración ciclos glaciales en hemisferio norte — ~2,58 Ma' },
@@ -596,13 +596,35 @@ function renderClimaView() {
   // ── Heinrich y D-O — sólo visible en escala 'late' (≤800 ka) ───────
   if (_climaLayers.events && sc.maxKa <= 800 && H_EVENTS > 0) {
     // Eventos Heinrich
-    HEINRICH_EVENTS.filter(ev => ev.ka >= sc.minKa && ev.ka <= sc.maxKa).forEach(ev => {
+    /* 07-12-2026 · Los rótulos H1-H6 se pisaban en la escala de 800 ka (unos 10 px entre eventos). Cada evento conserva
+       su franja con información emergente; el rótulo individual solo se dibuja si cabe (≥ 18 px del anterior) y, si no,
+       el grupo lleva un único rótulo «H1-H6». */
+    const heinrichVisibles = HEINRICH_EVENTS.filter(ev => ev.ka >= sc.minKa && ev.ka <= sc.maxKa);
+    let ultimoRotuloX = -Infinity, rotulosOmitidos = false;
+    heinrichVisibles.forEach(ev => {
       const x = xKa(ev.ka);
-      html += `<rect x="${x-2}" y="${yTEMP}" width="4" height="${H_TEMP}" fill="#1e3a5f" opacity="0.25"/>`;
-      html += `<text x="${x}" y="${yTEMP - 4}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="#1e3a5f" font-weight="800"
+      html += `<rect x="${x-2}" y="${yTEMP}" width="4" height="${H_TEMP}" fill="#1e3a5f" opacity="0.25"
                style="cursor:pointer"
-               ${climaTooltipAttrs(`Evento Heinrich ${ev.name}`, `${ev.ka} ka BP`, ev.note)}>${ev.name}</text>`;
+               ${climaTooltipAttrs(`Evento Heinrich ${ev.name}`, `${ev.ka} ka BP`, ev.note)}/>`;
+      if (Math.abs(x - ultimoRotuloX) >= 18) {
+        html += `<text x="${x}" y="${yTEMP - 4}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="#1e3a5f" font-weight="800"
+                 style="cursor:pointer"
+                 ${climaTooltipAttrs(`Evento Heinrich ${ev.name}`, `${ev.ka} ka BP`, ev.note)}>${ev.name}</text>`;
+        ultimoRotuloX = x;
+      } else {
+        rotulosOmitidos = true;
+      }
     });
+    if (rotulosOmitidos && heinrichVisibles.length) {
+      // Sustituye los rótulos individuales por uno de grupo, centrado sobre el conjunto.
+      html = html.replace(/<text[^>]*data-clima-tip-title="Evento Heinrich [^"]*"[^>]*>[^<]*<\/text>/g, '');
+      const xs = heinrichVisibles.map(ev => xKa(ev.ka));
+      const xm = (Math.min(...xs) + Math.max(...xs)) / 2;
+      const primero = heinrichVisibles[0].name, ultimo = heinrichVisibles[heinrichVisibles.length - 1].name;
+      html += `<text x="${xm}" y="${yTEMP - 4}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="#1e3a5f" font-weight="800"
+               style="cursor:pointer"
+               ${climaTooltipAttrs(`Eventos Heinrich ${primero}-${ultimo}`, `${heinrichVisibles[0].ka}-${heinrichVisibles[heinrichVisibles.length - 1].ka} ka BP`, 'Descargas masivas de icebergs en el Atlántico Norte; cada franja tiene su propia información.')}>${primero}-${ultimo}</text>`;
+    }
 
     // Eventos D-O — triángulos pequeños en el eje de temperatura
     if (H_TEMP > 0 && sc.maxKa <= 800) {

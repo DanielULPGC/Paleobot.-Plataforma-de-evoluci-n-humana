@@ -106,22 +106,22 @@
       return '¿Ha cambiado su argumento inicial tras explorar las vistas de debate y razonamiento socrático? Escriba su posición final en formato AERC (afirmación, evidencia, razonamiento, cautela).';
     }
     if (visited.includes('genomica') && visited.includes('introgresion')) {
-      return '¿Cómo combinarías la evidencia morfológica y la genómica para argumentar si neandertales y denisovanos eran "especies distintas" o "poblaciones diferenciadas"? ¿Qué criterio de especie usarías?';
+      return '¿Cómo combinaría la evidencia morfológica y la genómica para argumentar si neandertales y denisovanos eran "especies distintas" o "poblaciones diferenciadas"? ¿Qué criterio de especie usaría?';
     }
     if (visited.includes('clima') && visited.includes('coexistencias')) {
-      return '¿Qué relación encuentras entre los cambios climáticos que exploraste y los patrones de coexistencia hominina? ¿Es esa relación una correlación, una causalidad, o algo intermedio?';
+      return '¿Qué relación encuentra entre los cambios climáticos que exploró y los patrones de coexistencia hominina? ¿Es esa relación una correlación, una causalidad, o algo intermedio?';
     }
     if (visited.includes('tafonomia') && visited.includes('estratigrafia')) {
-      return '¿Qué inferencias de las que hiciste hoy podrían estar sesgadas por el registro fósil? Nombra dos y explica qué tipo de evidencia adicional las haría más robustas.';
+      return '¿Qué inferencias de las que hizo hoy podrían estar sesgadas por el registro fósil? Nombre dos y explique qué tipo de evidencia adicional las haría más robustas.';
     }
     if (visited.includes('phylo') || visited.includes('tree')) {
       return '¿Qué diferencia hay entre el árbol filogenético que ve en el atlas y lo que "realmente ocurrió" en la evolución hominina? ¿Qué parte de esa diferencia se debe a los datos y cuál al método?';
     }
     if (visited.includes('africa') || visited.includes('yacimientos')) {
-      return '¿Qué sesgo geográfico o de muestreo podrías haber incorporado al explorar solo algunos yacimientos o regiones? ¿Cómo afecta ese sesgo a las conclusiones que extraíste?';
+      return '¿Qué sesgo geográfico o de muestreo podría haber incorporado al explorar solo algunos yacimientos o regiones? ¿Cómo afecta ese sesgo a las conclusiones que extrajo?';
     }
     // Fallback genérico
-    return '¿Qué pregunta científica no has podido responder con las vistas que exploraste hoy? ¿Qué evidencia o herramienta del atlas te haría falta para responderla?';
+    return '¿Qué pregunta científica no ha podido responder con las vistas que exploró hoy? ¿Qué evidencia o herramienta del atlas le haría falta para responderla?';
   }
 
   /* ══════════════════════════════════════════════════════════════════════
@@ -173,7 +173,7 @@
 
     if (visitedArr.length === 0) {
       body.innerHTML = `<p class="pb-ssm-empty">
-        Aún no has explorado ninguna vista en esta sesión.<br>
+        Aún no ha explorado ninguna vista en esta sesión.<br>
         <small>Navegue por el atlas y vuelva aquí para ver su resumen.</small>
       </p>`;
       return;
