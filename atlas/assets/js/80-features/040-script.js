@@ -24,7 +24,7 @@
     {
       num: 1,
       title: 'Elija una pregunta de partida',
-      desc: 'Antes de navegar, formula una pregunta concreta: "¿Cuándo apareció X?", "¿Dónde se documenta Y?". El atlas tiene respuestas, pero necesitan una pregunta.',
+      desc: 'Antes de navegar, formule una pregunta concreta: "¿Cuándo apareció X?", "¿Dónde se documenta Y?". El atlas tiene respuestas, pero necesitan una pregunta.',
       action: null,
       view: null,
       btnLabel: '🔬 Ver preguntas guía',
@@ -33,7 +33,7 @@
     {
       num: 2,
       title: 'Empiece por la Cronología',
-      desc: 'La vista de Cronología es el punto de entrada recomendado. Sitúa primero el taxón en el tiempo antes de analizar su anatomía o su distribución geográfica.',
+      desc: 'La vista de Cronología es el punto de entrada recomendado. Sitúe primero el taxón en el tiempo antes de analizar su anatomía o su distribución geográfica.',
       action: null,
       view: 'timeline',
       btnLabel: '⏱ Abrir Cronología',
@@ -42,7 +42,7 @@
     {
       num: 3,
       title: 'Localice en el Mapa',
-      desc: 'Después de ubicar el taxón en el tiempo, comprueba dónde se han encontrado sus restos. La geografía del hallazgo es parte del argumento.',
+      desc: 'Después de ubicar el taxón en el tiempo, compruebe dónde se han encontrado sus restos. La geografía del hallazgo es parte del argumento.',
       action: null,
       view: 'map',
       btnLabel: '🗺 Abrir Mapa',
@@ -50,8 +50,8 @@
     },
     {
       num: 4,
-      title: 'Distingue dato, inferencia e incertidumbre',
-      desc: 'En cada ficha encontrarás información con distintos grados de certeza. Los marcadores [DEBATIDO] o [PROVISIONAL] indican que el consenso científico no está cerrado.',
+      title: 'Distinga dato, inferencia e incertidumbre',
+      desc: 'En cada ficha encontrará información con distintos grados de certeza. Los marcadores [DEBATIDO] o [PROVISIONAL] indican que el consenso científico no está cerrado.',
       action: 'openGlossary',
       view: null,
       btnLabel: '📚 Abrir glosario',
@@ -60,7 +60,7 @@
     {
       num: 5,
       title: 'Construya su argumento',
-      desc: 'Cuando tengas evidencia suficiente, usa el Constructor de hipótesis o la vista de Debates para defender una posición con razonamiento AERC: Afirmación, Evidencia, Razonamiento, Cautela.',
+      desc: 'Cuando tenga evidencia suficiente, use el Constructor de hipótesis o la vista de Debates para defender una posición con razonamiento AERC: Afirmación, Evidencia, Razonamiento, Cautela.',
       action: null,
       view: 'debates',
       btnLabel: '🧩 Ver debates activos',

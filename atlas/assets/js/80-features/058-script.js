@@ -187,7 +187,7 @@
     },
 
     biogeo: {
-      preguntaActivacion: '¿Puede la distribución geográfica de un taxón extinción explicarse solo por el clima, o intervienen otros factores? Proponga un ejemplo con datos del atlas.',
+      preguntaActivacion: '¿Puede la distribución geográfica de un taxón extinto explicarse solo por el clima, o intervienen otros factores? Proponga un ejemplo con datos del atlas.',
       objetivoCognitivo: 'Relacionar distribución espacial, cronología y persistencia regional de los taxones homininos en un marco biogeográfico',
       nivelBloom: 4, // Analizar
       prerequisitos: ['map', 'contexto', 'timeline'],
@@ -347,7 +347,7 @@
     },
 
     constructor: {
-      preguntaActivacion: '¿Podrías construir el árbol filogenético de los homininos usando solo datos morfológicos? ¿Qué cambiaría si usaras solo datos genómicos? ¿Coincidirían los árboles?',
+      preguntaActivacion: '¿Podría construir el árbol filogenético de los homininos usando solo datos morfológicos? ¿Qué cambiaría si usara solo datos genómicos? ¿Coincidirían los árboles?',
       objetivoCognitivo: 'Construir y defender una hipótesis filogenética propia a partir de caracteres morfológicos seleccionados, comparándola con hipótesis publicadas',
       nivelBloom: 6, // Crear
       prerequisitos: ['phylo', 'coexistencias', 'debates'],

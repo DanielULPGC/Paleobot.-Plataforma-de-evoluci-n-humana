@@ -171,7 +171,7 @@
     if (!state) { warn('treeBuilderState no disponible'); return; }
 
     if (!state.nodes || state.nodes.length === 0) {
-      _flash('⚠ El lienzo está vacío. Añade taxones antes de exportar.');
+      _flash('⚠ El lienzo está vacío. Añada taxones antes de exportar.');
       return;
     }
 

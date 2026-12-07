@@ -118,7 +118,7 @@
       return '¿Qué diferencia hay entre el árbol filogenético que ve en el atlas y lo que "realmente ocurrió" en la evolución hominina? ¿Qué parte de esa diferencia se debe a los datos y cuál al método?';
     }
     if (visited.includes('africa') || visited.includes('yacimientos')) {
-      return '¿Qué sesgo geográfico o de muestreo podría haber incorporado al explorar solo algunos yacimientos o regiones? ¿Cómo afecta ese sesgo a las conclusiones que extraíste?';
+      return '¿Qué sesgo geográfico o de muestreo podría haber incorporado al explorar solo algunos yacimientos o regiones? ¿Cómo afecta ese sesgo a las conclusiones que extrajo?';
     }
     // Fallback genérico
     return '¿Qué pregunta científica no ha podido responder con las vistas que exploró hoy? ¿Qué evidencia o herramienta del atlas le haría falta para responderla?';

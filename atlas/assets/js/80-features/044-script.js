@@ -484,7 +484,7 @@
       .slice(0,10);
 
     if (entries.length === 0) {
-      return '<p style="color:var(--text-sec);font-size:0.84rem;">Sin datos de visitas todavía. Navega por el atlas para ver la analítica.</p>';
+      return '<p style="color:var(--text-sec);font-size:0.84rem;">Sin datos de visitas todavía. Navegue por el atlas para ver la analítica.</p>';
     }
 
     const maxVisits = entries[0]?.[1]?.visits || 1;
