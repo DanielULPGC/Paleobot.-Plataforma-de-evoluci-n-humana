@@ -332,3 +332,7 @@
 /* 06-12-2026 · Auditoría (CI-4): la etiqueta de fechas del mapa pasaba «Ma» a «MA»; los símbolos de unidad (Ma, ka)
    distinguen mayúsculas y minúsculas, así que esa etiqueta no se transforma. */
 :root:root:root body .pt-badge.pt-badge-unidad { text-transform: none !important; letter-spacing: .02em !important; }
+
+/* 07-12-2026 · Símbolos que distinguen mayúscula y minúscula (δ¹⁸O, ka, Ma) dentro de rótulos en versales: la δ
+   minúscula pasaba a «Δ», que es otro símbolo. */
+:root:root:root body .pb-sin-mayus { text-transform: none !important; }

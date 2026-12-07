@@ -2622,6 +2622,45 @@
       "evidence": "Antes: «entre 3.3 y 3,5 Ma», «0.78 a 0,4 Ma», «Pleistoceno inferior o Medio»; después, 0 mezclas.",
       "impact": "Presentación; catalog.json intacto.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/006-script.js",
+      "import_sha256": "9fb11cbea15e41b6c91b40163c8c804814fca04f02ab13858d00e69e7838b9c4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/006-script.js.snapshot",
+      "previous_sha256": "453fa23568fbfc8a87da497fab7f7c8426992e5f008814f0b53e3e390aef6305",
+      "previous_snapshot": "docs/historial/PB_GH_11zs/atlas/assets/js/00-core/006-script.js.snapshot",
+      "corrected_sha256": "1600eceb41181e54edad8847bfc4231e2f10fe15c3d522df2065d8e12867e068",
+      "change": "Vista climática: (1) «Î”T» (UTF-8 mal decodificado) pasa a «ΔT»; (2) la transición del Pleistoceno medio (MPT) se sitúa en ~1250 ka (inicio) y ~700 ka (fin), con cita, en lugar de 900 ka y 257 ka; (3) el tooltip de los eventos usa coma decimal y hasta dos decimales («1,25 Ma BP»); (4) «Brunhes-Matuyama» con guion.",
+      "reason": "Defectos anotados en la verificación del Datador sobre ed19fbf; corrección pedida por la titular («corregir defectos», 07-12-2026).",
+      "evidence": "Clark, P. U. et al. (2006). The middle Pleistocene transition: characteristics, mechanisms, and implications for long-term changes in atmospheric pCO2. Quaternary Science Reviews, 25(23-24), 3150-3184. https://doi.org/10.1016/j.quascirev.2006.07.008: «began 1250 ka and was complete by 700 ka». Antes, «MPT final» en 257 ka con nota «~900 ka».",
+      "impact": "Dos eventos reubicados y grafía; ningún otro dato cambia.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "873234fc3deb236d22d846a6d8b2c85d6c50135a1857caf89a056c3d1bb7d0ec",
+      "previous_snapshot": "docs/historial/PB_GH_11zs/atlas/index.html.snapshot",
+      "corrected_sha256": "ac9c5ebc919425cd4ae1444a12feba757e1e0d0b759693f5a5339000d51525a0",
+      "change": "«ΔT EPICA Dome C» sin el carácter mal codificado; «δ¹⁸O» de CENOGRID sin pasar a mayúscula («Δ¹⁸O» es otro símbolo).",
+      "reason": "Defectos anotados en la verificación del Datador sobre ed19fbf; corrección pedida por la titular («corregir defectos», 07-12-2026).",
+      "evidence": "Texto visible: «Î”T EPICA Dome C»; «CENOGRID Δ¹⁸O» por la transformación a mayúsculas.",
+      "impact": "Presentación.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "031cb8eedf030fb806299ff44647191e4de4a3294353e1cd4558bdd932b6ce97",
+      "previous_snapshot": "docs/historial/PB_GH_11zs/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "622b6723a2e7f9baffae2fef19f03dddc9becc8d46e5c7e32bed6229ba839bc9",
+      "change": "Rangos con hasta dos decimales y sin ceros finales: A. sediba «2 Ma a 1,95 Ma» (antes «2,0 Ma a 1,9 Ma», por redondeo en coma flotante), H. georgicus «1,85 Ma a 1,77 Ma», Proconsul «23 Ma a 14 Ma».",
+      "reason": "Defectos anotados en la verificación del Datador sobre ed19fbf; corrección pedida por la titular («corregir defectos», 07-12-2026).",
+      "evidence": "datos.js: sediba 2-1,95; georgicus 1,85-1,77. Comprobado en el navegador: 0 duplicados, 0 «,0 Ma» en el índice.",
+      "impact": "Presentación; datos sin cambios.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -45,7 +45,7 @@ const LR04 = [
 ];
 
 // ────────────────────────────────────────────────────────────────────────
-// DATASET 2: EPICA Dome C — Temperatura relativa (Î”T °C) — NOAA NCEI 2022
+// DATASET 2: EPICA Dome C — Temperatura relativa (ΔT °C) — NOAA NCEI 2022
 // Extier, T. et al. (2018). On the use of Î´18Oatm for ice core chronology.
 // Quaternary Science Reviews 185:244-257. DOI: 10.1016/j.quascirev.2018.02.008
 // Composite actualizado en NOAA World Data Service for Paleoclimatology (2022):
@@ -56,7 +56,7 @@ const LR04 = [
 // Rango: 0-800 ka BP. Positivo = más cálido; negativo = más frío.
 // ────────────────────────────────────────────────────────────────────────
 const EPICA = [
-  // [ka BP, Î”T °C] — ordenado de más antiguo a más reciente
+  // [ka BP, ΔT °C] — ordenado de más antiguo a más reciente
   [800,-9.0],[790,-6.5],[780,-4.8],[770,-7.2],[760,-8.8],
   [750,-4.2],[740,-5.5],[730,-3.5],[720,-7.8],[710,-8.6],
   [700,-4.0],[690,-2.8],[680,-6.5],[670,-7.9],[660,-3.2],
@@ -79,7 +79,7 @@ const EPICA = [
 ];
 
 // ────────────────────────────────────────────────────────────────────────
-// DATASET 3: PAGES 2k Common Era — temperatura media global (Î”T °C)
+// DATASET 3: PAGES 2k Common Era — temperatura media global (ΔT °C)
 // PAGES 2k Consortium (2019). Consistent multidecadal variability in global
 // temperature reconstructions and simulations over the Common Era.
 // Nature Geoscience 12:643-649. DOI: 10.1038/s41561-019-0400-0
@@ -90,7 +90,7 @@ const EPICA = [
 // Rango: CE 200 – CE 2000 (edición 2019 — mayor cobertura que 2013).
 // ────────────────────────────────────────────────────────────────────────
 const PAGES2K = [
-  // [año CE, Î”T °C]
+  // [año CE, ΔT °C]
   [200,-0.30],[300,-0.20],[400,-0.15],[500,-0.10],[600,-0.05],
   [700, 0.00],[800, 0.10],[900, 0.15],[950, 0.20],[1000,0.10],
   [1100,0.05],[1200,0.00],[1300,-0.30],[1350,-0.40],[1400,-0.50],
@@ -154,12 +154,12 @@ const CLIMA_EVENTS = [
   { ka: 20,      label: 'LGM',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 ka BP' },
   { ka: 74,      label: 'Toba',              color: '#dc2626', type: 'event', note: 'Supervolcán Toba — posible cuello de botella en H. sapiens' },
   { ka: 125,     label: 'MIS 5e',            color: '#16a34a', type: 'warm', note: 'Último interglaciar (Eemiense) — T media ~1-2°C sobre hoy' },
-  { ka: 257,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la Transición del Pleistoceno medio (~900 ka)' },
   { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 ka)' },
   { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Máximo interglaciar — ≥2°C sobre hoy; nivel del mar +6-13 m' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'H. bodoensis / H. heidelbergensis — plena glaciación media' },
-  { ka: 780,     label: 'Brunhes–Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
-  { ka: 900,     label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio Transición Pleistoceno medio: ciclos de 41 ka→100 ka' },
+  { ka: 700,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la transición del Pleistoceno medio (~700 ka): dominan los ciclos glaciales de ~100 ka (Clark et al., 2006)' },
+  { ka: 780,     label: 'Brunhes-Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
+  { ka: 1250,    label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio de la transición del Pleistoceno medio (~1250 ka): los ciclos glaciales pasan de ~41 ka a ~100 ka (Clark et al., 2006)' },
   { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Subcrón Olduvai — coincide con primeros Homo fuera de África' },
   { ka: 2580,    label: 'Inicio glaciaciones NH', color: '#2563eb', type: 'cold', note: 'Instauración ciclos glaciales en hemisferio norte — ~2,58 Ma' },
   { ka: 3170,    label: 'Cierre istmo Panamá', color: '#8b5a2b', type: 'tectonica', note: 'Cierre istmo de Panamá — reorganización circulación oceánica global' },
@@ -310,7 +310,7 @@ function climaTooltipAttrs(title, val, sub) {
 
 /**
  * Renderiza la visualización completa de la vista Clima PAGES2k.
- * Dibuja: δ¹⁸O LR04, Î”T EPICA, MIS, eventos clave y rangos de homininos.
+ * Dibuja: δ¹⁸O LR04, ΔT EPICA, MIS, eventos clave y rangos de homininos.
  */
 function renderClimaView() {
   const svg = document.getElementById('climaSvg');
@@ -505,9 +505,9 @@ function renderClimaView() {
     }
   }
 
-  // ── Î”T EPICA Dome C ──────────────────────────────────────────────
+  // ── ΔT EPICA Dome C ──────────────────────────────────────────────
   if (_climaLayers.temp && H_TEMP > 0 && sc.maxKa <= 25000) {
-    html += `<text x="${PAD_L+8}" y="${yTEMP+14}" font-family="var(--font-mono)" font-size="9.5" fill="#c0392b" font-weight="800">Î”T EPICA °C</text>`;
+    html += `<text x="${PAD_L+8}" y="${yTEMP+14}" font-family="var(--font-mono)" font-size="9.5" fill="#c0392b" font-weight="800">ΔT EPICA °C</text>`;
 
     // Datos según escala
     let tempData;
@@ -566,7 +566,7 @@ function renderClimaView() {
                     : '~ Temperatura cercana al nivel actual';
         html += `<circle cx="${xKa(ka)}" cy="${yTempVal(t)}" r="3" fill="white" stroke="${t>=0?'#c0392b':'#2563eb'}" stroke-width="1.4"
                  style="cursor:crosshair"
-                 ${climaTooltipAttrs(`Î”T EPICA · ${label}`, `${t>0?'+':''}${t.toFixed(1)} °C`, desc)}/>`;
+                 ${climaTooltipAttrs(`ΔT EPICA · ${label}`, `${t>0?'+':''}${t.toFixed(1)} °C`, desc)}/>`;
       });
 
       // Etiquetas de escala eje Y
@@ -586,7 +586,7 @@ function renderClimaView() {
       html += `<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${yEVENTS+H_EVENTS-2}" stroke="${ev.color}" stroke-width="1" stroke-dasharray="2 3" opacity="0.6"/>`;
       html += `<circle cx="${x}" cy="${yEVENTS+18}" r="5" fill="${ev.color}" opacity="0.85"
                style="cursor:pointer"
-               ${climaTooltipAttrs(ev.label, ev.ka >= 1000 ? (ev.ka/1000).toFixed(1)+' Ma BP' : ev.ka+' ka BP', ev.note || '')}/>`;
+               ${climaTooltipAttrs(ev.label, ev.ka >= 1000 ? (ev.ka/1000).toFixed(2).replace(/0$/, '').replace(/\.0$/, '').replace('.', ',')+' Ma BP' : String(ev.ka).replace('.', ',')+' ka BP', ev.note || '')}/>`;
       if (eventsInRange.length < 10) {
         html += `<text x="${x}" y="${yEVENTS+32}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="${ev.color}" font-weight="700">${ev.label.substring(0,12)}</text>`;
       }
