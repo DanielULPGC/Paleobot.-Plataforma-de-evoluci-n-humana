@@ -285,7 +285,7 @@
     const hasStatus = ok + nWarn + bad > 0;
     const summaryText = hasStatus
       ? `Comparación: ${ok} consenso · ${nWarn} debatidas · ${bad} no documentadas`
-      : 'Sin comparación — pulsa "Comparar hipótesis" en el lienzo para añadir valoración';
+      : 'Sin comparación — pulse "Comparar hipótesis" en el lienzo para añadir valoración';
 
     /* ── Ensamblado final ────────────────────────────────────────────── */
     const out = [

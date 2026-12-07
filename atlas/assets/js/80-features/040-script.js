@@ -41,7 +41,7 @@
     },
     {
       num: 3,
-      title: 'Localiza en el Mapa',
+      title: 'Localice en el Mapa',
       desc: 'Después de ubicar el taxón en el tiempo, comprueba dónde se han encontrado sus restos. La geografía del hallazgo es parte del argumento.',
       action: null,
       view: 'map',
@@ -68,8 +68,8 @@
     },
     {
       num: 6,
-      title: 'Cierra con un producto',
-      desc: 'El atlas no es un fin en sí mismo: es una fuente de evidencia. Cierra cada sesión con un producto: ficha, mapa conceptual, informe o ticket de salida reflexivo.',
+      title: 'Cierre con un producto',
+      desc: 'El atlas no es un fin en sí mismo: es una fuente de evidencia. Cierre cada sesión con un producto: ficha, mapa conceptual, informe o ticket de salida reflexivo.',
       action: null,
       view: 'aula',
       btnLabel: '🎓 Centro docente',
@@ -93,7 +93,7 @@
     { id: 'tafonomia', family: 'Investigar',  emoji: '🦴', title: 'Tafonomía',        desc: 'Por qué el registro fósil tiene la forma que tiene.' },
     { id: 'constructor', family: 'Aprender',  emoji: '🔧', title: 'Constructor',      desc: 'Construya su propia hipótesis filogenética.' },
     { id: 'itinerarios', family: 'Aprender',  emoji: '🛤️', title: 'Itinerarios',      desc: 'Secuencias guiadas de aprendizaje.' },
-    { id: 'socratico',  family: 'Aprender',   emoji: '🗣️', title: 'Debate socrático', desc: 'Defiende una hipótesis con argumentos y evidencia.' },
+    { id: 'socratico',  family: 'Aprender',   emoji: '🗣️', title: 'Debate socrático', desc: 'Defienda una hipótesis con argumentos y evidencia.' },
     { id: 'aula',       family: 'Aprender',   emoji: '🎓', title: 'Centro docente',   desc: 'Materiales y tareas evaluables.' }
   ];
 

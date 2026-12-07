@@ -47,7 +47,7 @@
     var age = sp.anos || sp.holo || 'su cronología';
     return [
       '<p class="exam-question-title">Pregunta guiada local</p>',
-      '<p><strong>' + escapeHtml(name) + '</strong>: formula una hipótesis breve que conecte <strong>' + escapeHtml(place) + '</strong> con <strong>' + escapeHtml(age) + '</strong>.</p>',
+      '<p><strong>' + escapeHtml(name) + '</strong>: formule una hipótesis breve que conecte <strong>' + escapeHtml(place) + '</strong> con <strong>' + escapeHtml(age) + '</strong>.</p>',
       '<label class="sr-only" for="pb-v91-free-answer">Respuesta del alumnado</label>',
       '<textarea id="pb-v91-free-answer" class="exam-free-answer" rows="4" placeholder="Dato observado, inferencia y cautela..."></textarea>',
       '<div class="exam-action-row">',
