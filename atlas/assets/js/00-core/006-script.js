@@ -46,7 +46,7 @@ const LR04 = [
 
 // ────────────────────────────────────────────────────────────────────────
 // DATASET 2: EPICA Dome C — Temperatura relativa (ΔT °C) — NOAA NCEI 2022
-// Extier, T. et al. (2018). On the use of Î´18Oatm for ice core chronology.
+// Extier, T. et al. (2018). On the use of δ18Oatm for ice core chronology.
 // Quaternary Science Reviews 185:244-257. DOI: 10.1016/j.quascirev.2018.02.008
 // Composite actualizado en NOAA World Data Service for Paleoclimatology (2022):
 // https://www.ncei.noaa.gov/access/paleo-search/study/17839
@@ -157,9 +157,9 @@ const CLIMA_EVENTS = [
   { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 ka)' },
   { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Máximo interglaciar — ≥2°C sobre hoy; nivel del mar +6-13 m' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'H. bodoensis / H. heidelbergensis — plena glaciación media' },
-  { ka: 700,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la transición del Pleistoceno medio (~700 ka): dominan los ciclos glaciales de ~100 ka (Clark et al., 2006)' },
+  { ka: 700,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 700 ka: dominan los ciclos glaciales de ~100 ka. Los límites son convencionales y varían según el autor y el indicador; dentro de la transición destaca el evento de ~900 ka (Clark et al., 2006)' },
   { ka: 780,     label: 'Brunhes-Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre — referencia estratigráfica global' },
-  { ka: 1250,    label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio de la transición del Pleistoceno medio (~1250 ka): los ciclos glaciales pasan de ~41 ka a ~100 ka (Clark et al., 2006)' },
+  { ka: 1250,    label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 1250 ka: los ciclos glaciales pasan de ~41 ka a ~100 ka (Clark et al., 2006)' },
   { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Subcrón Olduvai — coincide con primeros Homo fuera de África' },
   { ka: 2580,    label: 'Inicio glaciaciones NH', color: '#2563eb', type: 'cold', note: 'Instauración ciclos glaciales en hemisferio norte — ~2,58 Ma' },
   { ka: 3170,    label: 'Cierre istmo Panamá', color: '#8b5a2b', type: 'tectonica', note: 'Cierre istmo de Panamá — reorganización circulación oceánica global' },
