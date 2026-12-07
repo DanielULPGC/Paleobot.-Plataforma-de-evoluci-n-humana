@@ -4315,7 +4315,7 @@ const CONTEXT_EVENTS = [
   { id: 'c4', label: 'Expansión de plantas C4', note: 'sabanización progresiva', start: 8.0, end: 2.0, type: 'vegetacion', color: '#6f8f3a' },
   { id: 'sahara', label: 'Aridificación del Sahara', note: 'pulsos secos y húmedos', start: 7.0, end: 0, type: 'clima', color: '#b98b3f' },
   { id: 'glaciation', label: 'Glaciaciones hemisferio norte', note: 'ciclos glaciales recurrentes', start: 2.6, end: 0, type: 'clima', color: '#4f79b7' },
-  { id: 'mpt', label: 'Transición del Pleistoceno medio', note: 'oscilaciones más amplias', start: 1.2, end: 0.7, type: 'clima', color: '#315f9c' }
+  { id: 'mpt', label: 'Transición del Pleistoceno medio', note: 'oscilaciones más amplias (Clark et al., 2006)', start: 1.25, end: 0.7, type: 'clima', color: '#315f9c' }
 ];
 const CHARACTER_CATALOG = {
   small_brain: { label: 'Neurocráneo pequeño (<500 cc)', kind: 'primitive' },

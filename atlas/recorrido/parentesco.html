@@ -189,8 +189,10 @@ a{color:var(--acento)}
   cladeKeys.forEach((ck, i) => { COLX[ck] = cladeKeys.length > 1 ? X0 + i * (X1 - X0) / (cladeKeys.length - 1) : (X0 + X1) / 2; });
   const TOP = 84, ROW = 60;
 
-  const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') : (ma * 1000).toFixed(0) + ' ka';
-  const rango = (t) => `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
+  /* 07-12-2026 · Mismo formato que la ficha (verificación del Datador, R4): unidad en Ma y ka, hasta dos decimales sin
+     ceros finales; un valor idéntico se muestra una vez. Antes, A. sediba salía «2,0 a 1,9» y Graecopithecus «7,2 a 7,2». */
+  const fmt = (ma) => ma >= 1 ? (Math.round(ma * 100) / 100).toFixed(2).replace(/0$/, '').replace(/\.0$/, '').replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka';
+  const rango = (t) => t.desde === t.hasta ? fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
   const citar = (t) => t.fuentes.map(id => { const f = D.fuentes[id]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
   function mostrar(t) {
     const deb = t.debatido ? '<p class="fuente"><span class="pb-etiqueta">Debatida</span>Posición filogenética especialmente controvertida.</p>' : '';

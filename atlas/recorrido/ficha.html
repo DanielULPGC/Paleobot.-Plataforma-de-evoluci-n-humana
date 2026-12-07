@@ -129,7 +129,9 @@ a{color:var(--acento)}
 
   const params = new URLSearchParams(location.search);
   const id = params.get('id');
-  const fmt = (ma) => ma >= 1 ? ma.toFixed(1).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(0) + ' ka';
+  /* 07-12-2026 · Redondeo: toFixed(1) en coma flotante convertía 1,95 en «1,9» (A. sediba) y añadía «,0» a los enteros.
+     Ahora se muestran hasta dos decimales, sin ceros finales: «1,95 Ma», «2 Ma», «23 Ma», «5,8 Ma». */
+  const fmt = (ma) => ma >= 1 ? (Math.round(ma * 100) / 100).toFixed(2).replace(/0$/, '').replace(/\.0$/, '').replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka';
   const fmt2 = (ma) => ma >= 1 ? ma.toFixed(2).replace('.', ',') + ' Ma' : (ma * 1000).toFixed(1).replace('.', ',') + ' ka';
   /* Tercera pasada del Datador: si dos extremos distintos se redondean igual («7,2 Ma a 7,2 Ma»), se muestran con
      dos decimales («7,24 Ma a 7,18 Ma»); si el valor es el mismo, una sola vez. */
