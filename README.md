@@ -3,6 +3,7 @@
 **Autoría:** Daniel Becerra Romero (Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria).
 
 Recurso educativo para consultar y comparar evidencias de la evolución humana.
+Recurso asociado del Diploma de Estudios Africanos (ULPGC): [*Ser humanos*](https://danielulpgc.github.io/Diploma-de-Estudios-Africanos/), museo 3D de los comienzos de la cultura humana; la entrada de PaleoBot para el Diploma está en `dea/`.
 Incluye un catálogo de 50 fichas, cronología tipada, referencias y recursos visuales
 documentados, junto con las fuentes del Atlas y su expediente de revisión.
 
