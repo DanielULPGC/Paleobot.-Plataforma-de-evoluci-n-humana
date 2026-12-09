@@ -118,7 +118,8 @@
     "atlas/assets/css/95-sistema/paleta.css",
     "atlas/assets/css/95-sistema/sin-capa-no-universitaria.css",
     "atlas/assets/js/95-sistema/sin-capa-no-universitaria.js",
-    "atlas/assets/media/landing/hero-800.jpg"
+    "atlas/assets/media/landing/hero-800.jpg",
+    "atlas/recorrido/guia.js"
   ],
   "governance_paths_note": "Archivos de gobierno y documentación preexistentes modificados en la ronda, sin huella de importación propia. governance_changes guarda, para cada uno, su estado anterior (copia byte a byte de c971001 en docs/historial/PB_GH_10/), la huella al cierre de la T6 (informativa: rondas posteriores pueden cambiarlos) y motivo, evidencia, impacto y retorno; el verificador comprueba el estado anterior archivado y los cinco campos.",
   "governance_paths": [
@@ -132,7 +133,7 @@
     "LICENSE_STATUS.md",
     "provenance/PB_GH_02_MIGRACION.json"
   ],
-  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/).",
+  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»).",
   "governance_changes": [
     {
       "path": "scripts/verificar_repo.py",
@@ -3141,6 +3142,110 @@
       "reason": "Informe del Datador (segunda pasada) sobre 172ad60: R1 bloqueante, R2-R3 restos de tuteo, recomendación 4",
       "evidence": "docs/validacion/resultados/2026-12-07_verificacion_usted-segunda-pasada.md; https://stratigraphy.org/gssps/chibanian (Suganuma et al., 2021)",
       "impact": "Solo literales de texto visibles; sin cambios de identificadores ni de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/aula.html",
+      "import_sha256": "70ca3db61a2d3255410d0220ebbaa92d8acffd7f302ee39adcf7c2ee4840d545",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/aula.html.snapshot",
+      "previous_sha256": "f8c13dc7537e25e61d7e6aa81bc3a0731373c42f277d9c698294a205d892ef5c",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/aula.html.snapshot",
+      "corrected_sha256": "c59699508cd1b95561b84e5f430da3a820b656cbd8d11dae13a3d4544a18e8f4",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/clima.html",
+      "import_sha256": "e72d108e062bada515360eea2169e7f97253b1559d0ca34ab150659d6b114276",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/clima.html.snapshot",
+      "previous_sha256": "9c4d64a65e140a7ecc17af89ad6d6559068eb6311a6e053e7c5b0988b8cecb83",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/clima.html.snapshot",
+      "corrected_sha256": "3ae1af1844c0380bc49d51fad0e84213c0da4debf82c9968157b368501d4cadc",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "7ce2325fd2d4972db8fad9941c574abe4c8218f0e36ea74acddc718d5d16861d",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "aa36fb55330d3c02b772c8f560b66b12fb7a73281be25ae3137e75ead823ad22",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "622b6723a2e7f9baffae2fef19f03dddc9becc8d46e5c7e32bed6229ba839bc9",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "159223a5f1c90f78ff4cda74c2a9020394c710460b7158c6ad7af1bbc199c8b4",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "29f1e9ff71d083c7f780e768ba11bbf55d2f9235c187b8aa584742fde9d791e7",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "e2f3dd2f1cc9cc2ba6f1aabd05b6126a6e5ab0f36967484f0e33f8d389a72fc6",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave) y estilos",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/metodos.html",
+      "import_sha256": "e1e451a754b8f13a7c45271f2ede4ef6b81831ffa7422bf998bba167d7de3cf8",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/metodos.html.snapshot",
+      "previous_sha256": "3ed6db7115bd1bc7069a2bb40b636de0c1e1211655aa3b0917d38049b7463c53",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/metodos.html.snapshot",
+      "corrected_sha256": "203ac2cb291488108bfe37cd0d2f74b9a452472c67f5a7b30414c86931623479",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "b98e9a0cfbddb6a723af778ff1cade27ecfe307bafc76b1c39e46f163733f36e",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "602ca654b480ffc660fe15625a43d31d9f919ed891f73beb856778b852ccf28c",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave) ; «consulte la línea del tiempo» (usted)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "d0cee03760f49f78af29b5b822bbfab495e794d07d08cd177d0c62eca40ca0d7",
+      "previous_snapshot": "docs/historial/PB_GH_11zx/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "7d20a773aeec7765d1dcaa5dc8aae306066f62a5cf7f77d0a7ba259eec0d9ede",
+      "change": "Guía de estudio por bloque: script guia.js (pregunta guía, objetivos, tareas, comprobación con retroalimentación, pregunta abierta con respuesta modelo, idea clave)",
+      "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
+      "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
+      "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
