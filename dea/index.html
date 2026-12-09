@@ -67,12 +67,20 @@
 </nav>
 
 <main id="contenido" tabindex="-1">
+  <aside id="tarea-en-curso" class="tarea-en-curso" aria-labelledby="tarea-rotulo" hidden></aside>
   <noscript><p class="aviso"><strong>Esta entrada necesita JavaScript</strong> para mostrar las sesiones, las fichas y los ejercicios. Sin él puede leer la guía del trabajo individual (<a href="#trabajo">Su trabajo</a>) o usar la <a href="../ligera/index.html">consulta ligera</a>, que funciona sin JavaScript.</p></noscript>
 
   <section id="inicio" class="seccion" data-seccion="inicio" aria-labelledby="t-inicio">
     <h1 id="t-inicio">Los orígenes de la humanidad en África</h1>
     <div id="continuar" class="continuar" aria-live="polite" hidden></div>
     <p class="entradilla">Recurso del Diploma de Estudios Africanos (ULPGC), sobre todo para la materia <em>Antropología africana</em> y su tema «Orígenes de la humanidad». Elija una sesión (cada una parte de una pregunta), siga sus pasos, cuyos enlaces le llevan a la parte del recurso que necesita, y anote: cada paso tiene un espacio para sus notas, que le servirán para el trabajo individual de la materia.</p>
+    <h2 id="t-como">Cómo se trabaja cada sesión</h2>
+    <ol class="fases">
+      <li><strong>Antes de empezar.</strong> Escriba lo que piensa ahora sobre la pregunta de la sesión.</li>
+      <li><strong>Explore y anote.</strong> Siga los pasos. Al abrir un enlace, el paso le acompaña en la parte superior de la pantalla, con su espacio de notas y un botón para volver.</li>
+      <li><strong>Cierre.</strong> Compare lo que pensaba al principio con lo que ha aprendido y valore si podría explicarlo a otra persona.</li>
+      <li><strong>Compruebe.</strong> Responda las preguntas de la sesión: cada respuesta se explica y le indica qué revisar.</li>
+    </ol>
     <h2 id="t-sesiones">Sesiones</h2>
     <p id="progreso-sesiones" class="resumen" aria-live="polite"></p>
     <p class="solo-impresion resumen">Se imprimen solo las sesiones que estaban abiertas al pulsar «Imprimir».</p>
@@ -172,6 +180,8 @@
   <section id="repaso" class="seccion" data-seccion="repaso" aria-labelledby="t-repaso" hidden>
     <h1 id="t-repaso">Repaso</h1>
     <p class="entradilla"><span data-recuento="repaso">Ocho</span> preguntas para comprobar lo aprendido, generadas con los datos del recurso; cambian cada vez. La mitad piden recordar un dato; la otra mitad, <strong>interpretarlo</strong>: distinguir qué puede afirmarse con esa evidencia y qué no. Su resultado no se guarda ni se envía.</p>
+    <p class="resumen">Cada pregunta indica si pide recordar o interpretar y a qué objetivo responde. Al final hay una pregunta abierta para explicar con sus palabras, con una respuesta modelo para comparar.</p>
+    <p id="repaso-ambito" class="ambito-repaso" hidden></p>
     <p id="repaso-marcador" class="resumen" aria-live="polite"></p>
     <div id="lista-repaso" class="repaso"></div>
     <div id="repaso-resultado" class="resultado-repaso" tabindex="-1" hidden></div>

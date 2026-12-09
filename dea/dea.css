@@ -656,3 +656,55 @@ i { font-family: var(--f-display); }
 
 /* 06-12-2026 · Auditoría de mejora (M-9): en el teléfono, «· ULPGC» quedaba sola en la segunda línea del antetítulo. */
 .antetitulo { text-wrap: balance; }
+
+/* ---------- Andamiaje de aprendizaje (09-12-2026): orientación, antes, tarea en curso, cierre y repaso por sesión.
+   Solo tokens de assets/paleobot-base.css; la tarea en curso no es fija para no tapar contenido en el teléfono. ---------- */
+.fases { max-width: var(--medida); margin: var(--e-2) 0 var(--e-4); padding-left: var(--e-5); }
+.fases li + li { margin-top: var(--e-2); }
+.fases li::marker { color: var(--terracota); font-family: var(--f-titulo); font-weight: 600; }
+.rotulo-fase { font-family: var(--f-titulo); font-size: var(--t-xs); font-weight: 600; text-transform: uppercase; letter-spacing: var(--rastreo-rotulo); color: var(--siena); margin: var(--e-4) 0 var(--e-1); }
+.objetivo-sesion { margin: 0 0 var(--e-3); max-width: var(--medida); }
+.objetivo-sesion .rotulo-fase { margin: 0; }
+.objetivo-sesion .logro { display: block; color: var(--tinta-2); margin-top: var(--e-1); }
+.fase-sesion { border-left: var(--linea-marca) solid var(--ocre); padding: var(--e-1) 0 var(--e-1) var(--e-4); margin: var(--e-3) 0; }
+.fase-sesion > .rotulo-fase:first-child { margin-top: 0; }
+.fase-sesion p { margin: 0 0 var(--e-2); }
+.fase-sesion.cierre { border-left-color: var(--terracota); scroll-margin-top: calc(var(--alto-pestanas) + var(--e-3)); }
+.sesion ol > li { scroll-margin-top: calc(var(--alto-pestanas) + var(--e-3)); }
+.sesion ol > li:focus { outline: none; }
+.sesion ol > li:focus-visible, .fase-sesion.cierre:focus-visible { outline: var(--linea-gruesa) solid var(--acento); outline-offset: var(--foco-desfase); border-radius: var(--r-control); }
+.eco-antes { margin: 0 0 var(--e-3); padding: var(--e-2) var(--e-3); background: var(--hundido); border-radius: var(--r-control); white-space: pre-wrap; }
+.eco-antes.vacio { color: var(--tinta-2); font-style: italic; }
+.autovaloracion { border: 0; padding: 0; margin: var(--e-3) 0; min-width: 0; }
+.autovaloracion legend { font-weight: 600; padding: 0; margin-bottom: var(--e-1); }
+.retro-autovaloracion { margin-top: var(--e-2); }
+.retro-autovaloracion p { margin: 0; }
+.retro-autovaloracion:empty { margin: 0; }
+.tarea-en-curso {
+  background: var(--superficie); border: var(--linea) solid var(--borde); border-left: var(--linea-marca) solid var(--terracota);
+  border-radius: var(--r-contenedor); padding: var(--e-3) var(--e-4); margin: var(--e-3) 0 var(--e-4); max-width: var(--medida);
+}
+.tarea-en-curso p { margin: 0 0 var(--e-1); }
+.tarea-en-curso { scroll-margin-top: calc(var(--alto-pestanas) + var(--e-3)); }
+.tarea-rotulo { font-family: var(--f-titulo); font-size: var(--t-xs); font-weight: 600; text-transform: uppercase; letter-spacing: var(--rastreo-rotulo); color: var(--siena); }
+.tarea-pregunta { color: var(--tinta-2); font-size: var(--t-s); }
+.tarea-consigna { font-weight: 500; }
+.tarea-notas { margin: var(--e-2) 0; }
+.tarea-notas > summary { display: inline-flex; align-items: center; min-height: var(--control-min); color: var(--acento); font-size: var(--t-s); text-decoration: underline; }
+.tarea-notas textarea {
+  font: inherit; width: 100%; margin-top: var(--e-1); padding: var(--e-2) var(--e-3);
+  border: var(--linea) solid var(--borde-control); border-radius: var(--r-control); background: var(--papel); color: var(--tinta); resize: vertical;
+}
+.tarea-acciones { display: flex; flex-wrap: wrap; gap: var(--e-2); align-items: center; margin-top: var(--e-2); }
+.tarea-ocultar { margin-left: auto; }
+.ambito-repaso { background: var(--arena); border-radius: var(--r-control); padding: var(--e-2) var(--e-3); max-width: var(--medida); }
+.desglose-repaso { font-family: var(--f-dato); }
+.pregunta-repaso.abierta textarea {
+  font: inherit; width: 100%; margin: var(--e-1) 0 0; padding: var(--e-2) var(--e-3);
+  border: var(--linea) solid var(--borde-control); border-radius: var(--r-control); background: var(--papel); color: var(--tinta); resize: vertical;
+}
+.pregunta-repaso.abierta label[for="repaso-abierta"] { font-size: var(--t-s); color: var(--tinta-2); }
+.respuesta.modelo { border-left: var(--linea-marca) solid var(--ocre); background: var(--hundido); padding: var(--e-3) var(--e-4); border-radius: 0 var(--r-control) var(--r-control) 0; }
+.criterios-abierta { list-style: none; padding: 0; margin: 0 0 var(--e-2); }
+@media (scripting: none) { #t-como, .fases { display: none; } }
+@media print { .tarea-en-curso, .autovaloracion, .fase-sesion .boton, .ambito-repaso { display: none; } }

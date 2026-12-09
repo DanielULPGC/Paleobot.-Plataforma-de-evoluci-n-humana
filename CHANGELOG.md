@@ -1,5 +1,23 @@
 # Registro de cambios
 
+## Curso del DEA: andamiaje de aprendizaje en las sesiones y el Repaso · 09/12/2026
+
+Petición de la titular: «Hay que mejorar aún más PaleoBot. No es muy didáctico su funcionamiento». No se añade contenido científico ni se retira nada: se organiza el antes, el durante y el cierre de cada sesión. Recoge los hallazgos DI-2, DI-3 y DI-4 de la auditoría del 06-12-2026.
+
+- **Orientación** (Inicio): apartado «Cómo se trabaja cada sesión» en cuatro fases (antes, explorar y anotar, cierre, comprobar). Cada sesión declara su objetivo, tomado de los tres de la portada del atlas, y qué podrá hacer al terminarla.
+- **Activación:** «Antes de empezar» pide una respuesta inicial a la pregunta de la sesión, que se guarda con las notas.
+- **Tarea en curso:** al seguir el enlace de un paso, la consigna, el espacio de notas (sincronizado con el de la sesión), «Volver a la sesión» y «Paso siguiente» aparecen al principio de la sección de destino. Antes, el alumnado perdía la consigna al cambiar de pestaña.
+- **Cierre y metacognición:** cada sesión muestra la respuesta inicial, pide qué se mantiene, qué se corrige y qué duda queda, y una autovaloración («¿Podría responder ahora la pregunta ante otra persona?») con orientación según la respuesta, incluidos enlaces a los pasos sin notas.
+- **Repaso:**
+  - por sesión (`#repaso/sesion-N`), con preguntas elegidas para su objetivo;
+  - cada pregunta indica si pide recordar o interpretar y a qué objetivo responde (DI-3);
+  - distractores de las preguntas de interpretación con la misma longitud y matiz que la respuesta, y retroalimentación que explica por qué falla la opción elegida (DI-2; Haladyna, Downing y Rodriguez, 2002, https://doi.org/10.1207/S15324818AME1503_5);
+  - pregunta abierta final con respuesta modelo, que solo se muestra después de escribir, y criterios para autorrevisarse (DI-4);
+  - resultado desglosado por tipo de pregunta, con indicación de dónde volver.
+- **Notas descargadas:** incluyen la respuesta inicial, el cierre y la autovaloración.
+- **Comprobación:** verificador 91/91; 101 pruebas; axe 0 en inicio, tarea en curso, cierre y repaso por sesión a 390 y 1366 px; flujo completo en Chromium sin errores de consola.
+- **Procedencia:** PB_GH_10_CORRECCIONES; estados previos en `docs/historial/PB_GH_11zx/dea/`. El verificador admite dos ocultaciones nuevas (impresión y sin JavaScript) de los elementos añadidos.
+
 ## Autoría del recurso · 06/12/2026
 
 Decisión de la titular: «Añadimos autoría, Daniel Becerra Romero», solo junto a los créditos del recurso con la ULPGC y la Facultad de Ciencias de la Educación.
