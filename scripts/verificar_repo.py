@@ -421,6 +421,8 @@ def verify(include_syntax=True):
       '@media (scripting: none) | main:has(.seccion:target) #inicio',
       '@media print | .cabecera .ajustes, .boton-ajustes, .pestanas, .panel-secciones, .continuar, .letras, .salto, .filtros, .pie a, .paso-seccion, .acciones-notas, .nota textarea, .nota label, #repaso-nuevo, .resultado-repaso .boton-primario, .vacio .acciones',
       '@media print | .cruces',
+      '@media print | .tarea-en-curso, .autovaloracion, .fase-sesion .boton, .ambito-repaso',
+      '@media (scripting: none) | #t-como, .fases',
       '@media print | .seccion[hidden]',
       '@media print | .sesion:not([open])',
       '[hidden]',
