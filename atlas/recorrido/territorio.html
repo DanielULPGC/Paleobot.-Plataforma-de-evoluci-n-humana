@@ -100,6 +100,7 @@ th{color:var(--acento);font-weight:600}
 @media (prefers-reduced-motion: reduce){.region .aro{transition:none}}
 .region.destacado .punto{stroke:#fff;stroke-width:3}
 .detalle .panel li.destacar{background:rgba(216,169,58,.12);border-radius:var(--r-control);padding-left:var(--e-2)}
+.rlinea{stroke:var(--tinta-3);stroke-width:1;pointer-events:none}
 </style>
 <link rel="stylesheet" href="integracion.css">
 </head>
@@ -195,7 +196,7 @@ th{color:var(--acento);font-weight:600}
   svg.appendChild(el('line', { x1: MX, y1: yFor(0), x2: W - MX, y2: yFor(0), stroke: 'rgba(243,239,231,.22)', 'stroke-width': 1 }));
 
   // Etiquetas de continente (orientación, sin límites)
-  [['África', 22, 4], ['Europa', 6, 52], ['Asia', 78, 46], ['Indonesia', 118, 6]].forEach(([txt, lon, lat]) => {
+  [['África', 16, -12], ['Europa', 6, 52], ['Asia', 78, 46], ['Indonesia', 118, 6]].forEach(([txt, lon, lat]) => {
     const t = el('text', { class: 'cont-lbl', x: xFor(lon), y: yFor(lat), 'text-anchor': 'middle' }); t.textContent = txt; svg.appendChild(t);
   });
 
@@ -231,6 +232,56 @@ th{color:var(--acento);font-weight:600}
     g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(rid); } });
     svg.appendChild(g);
   });
+
+  /* 09-12-2026 · Rótulos sin solaparse. Antes, en el Rift oriental, Cataluña-Grecia y Java-Flores los nombres se
+     montaban unos sobre otros y no se podían leer. Ahora cada rótulo prueba varias posiciones (derecha, izquierda,
+     arriba, abajo y desplazamientos crecientes) y toma la primera que no choca con otro rótulo ni con un marcador;
+     si se aleja de su punto, una línea fina lo une a él. Los marcadores no se mueven: las posiciones siguen siendo las
+     de datos.js. */
+  (function colocarRotulos() {
+    const grupos = Array.from(svg.querySelectorAll('.region'));
+    const circ = grupos.map(g => { const c = g.querySelector('.punto'); return { x: +c.getAttribute('cx'), y: +c.getAttribute('cy'), r: +c.getAttribute('r') }; });
+    const choca = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    const tocaCirculo = (bx, c) => {
+      const nx = Math.max(bx.x, Math.min(c.x, bx.x + bx.w)), ny = Math.max(bx.y, Math.min(c.y, bx.y + bx.h));
+      return (nx - c.x) ** 2 + (ny - c.y) ** 2 < (c.r + 3) ** 2;
+    };
+    const orden = grupos.map((g, i) => i).sort((i, j) => circ[j].r - circ[i].r);
+    const puestos = [];
+    orden.forEach(i => {
+      const g = grupos[i], c = circ[i], t = g.querySelector('.rlbl');
+      const w = t.getBBox().width, h = 14, sep = c.r + 6;
+      const cand = [];
+      const izqPrimero = c.x > W * 0.62;
+      const lados = izqPrimero ? ['izq', 'der'] : ['der', 'izq'];
+      for (let k = 0; k <= 6; k++) {
+        const dys = k === 0 ? [0] : [-k * 15, k * 15];
+        dys.forEach(dy => lados.forEach(l => cand.push({ l, dy })));
+        if (k === 0) { cand.push({ l: 'arr', dy: 0 }); cand.push({ l: 'aba', dy: 0 }); }
+      }
+      let elegido = null;
+      for (const p of cand) {
+        let x, y, anc;
+        if (p.l === 'der') { x = c.x + sep; y = c.y + 4 + p.dy; anc = 'start'; }
+        else if (p.l === 'izq') { x = c.x - sep; y = c.y + 4 + p.dy; anc = 'end'; }
+        else if (p.l === 'arr') { x = c.x; y = c.y - sep - 2; anc = 'middle'; }
+        else { x = c.x; y = c.y + sep + 12; anc = 'middle'; }
+        const bx = { x: anc === 'start' ? x : anc === 'end' ? x - w : x - w / 2, y: y - 11, w, h };
+        if (bx.x < 2 || bx.x + bx.w > W - 2 || bx.y < 2 || bx.y + bx.h > H - MY) continue;
+        if (puestos.some(q => choca(bx, q))) continue;
+        if (circ.some((o, j) => tocaCirculo(bx, o))) continue;
+        elegido = { x, y, anc, bx, dy: p.dy };
+        break;
+      }
+      if (!elegido) return; // se queda donde estaba; el nombre sigue en la tabla y en el panel
+      t.setAttribute('x', elegido.x); t.setAttribute('y', elegido.y); t.setAttribute('text-anchor', elegido.anc);
+      puestos.push(elegido.bx);
+      if (elegido.dy !== 0) {
+        const lx = elegido.anc === 'end' ? elegido.bx.x + elegido.bx.w + 2 : elegido.bx.x - 2;
+        g.insertBefore(el('line', { class: 'rlinea', x1: c.x, y1: c.y, x2: lx, y2: elegido.y - 4, 'aria-hidden': 'true' }), t);
+      }
+    });
+  })();
 
   // Tabla (alternativa textual)
   const cuerpo = document.getElementById('cuerpo-tabla');

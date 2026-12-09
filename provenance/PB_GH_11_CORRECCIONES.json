@@ -3261,6 +3261,45 @@
       "evidence": "atlas/recorrido/guia.js",
       "impact": "Solo estilos nuevos con clases pb-*; sin cambios en reglas existentes",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "7d20a773aeec7765d1dcaa5dc8aae306066f62a5cf7f77d0a7ba259eec0d9ede",
+      "previous_snapshot": "docs/historial/PB_GH_11zz/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "c4e01d74b52579828eae3279b7462fd214963875d984a4b395fe609776b608b7",
+      "change": "Rótulos del mapa sin solaparse (colocación con varias posiciones y línea guía) y rótulo de continente «África» desplazado para no tapar un marcador",
+      "reason": "Los nombres del Rift oriental, Cataluña-Grecia y Java-Flores se montaban y no se leían (revisión del recorrido, 09-12-2026)",
+      "evidence": "Capturas a 1366 y 390 px: 0 solapamientos de 24 rótulos",
+      "impact": "Solo posición de rótulos; marcadores y datos sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "80540177c2e080f24ad0181e2f25a3341e71d108cf56323f6f7b4f331776d521",
+      "previous_snapshot": "docs/historial/PB_GH_11zza/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "fb37ee2983567231cf0cae209b65ec23e9d41c6cbac949783511fb0114a76808",
+      "change": "Límite de la datación radiométrica acotado: el potasio-argón y el argón-argón fechan la roca volcánica; la serie del uranio y la ESR pueden fechar dientes o huesos",
+      "reason": "Verificación independiente de la guía de estudio (Datador, R1, 09-12-2026)",
+      "evidence": "Dirks et al. (2017), eLife 6:e24231 (datación directa US-ESR de dientes de H. naledi)",
+      "impact": "Una frase del campo limita del método de datación",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "17d6ae28a7948ba3df705902d95be90eb5676ddb01c521dd426f6b03a3ea41f9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzb/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "17876e288328113435a94301fef79d38d3db75456fe07c0d63026854cc326178",
+      "change": "Impresión: se ocultan respuestas modelo, retroalimentación y botones de ayuda",
+      "reason": "Verificación independiente de la guía (Datador, R6): una ficha impresa no debe llevar las respuestas",
+      "evidence": "Informe del Datador del 09-12-2026",
+      "impact": "Solo la regla @media print de la guía",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

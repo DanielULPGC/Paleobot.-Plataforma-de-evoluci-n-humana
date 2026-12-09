@@ -51,24 +51,24 @@
             ['Que una única especie de <em>Homo</em> había sustituido ya a todas las formas anteriores.', false,
               'Esa es la imagen de la escalera. Las barras muestran lo contrario: varias formas se solapan en el tiempo.'],
             ['Que <em>Paranthropus</em> había desaparecido antes de que surgiera el género <em>Homo</em>.', false,
-              'No. <em>P. boisei</em> y <em>P. robustus</em> llegan hasta unos 1,2 Ma, mucho después de los primeros <em>Homo</em> (hacia 2,4 Ma).']
+              '<em>P. boisei</em> y <em>P. robustus</em> llegan hasta unos 1,2 Ma, mucho después de los primeros <em>Homo</em> (hacia 2,4 Ma).']
           ]
         },
         {
           enunciado: '<em>Australopithecus afarensis</em> (3,9-2,9 Ma) es anterior a <em>Homo habilis</em> (2,4-1,5 Ma). ¿Qué puede concluirse solo con estas fechas?',
           opciones: [
-            ['Que <em>A. afarensis</em> fue el antepasado directo de <em>H. habilis</em>.', false,
+            ['Que <em>A. afarensis</em> fue, con toda probabilidad, el antepasado de <em>H. habilis</em>.', false,
               'Aparecer antes no es ser antepasado. La descendencia se infiere de rasgos anatómicos compartidos y derivados, no del orden temporal.'],
-            ['Que <em>A. afarensis</em> es anterior, pero las fechas no prueban la descendencia.', true,
+            ['Que las fechas solo prueban el orden temporal, no la descendencia.', true,
               'Correcto. Las fechas ordenan las entradas en el tiempo; el parentesco requiere otro tipo de evidencia.'],
-            ['Que <em>H. habilis</em> surgió en cuanto desapareció <em>A. afarensis</em>.', false,
+            ['Que <em>H. habilis</em> surgió, probablemente, al desaparecer <em>A. afarensis</em>.', false,
               'Entre los dos rangos hay un intervalo de unos 0,5 Ma, y una sucesión en el tiempo no implica que una forma se transformara en la otra.']
           ]
         }
       ],
       abierta: {
         enunciado: 'Explique con sus palabras por qué la línea del tiempo contradice la imagen de una escalera evolutiva. Apóyese en un ejemplo del corpus.',
-        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano, <em>H. floresiensis</em> y <em>H. luzonensis</em>. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
+        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano, <em>H. floresiensis</em>, <em>H. luzonensis</em> y la población de Penghu 1. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
       },
       idea: 'La evolución humana se parece más a un arbusto que a una escalera: en casi cualquier momento convivieron varias formas, y muchas ramas se extinguieron sin dejar descendientes conocidos.'
     },
@@ -101,11 +101,11 @@
         {
           enunciado: 'Si dos entradas aparecen juntas en el diagrama, ¿qué puede afirmarse?',
           opciones: [
-            ['Que una de las dos es la antepasada directa de la otra.', false,
+            ['Que una de las dos es, probablemente, antepasada de la otra.', false,
               'Cercanía no es descendencia. El propio esquema advierte que es una simplificación pedagógica y no una filogenia resuelta.'],
-            ['Que comparten afinidad según una agrupación convencional y revisable.', true,
+            ['Que comparten afinidad según la agrupación del esquema.', true,
               'Correcto. El esquema agrupa por afinidades convencionales, que pueden cambiar con nuevos hallazgos.'],
-            ['Que vivieron en la misma región y durante el mismo intervalo.', false,
+            ['Que vivieron, en principio, en la misma región y época.', false,
               'El diagrama no es un mapa ni una escala temporal; para eso están Territorio y la línea del tiempo.']
           ]
         }
@@ -145,18 +145,18 @@
         {
           enunciado: '¿Qué indica que una entrada esté marcada como debatida?',
           opciones: [
-            ['Que la investigación reciente ha descartado que existiera.', false,
+            ['Que la investigación reciente tiende a considerarla inexistente.', false,
               'Debatida no es falsa: la entrada sigue en el corpus porque hay evidencia publicada que la sostiene.'],
-            ['Que su clasificación, su cronología o su posición no tienen consenso.', true,
+            ['Que hay desacuerdo sobre su clasificación, cronología o posición.', true,
               'Correcto. La etiqueta señala el estado del debate científico.'],
-            ['Que su ficha no cita ninguna fuente revisada por pares.', false,
-              'Todas las fichas citan sus fuentes; la etiqueta se refiere al debate, no a la falta de bibliografía.']
+            ['Que su ficha se apoya sobre todo en fuentes no revisadas por pares.', false,
+              'Todas las fichas citan fuentes publicadas; la etiqueta se refiere al debate, no a la calidad de la bibliografía.']
           ]
         }
       ],
       abierta: {
         enunciado: 'Elija una ficha y resuma en tres frases qué se sabe de esa entrada, en qué se apoya y qué queda abierto.',
-        modelo: 'Ejemplo con <em>Homo naledi</em>: se conoce por los restos de la cámara de Dinaledi (Sudáfrica), datados entre 335 y 236 ka, y combina rasgos ancestrales y derivados. Ese conocimiento se apoya en el estudio anatómico de los fósiles y en su datación, con las fuentes que cita la ficha. Queda abierto, entre otras cuestiones, si practicó enterramientos deliberados, una afirmación de su equipo de investigación que está fuertemente contestada.'
+        modelo: 'Ejemplo con <em>Homo naledi</em>: se conoce por los restos de la cámara de Dinaledi (Sudáfrica), datados entre 335 y 236 ka, y combina rasgos primitivos y derivados. Ese conocimiento se apoya en el estudio anatómico de los fósiles y en su datación, con las fuentes que cita la ficha. Queda abierto, entre otras cuestiones, si practicó enterramientos deliberados, una afirmación de su equipo de investigación que está fuertemente contestada.'
       },
       idea: 'Cada dato del atlas remite a una fuente: leer una ficha es preguntarse qué se afirma y con qué evidencia.'
     },
@@ -183,18 +183,18 @@
             ['<em>Homo antecessor</em>, en Europa occidental, hacia 1,2-0,8 Ma.', false,
               'Es posterior: Dmanisi es unos 0,6 Ma más antiguo.'],
             ['<em>Homo erectus erectus</em>, en Java (Indonesia), hacia 1-0,5 Ma.', false,
-              'Es posterior: Dmanisi es unos 0,8 Ma más antiguo.']
+              'Es posterior: Dmanisi es casi 0,9 Ma más antiguo.']
           ]
         },
         {
-          enunciado: '33 de las 52 entradas del corpus se sitúan en África. ¿Qué indica este dato?',
+          enunciado: 'Fíjese en qué entradas se sitúan en África y en cuáles fuera de ella. ¿Qué muestra esa distribución?',
           opciones: [
             ['Que los homininos vivieron solo en África hasta hace unos 100 ka.', false,
               'Dmanisi (hacia 1,8 Ma) y Java muestran presencia humana fuera de África mucho antes.'],
-            ['Que África reúne todo el registro de <em>Australopithecus</em> y de los primeros <em>Homo</em>.', true,
+            ['Que <em>Australopithecus</em>, <em>Paranthropus</em> y los primeros <em>Homo</em> son africanos.', true,
               'Correcto. En el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y las de <em>Homo</em> anteriores a 2 Ma son africanas.'],
             ['Que todas las entradas de fuera de África son posteriores a 1 Ma.', false,
-              'No. <em>Homo georgicus</em> (Dmanisi) ronda 1,8 Ma, y varios hominoideos miocenos de Europa superan los 7 Ma.']
+              '<em>Homo georgicus</em> (Dmanisi) ronda 1,8 Ma, y varios hominoideos miocenos de Europa superan los 7 Ma.']
           ]
         }
       ],
@@ -213,7 +213,7 @@
       ],
       tiempo: '15 minutos',
       tareas: [
-        'Lea las tres ideas y anote en cada una el tipo de registro que se menciona (isótopos, polvo, sedimentos lacustres, paleosuelos).',
+        'Lea las tres ideas y anote qué tipos de registro menciona la segunda para documentar la variabilidad del clima.',
         'Compare la explicación clásica (un hábitat fijo, como la sabana) con la de la variabilidad: ¿qué cambia en el razonamiento?',
         'Relacione la tercera idea con la tafonomía del bloque Métodos: ¿por qué el ambiente condiciona lo que hoy podemos estudiar?'
       ],
@@ -262,12 +262,12 @@
       ],
       preguntas: [
         {
-          enunciado: 'Una capa volcánica situada justo debajo de un fósil se data en 1,8 Ma. ¿Qué indica ese dato?',
+          enunciado: 'Una capa volcánica situada justo debajo de un fósil se data por argón-argón en 1,8 Ma. ¿Qué indica ese dato?',
           opciones: [
-            ['Que el fósil tiene 1,8 Ma, porque el método fecha directamente el hueso.', false,
-              'El método fecha la roca asociada, no el hueso (véase «Sus límites» de la datación radiométrica).'],
-            ['Que el fósil es más reciente que 1,8 Ma, dentro del margen de error.', true,
-              'Correcto. Por superposición, lo que está encima se depositó después: la capa da una edad máxima.'],
+            ['Que el fósil tiene exactamente la edad de la capa volcánica.', false,
+              'La capa se depositó antes que el fósil que la cubre, así que su edad solo marca un límite. Además, el argón-argón fecha la roca volcánica, no el hueso.'],
+            ['Que el fósil no es más antiguo que unos 1,8 Ma: es una edad máxima.', true,
+              'Correcto. En una secuencia no alterada, lo que está encima se depositó después; la edad de la capa, con su margen de error, es un límite máximo.'],
             ['Que el fósil es más antiguo, porque las capas inferiores son más recientes.', false,
               'Al revés: en una secuencia sin alterar, las capas inferiores son las más antiguas.']
           ]
@@ -286,7 +286,7 @@
       ],
       abierta: {
         enunciado: '¿Por qué la convergencia de los tres métodos da más solidez que cualquiera de ellos por separado?',
-        modelo: 'Cada método responde a una pregunta distinta y tiene límites propios: la datación fecha la roca y no el hueso, la tafonomía puede ser ambigua por la equifinalidad y el ADN solo se conserva en contextos favorables y relativamente recientes. Si datación, contexto y genética apuntan en la misma dirección, es poco probable que todos fallen a la vez y del mismo modo; por eso la conclusión gana solidez, aunque sigue siendo una hipótesis revisable.'
+        modelo: 'Cada método responde a una pregunta distinta y tiene límites propios: la datación por argón fecha la roca y no el hueso, la tafonomía puede ser ambigua por la equifinalidad y el ADN solo se conserva en contextos favorables y relativamente recientes. Si datación, contexto y genética apuntan en la misma dirección, es poco probable que todos fallen a la vez y del mismo modo; por eso la conclusión gana solidez, aunque sigue siendo una hipótesis revisable.'
       },
       idea: 'Ningún método ofrece certezas aisladas: la solidez procede de que datación, contexto y genética apunten en la misma dirección.'
     }
@@ -295,9 +295,9 @@
   /* Respuestas modelo de la autoevaluación de «Aula» (antes, preguntas sin respuesta). */
   var AULA = [
     'Porque en muchos momentos coexistieron varias formas humanas y muchas ramas se extinguieron sin descendencia conocida. La escalera sugiere una sucesión lineal de especies que se transforman unas en otras; el arbusto representa la ramificación y el solapamiento que muestra el registro, como la convivencia de varios <em>Homo</em> y <em>Paranthropus</em> hacia 1,9 Ma.',
-    'Aporta un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes. Sus límites: necesita materiales datables cercanos al fósil, como niveles volcánicos; cada método tiene un rango de aplicación y un margen de error, y fecha la roca asociada, no directamente el hueso.',
+    'Aporta un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes. Sus límites: necesita materiales datables cercanos al fósil, como niveles volcánicos; cada método tiene un rango de aplicación y un margen de error, y el potasio-argón y el argón-argón fechan la roca volcánica asociada, no el hueso. Otros métodos, como la serie del uranio o la resonancia de espín electrónico, pueden fechar directamente dientes o huesos, como en <em>Homo naledi</em>.',
     'La señal biológica, como cortes o mordeduras, informa del organismo y de su conducta; las alteraciones físicas, químicas o geológicas posteriores son ruido. La distinción es inferencial y a veces ambigua, porque procesos distintos pueden dejar marcas semejantes (equifinalidad); por eso se combinan varios criterios y se estudia el contexto.',
-    'Reveló flujo génico: las poblaciones actuales de <em>Homo sapiens</em> de fuera de África conservan una pequeña proporción de ascendencia neandertal. Neandertales y sapiens no fueron linajes completamente aislados, algo que la morfología sola no podía mostrar.',
+    'Reveló flujo génico: las poblaciones actuales de <em>Homo sapiens</em> de fuera de África conservan una pequeña proporción de ascendencia neandertal. Neandertales y sapiens no fueron linajes completamente aislados, algo que la morfología sola no podía demostrar. En menor medida, también se ha detectado ascendencia neandertal en poblaciones africanas, por migraciones de retorno desde Eurasia.',
     'Porque África reúne el registro más antiguo: en el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos, y también los fósiles más antiguos de <em>Homo sapiens</em>. Ese peso refleja dónde se ha conservado y buscado la evidencia, y no debe leerse como un relato cerrado.'
   ];
 
@@ -478,6 +478,7 @@
     btn.addEventListener('click', function () {
       mod.hidden = !mod.hidden;
       btn.textContent = mod.hidden ? 'Ver respuesta modelo' : 'Ocultar respuesta modelo';
+      if (!mod.hidden) { mod.tabIndex = -1; mod.focus(); }
     });
     d.appendChild(btn);
     d.appendChild(mod);
@@ -526,15 +527,26 @@
   var esFichaDetalle = pagina === 'ficha.html' && params.has('id');
 
   // Parte inicial: se inserta en el punto del documento donde está este script (sin desplazar lo ya pintado).
-  if (g && script && !esFichaDetalle) {
+  if (g && script && !esFichaDetalle && pagina !== 'ficha.html') {
     script.parentNode.insertBefore(guiaInicio(g), script);
   }
 
   function alTerminar() {
     if (esFichaDetalle) {
       var main = document.getElementById('contenido');
-      if (main && main.querySelector('.ficha, h1')) main.appendChild(lecturaFicha());
+      // Fuera de main#contenido, que es región viva: así no se lee entera sin que nadie lo pida (Datador, R5).
+      if (main && main.querySelector('h1')) main.parentNode.insertBefore(lecturaFicha(), main.nextSibling);
     } else if (g) {
+      // En el índice de fichas, la guía va después del título de la página (orden de encabezados; Datador, R5).
+      if (pagina === 'ficha.html') {
+        var m = document.getElementById('contenido');
+        var intro = m && m.querySelector('.indice .intro');
+        if (intro) {
+          m.setAttribute('aria-busy', 'true');
+          intro.parentNode.insertBefore(guiaInicio(g), intro.nextSibling);
+          m.removeAttribute('aria-busy');
+        }
+      }
       insertarFinal(guiaFinal(g));
     }
     if (pagina === 'aula.html') {
