@@ -352,11 +352,11 @@
     interpretar: 'Interpretar la evidencia con criterio'
   };
   var GUIA_SESION = {
-    1: { obj: ['situar'], logro: 'situar varias especies africanas en una línea del tiempo y en un mapa, e indicar qué fechas son aproximadas.', repaso: [0, 1, 2, 3], abierta: 0 },
-    2: { obj: ['saber', 'interpretar'], logro: 'explicar qué aporta y qué limita cada método, y separar un dato de una interpretación.', repaso: [3, 7, 4, 6], abierta: 3 },
+    1: { obj: ['situar'], logro: 'situar varias especies africanas en una línea del tiempo y en un mapa, e indicar qué fechas son aproximadas.', repaso: [0, 1, 2, 3], abierta: 2 },
+    2: { obj: ['saber', 'interpretar'], logro: 'explicar qué aporta y qué limita cada método, y separar un dato de una interpretación.', repaso: [3, 7, 4, 6], abierta: 0 },
     3: { obj: ['situar', 'interpretar'], logro: 'argumentar con fechas del recurso por qué la evolución humana se representa como un árbol y no como una escalera.', repaso: [2, 4, 5, 0], abierta: 1 },
     4: { obj: ['saber', 'interpretar'], logro: 'relacionar el ambiente con la evolución humana y con lo que el registro fósil conserva.', repaso: [6, 1, 4, 1], abierta: 2 },
-    5: { obj: ['situar'], logro: 'relacionar cinco sitios del Patrimonio Mundial con sus regiones y especies, y valorar quién custodia ese patrimonio.', repaso: [1, 1, 0, 3], abierta: 0 },
+    5: { obj: ['situar'], logro: 'relacionar sitios del Patrimonio Mundial con sus regiones y especies, y valorar quién custodia ese patrimonio.', repaso: [1, 1, 0, 3], abierta: 3 },
     6: { obj: ['interpretar'], logro: 'analizar con criterio una imagen del origen humano y la idea de África que transmite.', repaso: [5, 7, 4, 5], abierta: 1 }
   };
   var AUTOVALORACION = [
@@ -387,8 +387,10 @@
     var eco = document.getElementById('eco-antes-' + n);
     if (!eco) return;
     var texto = (notas[n + '-antes'] || '').trim();
-    eco.textContent = texto || 'Aún no ha escrito nada en «Antes de empezar». Puede hacerlo ahora: también sirve escribirlo después de explorar, siempre que lo compare con lo que pensaba.';
+    eco.textContent = texto || 'No escribió nada en «Antes de empezar». Intente recordar qué pensaba antes de explorar y anótelo allí: así podrá ver qué ha cambiado.';
     eco.classList.toggle('vacio', !texto);
+    var intro = document.getElementById('intro-eco-' + n);
+    if (intro) intro.textContent = texto ? 'Esto es lo que respondió al empezar:' : 'Su respuesta inicial:';
   }
   // Pasos sin notas de una sesión, como enlaces para volver a ellos.
   function pasosSinNotas(s) {
@@ -516,7 +518,7 @@
       // Orientación: para qué sirve la sesión y qué podrá hacer al terminarla.
       if (guia) {
         art.appendChild(el('p', { clase: 'objetivo-sesion' }, [
-          el('span', { clase: 'rotulo-fase', texto: 'Objetivo' }), ' ',
+          el('span', { clase: 'rotulo-fase', texto: guia.obj.length > 1 ? 'Objetivos' : 'Objetivo' }), ' ',
           guia.obj.map(function (o) { return OBJETIVOS[o]; }).join(' · ') + '. ',
           el('span', { clase: 'logro', texto: 'Al terminar, podrá ' + guia.logro })
         ]));
@@ -542,7 +544,7 @@
       if (guia) {
         var cierre = el('div', { clase: 'fase-sesion cierre', id: 'cierre-' + s.n, tabindex: '-1', role: 'group', 'aria-labelledby': 'rotulo-cierre-' + s.n });
         cierre.appendChild(el('p', { clase: 'rotulo-fase', id: 'rotulo-cierre-' + s.n, texto: 'Cierre de la sesión' }));
-        cierre.appendChild(el('p', { texto: 'Esto es lo que respondió al empezar:' }));
+        cierre.appendChild(el('p', { id: 'intro-eco-' + s.n, texto: 'Esto es lo que respondió al empezar:' }));
         cierre.appendChild(el('blockquote', { clase: 'eco-antes', id: 'eco-antes-' + s.n }));
         cierre.appendChild(campoNota(s.n + '-cierre', 'Qué mantengo, qué corrijo y qué duda me queda', 'Qué mantengo, qué corrijo y qué duda me queda en la sesión ' + s.n, 3));
         var fs = el('fieldset', { clase: 'autovaloracion' }, [el('legend', { texto: '¿Podría responder ahora la pregunta de la sesión ante otra persona?' })]);
@@ -633,6 +635,12 @@
       try { localStorage.removeItem('dea-notas'); } catch (e) { /* sin almacenamiento */ }
       document.querySelectorAll('.nota textarea').forEach(function (t) { t.value = ''; });
       document.querySelectorAll('.nota-impresa').forEach(function (d) { d.textContent = ''; });
+      // También la copia de «Tarea en curso», el eco del cierre y las autovaloraciones, que se descargan con las notas.
+      var tn = document.getElementById('tarea-nota'); if (tn) tn.value = '';
+      ajustes.autoval = {}; almacen.guardar(ajustes);
+      SESIONES.forEach(function (s) { pintarEco(s.n); });
+      document.querySelectorAll('.autovaloracion input').forEach(function (r) { r.checked = false; });
+      document.querySelectorAll('.retro-autovaloracion').forEach(function (d) { d.textContent = ''; });
       avisarNotas('Notas borradas de este dispositivo.');
     });
   });
@@ -1144,12 +1152,12 @@
       if (!par) return null;
       // Distractores con la misma longitud y el mismo grado de matiz que la respuesta (DI-2; Haladyna et al., 2002).
       var malas = barajar([
-        ['Que convivieron en el mismo lugar durante parte de ese tiempo', 'Las fechas no dicen dónde vivió cada especie: haría falta hallarlas en el mismo yacimiento y nivel.'],
-        ['Que llegaron a encontrarse o a interactuar en algún momento', 'Un encuentro no se deduce de dos intervalos: exigiría restos del mismo lugar y momento, o evidencia genética.'],
-        ['Que una de las dos especies desciende en parte de la otra', 'Las fechas no informan del parentesco: para eso se comparan rasgos anatómicos o, cuando se conserva, ADN.']
+        ['Que convivieron en un mismo lugar y época', 'Las fechas, por sí solas, no dicen dónde vivió cada especie: haría falta hallarlas en el mismo yacimiento y nivel.'],
+        ['Que llegaron a encontrarse o a interactuar entre sí', 'Un encuentro no se deduce de dos intervalos: exigiría restos o huellas del mismo lugar y momento, o evidencia genética.'],
+        ['Que una especie es antepasada de la otra', 'Las fechas no informan del parentesco: para eso se comparan rasgos anatómicos o, cuando se conserva, ADN.']
       ]).slice(0, 2);
       return { texto: ['Interpretación. Según este recurso, ', cursiva(par[0].n), ' y ', cursiva(par[1].n), ' coincidieron en el tiempo. ¿Qué afirmación se sostiene con esa evidencia?'],
-        opciones: barajar([{ nodo: 'Que sus intervalos documentados se solapan durante parte de ese tiempo', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
+        opciones: barajar([{ nodo: 'Que sus intervalos documentados se solapan', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
         explica: [cursiva(par[0].n), ': ' + intervalo(par[0]).toLowerCase() + '. ', cursiva(par[1].n), ': ' + intervalo(par[1]).toLowerCase() + '. Un solapamiento de intervalos no prueba convivencia, encuentro ni parentesco: para afirmarlo harían falta fósiles del mismo lugar y momento, o evidencia genética.'], ficha: par[0].id };
     },
     function () { // aparecer antes no es ser antepasada
@@ -1159,20 +1167,21 @@
       var malas = barajar([
         ['Que la primera especie es la antepasada directa de la segunda', 'Aparecer antes no convierte a una especie en antepasada: pueden ser ramas distintas del árbol.'],
         ['Que la segunda especie es una forma más «evolucionada» que la primera', 'Ser más reciente no es ser más «avanzada»: la evolución no tiene dirección ni meta.'],
-        ['Que las dos especies forman una misma línea, una tras otra', 'El orden en el registro no dibuja una línea: varias especies convivieron y se ramificaron.']
+        ['Que las dos especies forman una misma línea, una tras otra', 'El orden de aparición no basta para establecer una línea de descendencia.']
       ]).slice(0, 2);
       return { texto: ['Interpretación. ', cursiva(vieja.n), ' aparece antes que ', cursiva(otra.n), ' en el registro fósil. ¿Qué afirmación se sostiene con esa evidencia?'],
-        opciones: barajar([{ nodo: 'Que sus fósiles conocidos son más antiguos que los de la segunda', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
+        opciones: barajar([{ nodo: 'Que los fósiles conocidos de la primera son más antiguos', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
         explica: ['El orden de aparición en el registro no establece ascendencia: dos especies pueden ser ramas contemporáneas o parientes lejanas. Y ser más reciente no equivale a ser más «avanzada»: la evolución no tiene dirección ni meta.'], ficha: vieja.id };
     },
     function () { // último registro no es fecha de extinción
-      var cand = africanos.filter(function (t) { return t.hasta > 0.05 && t.desde !== t.hasta; });
+      // Sin las muestras de Homo sapiens: preguntar por su «extinción» desconcierta, porque es nuestra especie.
+      var cand = africanos.filter(function (t) { return t.hasta > 0.05 && t.desde !== t.hasta && t.n.indexOf('Homo sapiens') !== 0; });
       if (!cand.length) return null;
       var t = cand[azar(cand.length)];
       var malas = barajar([
-        ['Que se extinguió en esa fecha, aunque pudieran faltar fósiles', 'El último fósil conocido marca el límite de lo documentado, no el momento de la extinción.'],
-        ['Que se extinguió por competencia con otra especie de su época', 'La fecha no informa de la causa: una extinción exige evidencia propia.'],
-        ['Que su linaje terminó entonces sin dejar ninguna descendencia', 'Ni la fecha ni el registro permiten afirmar el final del linaje.']
+        ['Que esa fecha marca el momento exacto en que se extinguió', 'El último fósil conocido marca el límite de lo documentado, no el momento de la extinción.'],
+        ['Que se extinguió por competencia con otra especie de su época', 'La fecha no informa de la causa: la causa de una extinción exige evidencia propia.'],
+        ['Que su linaje terminó entonces sin dejar ninguna descendencia', 'La fecha, por sí sola, no permite afirmar que el linaje terminara ni cuándo.']
       ]).slice(0, 2);
       return { texto: ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. ¿Qué puede concluirse?'],
         opciones: barajar([{ nodo: 'Que no se conocen fósiles posteriores, aunque pudo persistir más', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
@@ -1184,7 +1193,7 @@
       var t = cand[azar(cand.length)];
       var malas = barajar([
         ['Que se ha demostrado que no existió como especie distinta', '«Debatida» no es «refutada»: la discusión sigue abierta.'],
-        ['Que sus fósiles se han reconocido como falsos o manipulados', 'El debate trata de cómo clasificar los fósiles, no de su autenticidad.'],
+        ['Que sus fósiles se han reconocido como falsos o manipulados', 'El debate trata de cómo interpretar los fósiles, no de su autenticidad.'],
         ['Que los especialistas la consideran de escaso interés científico', 'Al contrario: se discute porque importa para entender el árbol.']
       ]).slice(0, 2);
       return { texto: ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. ¿Qué significa?'],
@@ -1195,11 +1204,12 @@
   // Tipo y objetivo de cada generador (DI-3): el alumnado ve qué comprueba cada pregunta.
   var TIPO_GEN = ['recordar', 'recordar', 'recordar', 'recordar', 'interpretar', 'interpretar', 'interpretar', 'interpretar'];
   var OBJ_GEN = ['situar', 'situar', 'situar', 'interpretar', 'interpretar', 'interpretar', 'saber', 'interpretar'];
+  var OBJ_ABIERTA = ['saber', 'interpretar', 'saber', 'interpretar'];
   var ROTULO_TIPO = { recordar: 'Recordar un dato', interpretar: 'Interpretar la evidencia' };
   /* Preguntas abiertas de autoexplicación (DI-4). La respuesta modelo se muestra después de escribir y se acompaña de
      criterios para que cada persona revise la suya. Reformulan explicaciones que el recurso ya ofrece. */
   function taxonPorNombre(n) { return taxones.filter(function (x) { return x.n === n; })[0] || null; }
-  function rangoComun(a, b) { return 'entre ' + hace(Math.min(a.desde, b.desde)) + ' y ' + hace(Math.max(a.hasta, b.hasta)).replace('hace ', ''); }
+  function rangoComun(a, b) { return 'entre hace ' + num(Math.min(a.desde, b.desde), 2) + ' y ' + num(Math.max(a.hasta, b.hasta), 2) + ' millones de años'; }
   var ABIERTAS = [
     function () {
       return { texto: '¿En qué se diferencia un dato de una interpretación en el estudio de los orígenes humanos? Ponga un ejemplo con una ficha del recurso.',
@@ -1212,12 +1222,12 @@
         ? ['Por ejemplo, según las fechas del recurso, ', cursiva(b.n), ' y ', cursiva(e.n), ' coinciden ' + rangoComun(b, e) + '. '] : [];
       return { texto: '¿Por qué la evolución humana se representa como un árbol y no como una escalera?',
         modelo: ['Porque varias especies de homininos coincidieron en el tiempo y pertenecen a ramas distintas. '].concat(ejemplo, ['Si hubo ramas contemporáneas, la evolución no es una sucesión en la que cada especie sustituye a la anterior. Además, aparecer antes en el registro no convierte a una especie en antepasada de otra, y ser más reciente no significa ser más «evolucionada».']),
-        criterios: ['Menciona que varias especies coincidieron en el tiempo.', 'Apoya la idea con un ejemplo y sus fechas.', 'Explica que aparecer antes no es ser antepasado ni ser más reciente es ser más «avanzado».'] };
+        criterios: ['Menciona que varias especies coincidieron en el tiempo.', 'Apoya la idea con un ejemplo y sus fechas.', 'Explica que aparecer antes no implica ser antepasada y que ser más reciente no implica ser más «evolucionada».'] };
     },
     function () {
       return { texto: '¿Por qué la fecha del último fósil conocido de una especie no es la fecha de su extinción?',
-        modelo: 'Porque el registro fósil es incompleto: solo se conserva, y se encuentra, una parte mínima de los individuos que vivieron, y esa conservación depende del ambiente y de dónde se ha buscado. El último fósil conocido marca el límite de lo documentado, no el final de la especie: la ausencia de registro no es registro de ausencia. Un hallazgo nuevo puede ampliar el intervalo.',
-        criterios: ['Señala que el registro fósil es incompleto.', 'Relaciona lo que se conserva con el ambiente o con dónde se ha buscado.', 'Distingue el último registro de la extinción.'] };
+        modelo: 'Porque el registro fósil es incompleto: solo se conserva, y se encuentra, una parte mínima de los individuos que vivieron. Lo que se conserva depende del ambiente, y lo que se encuentra, de dónde se ha buscado. El último fósil conocido marca el límite de lo documentado, no el final de la especie: la ausencia de registro no es registro de ausencia. Un hallazgo nuevo puede ampliar el intervalo.',
+        criterios: ['Señala que el registro fósil es incompleto.', 'Relaciona lo que se conserva con el ambiente, o lo que se encuentra con dónde se ha buscado.', 'Distingue el último registro de la extinción.'] };
     },
     function () {
       return { texto: '¿Qué significa que una especie figure como «debatida»? ¿Por qué no equivale a «falsa»?',
@@ -1239,10 +1249,12 @@
     // Desglose por tipo de pregunta y sugerencia de dónde volver (metacognición).
     var partes = Object.keys(repaso.porTipo).map(function (k) { var x = repaso.porTipo[k]; return ROTULO_TIPO[k] + ': ' + x.bien + ' de ' + x.total; });
     if (partes.length > 1) caja.appendChild(el('p', { clase: 'desglose-repaso', texto: partes.join(' · ') + '.' }));
-    var fallosR = repaso.porTipo.recordar ? repaso.porTipo.recordar.total - repaso.porTipo.recordar.bien : 0;
-    var fallosI = repaso.porTipo.interpretar ? repaso.porTipo.interpretar.total - repaso.porTipo.interpretar.bien : 0;
-    if (fallosI > fallosR) caja.appendChild(el('p', null, ['Le cuesta más interpretar que recordar. Relea las explicaciones de las respuestas y vuelva a la ', el('a', { href: '#inicio/2', texto: 'sesión 2' }), ' (dato e interpretación) o a la ', el('a', { href: '#inicio/3', texto: 'sesión 3' }), ' (árbol y escalera).']));
-    else if (fallosR > 0 && fallosR >= fallosI) caja.appendChild(el('p', null, ['Conviene repasar fechas y lugares: vuelva a ', el('a', { href: '#tiempo', texto: 'Tiempo' }), ' y a ', el('a', { href: '#mapa', texto: 'Mapa' }), ' o a la ', el('a', { href: '#inicio/1', texto: 'sesión 1' }), '.']));
+    // Sugerencia según la proporción de fallos de cada tipo, solo si la ronda tuvo preguntas de los dos.
+    var R = repaso.porTipo.recordar, I = repaso.porTipo.interpretar;
+    var ambos = R && I && R.total && I.total;
+    var pR = R && R.total ? (R.total - R.bien) / R.total : 0, pI = I && I.total ? (I.total - I.bien) / I.total : 0;
+    if (ambos && pI > pR) caja.appendChild(el('p', null, ['Le cuesta más interpretar que recordar. Relea las explicaciones de las respuestas y vuelva a la ', el('a', { href: '#inicio/2', texto: 'sesión 2' }), ' (dato e interpretación) o a la ', el('a', { href: '#inicio/3', texto: 'sesión 3' }), ' (árbol y escalera).']));
+    else if (pR > 0 && (!ambos || pR >= pI) && R) caja.appendChild(el('p', null, ['Conviene repasar fechas y lugares: vuelva a ', el('a', { href: '#tiempo', texto: 'Tiempo' }), ' y a ', el('a', { href: '#mapa', texto: 'Mapa' }), ' o a la ', el('a', { href: '#inicio/1', texto: 'sesión 1' }), '.']));
     var vistas = {}, falladas = repaso.falladas.filter(function (id) { if (vistas[id]) return false; vistas[id] = true; return true; });
     if (falladas.length) {
       caja.appendChild(el('p', { texto: falladas.length === 1 ? 'Repase esta ficha:' : 'Repase estas fichas:' }));
@@ -1259,7 +1271,7 @@
   }
   function pintarAbierta(cont, indice) {
     var q = ABIERTAS[indice]();
-    var campo = el('fieldset', { clase: 'tarjeta pregunta-repaso abierta' }, [el('legend', { texto: 'Para terminar · Explicar con sus palabras · ' + OBJETIVOS.interpretar })]);
+    var campo = el('fieldset', { clase: 'tarjeta pregunta-repaso abierta' }, [el('legend', { texto: 'Para terminar · Explicar con sus palabras · ' + OBJETIVOS[OBJ_ABIERTA[indice]] })]);
     campo.appendChild(el('p', { clase: 'enunciado', texto: q.texto }));
     var area = el('textarea', { id: 'repaso-abierta', rows: '4' });
     campo.appendChild(el('label', { for: 'repaso-abierta', texto: 'Mi respuesta (no se guarda ni se envía)' }));
@@ -1302,7 +1314,10 @@
     var aviso = document.getElementById('repaso-ambito');
     aviso.textContent = '';
     if (guia) {
-      aviso.appendChild(document.createTextNode('Preguntas de la sesión ' + sesion.n + ', «' + sesion.titulo + '», elegidas para comprobar su objetivo. '));
+      var nR = guia.repaso.filter(function (g) { return TIPO_GEN[g] === 'recordar'; }).length, nI = guia.repaso.length - nR;
+      aviso.appendChild(document.createTextNode('Preguntas de la sesión ' + sesion.n + ', «' + sesion.titulo + '»: ' +
+        (nR && nI ? nR + ' de recordar y ' + nI + ' de interpretar' : nR ? 'todas de recordar' : 'todas de interpretar') +
+        ', más una pregunta abierta. Comprueban parte de lo trabajado; el resto se valora en el cierre y en su trabajo. '));
       aviso.appendChild(el('a', { href: '#inicio/' + sesion.n + '/cierre', texto: 'Volver a la sesión' }));
       aviso.appendChild(document.createTextNode(' · '));
       var general = el('a', { href: '#repaso', texto: 'Repaso general' });
