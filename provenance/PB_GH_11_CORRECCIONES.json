@@ -119,7 +119,8 @@
     "atlas/assets/css/95-sistema/sin-capa-no-universitaria.css",
     "atlas/assets/js/95-sistema/sin-capa-no-universitaria.js",
     "atlas/assets/media/landing/hero-800.jpg",
-    "atlas/recorrido/guia.js"
+    "atlas/recorrido/guia.js",
+    "tests/test_coherencia_y_trato.py"
   ],
   "governance_paths_note": "Archivos de gobierno y documentación preexistentes modificados en la ronda, sin huella de importación propia. governance_changes guarda, para cada uno, su estado anterior (copia byte a byte de c971001 en docs/historial/PB_GH_10/), la huella al cierre de la T6 (informativa: rondas posteriores pueden cambiarlos) y motivo, evidencia, impacto y retorno; el verificador comprueba el estado anterior archivado y los cinco campos.",
   "governance_paths": [
@@ -133,7 +134,7 @@
     "LICENSE_STATUS.md",
     "provenance/PB_GH_02_MIGRACION.json"
   ],
-  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»).",
+  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»). tests/test_coherencia_y_trato.py: coteja las fechas del recorrido con las del atlas y vigila el trato de usted (09-12-2026).",
   "governance_changes": [
     {
       "path": "scripts/verificar_repo.py",
@@ -3246,6 +3247,19 @@
       "reason": "Petición de la titular (09-12-2026): «Hay que mejorar. Ahora mismo no es muy didáctico»; DI-3 y DI-4 de la auditoría del 06-12",
       "evidence": "atlas/recorrido/guia.js; datos.js (rangos y regiones del corpus); informe del Datador en docs/validacion/resultados/",
       "impact": "Contenido añadido; no se retira nada; sin cambios de datos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "e2f3dd2f1cc9cc2ba6f1aabd05b6126a6e5ab0f36967484f0e33f8d389a72fc6",
+      "previous_snapshot": "docs/historial/PB_GH_11zy/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "17d6ae28a7948ba3df705902d95be90eb5676ddb01c521dd426f6b03a3ea41f9",
+      "change": "Estilos de «Muéstremelo» (línea de corte, resaltado de barras, regiones y leyenda)",
+      "reason": "Mejora didáctica aprobada por la titular (09-12-2026, «Adelante»): tareas conectadas con la visualización",
+      "evidence": "atlas/recorrido/guia.js",
+      "impact": "Solo estilos nuevos con clases pb-*; sin cambios en reglas existentes",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]

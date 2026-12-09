@@ -1,0 +1,130 @@
+"""Comprobaciones de coherencia entre fuentes y de trato de usted (09-12-2026).
+
+1. Fechas: las mismas entradas viven en el recorrido (`atlas/recorrido/datos.js`, rangos `desde`/`hasta` en Ma) y en
+   las fichas del atlas (`atlas/assets/js/00-core/002-script.js`, campo `anos`). Esta prueba falla si una cifra del
+   atlas cae fuera del rango del recorrido (con un margen de redondeo), salvo las diferencias ya documentadas en
+   `DIFERENCIAS_CONOCIDAS`, cada una con su motivo. Así las dos fuentes no pueden volver a divergir sin que se note.
+2. Trato de usted (decisión de la titular, 27-11-2026): falla si reaparecen formas inequívocas de tú en el texto del
+   atlas, el recorrido o la entrada DEA. Solo se buscan formas que no pueden ser tercera persona descriptiva
+   («puedes», «tu ficha», «No confundas», «Pregunta si…» al comienzo de una consigna…), para no dar falsos positivos.
+"""
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ATLAS = (ROOT / "atlas/assets/js/00-core/002-script.js").read_text(encoding="utf-8")
+DATOS = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
+
+# Diferencias aceptadas a sabiendas. Cada una necesita un motivo; retirarla de aquí exige corregir una de las fuentes.
+DIFERENCIAS_CONOCIDAS = {
+    "africanus": "El atlas da 3,6-2,1 Ma «en debate» (incluye StW 573, Little Foot, cuya atribución se discute); el "
+                 "recorrido da 3,3-2,1 Ma y trata ese material en A. prometheus (3,7-3,3 Ma). Pendiente de revisión experta.",
+}
+
+
+def rangos_recorrido():
+    out = {}
+    for m in re.finditer(r"\{\s*id:'([^']+)'[^\n]*?desde:([\d.]+),\s*hasta:([\d.]+)", DATOS):
+        out[m.group(1)] = (float(m.group(2)), float(m.group(3)))
+    return out
+
+
+def cifras_atlas():
+    out = {}
+    for m in re.finditer(r'\{\s*id:\s*"([^"]+)"[^\n]*?anos:\s*"([^"]*)"', ATLAS):
+        out[m.group(1)] = m.group(2)
+    return out
+
+
+def a_ma(texto):
+    """Convierte «2.3-1.2 Ma», «~2.0 Ma-110 ka», «≥233 ka» o «700-200 ka» en una lista de valores en Ma."""
+    valores = []
+    for tramo in re.finditer(r"((?:[\d.,]+\s*-\s*)*[\d.,]+)\s*(Ma|ka)\b", texto):
+        factor = 1.0 if tramo.group(2) == "Ma" else 0.001
+        for n in re.findall(r"[\d.,]+", tramo.group(1)):
+            valores.append(float(n.replace(",", ".")) * factor)
+    return valores
+
+
+class CoherenciaDeFechas(unittest.TestCase):
+    def test_se_cotejan_casi_todas_las_entradas(self):
+        rec, atl = rangos_recorrido(), cifras_atlas()
+        self.assertEqual(len(rec), 52)
+        comunes = [k for k in rec if k in atl and a_ma(atl[k])]
+        self.assertGreaterEqual(len(comunes), 40, "el cotejo ha dejado de encontrar las entradas del atlas")
+
+    def test_cifras_del_atlas_dentro_del_rango_del_recorrido(self):
+        rec, atl = rangos_recorrido(), cifras_atlas()
+        fuera = []
+        for k, (desde, hasta) in rec.items():
+            if k not in atl or k in DIFERENCIAS_CONOCIDAS:
+                continue
+            margen = max(0.1 * desde, 0.012) if desde < 1 else max(0.1, 0.05 * desde)
+            for v in a_ma(atl[k]):
+                if not (hasta - margen <= v <= desde + margen):
+                    fuera.append(f"{k}: atlas «{atl[k]}» frente a recorrido {desde}-{hasta} Ma")
+        self.assertEqual(fuera, [], "\n".join(fuera))
+
+    def test_extremos_coinciden_cuando_el_atlas_da_un_intervalo(self):
+        # Si el atlas da un intervalo cerrado («2.3-1.2 Ma», «700-200 ka»), sus extremos deben coincidir con los del
+        # recorrido dentro del margen de redondeo; así también se detecta que el recorrido se amplíe por su cuenta.
+        rec, atl = rangos_recorrido(), cifras_atlas()
+        distintos = []
+        for k, (desde, hasta) in rec.items():
+            if k not in atl or k in DIFERENCIAS_CONOCIDAS or atl[k].strip().startswith(("~", "≥")):
+                continue
+            vals = a_ma(atl[k])
+            if len(vals) < 2:
+                continue
+            margen = max(0.1 * desde, 0.012) if desde < 1 else max(0.1, 0.05 * desde)
+            if abs(max(vals) - desde) > margen or abs(min(vals) - hasta) > margen:
+                distintos.append(f"{k}: atlas «{atl[k]}» frente a recorrido {desde}-{hasta} Ma")
+        self.assertEqual(distintos, [], "\n".join(distintos))
+
+    def test_diferencias_conocidas_siguen_existiendo(self):
+        # Si una diferencia se corrige, debe salir de la lista para que la prueba vuelva a vigilar esa entrada.
+        rec, atl = rangos_recorrido(), cifras_atlas()
+        for k in DIFERENCIAS_CONOCIDAS:
+            desde, hasta = rec[k]
+            vals = a_ma(atl[k])
+            self.assertTrue(any(v > desde + 0.1 or v < hasta - 0.1 for v in vals),
+                            f"{k} ya coincide: retírelo de DIFERENCIAS_CONOCIDAS")
+
+
+TUTEO = re.compile(
+    r"\b(?:puedes|tienes|podrás|verás|quieres|debes|necesitas|sabes"
+    r"|has (?:visto|usado|recorrido|hecho|leído|elegido|completado|aprendido|respondido|extraído)"
+    r"|contigo|para ti\b|tus (?:respuestas|notas|ideas|datos|fichas)|tu (?:respuesta|ficha|árbol|lienzo|ruta|progreso|hipótesis|nivel|selección)"
+    r"|No (?:conviertas|confundas|uses|olvides|infieras|sobrerrepresentes|ordenes|mezcles|asumas|leas)"
+    r"|Fíjate|Recuerda:)\b"
+)
+# «Pregunta si…» / «Pregunta qué…» al comienzo de una cadena o de un elemento: imperativo de tú.
+PREGUNTA_TU = re.compile(r"""(?:['"`>]\s*)Pregunta (?:si|qué)\b""")
+
+
+def archivos_texto():
+    base = [ROOT / "atlas/index.html"]
+    base += sorted((ROOT / "atlas/assets/js").rglob("*.js"))
+    base += sorted((ROOT / "atlas/recorrido").glob("*.html")) + sorted((ROOT / "atlas/recorrido").glob("*.js"))
+    base += sorted((ROOT / "dea").glob("*.html")) + sorted((ROOT / "dea").glob("*.js"))
+    excluir = {"portada-sylva.html", "medir-rendimiento.html", "costas-datos.js"}
+    return [p for p in base if p.name not in excluir and ".snapshot" not in p.name]
+
+
+class TratoDeUsted(unittest.TestCase):
+    def test_sin_formas_de_tu(self):
+        hallazgos = []
+        for p in archivos_texto():
+            for i, linea in enumerate(p.read_text(encoding="utf-8").split("\n"), 1):
+                if linea.lstrip().startswith(("//", "/*", "*")):
+                    continue  # comentarios de código
+                for rx in (TUTEO, PREGUNTA_TU):
+                    m = rx.search(linea)
+                    if m:
+                        hallazgos.append(f"{p.relative_to(ROOT)}:{i}: «{m.group(0)}»")
+        self.assertEqual(hallazgos, [], "\n".join(hallazgos[:40]))
+
+
+if __name__ == "__main__":
+    unittest.main()

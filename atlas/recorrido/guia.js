@@ -38,9 +38,9 @@
       tiempo: '15-20 minutos',
       tareas: [
         'Recorra la escala de izquierda (23 Ma) a derecha (presente) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>.',
-        'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?',
-        'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?',
-        'Pulse una entrada marcada como debatida y lea por qué se discute.'
+        { t: 'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?', accion: { tipo: 'corte', ma: 1.9, rotulo: '1,9 Ma' } },
+        { t: 'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?', accion: { tipo: 'corte', ma: 0.06, rotulo: '60 ka' } },
+        { t: 'Localice las entradas cuya clasificación, cronología o posición se debate, pulse una y lea por qué se discute.', accion: { tipo: 'debatidas' } }
       ],
       preguntas: [
         {
@@ -81,7 +81,7 @@
       ],
       tiempo: '15 minutos',
       tareas: [
-        'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).',
+        { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).', accion: { tipo: 'leyenda' } },
         'Elija dos entradas con círculo discontinuo y lea en su detalle por qué se discuten.',
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
         'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.'
@@ -169,7 +169,7 @@
       ],
       tiempo: '15 minutos',
       tareas: [
-        'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.',
+        { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
         'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este corpus.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
         'Relea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.'
@@ -329,13 +329,100 @@
     var b = el('div', 'pb-guia-col');
     b.appendChild(el('h2', 'pb-guia-h', 'Qué hacer con la visualización'));
     var ol = el('ol', 'pb-guia-tareas');
-    g.tareas.forEach(function (t) { ol.appendChild(el('li', null, t)); });
+    g.tareas.forEach(function (t) {
+      var li = el('li', null, typeof t === 'string' ? t : t.t);
+      if (t.accion) li.appendChild(botonMostrar(t.accion));
+      ol.appendChild(li);
+    });
     b.appendChild(ol);
+    var vivo = el('p', 'pb-guia-vivo');
+    vivo.id = 'pb-guia-vivo';
+    vivo.setAttribute('aria-live', 'polite');
+    b.appendChild(vivo);
     cols.appendChild(a);
     cols.appendChild(b);
     s.appendChild(cols);
     s.appendChild(el('p', 'pb-guia-pie', 'Al final de la página encontrará preguntas para comprobar lo aprendido. Los tiempos son orientativos y aún no se han contrastado con el alumnado.'));
     return s;
+  }
+
+  /* «Muéstremelo»: señala en la visualización lo que pide la tarea, sin dar la respuesta escrita.
+     Un segundo clic lo retira. Solo una ayuda activa a la vez. */
+  var activo = null;
+
+  function limpiar() {
+    Array.prototype.forEach.call(document.querySelectorAll('.pb-corte'), function (n) { n.remove(); });
+    Array.prototype.forEach.call(document.querySelectorAll('.pb-resalta, .pb-atenua, .pb-debatida'), function (n) {
+      n.classList.remove('pb-resalta', 'pb-atenua', 'pb-debatida');
+    });
+    if (activo) { activo.setAttribute('aria-pressed', 'false'); activo.textContent = 'Muéstremelo'; }
+    activo = null;
+    var v = document.getElementById('pb-guia-vivo'); if (v) v.textContent = '';
+  }
+
+  function avisar(txt) { var v = document.getElementById('pb-guia-vivo'); if (v) v.textContent = txt; }
+
+  function llevarA(sel) {
+    var n = document.querySelector(sel);
+    if (!n) return;
+    var rd = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    n.scrollIntoView({ block: 'start', behavior: rd ? 'auto' : 'smooth' });
+  }
+
+  function aplicar(a) {
+    var D = window.AtlasPaleo;
+    if (a.tipo === 'corte' && D) {
+      var MAX = D.meta.ejeMaxMa, x = (1 - a.ma / MAX) * 100, n = 0;
+      Array.prototype.forEach.call(document.querySelectorAll('.pista'), function (p) {
+        var l = el('div', 'pb-corte'); l.style.left = x + '%'; l.setAttribute('aria-hidden', 'true'); p.appendChild(l);
+      });
+      var primera = null;
+      Array.prototype.forEach.call(document.querySelectorAll('.barra-taxon'), function (b) {
+        var t = D.taxones.filter(function (z) { return z.id === b.dataset.id; })[0];
+        var dentro = t && t.desde >= a.ma && t.hasta <= a.ma;
+        b.classList.add(dentro ? 'pb-resalta' : 'pb-atenua');
+        if (dentro) { n++; if (!primera) primera = b; }
+      });
+      var p0 = document.querySelector('.pista .pb-corte');
+      if (p0) p0.setAttribute('data-rotulo', a.rotulo);
+      if (primera) { var rd = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; primera.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); }
+      avisar('Se ha trazado una línea en ' + a.rotulo + ' y se han resaltado las barras que la atraviesan. Cuéntelas y fíjese en su grupo.');
+    } else if (a.tipo === 'debatidas' && D) {
+      var k = 0;
+      Array.prototype.forEach.call(document.querySelectorAll('.barra-taxon'), function (b) {
+        var t = D.taxones.filter(function (z) { return z.id === b.dataset.id; })[0];
+        if (t && t.debatido) { b.classList.add('pb-debatida'); k++; }
+      });
+      llevarA('#grafico');
+      avisar('Las ' + k + ' entradas debatidas llevan ahora un borde discontinuo. Pulse una para leer su nota.');
+    } else if (a.tipo === 'leyenda') {
+      var ley = document.getElementById('leyenda');
+      if (ley) { ley.classList.add('pb-resalta'); llevarA('#leyenda'); }
+      avisar('La leyenda queda resaltada: busque el trazo discontinuo y el círculo discontinuo.');
+    } else if (a.tipo === 'regiones') {
+      a.ids.forEach(function (id) {
+        var g = document.querySelector('.region[data-rid="' + id + '"]');
+        if (g) g.classList.add('pb-resalta');
+      });
+      llevarA('#lienzo');
+      avisar('Las tres regiones quedan resaltadas en el mapa. Púlselas una a una.');
+    }
+  }
+
+  function botonMostrar(a) {
+    var btn = el('button', 'pb-mostrar', 'Muéstremelo');
+    btn.type = 'button';
+    btn.setAttribute('aria-pressed', 'false');
+    btn.addEventListener('click', function () {
+      var eraEste = activo === btn;
+      limpiar();
+      if (eraEste) return;
+      aplicar(a);
+      activo = btn;
+      btn.setAttribute('aria-pressed', 'true');
+      btn.textContent = 'Quitar ayuda';
+    });
+    return btn;
   }
 
   function preguntaCerrada(q, i) {
