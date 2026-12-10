@@ -549,6 +549,11 @@
       }
       insertarFinal(guiaFinal(g));
     }
+    // Enlace directo desde las sesiones del DEA («Compruebe lo aprendido»): la sección se crea ahora, así que se lleva a ella.
+    if (window.location.hash === '#pb-compruebe-t') {
+      var dest = document.getElementById('pb-compruebe-t');
+      if (dest) dest.scrollIntoView({ block: 'start' });
+    }
     if (pagina === 'aula.html') {
       var lista = document.querySelector('#s-auto') && document.querySelector('#s-auto').parentNode.querySelector('ul');
       if (lista) {

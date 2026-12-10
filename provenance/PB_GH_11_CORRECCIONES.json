@@ -3300,6 +3300,19 @@
       "evidence": "Informe del Datador del 09-12-2026",
       "impact": "Solo la regla @media print de la guía",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "17876e288328113435a94301fef79d38d3db75456fe07c0d63026854cc326178",
+      "previous_snapshot": "docs/historial/PB_GH_11zzc/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "eb1baf322d3afc04a5b9e99ac35bdccff6d5c7ba014d3ba1e0ddd7a53dc67aa6",
+      "change": "Margen de desplazamiento para la guía y «Compruebe lo aprendido» bajo la barra fija",
+      "reason": "Enlace directo desde las sesiones del DEA (#pb-compruebe-t)",
+      "evidence": "Prueba con Playwright del enlace desde la sesión 3",
+      "impact": "Una regla nueva",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -356,3 +356,4 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .leyenda.pb-resalta { outline: 2px solid var(--foco); outline-offset: 6px; border-radius: 6px; }
 .region.pb-resalta circle { stroke: var(--foco); stroke-width: 3px; }
 @media (prefers-reduced-motion: no-preference) { .region.pb-resalta circle { transition: stroke-width .2s; } }
+.pb-compruebe-t, .pb-guia { scroll-margin-top: calc(var(--pb-alto-barra, 0px) + 16px); }
