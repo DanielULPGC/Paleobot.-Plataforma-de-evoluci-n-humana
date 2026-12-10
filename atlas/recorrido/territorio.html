@@ -101,6 +101,8 @@ th{color:var(--acento);font-weight:600}
 .region.destacado .punto{stroke:#fff;stroke-width:3}
 .detalle .panel li.destacar{background:rgba(216,169,58,.12);border-radius:var(--r-control);padding-left:var(--e-2)}
 .rlinea{stroke:var(--tinta-3);stroke-width:1;pointer-events:none}
+.rguia{stroke:var(--tinta-2);stroke-width:1;stroke-dasharray:2 2;pointer-events:none}
+.ancla{fill:var(--tinta);pointer-events:none}
 </style>
 <link rel="stylesheet" href="integracion.css">
 </head>
@@ -128,7 +130,7 @@ th{color:var(--acento);font-weight:600}
 
 <div class="aviso" role="region" aria-label="Nota sobre las posiciones">
   <div class="caja">
-    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud, sin costas, para orientar sin fabricar límites. Cada taxón se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica en el detalle.
+    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud, sin costas, para orientar sin fabricar límites. Cada taxón se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica en el detalle. En el Rift oriental, donde las regiones están muy juntas, algunos marcadores se han apartado un poco para que se vean y se puedan pulsar: una línea discontinua los une a su punto real.
   </div>
 </div>
 
@@ -217,14 +219,31 @@ th{color:var(--acento);font-weight:600}
   }
 
   // Marcadores de región (tamaño según número de taxones)
-  // 10-12-2026 · Los marcadores grandes se dibujan primero: así los pequeños del Rift (Chorora, Nakali, Tugen, Victoria)
-  // quedan encima y se ven y se pulsan (Datador, 10-12-2026). Los datos y las posiciones no cambian.
+  // 10-12-2026 · Los marcadores grandes se colocan primero. Si uno pequeño se monta sobre otro (Rift oriental), se aparta
+  // lo justo en dirección contraria y una línea fina lo une a su punto real, marcado con un punto pequeño. Así todos se
+  // ven y se pulsan en su centro (Datador, 10-12-2026). Los datos no cambian; la tabla da las coordenadas.
+  const colocados = [];
   Object.keys(porRegion).sort((a, b) => porRegion[b].length - porRegion[a].length).forEach(rid => {
     const r = D.regiones[rid]; if (!r) return;
-    const x = xFor(r.lon), y = yFor(r.lat), n = porRegion[rid].length, radio = 6 + n * 2;
+    const x0 = xFor(r.lon), y0 = yFor(r.lat), n = porRegion[rid].length, radio = 6 + n * 2;
+    let x = x0, y = y0;
+    const choca = (cx, cy) => colocados.find(c => Math.hypot(cx - c.x, cy - c.y) < c.r + radio + 3);
+    let otro = choca(x, y);
+    if (otro) {
+      let dx = x0 - otro.x, dy = y0 - otro.y, d = Math.hypot(dx, dy);
+      if (d < 0.5) { dx = 1; dy = -1; d = Math.SQRT2; }
+      dx /= d; dy /= d;
+      for (let paso = 2; paso <= 160 && choca(x, y); paso += 2) { x = x0 + dx * paso; y = y0 + dy * paso; }
+    }
+    colocados.push({ x, y, r: radio });
+    const desplazado = x !== x0 || y !== y0;
     const g = el('g', { class: 'region', tabindex: '0', role: 'button', 'aria-pressed': 'false',
       'aria-label': `${r.nombre}. ${n} ${n === 1 ? 'taxón' : 'taxones'}.` });
     g.dataset.rid = rid;
+    if (desplazado) {
+      g.appendChild(el('line', { class: 'rguia', x1: x0, y1: y0, x2: x, y2: y, 'aria-hidden': 'true' }));
+      g.appendChild(el('circle', { class: 'ancla', cx: x0, cy: y0, r: 2.5, 'aria-hidden': 'true' }));
+    }
     g.appendChild(el('circle', { class: 'aro', cx: x, cy: y, r: radio + 6 }));
     g.appendChild(el('circle', { class: 'punto', cx: x, cy: y, r: radio }));
     const anc = r.lon > 90 ? 'end' : 'start';

@@ -27,6 +27,8 @@ DIFERENCIAS_CONOCIDAS = {
     "neanderthalensis": "Atlas 400-40 ka frente a recorrido 430-40 ka: el recorrido parece incluir el linaje de la Sima de "
                         "los Huesos (unos 430 ka). Pendiente de unificar.",
     "erectus_soloensis": "Atlas 117-108 ka (Ngandong) frente a recorrido 140-100 ka, más amplio. Pendiente de unificar.",
+    "erectus": "Atlas «~2.0 Ma-110 ka» frente a recorrido 1,9-0,1 Ma: 0,1 Ma de diferencia en el inicio, como en H. habilis. "
+               "Pendiente de unificar.",
 }
 
 
@@ -110,6 +112,8 @@ class CoherenciaDeFechas(unittest.TestCase):
         # Si una diferencia se corrige, debe salir de la lista para que la prueba vuelva a vigilar esa entrada.
         rec, atl = rangos_recorrido(), cifras_atlas()
         for k in DIFERENCIAS_CONOCIDAS:
+            self.assertIn(k, rec, f"{k} no es una entrada del recorrido")
+            self.assertIn(k, atl, f"{k} no tiene cifra en el atlas (¿falta su alias?)")
             desde, hasta = rec[k]
             vals = a_ma(atl[k])
             m = margen(desde)
@@ -153,3 +157,21 @@ class TratoDeUsted(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PistasDelRepasoDEA(unittest.TestCase):
+    """Las opciones de interpretación del Repaso del DEA no deben delatar la clave (Haladyna, Downing y Rodriguez, 2002,
+    https://doi.org/10.1207/S15324818AME1503_5): ni por matiz (atenuadores en unas opciones y no en otras) ni por longitud."""
+
+    ATENUADORES = re.compile(r"probablemente|en principio|aproximadamente|en parte\b|en general|es probable|con toda probabilidad|quizá|tal vez", re.I)
+
+    def test_sin_pistas_de_matiz_ni_de_longitud(self):
+        dea = (ROOT / "dea/dea.js").read_text(encoding="utf-8")
+        bloques = re.findall(r"var malas = barajar\(\[(.*?)\]\)\.slice\(0, 2\);.*?\{ nodo: '([^']*)', bien: true \}", dea, re.S)
+        self.assertEqual(len(bloques), 4, "se esperaban cuatro generadores de interpretación")
+        for malas, clave in bloques:
+            distractores = re.findall(r"'([^']*)'", malas)
+            for texto in distractores + [clave]:
+                self.assertIsNone(self.ATENUADORES.search(texto), f"atenuador en «{texto}»")
+            self.assertLessEqual(len(clave), max(len(d) for d in distractores) + 5,
+                                 f"la clave «{clave}» es claramente más larga que sus distractores")

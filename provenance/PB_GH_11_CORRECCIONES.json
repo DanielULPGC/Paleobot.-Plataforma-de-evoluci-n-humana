@@ -3339,6 +3339,19 @@
       "evidence": "Playwright: elementFromPoint en el centro de cada marcador",
       "impact": "Solo el orden de dibujo; datos y posiciones sin cambios",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "07541e6e9f4fd252bdf1e2d88221d5348a7846bb27f3d03e5159f1cfcd99ff1b",
+      "previous_snapshot": "docs/historial/PB_GH_11zze/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "54796615b74494ac09225efd025e289fbc25fccbf2c1e289cca68954dc1b76c9",
+      "change": "Marcadores que se solapan en el Rift oriental apartados lo justo, con línea discontinua hasta su punto real; nota de posiciones ampliada",
+      "reason": "Tercera verificación independiente (Datador, 10-12-2026, 2-10): el centro de Turkana abría Nakali y el de Nakali abría Tugen",
+      "evidence": "Playwright a 1366 px: los 24 marcadores reciben el clic en su centro y conservan al menos el 60 % de su superficie pulsable",
+      "impact": "Solo la posición dibujada de los marcadores solapados; datos sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

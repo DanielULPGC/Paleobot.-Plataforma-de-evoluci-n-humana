@@ -277,7 +277,7 @@
     var area = el('textarea', { id: idA, rows: '4', 'aria-describedby': idA + '-ayuda' });
     area.value = notas[clave] || '';
     var impresa = el('div', { clase: 'nota-impresa', 'aria-hidden': 'true', texto: area.value });
-    var ayuda = el('p', { id: idA + '-ayuda', clase: 'resumen', texto: 'Escriba primero su respuesta (al menos unas palabras); después podrá compararla con una respuesta modelo. Se guarda con sus notas, solo en este dispositivo.' });
+    var ayuda = el('p', { id: idA + '-ayuda', clase: 'resumen', texto: 'Escriba primero su respuesta, de una o dos frases (al menos 30 caracteres); después podrá compararla con una respuesta modelo. Se guarda con sus notas, solo en este dispositivo.' });
     var boton = el('button', { type: 'button', texto: 'Ver respuesta modelo' });
     var modelo = el('div', { clase: 'abierta-modelo', tabindex: '-1' });
     modelo.innerHTML = '<strong>Respuesta modelo.</strong> ' + datos[1];
@@ -361,9 +361,10 @@
      Cada sesión enlaza con la guía de estudio del bloque del recorrido que trabaja (tareas, preguntas con
      retroalimentación e idea clave) y termina con una pregunta abierta: la respuesta modelo se muestra después de
      escribir. Lo que se escribe se guarda como el resto de las notas, solo en este dispositivo. */
-  var GUIA_RECORRIDO = { 1: ['cronologia.html', 'Línea del tiempo'], 2: ['metodos.html', 'Métodos'], 3: ['parentesco.html', 'Parentesco'], 4: ['clima.html', 'Clima'], 5: ['territorio.html', 'Territorio'], 6: ['cronologia.html', 'Línea del tiempo'] };
+  // La sesión 6 (imágenes de los orígenes) no tiene un bloque equivalente en el recorrido: no lleva enlace a una guía.
+  var GUIA_RECORRIDO = { 1: ['territorio.html', 'Territorio'], 2: ['metodos.html', 'Métodos'], 3: ['cronologia.html', 'Línea del tiempo'], 4: ['clima.html', 'Clima'], 5: ['territorio.html', 'Territorio'] };
   var ABIERTAS = {
-    1: ['¿Por qué África es clave para estudiar los primeros homininos, y qué cautela conviene tener al afirmarlo?', 'Porque reúne el registro más antiguo: en el recurso, todas las especies de <i>Australopithecus</i>, <i>Kenyanthropus</i> y <i>Paranthropus</i> y los primeros <i>Homo</i>, anteriores a 2 millones de años, son africanos. La cautela: el mapa muestra dónde se han conservado y buscado los fósiles, no toda el área en que vivieron esas poblaciones; las condiciones de fosilización y la intensidad de la búsqueda también explican la concentración de hallazgos en el Rift oriental y en las cuevas sudafricanas.'],
+    1: ['¿Por qué África es clave para estudiar los primeros homininos, y qué cautela conviene tener al afirmarlo?', 'Porque reúne el registro más antiguo: en el recurso, todas las especies de <i>Australopithecus</i>, <i>Kenyanthropus</i> y <i>Paranthropus</i> y los <i>Homo</i> anteriores a 2 millones de años son africanos. La cautela: el mapa muestra dónde se han conservado y buscado los fósiles, no toda el área en que vivieron esas poblaciones; las condiciones de fosilización y la intensidad de la búsqueda también explican la concentración de hallazgos en el Rift oriental y en las cuevas sudafricanas.'],
     2: ['Elija una especie debatida y explique qué parte de su ficha es un dato y qué parte es una interpretación.', 'Una buena respuesta separa los datos (dónde se hallaron los fósiles, cuántos son, entre qué fechas se sitúan y con qué método) de las interpretaciones (a qué especie se atribuyen, qué lugar ocupan en el árbol, qué conducta se les supone). Ejemplo: de <i>Homo naledi</i> es un dato que sus restos proceden de la cámara de Dinaledi (Sudáfrica) y que se han datado entre 335 000 y 236 000 años; es una interpretación, muy discutida, que practicara enterramientos deliberados.'],
     3: ['Hacia hace 1,9 millones de años, ¿cuántas especies de homininos coincidían en África según el recurso, y qué consecuencia tiene para la idea de una «escalera» evolutiva?', 'Al menos siete: <i>Homo habilis</i>, <i>H. rudolfensis</i>, <i>H. ergaster</i>, <i>H. erectus</i>, <i>H. gautengensis</i>, <i>Paranthropus boisei</i> y <i>P. robustus</i>. Una escalera supone una sola especie en cada peldaño, que se transforma en la siguiente; el registro muestra varias ramas a la vez, que se solapan y en muchos casos se extinguen sin descendencia conocida. Por eso se habla de un árbol o de un arbusto. Coincidir en el tiempo, además, no prueba que se encontraran.'],
     4: ['¿Por qué decir que la variabilidad del clima «causó» la evolución humana va más allá de lo que muestra la evidencia?', 'Porque lo que se observa es una coincidencia en el tiempo entre fases de clima muy cambiante y la aparición de ciertas especies o rasgos. La hipótesis de la selección por variabilidad (Potts, 1998) propone un mecanismo plausible, pero las fechas de aparición tienen su propio margen de error y otros factores pudieron intervenir. Una correlación debe contrastarse; no demuestra por sí sola una causa.'],
@@ -1014,26 +1015,26 @@
     function () { // coincidencia en el tiempo: qué se sostiene
       var par = parDistinto(function (a, b) { return Math.min(a.desde, b.desde) - Math.max(a.hasta, b.hasta) >= 0.3; });
       if (!par) return null;
-      var malas = barajar(['Que convivieron, probablemente, en el mismo lugar', 'Que es probable que llegaran a encontrarse', 'Que una descendía, probablemente, de la otra']).slice(0, 2);
+      var malas = barajar(['Que convivieron en el mismo lugar', 'Que llegaron a encontrarse', 'Que una descendía de la otra']).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. Según este recurso, ', cursiva(par[0].n), ' y ', cursiva(par[1].n), ' coincidieron en el tiempo. ¿Qué afirmación se sostiene con esa evidencia?'],
-        opciones: barajar([{ nodo: 'Que sus intervalos de registro se solapan', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
+        opciones: barajar([{ nodo: 'Que sus intervalos se solapan', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
         explica: [cursiva(par[0].n), ': ' + intervalo(par[0]).toLowerCase() + '. ', cursiva(par[1].n), ': ' + intervalo(par[1]).toLowerCase() + '. Un solapamiento de intervalos no prueba convivencia, encuentro ni parentesco: para afirmarlo harían falta fósiles del mismo lugar y momento, o evidencia genética.'], ficha: par[0].id };
     },
     function () { // aparecer antes no es ser antepasada
       var par = parDistinto(function (a, b) { return Math.abs(a.desde - b.desde) >= 0.5; });
       if (!par) return null;
       var vieja = par[0].desde > par[1].desde ? par[0] : par[1], otra = vieja === par[0] ? par[1] : par[0];
-      var malas = barajar(['Que la primera es, probablemente, antepasada de la segunda', 'Que la segunda es una forma más «evolucionada» que la primera', 'Que ambas forman, en principio, una misma línea sucesiva']).slice(0, 2);
+      var malas = barajar(['Que la primera es antepasada de la segunda', 'Que la segunda está más «evolucionada»', 'Que ambas forman una misma línea sucesiva']).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. ', cursiva(vieja.n), ' aparece antes que ', cursiva(otra.n), ' en el registro fósil. ¿Qué afirmación se sostiene con esa evidencia?'],
-        opciones: barajar([{ nodo: 'Que sus fósiles conocidos son más antiguos que los de la segunda', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
+        opciones: barajar([{ nodo: 'Que sus fósiles conocidos son más antiguos', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
         explica: ['El orden de aparición en el registro no establece ascendencia: dos especies pueden ser ramas contemporáneas o parientes lejanas. Y ser más reciente no equivale a ser más «avanzada»: la evolución no tiene dirección ni meta.'], ficha: vieja.id };
     },
     function () { // último registro no es fecha de extinción
       var cand = africanos.filter(function (t) { return t.hasta > 0.05 && t.desde !== t.hasta; });
       if (!cand.length) return null;
       var t = cand[azar(cand.length)];
-      var malas = barajar(['Que se extinguió, aproximadamente, en esa fecha', 'Que se extinguió, probablemente, por competencia', 'Que su linaje terminó, en principio, sin descendencia']).slice(0, 2);
-      return { objetivo: 'saber', texto: ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. ¿Qué puede concluirse?'],
+      var malas = barajar(['Que se extinguió exactamente en esa fecha', 'Que se extinguió por competir con otra especie', 'Que su linaje terminó sin dejar descendencia']).slice(0, 2);
+      return { objetivo: 'interpretar', texto: ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. ¿Qué puede concluirse?'],
         opciones: barajar([{ nodo: 'Que no se conocen fósiles suyos más recientes', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
         explica: ['El último fósil conocido es un límite, no una fecha de extinción: la ausencia de registro no es registro de ausencia. Las causas de una extinción exigen evidencia adicional.'], ficha: t.id };
     },
@@ -1041,9 +1042,9 @@
       var cand = africanos.filter(function (t) { return t.debatido; });
       if (!cand.length) return null;
       var t = cand[azar(cand.length)];
-      var malas = barajar(['Que, probablemente, no llegó a existir', 'Que sus fósiles se consideran, en parte, falsos', 'Que tiene, en general, poco interés científico']).slice(0, 2);
-      return { objetivo: 'saber', texto: ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. ¿Qué significa?'],
-        opciones: barajar([{ nodo: 'Que su validez o su posición en el árbol se discuten', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
+      var malas = barajar(['Que se ha demostrado que no existió', 'Que sus fósiles se consideran falsos', 'Que carece de interés científico']).slice(0, 2);
+      return { objetivo: 'interpretar', texto: ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. ¿Qué significa?'],
+        opciones: barajar([{ nodo: 'Que su validez o su lugar se discuten', bien: true }].concat(malas.map(function (m) { return { nodo: m, bien: false }; }))),
         explica: [t.nota ? t.nota + ' ' : '', '«Debatida» no equivale a «falsa»: indica que la evidencia admite más de una interpretación.'], ficha: t.id };
     }
   ];
