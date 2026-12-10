@@ -357,3 +357,7 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .region.pb-resalta circle { stroke: var(--foco); stroke-width: 3px; }
 @media (prefers-reduced-motion: no-preference) { .region.pb-resalta circle { transition: stroke-width .2s; } }
 .pb-compruebe-t, .pb-guia { scroll-margin-top: calc(var(--pb-alto-barra, 0px) + 16px); }
+
+/* 10-12-2026 · Tipografía de lectura más grande (petición de la titular). Los pies de imagen y las fuentes son texto que
+   se lee, no rótulos: pasan de --t-xs (15 px) a --t-s (17 px). */
+:root.pb-recorrido figcaption, :root.pb-recorrido .fuentes, :root.pb-recorrido .pie { font-size: var(--t-s); }
