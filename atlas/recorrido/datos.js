@@ -533,8 +533,8 @@
       pregunta: '¿Cuántos años tiene?',
       como: 'Ciertos isótopos radiactivos se desintegran a un ritmo constante y conocido. Midiendo la proporción entre el isótopo original y el resultante se estima el tiempo transcurrido. En paleoantropología, los métodos de potasio-argón (K-Ar) y argón-argón (40Ar/39Ar) datan los minerales de las rocas volcánicas que envuelven los yacimientos del Rift.',
       aporta: 'Un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes, condición sin la cual no hay línea del tiempo posible.',
-      limita: 'Requiere materiales datables, como niveles volcánicos, próximos al fósil; cada método tiene un rango de aplicación y un margen de error, y fecha la roca asociada, no directamente el hueso.',
-      fuentes: ['deinoRenneSwisher1998', 'woldegabriel2009']
+      limita: 'Requiere materiales datables, como niveles volcánicos, próximos al fósil; cada método tiene un rango de aplicación y un margen de error. El potasio-argón y el argón-argón fechan la roca volcánica asociada, no directamente el hueso; otros métodos pueden fechar dientes o huesos, como la serie del uranio o la resonancia de espín electrónico (ESR), que no mide una proporción de isótopos, sino la radiación natural acumulada.',
+      fuentes: ['deinoRenneSwisher1998', 'woldegabriel2009', 'dirks2017']
     },
     {
       id: 'tafonomia',

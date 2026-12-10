@@ -1,0 +1,358 @@
+@import url("../../assets/paleobot-estrato.css"); /* Identidad «Estrato» (02-12-2026): fuentes de titular y de dato. */
+html,body { max-width:100%; overflow-x:hidden; }
+/* PB-GH-10 · Recorrido sobre el sistema base «Azul profundo y arena» (../../assets/paleobot-base.css).
+   La hoja base aporta Lexend local, escala tipográfica, espaciado, radios, foco y la etiqueta .pb-etiqueta.
+   Aquí solo se redefinen los COLORES del modo oscuro propio del recorrido (ahora la pizarra del sistema: fondo #1c261d, tinta clara, terracota claro como acento)
+   y unos alias de escala. Contrastes medidos (WCAG 2.x): texto ≥ 4,5:1; contornos de control y foco ≥ 3:1.
+   :root.pb-recorrido pesa (0,2,0) y se carga después de la base: gana también a su modo oscuro por prefers-color-scheme.
+   En impresión no se aplica (solo @media screen) y rigen los tokens de impresión de la base. */
+@media screen {
+  :root.pb-recorrido {
+    /* Subtema oscuro del sistema (docs/diseno/SISTEMA.md), verde profundo desde la opción A del 02-12-2026: mismos valores que el oscuro de ../../assets/paleobot-base.css
+       y que la barra de trabajo del atlas. Sustituye al petróleo y al oro propios del recorrido (23-11-2026). */
+    --papel: #1c261d;
+    --superficie: #243026;
+    --hundido: #2b382c;
+    --tinta: #eae6da;          /* 14,7:1 sobre papel; 13,1:1 sobre superficie */
+    --tinta-2: #c3cbbf;        /* 9,4:1 / 8,3:1 */
+    --tinta-3: #a6b0a2;        /* pies, créditos */
+    --acento: #a8c79a;         /* verde salvia «Estrato» (06-12-2026) */
+    --acento-fuerte: #c8dfbd;  /* hover */
+    --sobre-acento: #1c261d;   /* 8,8:1 sobre el acento */
+    --acento-suave: #2a3a2b;   /* cajas de aviso */
+    --debatida: #f4d27a;       /* etiqueta de incertidumbre */
+    --debatida-fondo: #3a3220;
+    --bien: #8fd19e;
+    --mal: #ff9d8f;
+    --borde: #3b4a3c;          /* solo separadores decorativos */
+    --borde-control: #869484;  /* contorno de controles */
+    --foco: #f2b04a;           /* anillo de foco */
+    --sombra-flotante: 0 4px 16px rgba(0, 0, 0, .5);
+    color-scheme: dark;
+  }
+}
+/* Alias de escala (todos son pasos de la base, salvo un único tamaño «display» para los héroes) */
+:root.pb-recorrido {
+  --margen: var(--e-4);           /* margen lateral de página: 16 px en teléfono */
+  --t-h1: var(--t-2xl);           /* título de página: igual que DEA */
+  --t-h2-portada: var(--t-xl);
+  --t-lema: var(--t-l);
+  --t-entrada: var(--t-m);
+  --t-display: var(--t-2xl);      /* en teléfono el título de la portada es un h1 más: «paleoantropología» en Lexend no cabe mayor */
+}
+@media (min-width: 48rem) {
+  :root.pb-recorrido {
+    --margen: var(--e-5);
+    --t-h1: var(--t-3xl);
+    --t-h2-portada: var(--t-2xl);
+    --t-lema: var(--t-xl);
+    --t-entrada: var(--t-l);
+    --t-display: 3.5rem;          /* tamaño «display» 1 (56 px): portada y póster de la introducción */
+  }
+}
+@media (min-width: 80rem) {
+  :root.pb-recorrido { --t-display: 4.5rem; } /* tamaño «display» 2 (72 px), solo en pantallas anchas */
+}
+.pb-recorrido body { font-size: var(--t-m); line-height: var(--il-cuerpo); }
+.pb-recorrido :is(h1, h2, h3) { font-family: var(--f-display); font-weight: 600; line-height: var(--il-titulo); letter-spacing: 0; overflow-wrap: break-word; }
+.pb-recorrido :is(.btn, .volver, .barra nav a, .barra .marca, .pb-lab-link, .k, .kicker, .num, .ir) { font-family: var(--f-titulo); }
+/* La barra superior: fondo plano (sin vidrio esmerilado) */
+.pb-recorrido .barra { background: var(--papel); backdrop-filter: none; }
+
+/* PB-GH-10 · Enlace al atlas completo: estilo secundario (borde de acento, sin sombra).
+   Bajo 900 px va al final de la página, en el flujo, y no tapa nada;
+   desde 900 px queda pequeño y fijo en la esquina, con reserva para que no tape el foco. */
+.pb-lab-nav { margin:var(--e-6) var(--margen) var(--e-5); }
+.pb-lab-link {
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  min-height:var(--control);
+  padding:var(--e-2) var(--e-4);
+  border:1px solid var(--acento);
+  border-radius:var(--r-control);
+  background:var(--papel);
+  color:var(--acento);
+  font-family:var(--f-titulo);
+  font-weight:600;
+  font-size:var(--t-s);
+  line-height:1.2;
+  text-decoration:none;
+}
+.pb-lab-link:hover { background:var(--superficie); color:var(--acento-fuerte); }
+.pb-lab-link span:last-child { font-size:var(--t-m); }
+/* Con la letra agrandada (ajuste del navegador o zoom de texto: clase .pb-letra-grande de integracion.js) el enlace
+   se queda en el flujo, al final, como en el teléfono: fijo y agrandado taparía el contenido. */
+@media(min-width:900px){
+  html:not(.pb-letra-grande) { scroll-padding-bottom:88px; }
+  html:not(.pb-letra-grande) body { padding-bottom:72px; }
+  html:not(.pb-letra-grande) .pb-lab-nav { margin:0; }
+  html:not(.pb-letra-grande) .pb-lab-link { position:fixed; right:16px; bottom:16px; z-index:1000; }
+}
+/* Foco visible y uniforme en todo el recorrido (anillo de foco del sistema sobre los fondos oscuros) */
+:where(a,button,summary,input,select,textarea,[tabindex]):focus-visible {
+  outline:var(--foco-ancho) solid var(--foco);
+  outline-offset:var(--foco-desfase);
+}
+/* PB-GH-10 · Foco de los nodos SVG (parentesco y territorio): contorno del propio nodo con el color de foco (en píxeles
+   de pantalla, no en unidades del gráfico, para que no adelgace cuando el gráfico se reduce en el teléfono), distinto
+   del blanco de «elegido» y «destacado». Mientras un nodo tiene el foco, los rótulos de los demás se atenúan para que
+   ninguno tape su indicador (en territorio algunos rótulos se superponen a marcadores vecinos). */
+svg g.region:focus-visible .punto { stroke:var(--foco); stroke-width:4px; vector-effect:non-scaling-stroke; }
+/* En parentesco el trazo del disco codifica «debatida» (discontinuo): se conserva y el foco es un halo continuo alrededor. */
+svg g.nodo:focus-visible .disco { filter:drop-shadow(3px 0 0 var(--foco)) drop-shadow(-3px 0 0 var(--foco)) drop-shadow(0 3px 0 var(--foco)) drop-shadow(0 -3px 0 var(--foco)); }
+svg g.region:focus-visible .aro { opacity:1; stroke:var(--foco); stroke-width:3px; vector-effect:non-scaling-stroke; }
+svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlbl,text) { opacity:.3; }
+
+@media(max-width:720px){
+  .barra {
+    flex-wrap:wrap !important;
+    align-items:center !important;
+    padding:var(--e-2) var(--margen) !important;
+  }
+  /* En teléfono la barra no es fija (no resta pantalla al contenido) y el nombre de la vista cabe junto a «Volver» */
+  .barra { position:static !important; }
+  /* Fila 21: todo control de la barra con 44 px de alto en el teléfono (p. ej. «Ver la introducción» de atlas.html). */
+  .barra .intro-link { display:inline-flex; align-items:center; min-height:var(--control); }
+  .barra .marca {
+    flex:1 1 0;
+    text-align:right;
+    font-size:var(--t-xs) !important;
+    min-width:0;
+    line-height:1.3;
+  }
+  .barra nav a {
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+  }
+  /* Los enlaces pasan a la línea siguiente en vez de cortarse por la derecha («Ver la introducción») */
+  .barra nav,
+  .barra nav[style] {
+    order:3;
+    width:100%;
+    display:flex !important;
+    flex-wrap:wrap;
+    gap:0 var(--e-4) !important;
+    font-size:var(--t-s);
+    padding-top:var(--e-1);
+  }
+  .grafico,.lienzo,.envoltorio,.tabla-sec {
+    min-width:0;
+    max-width:100%;
+  }
+  /* Tabla ancha: solo la tabla se desplaza en horizontal, y se nota. La primera columna queda fija,
+     el borde derecho se marca con trazo discontinuo y un aviso lo dice. */
+  .pb-tabla-desplazable {
+    overflow-x:auto;
+  }
+  .pb-tabla-desplazable:has(th:nth-child(4)) {
+    border-right:2px dashed var(--borde-control); /* la tabla de cuatro columnas sigue fuera del recuadro */
+  }
+  .pb-tabla-desplazable table:has(th:nth-child(4)) {
+    min-width:50rem; /* tabla de cuatro columnas: filas más bajas, la columna de fuentes no queda estrujada */
+  }
+  .pb-tabla-desplazable :is(th,td):first-child {
+    position:sticky;
+    left:0;
+    background:var(--papel);
+    box-shadow:1px 0 0 var(--borde);
+  }
+  .tabla-sec .pb-desliza { display:block; }
+  .lienzo svg {
+    max-width:100%;
+  }
+}
+
+/* PB-GH-10 · Movimiento reducido: sin desplazamiento suave */
+@media (prefers-reduced-motion:reduce){
+  html { scroll-behavior:auto !important; }
+}
+
+/* PB-GH-10 · Impresión: papel blanco, tinta negra, sin el enlace fijo ni la navegación */
+@media print{
+  :root {
+    --fondo:#fff; --fondo-alt:#fff; --letterbox:#fff;
+    --tinta:#000; --tinta-suave:#222; --acento:#a8781c;
+  }
+  /* Las páginas fijan muchos colores claros en bruto (rgba sobre fondo oscuro): en papel, toda la tinta en negro.
+     El acento queda como tono medio para fondos, bordes y trazos (texto negro encima: 5,4:1). */
+  *, *::before, *::after { color:#000 !important; }
+  html, body { background:#fff !important; color:#000 !important; }
+  body { padding-bottom:0 !important; }
+  .pb-lab-nav, .barra nav, .salto { display:none !important; }
+  a { color:#000 !important; text-decoration:underline; }
+  * { box-shadow:none !important; text-shadow:none !important; }
+  /* Con la tinta forzada a negro, ningún control puede conservar un relleno oscuro o de acento (B1: «Explorar el atlas»). */
+  .btn-primario, .btn { background:#fff !important; border:1px solid #000 !important; }
+  /* Mismo caso en el pie de crédito de la introducción (fondo casi negro) y en los rótulos SVG claros (ejes, rangos):
+     si el navegador imprime los fondos, la tinta negra no puede quedar sobre oscuro ni un rótulo claro sobre blanco. */
+  .pie { background:#fff !important; }
+  svg text { fill:#000 !important; }
+}
+
+/* PB-GH-10 · Aviso de tabla desplazable (solo en pantallas estrechas) */
+.pb-desliza { display:none; font-size:var(--t-xs); color:var(--tinta-2); margin:0 0 var(--e-2); }
+
+/* PB-GH-10 · Acceso a la alternativa textual, junto al gráfico (fila 22: en teléfono los objetivos del gráfico son pequeños) */
+.pb-alternativa { margin:0 0 var(--e-4); font-size:var(--t-s); color:var(--tinta-2); }
+.pb-alternativa a { display:inline-flex; align-items:center; min-height:var(--control-min); font-weight:600; color:var(--acento); }
+
+/* PB-GH-10 · Etiqueta de incertidumbre del sistema (variante oscura por tokens) junto al texto que la explica */
+.pb-recorrido .pb-etiqueta { margin-right:var(--e-2); vertical-align:.1em; }
+
+/* Identidad «Estrato» (02-12-2026): nombres de especie en serif cursiva y marca en serif, como en la portada. */
+.pb-recorrido :is(h1, h2, h3) { letter-spacing: -.005em; }
+.pb-recorrido .barra .marca { font-family: var(--f-display); }
+.pb-recorrido i { font-family: var(--f-display); }
+
+/* =====================================================================================================
+   Navegación común del recorrido (06-12-2026; integracion.js). Decisión de la titular: «Hay que mejorar los
+   recorridos. Ahora son un poco caóticos. Añadir un botón de regreso».
+   Barra: «Volver» · «Bloque n de 5 · página» · «Índice» y «Atlas completo». Debajo, tira de los cinco bloques (y vistas
+   del bloque 01); al final de cada página, «Anterior / Siguiente». Los enlaces de la barra anteriores (distintos en cada página) quedan ocultos.
+   ===================================================================================================== */
+.barra.pb-barra-comun { flex-wrap: wrap; row-gap: .5rem; }
+.barra.pb-barra-comun > nav:not(.pb-barra-dcha), .barra.pb-barra-comun > .intro-link { display: none !important; }
+.barra.pb-barra-comun .marca { flex: 1 1 auto; text-align: center; min-width: 0; }
+.barra .pb-paso { font-family: var(--f-titulo, inherit); font-weight: 600; color: var(--acento); letter-spacing: .02em; }
+.pb-barra-dcha { display: flex; gap: .5rem; align-items: center; }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace {
+  display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px;
+  border: 1px solid var(--borde-control, var(--borde)); color: var(--tinta); text-decoration: none; font-weight: 600; font-size: var(--t-s, .95rem);
+}
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace:hover { border-color: var(--acento); color: var(--acento); }
+.pb-barra-enlace:focus-visible, .pb-paso-enlace:focus-visible, .pb-pager a:focus-visible, .pb-volver-flotante:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas { background: var(--acento); border-color: var(--acento); color: var(--papel, #1c261d); }
+.barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas:hover { color: var(--papel, #1c261d); filter: brightness(1.08); }
+.volver.pb-volver { border-radius: 999px; }
+
+/* Tira de pasos */
+.pb-pasos { position: sticky; top: var(--pb-alto-barra, 4.25rem); z-index: 19; background: var(--papel); border-bottom: 1px solid var(--borde); padding: .5rem var(--margen, 1rem); overflow-x: auto; }
+.pb-pasos ol { list-style: none; margin: 0 auto; padding: 0; display: flex; gap: .25rem; max-width: 1150px; }
+.pb-pasos ol > li { flex: 1 1 0; min-width: 6.5rem; }
+.pb-paso-enlace {
+  display: flex; align-items: center; gap: .5rem; min-height: 2.5rem; padding: .25rem .5rem; border-radius: 10px;
+  color: var(--tinta-suave, var(--tinta)); text-decoration: none; font-size: var(--t-s, .95rem); font-weight: 500;
+  border-bottom: 3px solid var(--borde);
+}
+.pb-paso-enlace:hover { color: var(--tinta); border-bottom-color: var(--acento); }
+.pb-paso-num { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; flex: none; border-radius: 999px; border: 1px solid var(--borde-control, var(--borde)); font-weight: 600; font-size: .85rem; }
+.pb-pasos li.es-hecho .pb-paso-enlace { border-bottom-color: color-mix(in srgb, var(--acento) 55%, transparent); }
+.pb-pasos li.es-actual .pb-paso-enlace { color: var(--tinta); font-weight: 700; border-bottom-color: var(--acento); }
+.pb-pasos li.es-actual .pb-paso-num { background: var(--acento); border-color: var(--acento); color: var(--papel, #1c261d); }
+
+/* Vistas del bloque 01 */
+.pb-subvistas { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; max-width: 1150px; margin: .5rem auto 0; padding: 0; }
+.pb-subvista { display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 .85rem; border-radius: 999px; font-size: var(--t-s, .95rem); color: var(--tinta-suave, var(--tinta)); text-decoration: none; border: 1px solid var(--borde); }
+.pb-subvista:hover { color: var(--tinta); border-color: var(--acento); }
+.pb-subvista[aria-current="page"] { color: var(--tinta); font-weight: 700; border-color: var(--acento); background: color-mix(in srgb, var(--acento) 16%, transparent); }
+.pb-subvista:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
+
+/* Anterior / siguiente */
+.pb-pager { max-width: 1150px; margin: 3rem auto 2rem; padding: 0 var(--margen, 1rem); display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.pb-pager a {
+  display: grid; gap: .15rem; padding: 1rem 1.25rem; border-radius: 14px; border: 1px solid var(--borde-control, var(--borde));
+  color: var(--tinta); text-decoration: none; min-height: 4.5rem; align-content: center;
+}
+.pb-pager a:hover { border-color: var(--acento); }
+.pb-pager .pb-pager-sig { text-align: right; }
+.pb-pager-rotulo { font-size: var(--t-xs, .85rem); letter-spacing: .12em; text-transform: uppercase; color: var(--tinta-suave, var(--tinta)); }
+.pb-pager-titulo { font-family: var(--f-display, inherit); font-size: 1.25rem; font-weight: 600; }
+.pb-pager-ant .pb-pager-titulo::before { content: "← "; }
+.pb-pager-sig .pb-pager-titulo::after { content: " →"; }
+
+/* Portada del recorrido: «Volver» fijo arriba a la izquierda. */
+.pb-volver-flotante {
+  position: fixed; top: calc(1rem + env(safe-area-inset-top, 0px)); left: calc(1rem + env(safe-area-inset-left, 0px)); z-index: 30;
+  display: inline-flex; align-items: center; gap: .4rem; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--papel, #1c261d) 80%, transparent); border: 1px solid var(--borde-control, rgba(255,255,255,.35));
+  color: var(--tinta, #fff); text-decoration: none; font-weight: 600; backdrop-filter: blur(6px);
+}
+.pb-volver-flotante svg, .volver.pb-volver svg { width: 18px; height: 18px; }
+
+@media (max-width: 47.99rem) {
+  .barra.pb-barra-comun { padding-block: .6rem; }
+  .barra.pb-barra-comun .volver { order: 1; }
+  .barra.pb-barra-comun .pb-barra-dcha { order: 2; margin-left: auto; }
+  .barra.pb-barra-comun .marca { order: 3; flex-basis: 100%; text-align: left; font-size: .9rem; }
+  .barra.pb-barra-comun .volver, .barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace { min-height: 2.75rem; }
+  .pb-barra-dcha { gap: .35rem; }
+  .barra.pb-barra-comun { column-gap: .35rem; }
+  .barra.pb-barra-comun .volver { padding: 0 .75rem; font-size: .95rem; }
+  .barra.pb-barra-comun .pb-barra-dcha .pb-barra-enlace { padding: 0 .7rem; font-size: .9rem; }
+  .pb-pasos { position: static; }
+  .pb-paso-txt { display: none; }
+  .pb-pasos li.es-actual .pb-paso-txt { display: inline; }
+  .pb-pasos ol > li { min-width: 2.5rem; flex: 0 0 auto; }
+  .pb-pasos ol > li.es-actual { flex: 1 0 auto; min-width: max-content; }
+  .pb-pager { grid-template-columns: 1fr; }
+  .pb-pager .pb-pager-sig { text-align: left; }
+}
+@media print { .pb-pasos, .pb-pager, .pb-barra-dcha, .pb-volver-flotante { display: none !important; } }
+/* Algunas páginas dan a «.barra nav» anchura completa; el bloque de accesos ocupa solo lo que necesita. */
+.barra.pb-barra-comun > .pb-barra-dcha { flex: 0 0 auto; width: auto; margin-left: auto; }
+
+/* 09-12-2026 · Guía de estudio de cada bloque (guia.js): pregunta guía, objetivos, tareas y comprobación.
+   Solo tokens del recorrido (contraste medido en la cabecera de esta hoja). */
+.pb-guia, .pb-compruebe { box-sizing: border-box; max-width: 72rem; margin: var(--e-5, 1.5rem) auto; padding: var(--e-5, 1.5rem);
+  margin-inline: max(var(--margen, 16px), calc((100% - 72rem) / 2)); background: var(--superficie); color: var(--tinta);
+  border: 1px solid var(--borde); border-left: 4px solid var(--acento); border-radius: var(--r-contenedor, 12px); }
+.pb-guia-cab { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; justify-content: space-between; }
+.pb-guia-k, .pb-idea-k { margin: 0; font-family: var(--f-titulo); font-size: var(--t-s, .875rem); letter-spacing: .06em; text-transform: uppercase; color: var(--acento); }
+.pb-guia-tiempo { margin: 0; font-size: var(--t-s, .875rem); color: var(--tinta-2); }
+.pb-guia-pregunta { margin: .5rem 0 1rem; font-family: var(--f-display); font-size: var(--t-l, 1.25rem); line-height: 1.3; text-wrap: balance; }
+.pb-guia-cols { display: grid; gap: 1rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.pb-guia-col { min-width: 0; }
+.pb-recorrido .pb-guia-h { margin: 0 0 .5rem; font-size: var(--t-m, 1rem); color: var(--tinta); }
+.pb-guia-obj { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.pb-guia-tag { display: inline-block; margin-right: .35rem; padding: .05rem .5rem; border-radius: 999px; font-size: var(--t-xs, .8rem);
+  font-family: var(--f-titulo); background: var(--acento-suave); color: var(--acento-fuerte); border: 1px solid var(--borde-control); }
+.pb-guia-tareas { margin: 0; padding-left: 1.4rem; display: grid; gap: .45rem; }
+.pb-guia a, .pb-compruebe a { color: var(--acento-fuerte); }
+.pb-guia-pie { margin: 1rem 0 0; font-size: var(--t-s, .875rem); color: var(--tinta-3); }
+.pb-guia-ficha { margin-inline: 0; max-width: none; }
+.pb-recorrido .pb-compruebe-t { margin: 0 0 .25rem; font-size: var(--t-xl, 1.5rem); }
+.pb-compruebe-intro { margin: 0 0 1rem; color: var(--tinta-2); }
+.pb-q { margin: 0 0 1.25rem; padding: 0; border: 0; min-width: 0; }
+.pb-q legend { padding: 0; margin-bottom: .6rem; font-weight: 600; line-height: 1.4; }
+.pb-q-n { color: var(--acento); font-family: var(--f-titulo); }
+.pb-q-op { display: flex; gap: .6rem; align-items: flex-start; margin: .35rem 0; padding: .6rem .75rem; border: 1px solid var(--borde-control);
+  border-radius: 8px; background: var(--hundido); cursor: pointer; line-height: 1.45; }
+.pb-q-op input { margin-top: .25rem; accent-color: var(--acento); flex: none; }
+.pb-q-op:hover { border-color: var(--acento); }
+.pb-q-op.es-bien { border-color: var(--bien); box-shadow: inset 4px 0 0 var(--bien); }
+.pb-q-op.es-mal { border-color: var(--mal); box-shadow: inset 4px 0 0 var(--mal); }
+.pb-q-fb { margin: .5rem 0 0; min-height: 1px; line-height: 1.45; }
+.pb-q-fb.bien { color: var(--bien); }
+.pb-q-fb.mal { color: var(--mal); }
+.pb-q-fb:empty { display: none; }
+.pb-abierta { margin: 0 0 1.25rem; display: grid; gap: .5rem; }
+.pb-abierta-enun { font-weight: 600; line-height: 1.4; }
+.pb-abierta textarea { width: 100%; box-sizing: border-box; font: inherit; color: var(--tinta); background: var(--hundido);
+  border: 1px solid var(--borde-control); border-radius: 8px; padding: .6rem .75rem; resize: vertical; }
+.pb-abierta-ayuda { margin: 0; font-size: var(--t-s, .875rem); color: var(--tinta-3); }
+.pb-abierta-btn { justify-self: start; font: inherit; font-family: var(--f-titulo); padding: .55rem 1rem; border-radius: 999px; cursor: pointer;
+  background: var(--acento); color: var(--sobre-acento); border: 1px solid var(--acento); min-height: 44px; }
+.pb-abierta-btn:disabled { background: transparent; color: var(--tinta-3); border-color: var(--borde-control); cursor: not-allowed; }
+.pb-abierta-modelo { padding: .75rem 1rem; border-radius: 8px; background: var(--acento-suave); line-height: 1.5; }
+.pb-abierta-nota { display: block; margin-top: .5rem; color: var(--tinta-2); font-size: var(--t-s, .875rem); }
+.pb-idea { margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: 8px; border: 1px dashed var(--acento); }
+.pb-idea-t { margin: .35rem 0 0; font-family: var(--f-display); font-size: var(--t-l, 1.2rem); line-height: 1.35; }
+.pb-aula-auto { display: grid; gap: .25rem; }
+@media print { .pb-abierta-btn, .pb-q-fb { display: none; } .pb-abierta-modelo { display: block !important; } }
+/* «Muéstremelo» (guia.js): ayudas visuales sobre la visualización. */
+.pb-mostrar { display: inline-flex; align-items: center; margin-left: .5rem; padding: .2rem .7rem; min-height: 32px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-family: var(--f-titulo); font-size: var(--t-s, .875rem); background: transparent; color: var(--acento-fuerte); border: 1px solid var(--acento); }
+.pb-mostrar[aria-pressed="true"] { background: var(--acento); color: var(--sobre-acento); }
+.pb-guia-vivo { margin: .75rem 0 0; color: var(--acento-fuerte); font-size: var(--t-s, .875rem); }
+.pb-guia-vivo:empty { display: none; }
+.pb-corte { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px solid var(--foco); pointer-events: none; z-index: 2; }
+.pb-corte[data-rotulo]::before { content: attr(data-rotulo); position: absolute; bottom: 100%; left: 4px; padding: 0 .3rem; border-radius: 4px;
+  font-size: var(--t-xs, .75rem); background: var(--foco); color: var(--papel); white-space: nowrap; }
+.barra-taxon.pb-atenua { opacity: .28; }
+.barra-taxon.pb-resalta { outline: 2px solid var(--foco); outline-offset: 1px; }
+.barra-taxon.pb-debatida { outline: 2px dashed var(--debatida); outline-offset: 2px; }
+.leyenda.pb-resalta { outline: 2px solid var(--foco); outline-offset: 6px; border-radius: 6px; }
+.region.pb-resalta circle { stroke: var(--foco); stroke-width: 3px; }
+@media (prefers-reduced-motion: no-preference) { .region.pb-resalta circle { transition: stroke-width .2s; } }

@@ -656,3 +656,10 @@ i { font-family: var(--f-display); }
 
 /* 06-12-2026 · Auditoría de mejora (M-9): en el teléfono, «· ULPGC» quedaba sola en la segunda línea del antetítulo. */
 .antetitulo { text-wrap: balance; }
+
+/* 10-12-2026 · Pregunta abierta por sesión y objetivos en la rúbrica (auditoría del 06-12, DI-3 y DI-4). */
+.sesion .abierta { max-width: var(--medida); display: grid; gap: var(--e-2); margin: var(--e-4) 0; padding: var(--e-3) var(--e-4); border: 1px solid var(--borde, currentColor); border-radius: var(--r-control); }
+.sesion .abierta textarea { width: 100%; box-sizing: border-box; font: inherit; }
+.sesion .abierta button { justify-self: start; }
+.sesion .abierta-modelo { padding: var(--e-3) var(--e-4); border-radius: var(--r-control); background: var(--hundido); }
+.objetivo-rubrica { display: block; margin-top: .2rem; font-weight: 400; font-size: var(--t-s); }
