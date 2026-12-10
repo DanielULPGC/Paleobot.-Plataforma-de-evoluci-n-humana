@@ -36,8 +36,8 @@
       "nombre": "Morotopithecus bishopi",
       "clado": "basales",
       "rangoMa": {
-        "desde": 20.6,
-        "hasta": 20
+        "desde": 21,
+        "hasta": 20.95
       },
       "region": "uganda",
       "regionNombre": "Moroto, Uganda",
@@ -45,13 +45,14 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "gebo1997",
       "fuentes": [
         "gebo1997",
-        "maclatchy2000"
+        "maclatchy2000",
+        "maclatchy2023"
       ],
-      "notasIncertidumbre": "Hominoideo del Mioceno temprano de Uganda. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.",
+      "notasIncertidumbre": "Hominoideo del Mioceno temprano de Uganda; los basaltos que cubren el yacimiento le dan una edad mínima de unos 21 Ma. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -82,7 +83,7 @@
       "nombre": "Pierolapithecus catalaunicus",
       "clado": "basales",
       "rangoMa": {
-        "desde": 12.5,
+        "desde": 12,
         "hasta": 11.9
       },
       "region": "cataluna",
@@ -91,11 +92,12 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "moyaSola2004",
       "fuentes": [
         "moyaSola2004",
-        "alba2012"
+        "alba2012",
+        "alba2017"
       ],
       "notasIncertidumbre": "Hominoideo del Mioceno medio de Cataluña con un mosaico de rasgos asociados a la locomoción ortógrada. Su relación con los grandes simios actuales es discutida.",
       "estadoMigracion": "piloto_compatible_no_runtime"
@@ -105,8 +107,8 @@
       "nombre": "Anoiapithecus brevirostris",
       "clado": "basales",
       "rangoMa": {
-        "desde": 11.9,
-        "hasta": 11.8
+        "desde": 12,
+        "hasta": 11.9
       },
       "region": "cataluna",
       "regionNombre": "Vallès-Penedès, Cataluña",
@@ -114,11 +116,12 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "moyaSola2009",
       "fuentes": [
         "moyaSola2009",
-        "alba2012"
+        "alba2012",
+        "alba2017"
       ],
       "notasIncertidumbre": "Hominoideo del Vallès-Penedès con rostro muy corto. Su interpretación filogenética y su valor como género diferenciado permanecen en discusión.",
       "estadoMigracion": "piloto_compatible_no_runtime"
@@ -351,8 +354,8 @@
       "nombre": "Paranthropus robustus",
       "clado": "paran",
       "rangoMa": {
-        "desde": 2,
-        "hasta": 1.2
+        "desde": 2.2,
+        "hasta": 1
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -360,7 +363,7 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016"
@@ -950,8 +953,8 @@
       "nombre": "Homo bodoensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.77,
-        "hasta": 0.13
+        "desde": 0.64,
+        "hasta": 0.3
       },
       "region": "africa",
       "regionNombre": "África (origen de H. sapiens)",
@@ -959,12 +962,14 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "roksandic2022",
       "fuentes": [
-        "roksandic2022"
+        "roksandic2022",
+        "clark1994",
+        "grun2020"
       ],
-      "notasIncertidumbre": "Propuesto en 2021 como especie del Pleistoceno medio de distribución panafricana, para sustituir usos problemáticos de H. heidelbergensis y H. rhodesiensis. Su validez es contestada.",
+      "notasIncertidumbre": "Propuesto en 2021 como especie del Pleistoceno medio de distribución panafricana, para sustituir usos problemáticos de H. heidelbergensis y H. rhodesiensis. Su validez es contestada. La barra va del holotipo, Bodo 1 (~640 ka), al cráneo de Kabwe (~299 ka), que sus autores incluyen en la especie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -1085,7 +1090,7 @@
       "clado": "homo",
       "rangoMa": {
         "desde": 0.2,
-        "hasta": 0.05
+        "hasta": 0.032
       },
       "region": "altai",
       "regionNombre": "Denisova y Asia interior",
@@ -1093,14 +1098,16 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-10",
       "fuentePrincipal": "krause2010",
       "fuentes": [
         "krause2010",
         "reich2010",
-        "chen2019"
+        "chen2019",
+        "douka2019",
+        "xia2024"
       ],
-      "notasIncertidumbre": "Linaje humano arcaico identificado inicialmente por ADN antiguo y ampliado mediante fósiles y paleoproteómica. No se presenta como una especie formal ni bajo el nombre no consensuado Homo denisova.",
+      "notasIncertidumbre": "Linaje humano arcaico identificado inicialmente por ADN antiguo y ampliado mediante fósiles y paleoproteómica. No se presenta como una especie formal ni bajo el nombre no consensuado Homo denisova. Su registro fósil publicado va de unos 200 ka (cueva de Denisova) a unos 32 ka (Baishiya).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

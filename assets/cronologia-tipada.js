@@ -202,7 +202,7 @@
    "tipo": "Estimación puntual"
   },
   "cepranensis": {
-   "dato": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
+   "dato": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (1σ; 40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
    "entidad": "espécimen",
    "fuentes": [
     {
@@ -255,7 +255,7 @@
    "metodo": "Cronoestratigrafía del loess-paleosuelo del lugar de hallazgo y luminiscencia pIRIR290 (267,7 ± 13,9 y 258,3 ± 14,2 ka), que sitúa el cráneo al final de L3 (MIS 8); edad inferida del espécimen, no duración de «Homo daliensis»",
    "orientativo": "",
    "relacion": "indirecta",
-   "tipo": "Estimación puntual"
+   "tipo": "Ventana publicada"
   },
   "denisova": {
    "dato": "Linaje denisovano: sin duración única. Registro fósil publicado discontinuo de ca. 200 a 32 ka (cueva de Denisova, desde unos 195 ka; Baishiya, costilla de unos 48-32 ka; Harbin, al menos 146 ka), que no equivale a la duración del linaje",
@@ -288,7 +288,7 @@
    ],
    "incierta": true,
    "metodo": "Evidencia genómica, fósil y contextual heterogénea; no se infiere un rango a partir de un solo espécimen",
-   "orientativo": "de 200 a 50 ka",
+   "orientativo": "de 200 a 32 ka",
    "relacion": "mixta",
    "tipo": "Sin estimación única"
   },
@@ -526,7 +526,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "40Ar/39Ar y marco estratigráfico del Upper Herto Member: Clark et al. publicaron 160-154 ka; Faupl et al. cuestionaron el límite joven de 154 ± 7 ka, que descansa en una correlación tefroquímica, y Vidal et al. (2022) mantienen ~160-155 ka. Ventana publicada y discutida, no duración de H. sapiens idaltu",
+   "metodo": "40Ar/39Ar y marco estratigráfico del Upper Herto Member: Clark et al. publicaron 160-154 ka; Faupl et al. cuestionaron el límite joven de 154 ± 7 ka, que descansa en una correlación tefroquímica, y Vidal et al. (2022) recogen ~160-155 ka como estimación previa, pendiente de confirmar. Ventana publicada y discutida, no duración de H. sapiens idaltu",
    "orientativo": "",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
@@ -646,7 +646,7 @@
    "entidad": "taxón",
    "fuentes": [
     {
-     "cita": "MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380, eabq2835.",
+     "cita": "MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380(6641), eabq2835.",
      "doi": "10.1126/science.abq2835"
     },
     {
@@ -812,7 +812,7 @@
      "doi": "10.1073/pnas.2210627119"
     },
     {
-     "cita": "Martin, J. M., Morris-Obst, L., Leece, A. B., Baker, S., Herries, A. I. R., y Strait, D. S. (2025). The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus. American Journal of Physical Anthropology.",
+     "cita": "Martin, J. M., Morris-Obst, L., Leece, A. B., Baker, S., Herries, A. I. R., y Strait, D. S. (2025). The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus. American Journal of Biological Anthropology, 188(4), e70177.",
      "doi": "10.1002/ajpa.70177"
     }
    ],
@@ -869,7 +869,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "Datación cosmogénica 26Al/10Be por enterramiento (simple e isócrona) de los Members 1 y 3 de Swartkrans, que contienen fósiles asignados a P. robustus; envolvente del registro local sin inferir ocupación continua",
+   "metodo": "Datación cosmogénica 26Al/10Be por enterramiento (simple e isócrona) de los miembros 1 y 3 de Swartkrans, que contienen fósiles asignados a P. robustus; envolvente del registro local sin inferir ocupación continua",
    "orientativo": "",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
@@ -879,12 +879,12 @@
    "entidad": "espécimen",
    "fuentes": [
     {
-     "cita": "Joordens, J. C. A., et al. (2013). Improved age control on early Homo fossils from the upper Burgi Member at Koobi Fora, Kenya. Journal of Human Evolution, 65, 731-745.",
+     "cita": "Joordens, J. C. A., et al. (2013). Improved age control on early Homo fossils from the upper Burgi Member at Koobi Fora, Kenya. Journal of Human Evolution, 65(6), 731-745.",
      "doi": "10.1016/j.jhevol.2013.09.002"
     }
    ],
    "incierta": false,
-   "metodo": "Extrapolación de la tasa de acumulación sedimentaria desde la base del subcrón Olduvai hasta la posición de KNM-ER 1470 (magnetoestratigrafía y estratigrafía isotópica de Sr; toba KBS con 40Ar/39Ar de calibración astronómica); fecha contextual del holotipo, no duración de H. rudolfensis",
+   "metodo": "Extrapolación de la tasa de acumulación sedimentaria desde la base del subcrón Olduvai hasta la posición de KNM-ER 1470, con una tasa de 23,0 cm/ka (magnetoestratigrafía y estratigrafía isotópica de Sr); fecha contextual del holotipo, no duración de H. rudolfensis",
    "orientativo": "",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"

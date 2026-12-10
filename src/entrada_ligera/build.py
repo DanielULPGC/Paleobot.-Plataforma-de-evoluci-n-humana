@@ -100,7 +100,7 @@ def chronology_type(entry: dict) -> str:
 # orientativo que usan el atlas y el recorrido (atlas/recorrido/datos.js, en Ma). La construcción es aislada y no lee
 # datos.js: los valores se copian aquí y tests/test_coherencia_y_trato.py comprueba que coinciden con datos.js.
 INTERVALOS_ORIENTATIVOS = {
-    "denisova": (0.2, 0.05),
+    "denisova": (0.2, 0.032),
     "proconsul": (23, 14),
     "graecopithecus": (7.24, 7.18),
     "africanus": (3.6, 2),
@@ -162,7 +162,7 @@ FUENTES_CRONOLOGIA = {
     "herries2020": {"cita": "Herries, A. I. R., et al. (2020). Contemporaneity of Australopithecus, Paranthropus, and early Homo erectus in South Africa. Science, 368(6486), eaaw7293.", "doi": "10.1126/science.aaw7293"},
     "higham2014": {"cita": "Higham, T., et al. (2014). The timing and spatiotemporal patterning of Neanderthal disappearance. Nature, 512, 306-309.", "doi": "10.1038/nature13621"},
     "hublin2017": {"cita": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546(7657), 289-292.", "doi": "10.1038/nature22336"},
-    "joordens2013": {"cita": "Joordens, J. C. A., et al. (2013). Improved age control on early Homo fossils from the upper Burgi Member at Koobi Fora, Kenya. Journal of Human Evolution, 65, 731-745.", "doi": "10.1016/j.jhevol.2013.09.002"},
+    "joordens2013": {"cita": "Joordens, J. C. A., et al. (2013). Improved age control on early Homo fossils from the upper Burgi Member at Koobi Fora, Kenya. Journal of Human Evolution, 65(6), 731-745.", "doi": "10.1016/j.jhevol.2013.09.002"},
     "katoh2016": {"cita": "Katoh, S., et al. (2016). New geological and palaeontological age constraint for the gorilla-human lineage split. Nature, 530, 215-218.", "doi": "10.1038/nature16510"},
     "kramers_dirks2017": {"cita": "Kramers, J. D., y Dirks, P. H. G. M. (2017). The age of fossil StW573 ('Little Foot'): An alternative interpretation of 26Al/10Be burial data. South African Journal of Science, 113(3/4).", "doi": "10.17159/sajs.2017/20160085"},
     "kuman2021": {"cita": "Kuman, K., Granger, D. E., Gibbon, R. J., et al. (2021). A new absolute date from Swartkrans Cave for the oldest occurrences of Paranthropus robustus and Oldowan stone tools in South Africa. Journal of Human Evolution, 156, 103000."},
@@ -171,9 +171,9 @@ FUENTES_CRONOLOGIA = {
     "leakey1995": {"cita": "Leakey, M. G., Feibel, C. S., McDougall, I., y Walker, A. (1995). New four-million-year-old hominid species from Kanapoi and Allia Bay, Kenya. Nature, 376, 565-571.", "doi": "10.1038/376565a0"},
     "leakey2001": {"cita": "Leakey, M. G., et al. (2001). New hominin genus from eastern Africa shows diverse middle Pliocene lineages. Nature, 410, 433-440.", "doi": "10.1038/35068500"},
     "lebatard2008": {"cita": "Lebatard, A.-E., et al. (2008). Cosmogenic nuclide dating of Sahelanthropus tchadensis and Australopithecus bahrelghazali: Mio-Pliocene hominids from Chad. PNAS, 105(9), 3226-3231.", "doi": "10.1073/pnas.0708015105"},
-    "maclatchy2023": {"cita": "MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380, eabq2835.", "doi": "10.1126/science.abq2835"},
+    "maclatchy2023": {"cita": "MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380(6641), eabq2835.", "doi": "10.1126/science.abq2835"},
     "manzi2010": {"cita": "Manzi, G., et al. (2010). The new chronology of the Ceprano calvarium (Italy). Journal of Human Evolution, 59(5), 580-585.", "doi": "10.1016/j.jhevol.2010.06.010"},
-    "martin2025": {"cita": "Martin, J. M., Morris-Obst, L., Leece, A. B., Baker, S., Herries, A. I. R., y Strait, D. S. (2025). The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus. American Journal of Physical Anthropology.", "doi": "10.1002/ajpa.70177"},
+    "martin2025": {"cita": "Martin, J. M., Morris-Obst, L., Leece, A. B., Baker, S., Herries, A. I. R., y Strait, D. S. (2025). The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus. American Journal of Biological Anthropology, 188(4), e70177.", "doi": "10.1002/ajpa.70177"},
     "mcdougall2012": {"cita": "McDougall, I., et al. (2012). New single crystal 40Ar/39Ar ages improve time scale for deposition of the Omo Group. Journal of the Geological Society, 169(2), 213-226.", "doi": "10.1144/0016-76492010-188"},
     "mcnulty2015": {"cita": "McNulty, K. P., Begun, D. R., Kelley, J., Manthi, F. K., y Mbua, E. N. (2015). A systematic revision of Proconsul with the description of a new genus of early Miocene hominoid. Journal of Human Evolution, 84, 42-61.", "doi": "10.1016/j.jhevol.2015.03.009"},
     "mijares2010": {"cita": "Mijares, A. S., Détroit, F., Piper, P., et al. (2010). New evidence for a 67,000-year-old human presence at Callao Cave, Luzon, Philippines. Journal of Human Evolution, 59(1).", "doi": "10.1016/j.jhevol.2010.04.008"},
@@ -328,7 +328,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
     "robustus": {
         "display": "Paranthropus robustus en Swartkrans: ocurrencias en depósitos datados ~2,22-0,96 Ma; envolvente local, no presencia continua",
         "intervals_ka": [[960, 2220]],
-        "method": "Datación cosmogénica 26Al/10Be por enterramiento (simple e isócrona) de los Members 1 y 3 de Swartkrans, que contienen fósiles asignados a P. robustus; envolvente del registro local sin inferir ocupación continua",
+        "method": "Datación cosmogénica 26Al/10Be por enterramiento (simple e isócrona) de los miembros 1 y 3 de Swartkrans, que contienen fósiles asignados a P. robustus; envolvente del registro local sin inferir ocupación continua",
         "source_ids": ["kuman2021", "gibbon2014"],
         "_fuente": "Kuman et al. (2021); Gibbon et al. (2014)"},
     "habilis": {
@@ -337,7 +337,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "_fuente": "Spoor et al. (2015); se retira wood2016, que no se pudo identificar"},
     "rudolfensis": {
         "uncertainty": {"value_ka": 34, "definition": "± 0,034 Ma derivado de la tasa de acumulación y de la edad de la base; nivel σ no indicado"},
-        "method": "Extrapolación de la tasa de acumulación sedimentaria desde la base del subcrón Olduvai hasta la posición de KNM-ER 1470 (magnetoestratigrafía y estratigrafía isotópica de Sr; toba KBS con 40Ar/39Ar de calibración astronómica); fecha contextual del holotipo, no duración de H. rudolfensis",
+        "method": "Extrapolación de la tasa de acumulación sedimentaria desde la base del subcrón Olduvai hasta la posición de KNM-ER 1470, con una tasa de 23,0 cm/ka (magnetoestratigrafía y estratigrafía isotópica de Sr); fecha contextual del holotipo, no duración de H. rudolfensis",
         "_fuente": "Joordens et al. (2013)"},
     "ergaster": {
         "method": "Edad estratigráfica del esqueleto en la secuencia de Nariokotome; la cifra de ~1,47 Ma se cita a partir del marco 40Ar/39Ar del Grupo Omo y falta localizarla en el texto primario. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
@@ -350,7 +350,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
     # Lote 02 (docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md)
     "cepranensis": {
         "kind": "alternative_intervals",
-        "display": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
+        "display": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (1σ; 40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
         "intervals_ka": [[349, 357], [385, 430]],
         "method": "Dos estimaciones publicadas que discrepan en unos 100 ka: el marco geoestratigráfico, sedimentológico y palinológico de Campogrande y la datación 40Ar/39Ar de los sedimentos que contenían la calvaria; no duración de Homo cepranensis",
         "source_ids": ["manzi2010", "nomade2011"],
@@ -363,6 +363,8 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "_fuente": "Clark et al. (1994)"},
     "helmei": {"source_ids": ["berger_hawks2023", "grun1996"], "_fuente": "Berger y Hawks (2023); Grün et al. (1996)"},
     "daliensis": {
+        "kind": "closed_interval",
+        "intervals_ka": [[260, 270]],
         "display": "Cráneo de Dali (Dali 1): edad contextual inferida ~270-260 ka",
         "method": "Cronoestratigrafía del loess-paleosuelo del lugar de hallazgo y luminiscencia pIRIR290 (267,7 ± 13,9 y 258,3 ± 14,2 ka), que sitúa el cráneo al final de L3 (MIS 8); edad inferida del espécimen, no duración de «Homo daliensis»",
         "source_ids": ["xiao2002", "dali_luminiscencia2017", "wu_athreya2013"],
@@ -375,7 +377,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "_fuente": "Rizal et al. (2020)"},
     "gautengensis": {"source_ids": ["curnoe2010", "herries2011"], "_fuente": "Herries y Shaw (2011); Curnoe (2010)"},
     "idaltu": {
-        "method": "40Ar/39Ar y marco estratigráfico del Upper Herto Member: Clark et al. publicaron 160-154 ka; Faupl et al. cuestionaron el límite joven de 154 ± 7 ka, que descansa en una correlación tefroquímica, y Vidal et al. (2022) mantienen ~160-155 ka. Ventana publicada y discutida, no duración de H. sapiens idaltu",
+        "method": "40Ar/39Ar y marco estratigráfico del Upper Herto Member: Clark et al. publicaron 160-154 ka; Faupl et al. cuestionaron el límite joven de 154 ± 7 ka, que descansa en una correlación tefroquímica, y Vidal et al. (2022) recogen ~160-155 ka como estimación previa, pendiente de confirmar. Ventana publicada y discutida, no duración de H. sapiens idaltu",
         "source_ids": ["white2003", "clark2003", "faupl2003", "hart2003", "vidal2022"],
         "_fuente": "Hart et al. (2003); Vidal et al. (2022)"},
     "neander": {
@@ -755,7 +757,9 @@ def build() -> None:
         f'<p>Fuente: {e(fuente["cita"])} <a href="https://doi.org/{e(fuente["doi"])}" target="_blank" rel="noopener noreferrer">DOI {e(fuente["doi"])}</a>.</p>'
         # 10-12-2026 · Cronología de H. e. erectus revisada (Sangiran hacia 1,3 Ma; Trinil, 0,54-0,43 Ma), como en datos.js.
         "<p>Cronología de <i>H. e. erectus</i>: Matsu'ura, S., et al. (2020). Age control of the first appearance datum for "
-        "Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214; Joordens, J. C. A., et al. (2015). Homo erectus "
+        "Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214, "
+        '<a href="https://doi.org/10.1126/science.aau8556" target="_blank" rel="noopener noreferrer">DOI 10.1126/science.aau8556</a>; '
+        "Joordens, J. C. A., et al. (2015). Homo erectus "
         "at Trinil on Java used shells for tool production and engraving. Nature, 518, 228-231. "
         '<a href="https://doi.org/10.1038/nature13962" target="_blank" rel="noopener noreferrer">DOI 10.1038/nature13962</a>.</p></section>'
     )

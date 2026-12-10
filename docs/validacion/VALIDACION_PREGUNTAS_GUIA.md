@@ -27,7 +27,7 @@ Las seis preguntas abiertas (una por bloque) y sus respuestas modelo quedan vali
 
 ## Cambios posteriores a la validación
 
-- **10-12-2026 · Pregunta 1, retroalimentación de la tercera opción.** «llegan hasta unos 1,2 Ma» pasa a «llegan hasta hace 1,2-1,0 Ma», porque la revisión de la cronología sitúa a *P. robustus* hasta ~0,96 Ma en Swartkrans (Member 3; Gibbon et al., 2014, https://doi.org/10.1016/j.quageo.2014.07.004). El enunciado, las opciones y la clave no cambian. **Esta retroalimentación queda pendiente de nueva validación de la titular.**
+- **10-12-2026 · Pregunta 1, retroalimentación de la tercera opción.** «*P. boisei* y *P. robustus* llegan hasta unos 1,2 Ma, mucho después de los primeros *Homo* (hacia 2,4 Ma)» pasa a «*P. boisei* llega hasta hace unos 1,2 Ma y *P. robustus*, hasta cerca de 1,0 Ma, mucho después de los primeros *Homo* del corpus (hacia 2,4 Ma)», porque la revisión de la cronología sitúa a *P. robustus* hasta ~0,96 Ma en Swartkrans (Member 3; Gibbon et al., 2014, https://doi.org/10.1016/j.quageo.2014.07.004). «Del corpus» aclara que la cifra de 2,4 Ma es la del recurso: el registro de *Homo* de Ledi-Geraru se remonta a unos 2,8 Ma (Villmoare et al., 2025, https://doi.org/10.1038/s41586-025-09390-4). El enunciado, las opciones y la clave no cambian. **Esta retroalimentación queda pendiente de nueva validación de la titular.**
 
 ## Condición de mantenimiento
 

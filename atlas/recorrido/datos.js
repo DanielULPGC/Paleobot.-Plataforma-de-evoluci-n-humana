@@ -105,14 +105,35 @@
       doi: '10.1126/science.276.5311.401'
     },
     matsuura2020: {
-      cita: 'Matsu\'ura, S., et al. (2020). Age control of the first appearance datum for Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214.'
+      cita: 'Matsu\'ura, S., et al. (2020). Age control of the first appearance datum for Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214.',
+      doi: '10.1126/science.aau8556'
     },
     joordens2015: {
       cita: 'Joordens, J. C. A., et al. (2015). Homo erectus at Trinil on Java used shells for tool production and engraving. Nature, 518, 228-231.',
       doi: '10.1038/nature13962'
     },
+    alba2017: {
+      cita: 'Alba, D. M., Casanovas-Vilar, I., Garcés, M., y Robles, J. M. (2017). Ten years in the dump: An updated review of the Miocene primate-bearing localities from Abocador de Can Mata (NE Iberian Peninsula). Journal of Human Evolution, 102, 12-20.',
+      doi: '10.1016/j.jhevol.2016.09.012'
+    },
+    clark1994: {
+      cita: 'Clark, J. D., de Heinzelin, J., Schick, K. D., et al. (1994). African Homo erectus: Old radiometric ages and young Oldowan assemblages in the Middle Awash Valley, Ethiopia. Science, 264(5167), 1907-1910.',
+      doi: '10.1126/science.8009220'
+    },
+    grun2020: {
+      cita: 'Grün, R., et al. (2020). Dating the skull from Broken Hill, Zambia, and its position in human evolution. Nature, 580, 372-375.',
+      doi: '10.1038/s41586-020-2165-4'
+    },
+    douka2019: {
+      cita: 'Douka, K., et al. (2019). Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave. Nature, 565(7741), 640-644.',
+      doi: '10.1038/s41586-018-0870-z'
+    },
+    xia2024: {
+      cita: 'Xia, H., et al. (2024). Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave. Nature, 632(8023), 108-113.',
+      doi: '10.1038/s41586-024-07612-9'
+    },
     maclatchy2023: {
-      cita: 'MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380, eabq2835.',
+      cita: 'MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380(6641), eabq2835.',
       doi: '10.1126/science.abq2835'
     },
     maclatchy2000: {
@@ -253,18 +274,18 @@
     { id:'proconsul', n:'Proconsul', c:'basales', desde:23.0, hasta:14.0, debatido:true,
       nota:'Hominoideo africano del Mioceno temprano y medio incluido como contexto evolutivo. No es un hominino y su posición interna varía entre análisis.',
       fuentes:['woodBoyle2016'] },
-    { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:21.0, hasta:20.9, debatido:true,
-      nota:'Hominoideo del Mioceno temprano de Uganda. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.',
+    { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:21.0, hasta:20.95, debatido:true,
+      nota:'Hominoideo del Mioceno temprano de Uganda; los basaltos que cubren el yacimiento le dan una edad mínima de unos 21 Ma. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.',
       fuentes:['gebo1997','maclatchy2000','maclatchy2023'] },
     { id:'dryopithecus', n:'Dryopithecus', c:'basales', desde:12.0, hasta:9.0, debatido:true,
       nota:'Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado.',
       fuentes:['woodBoyle2016','alba2012'] },
-    { id:'pierolapithecus', n:'Pierolapithecus catalaunicus', c:'basales', desde:12.5, hasta:11.9, debatido:true,
+    { id:'pierolapithecus', n:'Pierolapithecus catalaunicus', c:'basales', desde:12.0, hasta:11.9, debatido:true,
       nota:'Hominoideo del Mioceno medio de Cataluña con un mosaico de rasgos asociados a la locomoción ortógrada. Su relación con los grandes simios actuales es discutida.',
-      fuentes:['moyaSola2004','alba2012'] },
+      fuentes:['moyaSola2004','alba2012','alba2017'] },
     { id:'anoiapithecus', n:'Anoiapithecus brevirostris', c:'basales', desde:12.0, hasta:11.9, debatido:true,
       nota:'Hominoideo del Vallès-Penedès con rostro muy corto. Su interpretación filogenética y su valor como género diferenciado permanecen en discusión.',
-      fuentes:['moyaSola2009','alba2012'] },
+      fuentes:['moyaSola2009','alba2012','alba2017'] },
     { id:'nakalipithecus', n:'Nakalipithecus nakayamai', c:'basales', desde:9.9, hasta:9.8, debatido:true,
       nota:'Gran simio del Mioceno tardío de Kenia. Aporta evidencia africana al debate sobre el origen de los grandes simios africanos y humanos.',
       fuentes:['kunimatsu2007'] },
@@ -376,9 +397,9 @@
     { id:'rhodesiensis', n:'Homo rhodesiensis', c:'homo', desde:0.6, hasta:0.3, debatido:true,
       nota:'Nombre del cráneo de Kabwe (Zambia). Su uso está en revisión: se ha propuesto abandonarlo, en parte por su asociación colonial, en favor de otras denominaciones.',
       fuentes:['woodBoyle2016'] },
-    { id:'bodoensis', n:'Homo bodoensis', c:'homo', desde:0.77, hasta:0.13, debatido:true,
-      nota:'Propuesto en 2021 como especie del Pleistoceno medio de distribución panafricana, para sustituir usos problemáticos de H. heidelbergensis y H. rhodesiensis. Su validez es contestada.',
-      fuentes:['roksandic2022'] },
+    { id:'bodoensis', n:'Homo bodoensis', c:'homo', desde:0.64, hasta:0.30, debatido:true,
+      nota:'Propuesto en 2021 como especie del Pleistoceno medio de distribución panafricana, para sustituir usos problemáticos de H. heidelbergensis y H. rhodesiensis. Su validez es contestada. La barra va del holotipo, Bodo 1 (~640 ka), al cráneo de Kabwe (~299 ka), que sus autores incluyen en la especie.',
+      fuentes:['roksandic2022','clark1994','grun2020'] },
     { id:'cepranensis', n:'Homo cepranensis', c:'homo', desde:0.45, hasta:0.35, debatido:true,
       nota:'Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido.',
       fuentes:['woodBoyle2016'] },
@@ -394,9 +415,9 @@
     { id:'omo_i', n:'H. sapiens (Omo I)', c:'homo', desde:0.233, hasta:0.200,
       nota:'Esqueleto parcial de Kibish, Etiopía, con una edad mínima revisada de unos 233 ka. Es un espécimen de Homo sapiens, no un taxón separado.',
       fuentes:['mcdougall2005','vidal2022'] },
-    { id:'denisovanos', n:'Linaje denisovano', c:'homo', desde:0.20, hasta:0.05, debatido:true,
-      nota:'Linaje humano arcaico identificado inicialmente por ADN antiguo y ampliado mediante fósiles y paleoproteómica. No se presenta como una especie formal ni bajo el nombre no consensuado Homo denisova.',
-      fuentes:['krause2010','reich2010','chen2019'] },
+    { id:'denisovanos', n:'Linaje denisovano', c:'homo', desde:0.20, hasta:0.032, debatido:true,
+      nota:'Linaje humano arcaico identificado inicialmente por ADN antiguo y ampliado mediante fósiles y paleoproteómica. No se presenta como una especie formal ni bajo el nombre no consensuado Homo denisova. Su registro fósil publicado va de unos 200 ka (cueva de Denisova) a unos 32 ka (Baishiya).',
+      fuentes:['krause2010','reich2010','chen2019','douka2019','xia2024'] },
     { id:'erectus_erectus', n:'Homo erectus erectus', c:'homo', desde:1.3, hasta:0.43,
       nota:'Subespecie nominal de Java (Trinil, Sangiran), sobre la que Dubois fundó en 1894 el género Pithecanthropus, hoy incluido en Homo erectus. Los primeros homininos de Sangiran se sitúan hacia 1,3 Ma (menos de 1,5 Ma) y la capa principal de Trinil, entre 0,54 y 0,43 Ma.',
       fuentes:['woodBoyle2016','matsuura2020','joordens2015'] },
@@ -600,7 +621,7 @@
     {
       id: 'pulsos',
       titulo: 'Variabilidad alternante y ciclos orbitales',
-      idea: 'Los registros del clima de África oriental (los isótopos y el polvo de los sedimentos marinos próximos y, en el propio Rift, los sedimentos lacustres y los paleosuelos) muestran una alternancia de fases de alta y baja variabilidad, modulada por los ciclos orbitales de la insolación. Las apariciones y desapariciones de linajes y las innovaciones técnicas tienden a concentrarse en los intervalos de mayor variabilidad.',
+      idea: 'Los registros del clima de África oriental (el polvo terrígeno del mar Arábigo y los sapropeles del Mediterráneo oriental y, en el propio Rift, los sedimentos lacustres y los paleosuelos) muestran una alternancia de fases de alta y baja variabilidad, modulada por los ciclos orbitales de la insolación. Las apariciones y desapariciones de linajes y las innovaciones técnicas tienden a concentrarse en los intervalos de mayor variabilidad.',
       fuentes: ['pottsFaith2015']
     },
     {

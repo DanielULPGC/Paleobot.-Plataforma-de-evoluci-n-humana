@@ -62,15 +62,30 @@
 
 ## Desacuerdos con la bibliografía resueltos en el mismo cambio
 
-- *H. bodoensis*: el atlas pasa de 700-200 ka a 770-130 ka, el marco del recorrido y el alcance con el que se propuso la especie (Roksandic et al., 2022, https://doi.org/10.1002/evan.21929). Se retira la última excepción de `DIFERENCIAS_CONOCIDAS`.
-- *H. e. erectus* (Java): de 1,0-0,5 a 1,3-0,43 Ma. Sangiran hacia 1,3 Ma y menos de 1,5 Ma (Matsu'ura et al., 2020, *Science*, 367, 210-214; DOI no comprobado) y Trinil, 0,54-0,43 Ma (Joordens et al., 2015, https://doi.org/10.1038/nature13962).
-- Clima: los isótopos y el polvo de los sedimentos marinos son registros próximos a África oriental, no del Rift.
+- *H. bodoensis*: atlas y recorrido pasan a 640-300 ka, del holotipo Bodo 1 (~640 ka; Clark et al., 1994) a Kabwe 1 (299 ± 25 ka; Grün et al., 2020), que Roksandic et al. (2022, https://doi.org/10.1002/evan.21929) incluyen en la especie. Antes, el atlas daba 700-200 ka y el recorrido, 770-130 ka (la duración del Chibaniense, no la edad de ningún fósil). Se retira la última excepción de `DIFERENCIAS_CONOCIDAS`.
+- *H. e. erectus* (Java): de 1,0-0,5 a 1,3-0,43 Ma. Sangiran hacia 1,3 Ma y menos de 1,5 Ma (Matsu'ura et al., 2020, *Science*, 367, 210-214, https://doi.org/10.1126/science.aau8556) y Trinil, 0,54-0,43 Ma (Joordens et al., 2015, https://doi.org/10.1038/nature13962).
+- Clima: el polvo terrígeno del mar Arábigo y los sapropeles del Mediterráneo oriental son registros marinos próximos a África oriental, no del Rift (Potts y Faith, 2015).
+- Denisovanos: el recorrido y la línea orientativa pasan de 200-50 ka a 200-32 ka (Douka et al., 2019; Xia et al., 2024).
+- Pierolapithecus: el recorrido pasa de 12,5-11,9 a 12,0-11,9 Ma (Alba et al., 2017).
 - El método de la consulta ligera ya no menciona un intervalo neandertal de 400-40 ka.
 
 ## Pendiente y límites
 
-- Sin DOI comprobado: Kuman et al. (2021), Xiao et al. (2002), Pickford y Senut (2001) y Matsu'ura et al. (2020). Se citan sin DOI.
+- Sin DOI comprobado: Kuman et al. (2021), Xiao et al. (2002) y Pickford y Senut (2001). Se citan sin DOI. La cita de 2017 sobre Dali va sin autores, porque no se han podido comprobar.
 - Por confirmar en el texto primario: la edad de 1,47 Ma de KNM-WT 15000, ~270 ka de Xiao et al. (2002), la edad mínima de 50 ka de CCH6-a y la cifra exacta de Bodo en Clark et al. (1994).
 - No se ha aplicado: la mejora opcional de un registro aparte para Sterkfontein Member 4 y la conversión de Prometheus a «Ventanas alternativas» (se mantiene «Sin estimación única» con las tres lecturas en el texto).
 - Código muerto `renderPhyloTimelineLegacy` en `002-script.js`: no se toca (lógica importada).
 - La búsqueda de estudios de 2024-2026 fue dirigida, no sistemática.
+
+## Verificación independiente de la integración (Datador, 10-12-2026)
+
+Revisó el diff del commit 7dfd460. Confirmó las cifras nuevas de *Morotopithecus*, *Pierolapithecus*/*Anoiapithecus*, *P. robustus*, *H. e. erectus*, Harbin, Ceprano, *A. afarensis*, Omo I, Kabwe y Dmanisi, y 24 de 25 citas muestreadas. Pidió corregir, y se ha corregido:
+
+1. *H. bodoensis* 770-130 ka (duración del Chibaniense): ahora 640-300 ka, Bodo 1-Kabwe 1, en el atlas y el recorrido; la datación de Bodo en el atlas pasa de «U-Series» a «Ar-Ar».
+2. Martin et al. (2025): *American Journal of Biological Anthropology*, 188(4), e70177.
+3. Denisovanos: la línea orientativa (200-50 ka) contradecía el dato revisado (200-32 ka); ahora coinciden.
+4. Fechas desalineadas: cabecera del atlas de *P. robustus* (2.2-1.0 Ma) y `taxones.json` (*Morotopithecus*, *Pierolapithecus*, *Anoiapithecus*, *P. robustus*, *H. bodoensis*, denisovanos).
+
+Observaciones también aplicadas: «1σ» en Ceprano; Vidal et al. «recogen» 160-155 ka como estimación previa; método de *H. rudolfensis* sin la toba KBS, que no interviene en la extrapolación; «miembros 1 y 3»; Dali como intervalo (260-270 ka); barra de *Morotopithecus* que no baja de su edad mínima y nota que lo explica; DOI de Matsu'ura et al. (2020); volumen y número en MacLatchy et al. (2023) y Joordens et al. (2013); texto del clima con los registros que cita Potts y Faith (2015); retroalimentación de la pregunta 1 más clara («del corpus»).
+
+No aplicado: la convención de punto decimal del campo `anos` del atlas importado (heredada; se muestra transformada en otras vistas).

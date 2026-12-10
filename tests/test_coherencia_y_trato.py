@@ -20,9 +20,9 @@ DATOS = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
 # Diferencias aceptadas a sabiendas. Cada una necesita un motivo; retirarla de aquí exige corregir una de las fuentes.
 DIFERENCIAS_CONOCIDAS: dict = {
     # 10-12-2026 · Resueltas con fuentes: A. africanus, H. habilis, H. erectus, neandertales y H. e. soloensis.
-    # 10-12-2026 · H. bodoensis: el atlas adopta el marco del recorrido (770-130 ka, Pleistoceno medio), que es el alcance
-    # con el que se propuso la especie (Roksandic et al., 2022, https://doi.org/10.1002/evan.21929); la fecha del
-    # holotipo (Bodo 1, ~640 ka) figura en la cronología revisada.
+    # 10-12-2026 · H. bodoensis: atlas y recorrido dan 640-300 ka, del holotipo Bodo 1 (~640 ka; Clark et al., 1994) a
+    # Kabwe 1 (299 ± 25 ka; Grün et al., 2020), que Roksandic et al. (2022, https://doi.org/10.1002/evan.21929) incluyen en
+    # la especie. 774-129 ka era la duración del Chibaniense, no la edad de ningún fósil (Datador, 10-12-2026).
 }
 
 

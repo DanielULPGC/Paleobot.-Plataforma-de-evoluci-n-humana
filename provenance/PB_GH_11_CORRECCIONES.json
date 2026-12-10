@@ -3551,6 +3551,58 @@
       "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md; 2026-12-10_cronologia-revision-50-registros.md; https://doi.org/10.1038/nature13962; https://doi.org/10.1126/science.abq2835",
       "impact": "El recorrido y el DEA coinciden con la cronología revisada.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "3c6bc71084ec36647ab83e14bf66b0d6d3f6db734f4253fa00d1b88dd8bae379",
+      "previous_snapshot": "docs/historial/PB_GH_11zzk/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "06c94d4a55c7bce4dc6140a2b09bb466ffdae7d5361c0e79d049ef4fd5ce1683",
+      "change": "H. bodoensis 640-300 ka y datación Ar-Ar; denisovanos 200-32 ka; P. robustus 2.2-1.0 Ma.",
+      "reason": "Verificación independiente del Datador (10-12-2026): 770-130 ka era la duración del Chibaniense; cabeceras desalineadas con la cronología revisada.",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md",
+      "impact": "Cabecera de la ficha coherente con el bloque de cronología revisada.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "65ba14c32234f885449fc2a54dd36def009453eb23efacb29e865a3944bd9b87",
+      "previous_snapshot": "docs/historial/PB_GH_11zzk/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "f4a7eed3b3e453a8c3e8b9090c791466f304ccb1ae9afc5e99cd4142f83fff53",
+      "change": "H. bodoensis 0,64-0,30 Ma (Bodo 1-Kabwe 1); denisovanos hasta 0,032 Ma; Pierolapithecus 12,0-11,9 Ma; Morotopithecus hasta 20,95 Ma con nota de edad mínima; clima con los registros marinos de Potts y Faith (2015); fuentes alba2017, clark1994, grun2020, douka2019, xia2024 y DOI de matsuura2020.",
+      "reason": "Verificación independiente del Datador (10-12-2026).",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md",
+      "impact": "Recorrido y DEA coherentes con la cronología revisada.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "7e13a6ba5dd2dbe1ce0662a530a8b0c676eb348a1fad9881aa0f15034320392d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzk/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "04b47246ec68b2e20bc8bcb2835da7e17667d71a06c78eca430386d2de336bc0",
+      "change": "Rangos, fuentes y notas de Morotopithecus, Pierolapithecus, Anoiapithecus, P. robustus, H. bodoensis y denisovanos alineados con datos.js.",
+      "reason": "Verificación independiente del Datador (10-12-2026).",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md",
+      "impact": "Sin rangos contradictorios entre los datos del atlas.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "80dc49394d909b51c1a22bcba3cb4de32411495052a8be61e4d0d9b56e6f6dd3",
+      "previous_snapshot": "docs/historial/PB_GH_11zzk/ligera/index.html.snapshot",
+      "corrected_sha256": "6dbecc0b167d1f67247af48614eb7bf2d19c1471fc7ced328dc63c903a841b8a",
+      "change": "Reconstruida con las correcciones de la verificación independiente.",
+      "reason": "Verificación independiente del Datador (10-12-2026).",
+      "evidence": "src/entrada_ligera/build.py",
+      "impact": "Consulta ligera coherente con el resto del recurso.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
