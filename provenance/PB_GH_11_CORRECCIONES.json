@@ -3352,6 +3352,19 @@
       "evidence": "Playwright a 1366 px: los 24 marcadores reciben el clic en su centro y conservan al menos el 60 % de su superficie pulsable",
       "impact": "Solo la posición dibujada de los marcadores solapados; datos sin cambios",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/040-script.js",
+      "import_sha256": "e4af0837a37d4143f1d7f877adb8e2492e29e54ebadb387d76f0bead41ac07c5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/040-script.js.snapshot",
+      "previous_sha256": "33b04227e113ecd9fa03125baad30a59f0b6a79ec7aafe18d080799fd10dbea5",
+      "previous_snapshot": "docs/historial/PB_GH_11zzf/atlas/assets/js/80-features/040-script.js.snapshot",
+      "corrected_sha256": "e25865dfccea3a178687e2612859b7496d06fc6dde358ddcb9312a4454050664",
+      "change": "Guía de inicio: pistas en trato de usted («busque», «observe», «filtre»…), «¿Sigue abierto…?» restituido y «300 ka» en minúscula",
+      "reason": "Auditoría de contradicciones (10-12-2026): la guía mezclaba tú y usted, y la conversión automática había convertido «Sigue» en «Siga»",
+      "evidence": "Decisión de la titular sobre el trato de usted (27-11-2026); RAE: símbolo «ka»",
+      "impact": "Solo literales de texto",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

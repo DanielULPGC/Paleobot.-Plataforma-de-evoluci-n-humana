@@ -128,6 +128,8 @@ TUTEO = re.compile(
     r"|\b(?:No (?:conviertas|confundas|uses|olvides|infieras|sobrerrepresentes|ordenes|mezcles|asumas|leas)"
     r"|Fíjate|Recuerda:)\b"
 )
+# Imperativos de tú tras una flecha de indicación («Mapa → observa…»), un patrón de las pistas del atlas.
+TUTEO_FLECHA = re.compile(r"→\s*(?:busca|observa|ajusta|filtra|compara|cruza|elige|pulsa|mira|abre|usa|lee|selecciona|activa|explora|revisa)\b")
 # «Pregunta si…» / «Pregunta qué…» al comienzo de una cadena o de un elemento: imperativo de tú.
 PREGUNTA_TU = re.compile(r"""(?:['"`>]\s*)Pregunta (?:si|qué)\b""")
 
@@ -148,7 +150,7 @@ class TratoDeUsted(unittest.TestCase):
             for i, linea in enumerate(p.read_text(encoding="utf-8").split("\n"), 1):
                 if linea.lstrip().startswith(("//", "/*", "*")):
                     continue  # comentarios de código
-                for rx in (TUTEO, PREGUNTA_TU):
+                for rx in (TUTEO, PREGUNTA_TU, TUTEO_FLECHA):
                     m = rx.search(linea)
                     if m:
                         hallazgos.append(f"{p.relative_to(ROOT)}:{i}: «{m.group(0)}»")
