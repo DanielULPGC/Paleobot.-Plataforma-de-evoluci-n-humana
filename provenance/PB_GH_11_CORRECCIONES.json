@@ -3313,6 +3313,32 @@
       "evidence": "Prueba con Playwright del enlace desde la sesión 3",
       "impact": "Una regla nueva",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "fb37ee2983567231cf0cae209b65ec23e9d41c6cbac949783511fb0114a76808",
+      "previous_snapshot": "docs/historial/PB_GH_11zzd/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "daff676ff25912c87a8a3605d3b731896786a86a126643864ffaec0d492dac8b",
+      "change": "ESR presentada como método que mide la radiación natural acumulada (no una proporción de isótopos); dirks2017 añadido a las fuentes de la tarjeta de datación",
+      "reason": "Segunda verificación independiente de la guía (Datador, 10-12-2026, 4.8)",
+      "evidence": "Dirks et al. (2017), eLife 6:e24231",
+      "impact": "Una frase del campo limita y una fuente",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "c4e01d74b52579828eae3279b7462fd214963875d984a4b395fe609776b608b7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzd/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "07541e6e9f4fd252bdf1e2d88221d5348a7846bb27f3d03e5159f1cfcd99ff1b",
+      "change": "Marcadores grandes dibujados primero: los pequeños del Rift quedan encima, visibles y pulsables",
+      "reason": "Datador, 10-12-2026, 2.3: Chorora, Nakali, Tugen y Victoria quedaban tapados por Afar y Turkana",
+      "evidence": "Playwright: elementFromPoint en el centro de cada marcador",
+      "impact": "Solo el orden de dibujo; datos y posiciones sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

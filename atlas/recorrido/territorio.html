@@ -217,7 +217,9 @@ th{color:var(--acento);font-weight:600}
   }
 
   // Marcadores de región (tamaño según número de taxones)
-  Object.keys(porRegion).forEach(rid => {
+  // 10-12-2026 · Los marcadores grandes se dibujan primero: así los pequeños del Rift (Chorora, Nakali, Tugen, Victoria)
+  // quedan encima y se ven y se pulsan (Datador, 10-12-2026). Los datos y las posiciones no cambian.
+  Object.keys(porRegion).sort((a, b) => porRegion[b].length - porRegion[a].length).forEach(rid => {
     const r = D.regiones[rid]; if (!r) return;
     const x = xFor(r.lon), y = yFor(r.lat), n = porRegion[rid].length, radio = 6 + n * 2;
     const g = el('g', { class: 'region', tabindex: '0', role: 'button', 'aria-pressed': 'false',

@@ -61,14 +61,14 @@
               'Aparecer antes no es ser antepasado. La descendencia se infiere de rasgos anatómicos compartidos y derivados, no del orden temporal.'],
             ['Que las fechas solo prueban el orden temporal, no la descendencia.', true,
               'Correcto. Las fechas ordenan las entradas en el tiempo; el parentesco requiere otro tipo de evidencia.'],
-            ['Que <em>H. habilis</em> surgió, probablemente, al desaparecer <em>A. afarensis</em>.', false,
+            ['Que <em>H. habilis</em> surgió justo al desaparecer <em>A. afarensis</em>.', false,
               'Entre los dos rangos hay un intervalo de unos 0,5 Ma, y una sucesión en el tiempo no implica que una forma se transformara en la otra.']
           ]
         }
       ],
       abierta: {
         enunciado: 'Explique con sus palabras por qué la línea del tiempo contradice la imagen de una escalera evolutiva. Apóyese en un ejemplo del corpus.',
-        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano, <em>H. floresiensis</em>, <em>H. luzonensis</em> y la población de Penghu 1. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
+        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano, <em>H. floresiensis</em> y <em>H. luzonensis</em>; el fósil de Penghu 1, cuyo intervalo es amplio, se atribuye también a los denisovanos. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
       },
       idea: 'La evolución humana se parece más a un arbusto que a una escalera: en casi cualquier momento convivieron varias formas, y muchas ramas se extinguieron sin dejar descendientes conocidos.'
     },
@@ -105,7 +105,7 @@
               'Cercanía no es descendencia. El propio esquema advierte que es una simplificación pedagógica y no una filogenia resuelta.'],
             ['Que comparten afinidad según la agrupación del esquema.', true,
               'Correcto. El esquema agrupa por afinidades convencionales, que pueden cambiar con nuevos hallazgos.'],
-            ['Que vivieron, en principio, en la misma región y época.', false,
+            ['Que vivieron en la misma región y en la misma época.', false,
               'El diagrama no es un mapa ni una escala temporal; para eso están Territorio y la línea del tiempo.']
           ]
         }
@@ -191,7 +191,7 @@
           opciones: [
             ['Que los homininos vivieron solo en África hasta hace unos 100 ka.', false,
               'Dmanisi (hacia 1,8 Ma) y Java muestran presencia humana fuera de África mucho antes.'],
-            ['Que <em>Australopithecus</em>, <em>Paranthropus</em> y los primeros <em>Homo</em> son africanos.', true,
+            ['Que <em>Australopithecus</em>, <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos.', true,
               'Correcto. En el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y las de <em>Homo</em> anteriores a 2 Ma son africanas.'],
             ['Que todas las entradas de fuera de África son posteriores a 1 Ma.', false,
               '<em>Homo georgicus</em> (Dmanisi) ronda 1,8 Ma, y varios hominoideos miocenos de Europa superan los 7 Ma.']
@@ -265,7 +265,7 @@
           enunciado: 'Una capa volcánica situada justo debajo de un fósil se data por argón-argón en 1,8 Ma. ¿Qué indica ese dato?',
           opciones: [
             ['Que el fósil tiene exactamente la edad de la capa volcánica.', false,
-              'La capa se depositó antes que el fósil que la cubre, así que su edad solo marca un límite. Además, el argón-argón fecha la roca volcánica, no el hueso.'],
+              'La capa está debajo del fósil y se depositó antes, así que su edad solo marca un límite. Además, el argón-argón fecha la roca volcánica, no el hueso.'],
             ['Que el fósil no es más antiguo que unos 1,8 Ma: es una edad máxima.', true,
               'Correcto. En una secuencia no alterada, lo que está encima se depositó después; la edad de la capa, con su margen de error, es un límite máximo.'],
             ['Que el fósil es más antiguo, porque las capas inferiores son más recientes.', false,
@@ -295,9 +295,9 @@
   /* Respuestas modelo de la autoevaluación de «Aula» (antes, preguntas sin respuesta). */
   var AULA = [
     'Porque en muchos momentos coexistieron varias formas humanas y muchas ramas se extinguieron sin descendencia conocida. La escalera sugiere una sucesión lineal de especies que se transforman unas en otras; el arbusto representa la ramificación y el solapamiento que muestra el registro, como la convivencia de varios <em>Homo</em> y <em>Paranthropus</em> hacia 1,9 Ma.',
-    'Aporta un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes. Sus límites: necesita materiales datables cercanos al fósil, como niveles volcánicos; cada método tiene un rango de aplicación y un margen de error, y el potasio-argón y el argón-argón fechan la roca volcánica asociada, no el hueso. Otros métodos, como la serie del uranio o la resonancia de espín electrónico, pueden fechar directamente dientes o huesos, como en <em>Homo naledi</em>.',
+    'Aporta un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes. Sus límites: necesita materiales datables cercanos al fósil, como niveles volcánicos; cada método tiene un rango de aplicación y un margen de error, y el potasio-argón y el argón-argón fechan la roca volcánica asociada, no el hueso. Otros métodos pueden fechar directamente dientes o huesos, como la serie del uranio o la resonancia de espín electrónico, que mide la radiación natural acumulada; así se dataron los dientes de <em>Homo naledi</em>.',
     'La señal biológica, como cortes o mordeduras, informa del organismo y de su conducta; las alteraciones físicas, químicas o geológicas posteriores son ruido. La distinción es inferencial y a veces ambigua, porque procesos distintos pueden dejar marcas semejantes (equifinalidad); por eso se combinan varios criterios y se estudia el contexto.',
-    'Reveló flujo génico: las poblaciones actuales de <em>Homo sapiens</em> de fuera de África conservan una pequeña proporción de ascendencia neandertal. Neandertales y sapiens no fueron linajes completamente aislados, algo que la morfología sola no podía demostrar. En menor medida, también se ha detectado ascendencia neandertal en poblaciones africanas, por migraciones de retorno desde Eurasia.',
+    'Reveló flujo génico: las poblaciones actuales de <em>Homo sapiens</em> de fuera de África conservan una pequeña proporción de ascendencia neandertal. Neandertales y sapiens no fueron linajes completamente aislados, algo que la morfología sola no podía demostrar. En menor medida, también se ha detectado una señal neandertal en poblaciones africanas, que se explica por migraciones de retorno desde Eurasia y por ADN de <em>H. sapiens</em> que había entrado antes en los neandertales.',
     'Porque África reúne el registro más antiguo: en el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos, y también los fósiles más antiguos de <em>Homo sapiens</em>. Ese peso refleja dónde se ha conservado y buscado la evidencia, y no debe leerse como un relato cerrado.'
   ];
 
@@ -355,7 +355,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.pb-resalta, .pb-atenua, .pb-debatida'), function (n) {
       n.classList.remove('pb-resalta', 'pb-atenua', 'pb-debatida');
     });
-    if (activo) { activo.setAttribute('aria-pressed', 'false'); activo.textContent = 'Muéstremelo'; }
+    if (activo) activo.setAttribute('aria-pressed', 'false');
     activo = null;
     var v = document.getElementById('pb-guia-vivo'); if (v) v.textContent = '';
   }
@@ -386,7 +386,7 @@
       var p0 = document.querySelector('.pista .pb-corte');
       if (p0) p0.setAttribute('data-rotulo', a.rotulo);
       if (primera) { var rd = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; primera.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); }
-      avisar('Se ha trazado una línea en ' + a.rotulo + ' y se han resaltado las barras que la atraviesan. Cuéntelas y fíjese en su grupo.');
+      avisar('Se ha trazado una línea en ' + a.rotulo + ' y se han resaltado las entradas cuyo rango incluye ese momento; las demás quedan atenuadas, aunque alguna barra corta parezca tocar la línea. Cuéntelas y fíjese en su grupo.');
     } else if (a.tipo === 'debatidas' && D) {
       var k = 0;
       Array.prototype.forEach.call(document.querySelectorAll('.barra-taxon'), function (b) {
@@ -420,7 +420,6 @@
       aplicar(a);
       activo = btn;
       btn.setAttribute('aria-pressed', 'true');
-      btn.textContent = 'Quitar ayuda';
     });
     return btn;
   }
@@ -542,9 +541,11 @@
         var m = document.getElementById('contenido');
         var intro = m && m.querySelector('.indice .intro');
         if (intro) {
-          m.setAttribute('aria-busy', 'true');
+          // main#contenido es región viva: se silencia mientras se inserta la guía, para que no se lea entera.
+          var vivo = m.getAttribute('aria-live');
+          m.setAttribute('aria-live', 'off');
           intro.parentNode.insertBefore(guiaInicio(g), intro.nextSibling);
-          m.removeAttribute('aria-busy');
+          setTimeout(function () { if (vivo) m.setAttribute('aria-live', vivo); }, 1500);
         }
       }
       insertarFinal(guiaFinal(g));

@@ -18,9 +18,28 @@ DATOS = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
 
 # Diferencias aceptadas a sabiendas. Cada una necesita un motivo; retirarla de aquí exige corregir una de las fuentes.
 DIFERENCIAS_CONOCIDAS = {
-    "africanus": "El atlas da 3,6-2,1 Ma «en debate» (incluye StW 573, Little Foot, cuya atribución se discute); el "
-                 "recorrido da 3,3-2,1 Ma y trata ese material en A. prometheus (3,7-3,3 Ma). Pendiente de revisión experta.",
+    "africanus": "El atlas da 3,6-2,1 Ma «en debate», con datación por U-Pb en coladas frente a nucleidos cosmogénicos: "
+                 "refleja la redatación de Sterkfontein (Granger et al., 2022: Miembro 4, 3,41-3,49 Ma; Jacovec, 3,61 Ma). "
+                 "El recorrido da 3,3-2,1 Ma. Pendiente de revisión experta (dosier, cuestión 3).",
+    "habilis": "Atlas 2,3-1,4 Ma frente a recorrido 2,4-1,5 Ma: 0,1 Ma de diferencia en ambos extremos, por fuentes de "
+               "síntesis distintas. Pendiente de unificar.",
+    "bodoensis": "Atlas 700-200 ka frente a recorrido 770-130 ka; entrada debatida en ambas fuentes. Pendiente de unificar.",
+    "neanderthalensis": "Atlas 400-40 ka frente a recorrido 430-40 ka: el recorrido parece incluir el linaje de la Sima de "
+                        "los Huesos (unos 430 ka). Pendiente de unificar.",
+    "erectus_soloensis": "Atlas 117-108 ka (Ngandong) frente a recorrido 140-100 ka, más amplio. Pendiente de unificar.",
 }
+
+
+# Identificadores distintos para la misma entrada en el recorrido (clave) y en el atlas (valor).
+ALIAS = {"sahelanthropus": "sahel", "ardipithecus": "ramidus", "platyops": "kenyanthropus", "neanderthalensis": "neander",
+         "floresiensis": "flores", "luzonensis": "luzon", "denisovanos": "denisova", "erectus_soloensis": "soloensis"}
+# Entradas del recorrido sin ficha propia en el atlas (52 entradas frente a 50 fichas; dosier de revisión experta, cuestión 5).
+SIN_FICHA_EN_ATLAS = {"erectus_erectus", "erectus_pekinensis"}
+
+
+def margen(desde):
+    """Redondeo real de las fuentes: 0,05 Ma desde 1 Ma; por debajo, 5 % del valor (mínimo 5 ka)."""
+    return 0.05 if desde >= 1 else max(0.05 * desde, 0.005)
 
 
 def rangos_recorrido():
@@ -34,6 +53,9 @@ def cifras_atlas():
     out = {}
     for m in re.finditer(r'\{\s*id:\s*"([^"]+)"[^\n]*?anos:\s*"([^"]*)"', ATLAS):
         out[m.group(1)] = m.group(2)
+    for rec, atl in ALIAS.items():
+        if atl in out:
+            out[rec] = out[atl]
     return out
 
 
@@ -51,8 +73,9 @@ class CoherenciaDeFechas(unittest.TestCase):
     def test_se_cotejan_casi_todas_las_entradas(self):
         rec, atl = rangos_recorrido(), cifras_atlas()
         self.assertEqual(len(rec), 52)
-        comunes = [k for k in rec if k in atl and a_ma(atl[k])]
-        self.assertGreaterEqual(len(comunes), 40, "el cotejo ha dejado de encontrar las entradas del atlas")
+        sin_cotejo = sorted(k for k in rec if k not in SIN_FICHA_EN_ATLAS and not (k in atl and a_ma(atl[k])))
+        # Las 52 entradas deben poder cotejarse; si una deja de encontrarse, hay que añadir su alias.
+        self.assertEqual(sin_cotejo, [], f"entradas sin cifra comparable en el atlas: {sin_cotejo}")
 
     def test_cifras_del_atlas_dentro_del_rango_del_recorrido(self):
         rec, atl = rangos_recorrido(), cifras_atlas()
@@ -60,9 +83,10 @@ class CoherenciaDeFechas(unittest.TestCase):
         for k, (desde, hasta) in rec.items():
             if k not in atl or k in DIFERENCIAS_CONOCIDAS:
                 continue
-            margen = max(0.1 * desde, 0.012) if desde < 1 else max(0.1, 0.05 * desde)
+            # «~» en el atlas declara una cifra aproximada: se admite el doble de margen.
+            m = margen(desde) * (2 if "~" in atl[k] else 1)
             for v in a_ma(atl[k]):
-                if not (hasta - margen <= v <= desde + margen):
+                if not (hasta - m <= v <= desde + m):
                     fuera.append(f"{k}: atlas «{atl[k]}» frente a recorrido {desde}-{hasta} Ma")
         self.assertEqual(fuera, [], "\n".join(fuera))
 
@@ -77,8 +101,8 @@ class CoherenciaDeFechas(unittest.TestCase):
             vals = a_ma(atl[k])
             if len(vals) < 2:
                 continue
-            margen = max(0.1 * desde, 0.012) if desde < 1 else max(0.1, 0.05 * desde)
-            if abs(max(vals) - desde) > margen or abs(min(vals) - hasta) > margen:
+            m = margen(desde)
+            if abs(max(vals) - desde) > m or abs(min(vals) - hasta) > m:
                 distintos.append(f"{k}: atlas «{atl[k]}» frente a recorrido {desde}-{hasta} Ma")
         self.assertEqual(distintos, [], "\n".join(distintos))
 
@@ -88,15 +112,16 @@ class CoherenciaDeFechas(unittest.TestCase):
         for k in DIFERENCIAS_CONOCIDAS:
             desde, hasta = rec[k]
             vals = a_ma(atl[k])
-            self.assertTrue(any(v > desde + 0.1 or v < hasta - 0.1 for v in vals),
+            m = margen(desde)
+            self.assertTrue(abs(max(vals) - desde) > m or abs(min(vals) - hasta) > m,
                             f"{k} ya coincide: retírelo de DIFERENCIAS_CONOCIDAS")
 
 
 TUTEO = re.compile(
-    r"\b(?:puedes|tienes|podrás|verás|quieres|debes|necesitas|sabes"
+    r"(?i:\b(?:puedes|tienes|podrás|verás|quieres|debes|necesitas|sabes"
     r"|has (?:visto|usado|recorrido|hecho|leído|elegido|completado|aprendido|respondido|extraído)"
-    r"|contigo|para ti\b|tus (?:respuestas|notas|ideas|datos|fichas)|tu (?:respuesta|ficha|árbol|lienzo|ruta|progreso|hipótesis|nivel|selección)"
-    r"|No (?:conviertas|confundas|uses|olvides|infieras|sobrerrepresentes|ordenes|mezcles|asumas|leas)"
+    r"|contigo|para ti\b|tus (?:respuestas|notas|ideas|datos|fichas)|tu (?:respuesta|ficha|árbol|lienzo|ruta|progreso|hipótesis|nivel|selección))\b)"
+    r"|\b(?:No (?:conviertas|confundas|uses|olvides|infieras|sobrerrepresentes|ordenes|mezcles|asumas|leas)"
     r"|Fíjate|Recuerda:)\b"
 )
 # «Pregunta si…» / «Pregunta qué…» al comienzo de una cadena o de un elemento: imperativo de tú.
