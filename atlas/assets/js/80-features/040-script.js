@@ -103,14 +103,14 @@
    * (Toulmin, 1958; adaptación didáctica LOMLOE STEM).
    */
   const SG_QUESTIONS = [
-    { icon: '🕒', q: '¿Cuándo apareció el primer hominino bípedo?',    hint: 'Vista recomendada: Cronología → busca Sahelanthropus o Ardipithecus', view: 'timeline' },
-    { icon: '🌍', q: '¿En qué continente se han encontrado más fósiles?', hint: 'Vista recomendada: Mapa → observa la densidad por regiones', view: 'map' },
-    { icon: '🤝', q: '¿Cuántas especies humanas coexistieron hace 300 Ka?', hint: 'Vista recomendada: Coexistencias → filtra el intervalo temporal', view: 'coexistencias' },
+    { icon: '🕒', q: '¿Cuándo apareció el primer hominino bípedo?',    hint: 'Vista recomendada: Cronología → busque Sahelanthropus o Ardipithecus', view: 'timeline' },
+    { icon: '🌍', q: '¿En qué continente se han encontrado más fósiles?', hint: 'Vista recomendada: Mapa → observe la densidad por regiones', view: 'map' },
+    { icon: '🤝', q: '¿Cuántas especies humanas coexistieron hace 300 ka?', hint: 'Vista recomendada: Coexistencias → filtre el intervalo temporal', view: 'coexistencias' },
     { icon: '🧬', q: '¿Cómo se relacionan los neandertales y Homo sapiens?', hint: 'Vista recomendada: Paleogenómica o Introgresión', view: 'genomica' },
-    { icon: '🌡️', q: '¿Qué cambios climáticos acompañaron la expansión de Homo?', hint: 'Vista recomendada: Clima PAGES2k → cruza con taxones visibles', view: 'clima' },
-    { icon: '🦴', q: '¿Por qué no encontramos fósiles de todas las especies?', hint: 'Vista recomendada: Tafonomía → ajusta las variables del simulador', view: 'tafonomia' },
-    { icon: '🗺️', q: '¿Cuándo llegó Homo sapiens a América?', hint: 'Vista recomendada: América → compara pre-Clovis y Clovis', view: 'america' },
-    { icon: '⚖️', q: '¿Siga abierto el debate sobre el bipedismo de Orrorin?', hint: 'Vista recomendada: Debates activos → busca "bipedismo"', view: 'debates' }
+    { icon: '🌡️', q: '¿Qué cambios climáticos acompañaron la expansión de Homo?', hint: 'Vista recomendada: Clima PAGES2k → crúcelo con los taxones visibles', view: 'clima' },
+    { icon: '🦴', q: '¿Por qué no encontramos fósiles de todas las especies?', hint: 'Vista recomendada: Tafonomía → ajuste las variables del simulador', view: 'tafonomia' },
+    { icon: '🗺️', q: '¿Cuándo llegó Homo sapiens a América?', hint: 'Vista recomendada: América → compare pre-Clovis y Clovis', view: 'america' },
+    { icon: '⚖️', q: '¿Sigue abierto el debate sobre el bipedismo de Orrorin?', hint: 'Vista recomendada: Debates activos → busque "bipedismo"', view: 'debates' }
   ];
 
   /**
