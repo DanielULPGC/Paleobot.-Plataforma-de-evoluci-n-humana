@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Daniel Becerra Romero">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-imTVg05LQBRBwAf5TpVGOwA1X1hjT1N+rsF7RvuBWpU='; style-src 'sha256-0PNMZEP6UNkCDBe6mr7T56ttaXkho5lbdcdpONfaWWI='; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-imTVg05LQBRBwAf5TpVGOwA1X1hjT1N+rsF7RvuBWpU='; style-src 'sha256-CjES+l2gXYQDKtND5ke5giPqWPqoGYG9mQMsBceeaWA='; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>PaleoBot · Consulta ligera</title>
 <meta name="description" content="Consulta ligera de PaleoBot: fichas, cronología, localidades y referencias del catálogo en texto, sin JavaScript obligatorio.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -63,11 +63,13 @@
   /* Tipografía */
   --f-titulo: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --f-lectura: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; /* «Estrato» (06-12-2026): la misma familia que la portada */
-  --t-xs: .875rem;    /* 14 px: rótulos, etiquetas, eje, créditos */
-  --t-s: 1rem;        /* 16 px: resúmenes, pies, fuentes */
-  --t-m: 1.125rem;    /* 18 px: cuerpo */
-  --t-l: 1.25rem;     /* 20 px: h3, veredictos */
-  --t-xl: 1.5rem;     /* 24 px: h2 */
+  /* 10-12-2026 · Petición de la titular: «La tipografía de lectura sigue siendo muy pequeña». Escala subida un
+     peldaño: ningún texto por debajo de 15 px, pies y fuentes a 17 px y cuerpo a 19 px. */
+  --t-xs: .9375rem;   /* 15 px: rótulos, etiquetas, eje, créditos (antes 14) */
+  --t-s: 1.0625rem;   /* 17 px: resúmenes, pies, fuentes (antes 16) */
+  --t-m: 1.1875rem;   /* 19 px: cuerpo (antes 18) */
+  --t-l: 1.3125rem;   /* 21 px: h3, veredictos (antes 20) */
+  --t-xl: 1.5625rem;  /* 25 px: h2 (antes 24) */
   --t-2xl: 1.875rem;  /* 30 px: h1 en teléfono */
   --t-3xl: 2.375rem;  /* 38 px: h1 ≥ 48 rem y proyección */
   --il-cuerpo: 1.6;

@@ -26,8 +26,10 @@
   ];
   function desplaza(e) {
     var c = getComputedStyle(e);
-    var x = /(auto|scroll)/.test(c.overflowX) && e.scrollWidth > e.clientWidth + 2;
-    var y = /(auto|scroll)/.test(c.overflowY) && e.scrollHeight > e.clientHeight + 2;
+    // 10-12-2026 · Sin margen de 2 px: con la letra mayor, una tabla que sobresale 1 px ya se desplaza y el
+    // navegador (y axe) la tratan como región desplazable; debe poder alcanzarse con el teclado.
+    var x = /(auto|scroll)/.test(c.overflowX) && e.scrollWidth > e.clientWidth;
+    var y = /(auto|scroll)/.test(c.overflowY) && e.scrollHeight > e.clientHeight;
     return (x || y) && e.getClientRects().length > 0;
   }
   function tituloProximo(e) {

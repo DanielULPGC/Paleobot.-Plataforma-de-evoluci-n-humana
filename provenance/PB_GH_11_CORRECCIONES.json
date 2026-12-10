@@ -3443,6 +3443,32 @@
       "evidence": "src/entrada_ligera/build.py",
       "impact": "Presentación; catalog.json intacto.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "eb1baf322d3afc04a5b9e99ac35bdccff6d5c7ba014d3ba1e0ddd7a53dc67aa6",
+      "previous_snapshot": "docs/historial/PB_GH_11zzi/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "285ca5ff1e24238647af52cf9320b9e517449fcca6c084b04b0c757e53303fca",
+      "change": "Pies de imagen, fuentes y pie de página del recorrido a --t-s (17 px)",
+      "reason": "Petición de la titular (10-12-2026): «La tipografía de lectura sigue siendo muy pequeña»",
+      "evidence": "Medición con Playwright: en el atlas, 47-65 % del texto estaba por debajo de 15 px; tras el cambio, 0-1 %. Sin desbordamiento horizontal a 1366 y 390 px",
+      "impact": "Solo tamaños de letra; contenido sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "3f9e34f54dc90312b11cc1579ee5938c7ca3607bd2296c85b7455453d52a2702",
+      "previous_snapshot": "docs/historial/PB_GH_11zzi/ligera/index.html.snapshot",
+      "corrected_sha256": "195d3e6cf4dd7d46f7b374af8597cc7edf01dbcec4c989b3aec5fb682b306184",
+      "change": "Regenerada con la nueva escala tipográfica",
+      "reason": "Petición de la titular (10-12-2026): «La tipografía de lectura sigue siendo muy pequeña»",
+      "evidence": "Medición con Playwright: en el atlas, 47-65 % del texto estaba por debajo de 15 px; tras el cambio, 0-1 %. Sin desbordamiento horizontal a 1366 y 390 px",
+      "impact": "Solo tamaños de letra; contenido sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
