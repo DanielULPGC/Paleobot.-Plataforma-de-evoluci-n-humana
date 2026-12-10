@@ -175,3 +175,13 @@
   white-space: nowrap;
 }
 @media print { .pb-etiqueta { border: var(--linea) solid currentColor; } }
+
+/* 10-12-2026 · Cronología revisada común (assets/cronologia-tipada.js): atlas, recorrido, DEA y consulta ligera. */
+.pb-crono { margin: var(--e-4, 1rem) 0; padding: var(--e-4, 1rem) var(--e-5, 1.25rem); border: 1px solid var(--borde); border-left: 4px solid var(--acento); border-radius: 8px; background: var(--superficie); color: var(--tinta); }
+.pb-crono .pb-crono-t { margin: 0 0 .5rem; font-size: var(--t-l); display: flex; flex-wrap: wrap; gap: .5rem; align-items: baseline; }
+.pb-crono .pb-crono-tipo { font-size: var(--t-xs); font-family: var(--f-titulo); padding: .1rem .55rem; border-radius: 999px; border: 1px solid var(--borde-control); }
+.pb-crono p { margin: .35rem 0; line-height: 1.55; }
+.pb-crono .pb-crono-nota { color: var(--tinta-2); font-size: var(--t-s); }
+.pb-crono-fuentes summary { cursor: pointer; font-weight: 600; margin-top: .35rem; }
+.pb-crono-fuentes ul { margin: .35rem 0 0; padding-left: 1.2rem; }
+.pb-crono a { overflow-wrap: anywhere; }

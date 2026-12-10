@@ -793,7 +793,10 @@
       if (esAfrica(t)) cruces.appendChild(el('a', { clase: 'boton', href: '#mapa/' + t.region, texto: 'Ver en el mapa' }));
       cruces.appendChild(el('a', { clase: 'boton', href: '#tiempo/' + t.id, texto: 'Ver en la línea del tiempo' }));
       cruces.appendChild(el('a', { clase: 'boton', href: '#comparar/' + t.id, texto: 'Comparar con otra especie' }));
-      cont.appendChild(el('details', { clase: 'ficha chevron-sumario', id: 'ficha-' + t.id }, [sum, el('div', { clase: 'cuerpo-ficha' }, [esenciales, figura(t, false), dl, cruces])]));
+      // 10-12-2026 · Cronología revisada, la misma que en el atlas, el recorrido y la consulta ligera (assets/cronologia-tipada.js).
+      var crono = null;
+      if (window.PBCronologia && window.PBCronologia.registro(t.id)) { crono = el('div', { clase: 'cronologia-revisada' }); crono.innerHTML = window.PBCronologia.html(t.id, 3); }
+      cont.appendChild(el('details', { clase: 'ficha chevron-sumario', id: 'ficha-' + t.id }, [sum, el('div', { clase: 'cuerpo-ficha' }, [esenciales, figura(t, false), dl, crono, cruces])]));
     });
     document.getElementById('especies-resumen').textContent = lista.length === 0 ? 'Ninguna especie coincide con la búsqueda.' : lista.length + (lista.length === 1 ? ' ficha.' : ' fichas.');
     if (!lista.length) {

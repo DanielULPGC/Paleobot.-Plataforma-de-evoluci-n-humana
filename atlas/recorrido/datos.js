@@ -104,6 +104,17 @@
       cita: 'Gebo, D. L., et al. (1997). A hominoid genus from the early Miocene of Uganda. Science, 276(5311), 401-404.',
       doi: '10.1126/science.276.5311.401'
     },
+    matsuura2020: {
+      cita: 'Matsu\'ura, S., et al. (2020). Age control of the first appearance datum for Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214.'
+    },
+    joordens2015: {
+      cita: 'Joordens, J. C. A., et al. (2015). Homo erectus at Trinil on Java used shells for tool production and engraving. Nature, 518, 228-231.',
+      doi: '10.1038/nature13962'
+    },
+    maclatchy2023: {
+      cita: 'MacLatchy, L. M., et al. (2023). The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda. Science, 380, eabq2835.',
+      doi: '10.1126/science.abq2835'
+    },
     maclatchy2000: {
       cita: 'MacLatchy, L., et al. (2000). The positional behavior of Morotopithecus bishopi. Journal of Human Evolution, 39(2), 159-183.',
       doi: '10.1006/jhev.2000.0407'
@@ -242,16 +253,16 @@
     { id:'proconsul', n:'Proconsul', c:'basales', desde:23.0, hasta:14.0, debatido:true,
       nota:'Hominoideo africano del Mioceno temprano y medio incluido como contexto evolutivo. No es un hominino y su posición interna varía entre análisis.',
       fuentes:['woodBoyle2016'] },
-    { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:20.6, hasta:20.0, debatido:true,
+    { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:21.0, hasta:20.9, debatido:true,
       nota:'Hominoideo del Mioceno temprano de Uganda. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.',
-      fuentes:['gebo1997','maclatchy2000'] },
+      fuentes:['gebo1997','maclatchy2000','maclatchy2023'] },
     { id:'dryopithecus', n:'Dryopithecus', c:'basales', desde:12.0, hasta:9.0, debatido:true,
       nota:'Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado.',
       fuentes:['woodBoyle2016','alba2012'] },
     { id:'pierolapithecus', n:'Pierolapithecus catalaunicus', c:'basales', desde:12.5, hasta:11.9, debatido:true,
       nota:'Hominoideo del Mioceno medio de Cataluña con un mosaico de rasgos asociados a la locomoción ortógrada. Su relación con los grandes simios actuales es discutida.',
       fuentes:['moyaSola2004','alba2012'] },
-    { id:'anoiapithecus', n:'Anoiapithecus brevirostris', c:'basales', desde:11.9, hasta:11.8, debatido:true,
+    { id:'anoiapithecus', n:'Anoiapithecus brevirostris', c:'basales', desde:12.0, hasta:11.9, debatido:true,
       nota:'Hominoideo del Vallès-Penedès con rostro muy corto. Su interpretación filogenética y su valor como género diferenciado permanecen en discusión.',
       fuentes:['moyaSola2009','alba2012'] },
     { id:'nakalipithecus', n:'Nakalipithecus nakayamai', c:'basales', desde:9.9, hasta:9.8, debatido:true,
@@ -284,7 +295,7 @@
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
       nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
       fuentes:['woodBoyle2016','mongle2025'] },
-    { id:'robustus', n:'Paranthropus robustus', c:'paran', desde:2.0, hasta:1.2,
+    { id:'robustus', n:'Paranthropus robustus', c:'paran', desde:2.2, hasta:1.0,
       nota:'Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.',
       fuentes:['woodBoyle2016','madupe2025'] },
     { id:'habilis', n:'Homo habilis', c:'homo', desde:2.3, hasta:1.4,
@@ -386,9 +397,9 @@
     { id:'denisovanos', n:'Linaje denisovano', c:'homo', desde:0.20, hasta:0.05, debatido:true,
       nota:'Linaje humano arcaico identificado inicialmente por ADN antiguo y ampliado mediante fósiles y paleoproteómica. No se presenta como una especie formal ni bajo el nombre no consensuado Homo denisova.',
       fuentes:['krause2010','reich2010','chen2019'] },
-    { id:'erectus_erectus', n:'Homo erectus erectus', c:'homo', desde:1.0, hasta:0.5,
-      nota:'Subespecie nominal de Java (Trinil, Sangiran), sobre la que Dubois fundó en 1894 el género Pithecanthropus, hoy incluido en Homo erectus.',
-      fuentes:['woodBoyle2016'] },
+    { id:'erectus_erectus', n:'Homo erectus erectus', c:'homo', desde:1.3, hasta:0.43,
+      nota:'Subespecie nominal de Java (Trinil, Sangiran), sobre la que Dubois fundó en 1894 el género Pithecanthropus, hoy incluido en Homo erectus. Los primeros homininos de Sangiran se sitúan hacia 1,3 Ma (menos de 1,5 Ma) y la capa principal de Trinil, entre 0,54 y 0,43 Ma.',
+      fuentes:['woodBoyle2016','matsuura2020','joordens2015'] },
     { id:'erectus_pekinensis', n:'Homo erectus pekinensis', c:'homo', desde:0.78, hasta:0.4,
       nota:'Subespecie del este de Asia (Zhoukoudian, China), descrita por Black en 1927 como Sinanthropus pekinensis, hoy incluida en Homo erectus.',
       fuentes:['woodBoyle2016'] },
@@ -589,7 +600,7 @@
     {
       id: 'pulsos',
       titulo: 'Variabilidad alternante y ciclos orbitales',
-      idea: 'Los registros del Rift oriental de África, como los isótopos de sedimentos marinos, el flujo de polvo, los sedimentos lacustres y los paleosuelos, muestran una alternancia de fases de alta y baja variabilidad, modulada por los ciclos orbitales de la insolación. Las apariciones y desapariciones de linajes y las innovaciones técnicas tienden a concentrarse en los intervalos de mayor variabilidad.',
+      idea: 'Los registros del clima de África oriental (los isótopos y el polvo de los sedimentos marinos próximos y, en el propio Rift, los sedimentos lacustres y los paleosuelos) muestran una alternancia de fases de alta y baja variabilidad, modulada por los ciclos orbitales de la insolación. Las apariciones y desapariciones de linajes y las innovaciones técnicas tienden a concentrarse en los intervalos de mayor variabilidad.',
       fuentes: ['pottsFaith2015']
     },
     {

@@ -120,7 +120,11 @@
     "atlas/assets/js/95-sistema/sin-capa-no-universitaria.js",
     "atlas/assets/media/landing/hero-800.jpg",
     "atlas/recorrido/guia.js",
-    "tests/test_coherencia_y_trato.py"
+    "tests/test_coherencia_y_trato.py",
+    "assets/cronologia-tipada.js",
+    "atlas/assets/js/95-sistema/cronologia-ficha.js",
+    "scripts/generar_cronologia_tipada.py",
+    "docs/validacion/VALIDACION_PREGUNTAS_GUIA.md"
   ],
   "governance_paths_note": "Archivos de gobierno y documentación preexistentes modificados en la ronda, sin huella de importación propia. governance_changes guarda, para cada uno, su estado anterior (copia byte a byte de c971001 en docs/historial/PB_GH_10/), la huella al cierre de la T6 (informativa: rondas posteriores pueden cambiarlos) y motivo, evidencia, impacto y retorno; el verificador comprueba el estado anterior archivado y los cinco campos.",
   "governance_paths": [
@@ -134,7 +138,7 @@
     "LICENSE_STATUS.md",
     "provenance/PB_GH_02_MIGRACION.json"
   ],
-  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»). tests/test_coherencia_y_trato.py: coteja las fechas del recorrido con las del atlas y vigila el trato de usted (09-12-2026).",
+  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»). tests/test_coherencia_y_trato.py: coteja las fechas del recorrido con las del atlas y vigila el trato de usted (09-12-2026). 10-12-2026 · Cronología revisada común: assets/cronologia-tipada.js (generado por scripts/generar_cronologia_tipada.py desde catalog.json y la capa de correcciones de src/entrada_ligera/build.py), atlas/assets/js/95-sistema/cronologia-ficha.js y el registro de validación de las preguntas de la guía.",
   "governance_changes": [
     {
       "path": "scripts/verificar_repo.py",
@@ -3468,6 +3472,84 @@
       "reason": "Petición de la titular (10-12-2026): «La tipografía de lectura sigue siendo muy pequeña»",
       "evidence": "Medición con Playwright: en el atlas, 47-65 % del texto estaba por debajo de 15 px; tras el cambio, 0-1 %. Sin desbordamiento horizontal a 1366 y 390 px",
       "impact": "Solo tamaños de letra; contenido sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "394dc817b7f3f57791ed6b8f67c15e2c019b400b80612144c9e642fb3e3a517f",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "3c6bc71084ec36647ab83e14bf66b0d6d3f6db734f4253fa00d1b88dd8bae379",
+      "change": "Morotopithecus ~21 Ma (Ar-Ar) y laguna de datación con MacLatchy et al. (2023); Pierolapithecus y Anoiapithecus ~12,0 Ma (Alba et al., 2017); H. bodoensis 770-130 ka, como el recorrido.",
+      "reason": "Revisión uno a uno de los 50 registros de la cronología tipada (decisión de la titular, 10-12-2026) y desacuerdo atlas-recorrido sobre H. bodoensis.",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-lote-00.md; docs/validacion/resultados/2026-12-10_cronologia-lote-02.md",
+      "impact": "Fichas del atlas coherentes con la cronología revisada.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "159223a5f1c90f78ff4cda74c2a9020394c710460b7158c6ad7af1bbc199c8b4",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "e3d00f69657a53f87ccc33fee3142cd272581bb21585a063a72e4a14dc136d69",
+      "change": "Carga assets/cronologia-tipada.js y muestra la cronología revisada antes de la descripción.",
+      "reason": "Decisión de la titular (10-12-2026): la cronología tipada se extiende a todo el recurso de la misma manera.",
+      "evidence": "scripts/generar_cronologia_tipada.py; assets/cronologia-tipada.js",
+      "impact": "Misma cronología revisada en las cuatro entradas.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "6aac1409cd1ba9ba97b7fd03a84631a69d188d60c305ec8ec7ab6ada119f2dd1",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/atlas/index.html.snapshot",
+      "corrected_sha256": "b2feceda17d052dddaccad9fcd2342c6bbec0664f4b46e2ed4d4ceb5057d2465",
+      "change": "Enlaza ../assets/cronologia-tipada.js y 95-sistema/cronologia-ficha.js (con ?v=pbgh11) antes de suelo-letra.js.",
+      "reason": "Decisión de la titular (10-12-2026): la cronología tipada se extiende a todo el recurso.",
+      "evidence": "atlas/assets/js/95-sistema/cronologia-ficha.js",
+      "impact": "La ficha del atlas muestra la cronología revisada.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "9f5cc0e1cee104cfcdbe7aa51b6ec1d7c106d89ecf992fea1a302c8d2b4812a7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "7e13a6ba5dd2dbe1ce0662a530a8b0c676eb348a1fad9881aa0f15034320392d",
+      "change": "H. e. erectus: 1,3-0,43 Ma, fuentes matsuura2020 y joordens2015, nota y fecha de actualización.",
+      "reason": "Desacuerdo con la bibliografía: Sangiran hacia 1,3 Ma (Matsu'ura et al., 2020) y Trinil 0,54-0,43 Ma (Joordens et al., 2015).",
+      "evidence": "https://doi.org/10.1038/nature13962",
+      "impact": "Rango de la subespecie coherente con datos.js y la consulta ligera.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "195d3e6cf4dd7d46f7b374af8597cc7edf01dbcec4c989b3aec5fb682b306184",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/ligera/index.html.snapshot",
+      "corrected_sha256": "80dc49394d909b51c1a22bcba3cb4de32411495052a8be61e4d0d9b56e6f6dd3",
+      "change": "Reconstruida: correcciones de la cronología tipada, fuentes de cada datación, sin el intervalo orientativo de Morotopithecus y H. e. erectus 1,3-0,43 Ma.",
+      "reason": "Revisión uno a uno de los 50 registros (10-12-2026).",
+      "evidence": "src/entrada_ligera/build.py (CORRECCIONES_CRONOLOGIA); src/entrada_ligera/fuentes_cronologia.json",
+      "impact": "La consulta ligera dice lo mismo que el atlas, el recorrido y el DEA.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "baa0b820e64aa3aac6ad0b3f04cf3804ca1dfef0567c7ed8eedf38a8bc9bfd93",
+      "previous_snapshot": "docs/historial/PB_GH_11zzj/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "65ba14c32234f885449fc2a54dd36def009453eb23efacb29e865a3944bd9b87",
+      "change": "Morotopithecus 21,0-20,9 Ma con maclatchy2023; Anoiapithecus 12,0-11,9 Ma; P. robustus 2,2-1,0 Ma; H. e. erectus 1,3-0,43 Ma con matsuura2020 y joordens2015; clima de África oriental: los sedimentos marinos próximos dejan de atribuirse al Rift.",
+      "reason": "Revisión uno a uno de los 50 registros de la cronología tipada y desacuerdos pendientes con la bibliografía (decisión de la titular, 10-12-2026).",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-lote-00.md; 2026-12-10_cronologia-lote-01.md; https://doi.org/10.1038/nature13962; https://doi.org/10.1126/science.abq2835",
+      "impact": "El recorrido y el DEA coinciden con la cronología revisada.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
