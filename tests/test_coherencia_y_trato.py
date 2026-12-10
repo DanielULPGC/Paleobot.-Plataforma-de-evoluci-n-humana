@@ -18,17 +18,10 @@ DATOS = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
 
 # Diferencias aceptadas a sabiendas. Cada una necesita un motivo; retirarla de aquí exige corregir una de las fuentes.
 DIFERENCIAS_CONOCIDAS = {
-    "africanus": "El atlas da 3,6-2,1 Ma «en debate», con datación por U-Pb en coladas frente a nucleidos cosmogénicos: "
-                 "refleja la redatación de Sterkfontein (Granger et al., 2022: Miembro 4, 3,41-3,49 Ma; Jacovec, 3,61 Ma). "
-                 "El recorrido da 3,3-2,1 Ma. Pendiente de revisión experta (dosier, cuestión 3).",
-    "habilis": "Atlas 2,3-1,4 Ma frente a recorrido 2,4-1,5 Ma: 0,1 Ma de diferencia en ambos extremos, por fuentes de "
-               "síntesis distintas. Pendiente de unificar.",
-    "bodoensis": "Atlas 700-200 ka frente a recorrido 770-130 ka; entrada debatida en ambas fuentes. Pendiente de unificar.",
-    "neanderthalensis": "Atlas 400-40 ka frente a recorrido 430-40 ka: el recorrido parece incluir el linaje de la Sima de "
-                        "los Huesos (unos 430 ka). Pendiente de unificar.",
-    "erectus_soloensis": "Atlas 117-108 ka (Ngandong) frente a recorrido 140-100 ka, más amplio. Pendiente de unificar.",
-    "erectus": "Atlas «~2.0 Ma-110 ka» frente a recorrido 1,9-0,1 Ma: 0,1 Ma de diferencia en el inicio, como en H. habilis. "
-               "Pendiente de unificar.",
+    # 10-12-2026 · Resueltas con fuentes: A. africanus, H. habilis, H. erectus, neandertales y H. e. soloensis.
+    "bodoensis": "Atlas 700-200 ka frente a recorrido 770-130 ka (límites del Chibaniense); entrada debatida, cuyo nombre "
+                 "rechazan Delson y Stringer (2022). No se ha hallado una datación de la especie posterior a 2023 que "
+                 "permita unificarla. Pendiente de revisión experta.",
 }
 
 
@@ -177,3 +170,20 @@ class PistasDelRepasoDEA(unittest.TestCase):
                 self.assertIsNone(self.ATENUADORES.search(texto), f"atenuador en «{texto}»")
             self.assertLessEqual(len(clave), max(len(d) for d in distractores) + 5,
                                  f"la clave «{clave}» es claramente más larga que sus distractores")
+
+
+class IntervalosOrientativosLigera(unittest.TestCase):
+    """La consulta ligera muestra, para las entradas sin estimación tipada única, el intervalo del recorrido. Sus valores
+    se copian en src/entrada_ligera/build.py (construcción aislada) y deben coincidir con datos.js."""
+
+    def test_coinciden_con_datos_js(self):
+        build = (ROOT / "src/entrada_ligera/build.py").read_text(encoding="utf-8")
+        bloque = build[build.index("INTERVALOS_ORIENTATIVOS = {"):]
+        bloque = bloque[:bloque.index("\n}\n")]
+        copiados = {k: (float(a), float(b)) for k, a, b in re.findall(r'"(\w+)": \(([\d.]+), ([\d.]+)\)', bloque)}
+        rec = rangos_recorrido()
+        inverso = {v: k for k, v in ALIAS.items()}
+        for k, (desde, hasta) in copiados.items():
+            clave = k if k in rec else {"neander": "neanderthalensis", "denisova": "denisovanos"}.get(k, k)
+            self.assertIn(clave, rec, k)
+            self.assertEqual((desde, hasta), rec[clave], f"{k}: build.py {desde}-{hasta} frente a datos.js {rec[clave]}")

@@ -3365,6 +3365,45 @@
       "evidence": "Decisión de la titular sobre el trato de usted (27-11-2026); RAE: símbolo «ka»",
       "impact": "Solo literales de texto",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "ad69565af7d9c731af9b56ec38da564f4e97108578a53cf604b65437cb25de32",
+      "previous_snapshot": "docs/historial/PB_GH_11zzg/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "110fe367ae9a9abca520d932fb0f553a15a4627f5465d12ff493066cebfd7e3c",
+      "change": "Contradicciones resueltas con fuentes: Gran Dolina TD6 (950-770 ka, por debajo de la inversión; se retira la cita no comprobada a Demuro et al. 2022), H. erectus en «África y Eurasia», A. africanus 3,6-2,0 Ma (en debate), neandertales 430-40 ka, H. rhodesiensis 299 ± 25 ka, H. longi vinculado a los denisovanos (2025), Kenyanthropus como género propio y «Pleistoceno superior»",
+      "reason": "Auditoría de contradicciones del 10-12-2026 y petición de la titular de corregirlas con documentación de los últimos tres años",
+      "evidence": "Duval et al. 2018 (10.1016/j.quageo.2018.05.001); Hublin et al. 2026 (10.1038/s41586-025-09914-y); Martin et al. 2026 (10.1080/03014460.2026.2725046); Granger et al. 2022 (10.1073/pnas.2123516119); Madupe et al. 2025 (10.17159/sajs.2025/18571); Grün et al. 2020 (10.1038/s41586-020-2165-4); Fu et al. 2025 (10.1126/science.adu9677); Hanegraef et al. 2024 (10.5852/cr-palevol2024v23a29)",
+      "impact": "Solo textos y cifras de fichas; sin cambios de lógica",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "daff676ff25912c87a8a3605d3b731896786a86a126643864ffaec0d492dac8b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzg/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "93ec98c1fd4f764270d6c26050ff387142f4bb0e334b2841938a1ac6776f16e2",
+      "change": "A. africanus 3,6-2,0 Ma y debatida; H. habilis 2,3-1,4 Ma; H. erectus desde 2,0 Ma; H. e. soloensis 117-108 ka y debatida; cuatro fuentes nuevas",
+      "reason": "Auditoría de contradicciones del 10-12-2026",
+      "evidence": "Granger et al. 2022; Madupe et al. 2025; Martin et al. 2026; Rizal et al. 2020 (10.1038/s41586-019-1863-2)",
+      "impact": "Rangos y notas de cinco entradas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "3908e1189e53c11043876756a7c9d1dd6cb564f342bf3ff3f1e757c9625e6dd7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzg/ligera/index.html.snapshot",
+      "corrected_sha256": "a65be26e698bfb6261ed11f89b6d7c9c06f62fc2f9c4e6477c3e80857378ede7",
+      "change": "Regenerada: «Sin estimación única» con intervalo orientativo del atlas para las 11 entradas sin estimación tipada; H. erectus en «África y Eurasia»; «Pleistoceno superior» en H. luzonensis",
+      "reason": "Auditoría de contradicciones del 10-12-2026 (CX-2, CX-4, CX-7)",
+      "evidence": "src/entrada_ligera/build.py (INTERVALOS_ORIENTATIVOS, CORRECCIONES_UBICACION, CORRECCIONES_DESCRIPCION); prueba IntervalosOrientativosLigera",
+      "impact": "Presentación; catalog.json intacto.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

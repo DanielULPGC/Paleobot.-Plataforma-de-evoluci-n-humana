@@ -90,8 +90,55 @@ def chronology_type(entry: dict) -> str:
         "maximum_age": "Edad máxima",
         "closed_interval": "Ventana publicada",
         "alternative_intervals": "Ventanas alternativas",
-        "unknown": "Cronología no determinada",
+        # 10-12-2026 · «Cronología no determinada» parecía contradecir el intervalo que dan el atlas y el recorrido para
+        # las mismas entradas (H. sapiens, neandertales…). Lo que falta es una estimación tipada única, no una cronología.
+        "unknown": "Sin estimación única",
     }.get(entry.get("kind"), "Tipo pendiente de revisión")
+
+
+# 10-12-2026 · Auditoría de contradicciones (CX-2). Para las entradas sin estimación tipada única se muestra el intervalo
+# orientativo que usan el atlas y el recorrido (atlas/recorrido/datos.js, en Ma). La construcción es aislada y no lee
+# datos.js: los valores se copian aquí y tests/test_coherencia_y_trato.py comprueba que coinciden con datos.js.
+INTERVALOS_ORIENTATIVOS = {
+    "denisova": (0.2, 0.05),
+    "proconsul": (23, 14),
+    "morotopithecus": (20.6, 20),
+    "graecopithecus": (7.24, 7.18),
+    "africanus": (3.6, 2),
+    "prometheus": (3.7, 3.3),
+    "habilis": (2.3, 1.4),
+    "georgicus": (1.85, 1.77),
+    "helmei": (0.26, 0.26),
+    "neander": (0.43, 0.04),
+    "sapiens": (0.3, 0)
+}
+
+
+def fmt_ma(ma: float) -> str:
+    if ma == 0:
+        return "presente"
+    if ma >= 1:
+        return f"{ma:g} Ma".replace(".", ",")
+    return f"{round(ma * 1000):d} ka"
+
+
+def intervalo_orientativo(sp_id: str, entry: dict, intervalos: dict) -> str:
+    if entry.get("kind") != "unknown":
+        return ""
+    rango = intervalos.get(sp_id)
+    if not rango:
+        return ""
+    desde, hasta = rango
+    texto = f"hacia {fmt_ma(desde)}" if desde == hasta else f"{fmt_ma(desde)} a {fmt_ma(hasta)}"
+    return f" <strong>Intervalo orientativo del atlas y del recorrido:</strong> {texto}."
+
+
+# Localidad mostrada cuando la del catálogo contradice al atlas (catalog.json se conserva intacto).
+CORRECCIONES_UBICACION = {
+    # H. erectus: sus fósiles más antiguos son africanos (Drimolen, ~2,0 Ma; Martin et al., 2026, Annals of Human Biology,
+    # https://doi.org/10.1080/03014460.2026.2725046); el atlas dice «África y Eurasia».
+    "erectus": ("Asia", "África y Eurasia"),
+}
 
 
 # 06-12-2026 · Auditoría didáctica, visual y científica (CI-5): catalog.json guarda estos campos como códigos en inglés
@@ -102,6 +149,13 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 # 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
 # fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
 CORRECCIONES_DESCRIPCION = {
+    # 10-12-2026 · Terminología: «Pleistoceno superior», como en el resto del recurso (auditoría de contradicciones, CX-7).
+    "luzon": [
+        (
+            "diversidad hominina insular del Pleistoceno tardío en el sudeste asiático",
+            "diversidad hominina insular del Pleistoceno superior en el sudeste asiático",
+        ),
+    ],
     # CI-1: A. kadabba se describió en 2001 como subespecie de A. ramidus y se elevó a especie en 2004
     # (Haile-Selassie, Suwa y White, 2004, Science, 303[5663], 1503-1505).
     "kadabba": [
@@ -284,6 +338,8 @@ def build() -> None:
     verified = image_audit["verified"]
     pending = image_audit.get("pending", {})
     ids = [sp["id"] for sp in records]
+    INTERVALOS = INTERVALOS_ORIENTATIVOS
+    assert set(INTERVALOS) == {k for k, v in chrono.items() if v.get("kind") == "unknown"}, "INTERVALOS_ORIENTATIVOS no cubre las entradas sin estimación única"
     assert len(ids) == len(set(ids)) == 50
     assert set(ids) == set(chrono)
     assert set(verified) <= set(ids)
@@ -296,6 +352,11 @@ def build() -> None:
         key = sp["id"]
         age = chrono[key]
         region = str(sp.get("ubicacion") or "Localidad no indicada")
+        if sp.get("id") in CORRECCIONES_UBICACION:
+            antes_u, despues_u = CORRECCIONES_UBICACION[sp["id"]]
+            if region != antes_u:
+                raise SystemExit(f"Corrección de localidad de {sp['id']}: el texto original ya no está en catalog.json")
+            region = despues_u
         region_groups[region].append(sp)
         image = safe_url(sp.get("imagen"))
         if key in verified:
@@ -356,7 +417,7 @@ def build() -> None:
             f'<details class="species" id="sp-{e(key)}" data-search="{e((sp["nombre"] + " " + region).casefold())}">'
             f'<summary><strong>{e(sp["nombre"])}</strong><span{incierta(age)}>{chronology_type(age)}</span></summary>'
             f'<div class=species-body>{figure}<p>{description}</p>'
-            f'<p><strong>Localidad del catálogo:</strong> {e(region)}. <strong>Dato cronológico revisado:</strong> {e(rae(age.get("display") or "Indeterminado"))}.</p>'
+            f'<p><strong>Localidad del catálogo:</strong> {e(region)}. <strong>Dato cronológico revisado:</strong> {e(rae(age.get("display") or "Indeterminado"))}.{intervalo_orientativo(sp.get("id"), age, INTERVALOS)}</p>'
             f'<p><strong>Tipo de evidencia:</strong> {chronology_type(age)}; {e(ENTIDAD.get(age.get("entity_type"), age.get("entity_type")) or "entidad no indicada")}. '
             f'<strong>Método:</strong> {e(rae(age.get("method") or "No indicado"))}. '
             f'<strong>Relación de la datación:</strong> {e(RELACION_DATACION.get(age.get("dating_relation"), age.get("dating_relation")) or "No indicada")}.</p>'

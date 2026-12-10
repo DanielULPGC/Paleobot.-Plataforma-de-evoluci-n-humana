@@ -55,14 +55,14 @@
           ]
         },
         {
-          enunciado: '<em>Australopithecus afarensis</em> (3,9-2,9 Ma) es anterior a <em>Homo habilis</em> (2,4-1,5 Ma). ¿Qué puede concluirse solo con estas fechas?',
+          enunciado: '<em>Australopithecus afarensis</em> (3,9-2,9 Ma) es anterior a <em>Homo habilis</em> (2,3-1,4 Ma). ¿Qué puede concluirse solo con estas fechas?',
           opciones: [
             ['Que <em>A. afarensis</em> fue, con toda probabilidad, el antepasado de <em>H. habilis</em>.', false,
               'Aparecer antes no es ser antepasado. La descendencia se infiere de rasgos anatómicos compartidos y derivados, no del orden temporal.'],
             ['Que las fechas solo prueban el orden temporal, no la descendencia.', true,
               'Correcto. Las fechas ordenan las entradas en el tiempo; el parentesco requiere otro tipo de evidencia.'],
             ['Que <em>H. habilis</em> surgió justo al desaparecer <em>A. afarensis</em>.', false,
-              'Entre los dos rangos hay un intervalo de unos 0,5 Ma, y una sucesión en el tiempo no implica que una forma se transformara en la otra.']
+              'Entre los dos rangos hay un intervalo de unos 0,6 Ma, y una sucesión en el tiempo no implica que una forma se transformara en la otra.']
           ]
         }
       ],

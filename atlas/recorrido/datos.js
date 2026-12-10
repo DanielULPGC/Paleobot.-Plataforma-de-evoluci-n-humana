@@ -181,6 +181,22 @@
       cita: 'Mongle, C. S., Orr, C. M., Tocheri, M. W., et al. (2025). New fossils reveal the hand of Paranthropus boisei. Nature, 647.',
       doi: '10.1038/s41586-025-09594-8'
     },
+    granger2022: {
+      cita: 'Granger, D. E., Stratford, D., Bruxelles, L., et al. (2022). Cosmogenic nuclide dating of Australopithecus at Sterkfontein, South Africa. Proceedings of the National Academy of Sciences, 119(27), e2123516119.',
+      doi: '10.1073/pnas.2123516119'
+    },
+    madupe2025sajs: {
+      cita: 'Madupe, P. P., Munir, F., Dickinson, M., et al. (2025). Results from an Australopithecus africanus dental enamel fragment confirm the potential of palaeoproteomics for South African Plio-Pleistocene fossil sites. South African Journal of Science.',
+      doi: '10.17159/sajs.2025/18571'
+    },
+    martin2026: {
+      cita: 'Martin, J. M., et al. (2026). [Descripción de 18 fósiles homininos de Drimolen Main Quarry, Sudáfrica, entre ellos el Homo erectus adulto DNH 127; título no consultado]. Annals of Human Biology.',
+      doi: '10.1080/03014460.2026.2725046'
+    },
+    rizal2020: {
+      cita: 'Rizal, Y., Westaway, K. E., Zaim, Y., et al. (2020). Last appearance of Homo erectus at Ngandong, Java, 117,000-108,000 years ago. Nature, 577, 381-385.',
+      doi: '10.1038/s41586-019-1863-2'
+    },
     madupe2025: {
       cita: 'Madupe, P. P., Koenig, C., Patramanis, I., et al. (2025). Enamel proteins reveal biological sex and genetic variability in southern African Paranthropus. Science, 388(6750), 969-973.',
       doi: '10.1126/science.adt9539'
@@ -258,21 +274,21 @@
     { id:'afarensis', n:'Australopithecus afarensis', c:'austra', desde:3.9, hasta:2.9,
       nota:'Especie de Lucy. Bipedismo consolidado con capacidades arbóreas.',
       fuentes:['woodBoyle2016'] },
-    { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.3, hasta:2.1,
-      nota:'Primer australopiteco descrito (Taung, Sudáfrica).',
-      fuentes:['woodBoyle2016'] },
+    { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.6, hasta:2.0, debatido:true,
+      nota:'Primer australopiteco descrito (Taung, Sudáfrica). La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de sus fósiles, se discute: entre unos 3,6 y 2,0 Ma según el método.',
+      fuentes:['woodBoyle2016','granger2022','madupe2025sajs'] },
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
       nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
       fuentes:['woodBoyle2016','mongle2025'] },
     { id:'robustus', n:'Paranthropus robustus', c:'paran', desde:2.0, hasta:1.2,
       nota:'Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.',
       fuentes:['woodBoyle2016','madupe2025'] },
-    { id:'habilis', n:'Homo habilis', c:'homo', desde:2.4, hasta:1.5,
-      nota:'Asociado a las primeras industrias líticas olduvayenses.',
+    { id:'habilis', n:'Homo habilis', c:'homo', desde:2.3, hasta:1.4,
+      nota:'Asociado a las primeras industrias líticas olduvayenses. Su rango va de la mandíbula AL 666-1 (Hadar, unos 2,3 Ma) al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
       fuentes:['woodBoyle2016'] },
-    { id:'erectus', n:'Homo erectus', c:'homo', desde:1.9, hasta:0.1,
-      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África.',
-      fuentes:['woodBoyle2016'] },
+    { id:'erectus', n:'Homo erectus', c:'homo', desde:2.0, hasta:0.1,
+      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma.',
+      fuentes:['woodBoyle2016','martin2026'] },
     { id:'heidelbergensis', n:'Homo heidelbergensis', c:'homo', desde:0.7, hasta:0.2,
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
@@ -372,9 +388,9 @@
     { id:'erectus_pekinensis', n:'Homo erectus pekinensis', c:'homo', desde:0.78, hasta:0.4,
       nota:'Subespecie del este de Asia (Zhoukoudian, China), descrita por Black en 1927 como Sinanthropus pekinensis, hoy incluida en Homo erectus.',
       fuentes:['woodBoyle2016'] },
-    { id:'erectus_soloensis', n:'Homo erectus soloensis', c:'homo', desde:0.14, hasta:0.10,
-      nota:'Subespecie tardía de Ngandong (río Solo, Java), descrita por Oppenoorth en 1932; representa una persistencia tardía de Homo erectus en el sudeste asiático.',
-      fuentes:['woodBoyle2016'] }
+    { id:'erectus_soloensis', n:'Homo erectus soloensis', c:'homo', desde:0.117, hasta:0.108, debatido:true,
+      nota:'Subespecie tardía de Ngandong (río Solo, Java), descrita por Oppenoorth en 1932; representa una persistencia tardía de Homo erectus en el sudeste asiático. Su rango (subespecie o especie) se discute.',
+      fuentes:['woodBoyle2016','rizal2020'] }
   ];
 
   var meta = {
