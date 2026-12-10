@@ -3483,7 +3483,7 @@
       "corrected_sha256": "3c6bc71084ec36647ab83e14bf66b0d6d3f6db734f4253fa00d1b88dd8bae379",
       "change": "Morotopithecus ~21 Ma (Ar-Ar) y laguna de datación con MacLatchy et al. (2023); Pierolapithecus y Anoiapithecus ~12,0 Ma (Alba et al., 2017); H. bodoensis 770-130 ka, como el recorrido.",
       "reason": "Revisión uno a uno de los 50 registros de la cronología tipada (decisión de la titular, 10-12-2026) y desacuerdo atlas-recorrido sobre H. bodoensis.",
-      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-lote-00.md; docs/validacion/resultados/2026-12-10_cronologia-lote-02.md",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md; docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md",
       "impact": "Fichas del atlas coherentes con la cronología revisada.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     },
@@ -3548,7 +3548,7 @@
       "corrected_sha256": "65ba14c32234f885449fc2a54dd36def009453eb23efacb29e865a3944bd9b87",
       "change": "Morotopithecus 21,0-20,9 Ma con maclatchy2023; Anoiapithecus 12,0-11,9 Ma; P. robustus 2,2-1,0 Ma; H. e. erectus 1,3-0,43 Ma con matsuura2020 y joordens2015; clima de África oriental: los sedimentos marinos próximos dejan de atribuirse al Rift.",
       "reason": "Revisión uno a uno de los 50 registros de la cronología tipada y desacuerdos pendientes con la bibliografía (decisión de la titular, 10-12-2026).",
-      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-lote-00.md; 2026-12-10_cronologia-lote-01.md; https://doi.org/10.1038/nature13962; https://doi.org/10.1126/science.abq2835",
+      "evidence": "docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md; 2026-12-10_cronologia-revision-50-registros.md; https://doi.org/10.1038/nature13962; https://doi.org/10.1126/science.abq2835",
       "impact": "El recorrido y el DEA coinciden con la cronología revisada.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }

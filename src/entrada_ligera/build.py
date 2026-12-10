@@ -240,7 +240,7 @@ def unidad(ma: float) -> str:
 # aquí, sin modificar catalog.json; cada una indica su fuente. scripts/generar_cronologia_tipada.py usa esta misma capa
 # para el atlas, el recorrido y el DEA, así que las cuatro entradas muestran lo mismo.
 CORRECCIONES_CRONOLOGIA: dict = {
-    # Lote 00 (docs/validacion/resultados/2026-12-10_cronologia-lote-00.md)
+    # Lote 00 (docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md)
     "rhodesiensis": {
         "method": "Datación directa del cráneo por series de uranio (LA-ICP-MS) en el fragmento basioccipital: media ponderada de dos análisis. La combinación de series de uranio y ESR en el esmalte solo fija un límite superior de 322 ka (2σ)",
         "_fuente": "Grün et al. (2020)"},
@@ -304,7 +304,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "method": "Límite antiguo por 40Ar/39Ar de las tobas del Laetolil Superior, que sustituye a las fechas K-Ar de 1976; límite reciente por la última aparición documentada (Kada Hadar 2, Hadar). Si se acepta el frontal de Belohdelie, el límite antiguo se acerca a 3,9 Ma. La envolvente no prueba ocupación continua",
         "source_ids": ["deino2011", "villmoare2025", "haile_selassie2019"],
         "_fuente": "Deino (2011); Villmoare et al. (2025)"},
-    # Lote 01 (docs/validacion/resultados/2026-12-10_cronologia-lote-01.md)
+    # Lote 01 (docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md)
     "deyiremeda": {
         "method": "Edad de los depósitos de Burtele (Woranso-Mille) que contienen el material diagnóstico, en el cron C2An.3n; se fecha el depósito, no el taxón",
         "source_ids": ["haile_selassie2015", "haile_selassie2025"],
@@ -347,7 +347,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "display": "«Homo georgicus»: el paleodeme de Dmanisi está firmemente situado hacia 1,77 Ma, pero la validez y el alcance del nombre específico no se convierten aquí en un rango taxonómico",
         "source_ids": ["gabounia2002", "ferring2011"],
         "_fuente": "Ferring et al. (2011); Gabounia et al. (2002)"},
-    # Lote 02 (docs/validacion/resultados/2026-12-10_cronologia-lote-02.md)
+    # Lote 02 (docs/validacion/resultados/2026-12-10_cronologia-revision-50-registros.md)
     "cepranensis": {
         "kind": "alternative_intervals",
         "display": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
