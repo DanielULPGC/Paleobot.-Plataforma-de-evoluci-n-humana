@@ -118,8 +118,14 @@ def fmt_ma(ma: float) -> str:
     if ma == 0:
         return "presente"
     if ma >= 1:
-        return f"{ma:g} Ma".replace(".", ",")
-    return f"{round(ma * 1000):d} ka"
+        if ma == int(ma):
+            return f"{int(ma)}" if ma >= 10 else f"{ma:.1f}".replace(".", ",")
+        return f"{ma:.2f}".rstrip("0").rstrip(".").replace(".", ",")
+    return f"{round(ma * 1000):d}"
+
+
+def unidad(ma: float) -> str:
+    return "Ma" if ma >= 1 else "ka"
 
 
 def intervalo_orientativo(sp_id: str, entry: dict, intervalos: dict) -> str:
@@ -129,7 +135,14 @@ def intervalo_orientativo(sp_id: str, entry: dict, intervalos: dict) -> str:
     if not rango:
         return ""
     desde, hasta = rango
-    texto = f"hacia {fmt_ma(desde)}" if desde == hasta else f"{fmt_ma(desde)} a {fmt_ma(hasta)}"
+    if desde == hasta:
+        texto = f"hacia {fmt_ma(desde)} {unidad(desde)}"
+    elif hasta == 0:
+        texto = f"de {fmt_ma(desde)} {unidad(desde)} al presente"
+    elif unidad(desde) == unidad(hasta):
+        texto = f"de {fmt_ma(desde)} a {fmt_ma(hasta)} {unidad(desde)}"
+    else:
+        texto = f"de {fmt_ma(desde)} {unidad(desde)} a {fmt_ma(hasta)} {unidad(hasta)}"
     return f" <strong>Intervalo orientativo del atlas y del recorrido:</strong> {texto}."
 
 
@@ -149,6 +162,14 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 # 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
 # fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
 CORRECCIONES_DESCRIPCION = {
+    # 10-12-2026 · H. erectus: sus fósiles más antiguos rondan los 2,0 Ma (Drimolen; Martin et al., 2026, Annals of Human
+    # Biology, 53[1], 2725046, https://doi.org/10.1080/03014460.2026.2725046), como dice el atlas.
+    "erectus": [
+        (
+            "con especímenes desde Java hasta China y desde 1.9 Ma hasta quizás 108 ka (Ngandong, Java)",
+            "con especímenes desde Sudáfrica hasta Java y China, y desde unos 2.0 Ma (Drimolen, Sudáfrica) hasta quizás 108 ka (Ngandong, Java)",
+        ),
+    ],
     # 10-12-2026 · Terminología: «Pleistoceno superior», como en el resto del recurso (auditoría de contradicciones, CX-7).
     "luzon": [
         (

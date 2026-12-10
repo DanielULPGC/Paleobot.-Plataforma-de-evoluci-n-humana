@@ -101,6 +101,12 @@ class CoherenciaDeFechas(unittest.TestCase):
                 distintos.append(f"{k}: atlas «{atl[k]}» frente a recorrido {desde}-{hasta} Ma")
         self.assertEqual(distintos, [], "\n".join(distintos))
 
+    def test_primera_aparicion_de_homo_erectus(self):
+        # La prueba general admite doble margen cuando el atlas escribe «~»; la primera aparición de H. erectus, que fue
+        # una contradicción real (1,9 frente a ~2,0 Ma), se vigila con el margen simple (Martin et al., 2026).
+        rec, atl = rangos_recorrido(), cifras_atlas()
+        self.assertAlmostEqual(max(a_ma(atl["erectus"])), rec["erectus"][0], delta=margen(rec["erectus"][0]) / 2)
+
     def test_diferencias_conocidas_siguen_existiendo(self):
         # Si una diferencia se corrige, debe salir de la lista para que la prueba vuelva a vigilar esa entrada.
         rec, atl = rangos_recorrido(), cifras_atlas()

@@ -3404,6 +3404,45 @@
       "evidence": "src/entrada_ligera/build.py (INTERVALOS_ORIENTATIVOS, CORRECCIONES_UBICACION, CORRECCIONES_DESCRIPCION); prueba IntervalosOrientativosLigera",
       "impact": "Presentación; catalog.json intacto.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "110fe367ae9a9abca520d932fb0f553a15a4627f5465d12ff493066cebfd7e3c",
+      "previous_snapshot": "docs/historial/PB_GH_11zzh/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "394dc817b7f3f57791ed6b8f67c15e2c019b400b80612144c9e642fb3e3a517f",
+      "change": "H. erectus: «desde unos 2.0 Ma (Drimolen)» en la descripción; Fu et al. 2025a, 2025b; pregunta de TD6 sin repetición",
+      "reason": "Verificación independiente del Datador (10-12-2026): residuo bloqueante «desde 1.9 Ma» y observaciones",
+      "evidence": "Martin et al. 2026, Annals of Human Biology 53(1), 2725046",
+      "impact": "Textos de fichas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "93ec98c1fd4f764270d6c26050ff387142f4bb0e334b2841938a1ac6776f16e2",
+      "previous_snapshot": "docs/historial/PB_GH_11zzh/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "baa0b820e64aa3aac6ad0b3f04cf3804ca1dfef0567c7ed8eedf38a8bc9bfd93",
+      "change": "AL 666-1 es un maxilar; spoor2007 añadido; nota de A. africanus distingue Miembro 4 (3,5-2,0 Ma) y Jacovec (3,6 Ma); «categoría taxonómica»; citas martin2026 y madupe2025sajs completas",
+      "reason": "Verificación independiente del Datador (10-12-2026): error bloqueante «mandíbula AL 666-1» y observaciones",
+      "evidence": "Kimbel et al. 1997; Spoor et al. 2007 (10.1038/nature05986); Madupe et al. 2025",
+      "impact": "Notas y fuentes",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "a65be26e698bfb6261ed11f89b6d7c9c06f62fc2f9c4e6477c3e80857378ede7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzh/ligera/index.html.snapshot",
+      "corrected_sha256": "3f9e34f54dc90312b11cc1579ee5938c7ca3607bd2296c85b7455453d52a2702",
+      "change": "Regenerada: H. erectus «desde unos 2,0 Ma (Drimolen)»; intervalos orientativos con «de … a … Ma/ka»",
+      "reason": "Verificación independiente del Datador (10-12-2026)",
+      "evidence": "src/entrada_ligera/build.py",
+      "impact": "Presentación; catalog.json intacto.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
