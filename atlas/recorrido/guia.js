@@ -51,7 +51,7 @@
             ['Que una única especie de <em>Homo</em> había sustituido ya a todas las formas anteriores.', false,
               'Esa es la imagen de la escalera. Las barras muestran lo contrario: varias formas se solapan en el tiempo.'],
             ['Que <em>Paranthropus</em> había desaparecido antes de que surgiera el género <em>Homo</em>.', false,
-              '<em>P. boisei</em> y <em>P. robustus</em> llegan hasta unos 1,2 Ma, mucho después de los primeros <em>Homo</em> (hacia 2,4 Ma).']
+              '<em>P. boisei</em> llega hasta hace unos 1,2 Ma y <em>P. robustus</em>, hasta cerca de 1,0 Ma, mucho después de los primeros <em>Homo</em> del corpus (hacia 2,4 Ma).']
           ]
         },
         {

@@ -8,6 +8,7 @@
    atlas, el recorrido o la entrada DEA. Solo se buscan formas que no pueden ser tercera persona descriptiva
    («puedes», «tu ficha», «No confundas», «Pregunta si…» al comienzo de una consigna…), para no dar falsos positivos.
 """
+import json
 import re
 import unittest
 from pathlib import Path
@@ -17,11 +18,11 @@ ATLAS = (ROOT / "atlas/assets/js/00-core/002-script.js").read_text(encoding="utf
 DATOS = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
 
 # Diferencias aceptadas a sabiendas. Cada una necesita un motivo; retirarla de aquí exige corregir una de las fuentes.
-DIFERENCIAS_CONOCIDAS = {
+DIFERENCIAS_CONOCIDAS: dict = {
     # 10-12-2026 · Resueltas con fuentes: A. africanus, H. habilis, H. erectus, neandertales y H. e. soloensis.
-    "bodoensis": "Atlas 700-200 ka frente a recorrido 770-130 ka (límites del Chibaniense); entrada debatida, cuyo nombre "
-                 "rechazan Delson y Stringer (2022). No se ha hallado una datación de la especie posterior a 2023 que "
-                 "permita unificarla. Pendiente de revisión experta.",
+    # 10-12-2026 · H. bodoensis: atlas y recorrido dan 640-300 ka, del holotipo Bodo 1 (~640 ka; Clark et al., 1994) a
+    # Kabwe 1 (299 ± 25 ka; Grün et al., 2020), que Roksandic et al. (2022, https://doi.org/10.1002/evan.21929) incluyen en
+    # la especie. 774-129 ka era la duración del Chibaniense, no la edad de ningún fósil (Datador, 10-12-2026).
 }
 
 
@@ -193,3 +194,28 @@ class IntervalosOrientativosLigera(unittest.TestCase):
             clave = k if k in rec else {"neander": "neanderthalensis", "denisova": "denisovanos"}.get(k, k)
             self.assertIn(clave, rec, k)
             self.assertEqual((desde, hasta), rec[clave], f"{k}: build.py {desde}-{hasta} frente a datos.js {rec[clave]}")
+
+
+class CronologiaComun(unittest.TestCase):
+    """Decisión de la titular (10-12-2026): la cronología revisada se muestra igual en el atlas, el recorrido, el DEA y la
+    consulta ligera. assets/cronologia-tipada.js debe estar al día con build.py y cada fuente de datación, citada."""
+
+    def test_generado_al_dia_y_cargado(self):
+        import subprocess, sys
+        r = subprocess.run([sys.executable, str(ROOT / "scripts/generar_cronologia_tipada.py"), "--check"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        for p in ("atlas/index.html", "atlas/recorrido/ficha.html", "dea/index.html"):
+            self.assertIn("assets/cronologia-tipada.js", (ROOT / p).read_text(encoding="utf-8"), p)
+
+    def test_fuentes_citadas_y_correcciones_validas(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_ligera", ROOT / "src/entrada_ligera/build.py")
+        b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(b)
+        cat = json.loads((ROOT / "src/entrada_ligera/catalog.json").read_text(encoding="utf-8"))
+        reg = b.cronologia_revisada(cat["chronology"]["records"])
+        self.assertEqual(len(reg), 50)
+        sin_cita = sorted({s for r in reg.values() for s in r.get("source_ids", []) if s not in b.FUENTES_CRONOLOGIA})
+        self.assertEqual(sin_cita, [])
+        for clave, corr in b.CORRECCIONES_CRONOLOGIA.items():
+            self.assertTrue(corr.get("_fuente"), f"la corrección de {clave} no indica su fuente")

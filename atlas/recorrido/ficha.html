@@ -121,6 +121,7 @@ a{color:var(--acento)}
 </footer>
 
 <script src="datos.js"></script>
+<script src="../../assets/cronologia-tipada.js"></script>
 <script>
 (() => {
   'use strict';
@@ -175,6 +176,7 @@ a{color:var(--acento)}
           <div class="campo"><h2>Territorio</h2><p>${reg ? esc(reg.nombre) : 'Región no asignada'}</p>${t.geoNota ? `<p class="sub">${esc(t.geoNota)}</p>` : ''}</div>
           <div class="campo"><h2>Clado</h2><p>${cl.nombre}</p></div>
         </div>
+        ${window.PBCronologia && PBCronologia.registro(t.id) ? `<div class="bloque-texto">${PBCronologia.html(t.id, 2)}</div>` : ''}
         <div class="bloque-texto"><h2>Descripción</h2><p>${esc(t.nota)}</p></div>
         ${t.etimologia ? `<div class="bloque-texto"><h2>Etimología del nombre</h2><p>${esc(t.etimologia)}</p></div>` : ''}
         <div class="enlaces-vistas">
