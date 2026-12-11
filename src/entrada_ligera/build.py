@@ -512,6 +512,14 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 # 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
 # fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
 CORRECCIONES_DESCRIPCION = {
+    # 11-12-2026 · Proconsul en sentido estricto (Tinderet y Uganda): el material de Rusinga y Mfangano es hoy Ekembo
+    # (McNulty et al., 2015, https://doi.org/10.1016/j.jhevol.2015.03.009), como dice el atlas.
+    "proconsul": [
+        (
+            "Proconsul es un hominoideo temprano del Mioceno africano, conocido en Rusinga, Mfangano y Koru.",
+            "Proconsul es un hominoideo temprano del Mioceno africano. En sentido estricto se conoce en Koru, Songhor y otras localidades de Tinderet (Kenia) y en Uganda; los fósiles de Rusinga y Mfangano, los más conocidos, pasaron al género Ekembo (McNulty et al., 2015).",
+        ),
+    ],
     # 10-12-2026 · H. erectus: sus fósiles más antiguos rondan los 2,0 Ma (Drimolen; Martin et al., 2026, Annals of Human
     # Biology, 53[1], 2725046, https://doi.org/10.1080/03014460.2026.2725046), como dice el atlas.
     "erectus": [
