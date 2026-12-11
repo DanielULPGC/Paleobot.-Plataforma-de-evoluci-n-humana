@@ -3081,8 +3081,8 @@ Object.assign(MEDIA_OVERRIDES, {
 Object.assign(MEDIA_OVERRIDES, {
   proconsul: {
     url: "https://upload.wikimedia.org/wikipedia/commons/2/25/Proconsul_heseloni_Tubingen.jpg",
-    tipo: "fósil / réplica museística", titulo: "Proconsul heseloni, material museístico",
-    nota: "Sustituye el montaje esquelético por una imagen más directa de material museístico asociado a Proconsul.",
+    tipo: "fósil / réplica museística", titulo: "Ekembo heseloni (antes Proconsul heseloni), de Rusinga",
+    nota: "Pariente de Proconsul, no Proconsul en sentido estricto: los fósiles de Rusinga y Mfangano pasaron al género Ekembo (McNulty et al., 2015). No hay imagen de libre uso de Proconsul en sentido estricto (Koru, Songhor, Uganda).",
     fuente: "Wikimedia Commons", licencia: "CC BY-SA 3.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:Proconsul_heseloni_Tubingen.jpg"
   },
   graecopithecus: {

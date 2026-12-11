@@ -3733,6 +3733,32 @@
       "evidence": "src/entrada_ligera/build.py",
       "impact": "Consulta ligera coherente.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "c9e9d344b7ee576c8ccc1e455bbd3beb5c95199a9f6f5fc1c29277f2b16bb29e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzn/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "f0582c683510a476fc0988e9bfa248349ebd5f68a8425f2c282881d73fd40ae8",
+      "change": "Pie de la imagen de Proconsul: Ekembo heseloni (antes Proconsul heseloni), de Rusinga; pariente de Proconsul, no Proconsul en sentido estricto.",
+      "reason": "Decisión de la titular (11-12-2026): mantener la imagen con el pie corregido, porque no hay imagen de libre uso de Proconsul s. s.",
+      "evidence": "McNulty et al. (2015), https://doi.org/10.1016/j.jhevol.2015.03.009",
+      "impact": "La imagen no se presenta como lo que no es.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "8f5f0284e954aaa3681cb93d51b219e53b79f8d3192cb87bd236d16db60098e7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzn/ligera/index.html.snapshot",
+      "corrected_sha256": "21c765bd09fbef1351ef3ef32d2177bccda7e790914804ce1cf37a14334b192c",
+      "change": "Reconstruida con el pie corregido de la imagen de Proconsul.",
+      "reason": "Decisión de la titular (11-12-2026).",
+      "evidence": "src/entrada_ligera/image_audit.json",
+      "impact": "Mismo pie en todas las entradas.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
