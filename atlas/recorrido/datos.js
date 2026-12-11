@@ -144,10 +144,6 @@
       cita: 'Berger, L. R., y Hawks, J. (2023). Revisiting the age of the Florisbad hominin material. HOMO, 74(1), 55-60.',
       doi: '10.1127/homo/2023/1541'
     },
-    harrison_andrews2009: {
-      cita: 'Harrison, T., y Andrews, P. (2009). The anatomy and systematic position of the early Miocene proconsulid from Meswa Bridge, Kenya. Journal of Human Evolution, 56(5), 479-496.',
-      doi: '10.1016/j.jhevol.2009.02.005'
-    },
     mcnulty2015: {
       cita: 'McNulty, K. P., Begun, D. R., Kelley, J., Manthi, F. K., y Mbua, E. N. (2015). A systematic revision of Proconsul with the description of a new genus of early Miocene hominoid. Journal of Human Evolution, 84, 42-61.',
       doi: '10.1016/j.jhevol.2015.03.009'
@@ -343,9 +339,9 @@
   // Taxones. desde = límite más antiguo; hasta = más reciente (0 = presente).
   // fuentes = lista de identificadores de la tabla `fuentes`.
   var taxones = [
-    { id:'proconsul', n:'Proconsul', c:'basales', desde:20.0, hasta:20.0, debatido:true,
-      nota:'Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) tiene al menos 20 Ma; se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.',
-      fuentes:['harrison_andrews2009','mcnulty2015'] },
+    { id:'proconsul', n:'Proconsul', c:'basales', desde:22.5, hasta:19.0, debatido:true,
+      nota:'Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) va de unos 22,5 a 19 Ma; los fósiles de Rusinga y Mfangano pasaron al género Ekembo. Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.',
+      fuentes:['mcnulty2015'] },
     { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:21.0, hasta:20.95, debatido:true,
       nota:'Hominoideo del Mioceno temprano de Uganda; los basaltos que cubren el yacimiento le dan una edad mínima de unos 21 Ma. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.',
       fuentes:['gebo1997','maclatchy2000','maclatchy2023'] },
@@ -392,7 +388,7 @@
       nota:'Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.',
       fuentes:['woodBoyle2016','madupe2025'] },
     { id:'habilis', n:'Homo habilis', c:'homo', desde:2.3, hasta:1.44,
-      nota:'Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar AL 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
+      nota:'Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
       fuentes:['woodBoyle2016','spoor2007','spoor2015'] },
     { id:'erectus', n:'Homo erectus', c:'homo', desde:2.0, hasta:0.1,
       nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma.',

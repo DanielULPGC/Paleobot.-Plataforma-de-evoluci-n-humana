@@ -14,8 +14,8 @@
       "nombre": "Proconsul",
       "clado": "basales",
       "rangoMa": {
-        "desde": 20,
-        "hasta": 20
+        "desde": 22.5,
+        "hasta": 19
       },
       "region": "victoria",
       "regionNombre": "Cuenca del lago Victoria, Kenia",
@@ -26,10 +26,9 @@
       "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "harrison_andrews2009",
         "mcnulty2015"
       ],
-      "notasIncertidumbre": "Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) tiene al menos 20 Ma; se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.",
+      "notasIncertidumbre": "Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) va de unos 22,5 a 19 Ma; los fósiles de Rusinga y Mfangano pasaron al género Ekembo. Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -397,7 +396,7 @@
         "spoor2007",
         "spoor2015"
       ],
-      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar AL 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).",
+      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

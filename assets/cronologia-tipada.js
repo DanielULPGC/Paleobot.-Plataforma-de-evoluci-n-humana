@@ -87,7 +87,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "Taung: U-Pb de una colada que cubre el depósito (edad mínima, 2,962 ± 0,059 Ma) y paleomagnetismo (máxima). Sterkfontein: enterramiento 26Al/10Be de los sedimentos frente a biocronología de cercopitécidos. Todas indirectas",
+   "metodo": "Taung: U-Pb de una colada correlacionada con el depósito del fósil (edad mínima, 2,962 ± 0,059 Ma) y paleomagnetismo (máxima). Sterkfontein: enterramiento 26Al/10Be de los sedimentos frente a biocronología de cercopitécidos. Todas indirectas",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",
@@ -472,7 +472,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "40Ar/39Ar del basalto de Masavera, tobas y paleomagnetismo del inicio del Matuyama superior (indirecta)",
+   "metodo": "40Ar/39Ar del basalto de Masavera (1,85 Ma), paleomagnetismo (comienzo del Matuyama superior) y fauna (indirecta)",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",
@@ -480,7 +480,7 @@
   },
   "graecopithecus": {
    "clase": "closed_interval",
-   "dato": "Graecopithecus freybergi, hominino posible: Pyrgos (7,18-7,17 Ma) y Azmaka (~7,24 Ma)",
+   "dato": "Graecopithecus freybergi, hominino posible: Pyrgos (~7,175 Ma) y Azmaka (~7,24 Ma)",
    "entidad": "taxón",
    "fuentes": [
     {
@@ -552,10 +552,10 @@
     }
    ],
    "incierta": false,
-   "metodo": "ESR sobre el esmalte de un molar atribuido al mismo individuo que el cráneo (directa sobre el diente, no sobre el cráneo)",
+   "metodo": "ESR directa sobre el esmalte de un molar; para el cráneo, la fecha es indirecta, porque depende de que el molar sea del mismo individuo",
    "orientativo": "",
-   "rel": "direct",
-   "relacion": "directa",
+   "rel": "indirect",
+   "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "idaltu": {
@@ -873,25 +873,21 @@
    "tipo": "Estimación puntual"
   },
   "proconsul": {
-   "clase": "minimum_age",
-   "dato": "Proconsul sensu stricto (Tinderet y Uganda): al menos 20 Ma, por la fauna asociada de Meswa Bridge (P. meswae). Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar",
+   "clase": "closed_interval",
+   "dato": "Proconsul en sentido estricto (Tinderet y Uganda): ca. 22,5-19 Ma; Meswa Bridge, quizá 22,5 Ma; Koru y Legetet, unos 20-19 Ma. Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar",
    "entidad": "taxón",
    "fuentes": [
-    {
-     "cita": "Harrison, T., y Andrews, P. (2009). The anatomy and systematic position of the early Miocene proconsulid from Meswa Bridge, Kenya. Journal of Human Evolution, 56(5), 479-496.",
-     "doi": "10.1016/j.jhevol.2009.02.005"
-    },
     {
      "cita": "McNulty, K. P., Begun, D. R., Kelley, J., Manthi, F. K., y Mbua, E. N. (2015). A systematic revision of Proconsul with the description of a new genus of early Miocene hominoid. Journal of Human Evolution, 84, 42-61.",
      "doi": "10.1016/j.jhevol.2015.03.009"
     }
    ],
    "incierta": false,
-   "metodo": "Edad mínima por la fauna asociada (biocronología; indirecta)",
+   "metodo": "Edades K-Ar de las lavas y tobas de las localidades y correlación faunística (indirectas)",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",
-   "tipo": "Edad mínima"
+   "tipo": "Ventana publicada"
   },
   "prometheus": {
    "clase": "alternative_intervals",
