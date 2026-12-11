@@ -111,6 +111,24 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 .pie li{margin-bottom:var(--e-1)}
 
 @media (prefers-reduced-motion: reduce){.barra-taxon{transition:none}}
+/* 11-12-2026 · Qué se fechó (decisión de la titular), en una franja inferior de cada barra para no tapar el texto:
+   franja lisa = el propio fósil (directa); rayada = sedimentos, tobas, coladas o fauna asociados (indirecta);
+   punteada = ambas (mixta). ◂ = edad mínima; borde discontinuo = hay otra edad publicada. */
+.barra-taxon.rel-direct::after,.barra-taxon.rel-indirect::after,.barra-taxon.rel-mixed::after,
+.leyenda-datacion i.m-direct::after,.leyenda-datacion i.m-indirect::after,.leyenda-datacion i.m-mixed::after{content:'';position:absolute;left:0;right:0;bottom:0;height:7px;pointer-events:none;border-radius:0 0 var(--r-control) var(--r-control)}
+.barra-taxon.rel-direct::after,.leyenda-datacion i.m-direct::after{background:rgba(0,0,0,.55)}
+.barra-taxon.rel-indirect::after,.leyenda-datacion i.m-indirect::after{background:repeating-linear-gradient(135deg,rgba(0,0,0,.7) 0 3px,transparent 3px 7px)}
+.barra-taxon.rel-mixed::after,.leyenda-datacion i.m-mixed::after{background:radial-gradient(rgba(0,0,0,.75) 1.3px,transparent 1.8px) 0 0/6px 6px}
+.barra-taxon.minima::before{content:'◂';margin-right:3px}
+.barra-taxon.rel-none,.leyenda-datacion .m-none{background:var(--papel)!important;color:var(--tinta);border:2px dotted var(--tinta-suave)}
+.barra-taxon.alternativas,.leyenda-datacion .m-alt{box-shadow:inset 0 0 0 2px var(--papel);border:2px dashed var(--tinta)}
+.leyenda-datacion{max-width:1150px;margin:var(--e-3) auto 0;padding:0 var(--margen);display:flex;gap:var(--e-2) var(--e-4);flex-wrap:wrap;align-items:center;font-size:var(--t-s);color:var(--tinta-suave)}
+.leyenda-datacion strong{color:var(--tinta)}
+.leyenda-datacion span{display:inline-flex;align-items:center;gap:var(--e-2)}
+.leyenda-datacion i{position:relative;overflow:hidden;width:28px;height:18px;border-radius:4px;display:inline-block;background-color:var(--acento);flex:0 0 auto}
+.leyenda-datacion .m-min{background:none;width:auto;height:auto;font-style:normal;font-weight:700;color:var(--tinta)}
+.criterio{max-width:1150px;margin:var(--e-3) auto 0;padding:0 var(--margen);color:var(--tinta-suave);font-size:var(--t-s)}
+.criterio p{max-width:70ch}
 @media (max-width:720px){
   .eje,.eje-titulo{margin-left:0}
   .fila{flex-direction:column;align-items:stretch;height:auto;margin-bottom:14px}
@@ -167,6 +185,18 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 <script src="guia.js"></script>
 <div class="leyenda" id="leyenda" aria-hidden="true"></div>
+<div class="leyenda-datacion" role="note" aria-label="Qué se fechó en cada barra">
+  <span><strong>Qué se fechó</strong> (franja inferior de cada barra):</span>
+  <span><i class="m-direct" aria-hidden="true"></i>el propio fósil (directa)</span>
+  <span><i class="m-indirect" aria-hidden="true"></i>sedimentos, tobas, coladas, fauna o paleomagnetismo del yacimiento (indirecta)</span>
+  <span><i class="m-mixed" aria-hidden="true"></i>ambas (mixta)</span>
+  <span><i class="m-min" aria-hidden="true">◂</i>edad mínima: puede ser más antiguo</span>
+  <span><i class="m-alt" aria-hidden="true"></i>hay otra edad publicada</span>
+  <span><i class="m-none" aria-hidden="true"></i>sin datación revisada</span>
+</div>
+<div class="criterio">
+  <p><strong>Cómo leer una fecha con criterio.</strong> Una fecha directa mide el propio resto (un diente, un hueso). Una indirecta mide lo que lo rodea, y vale para el fósil solo si este pertenece de verdad a esa capa. La mayoría de las fechas anteriores al Pleistoceno medio son indirectas: el radiocarbono y las series de uranio no alcanzan tan atrás, y la ESR, que sí llega, solo sirve con dientes y tiene más incertidumbre. Pulse una barra para ver el método y las fuentes.</p>
+</div>
 
 <main id="grafico" class="grafico" aria-label="Línea del tiempo del corpus paleoantropológico">
   <p class="pb-alternativa">Los mismos datos, en texto: <a href="#tabla">tabla de rangos y fuentes</a>.</p>
@@ -190,7 +220,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="pb-tabla-desplazable" tabindex="0" role="region" aria-label="Tabla de datos (desplazable)">
   <table>
     <caption>Entradas taxonómicas y paleopoblacionales con su rango temporal aproximado (Ma). Fuentes: síntesis y estudios primarios citados.</caption>
-    <thead><tr><th scope="col">Taxón</th><th scope="col">Clado</th><th scope="col">Rango aproximado (Ma)</th><th scope="col">Fuente</th></tr></thead>
+    <thead><tr><th scope="col">Taxón</th><th scope="col">Clado</th><th scope="col">Rango aproximado (Ma)</th><th scope="col">Qué se fechó</th><th scope="col">Fuente</th></tr></thead>
     <tbody id="cuerpo-tabla"></tbody>
   </table>
   </div>
@@ -209,6 +239,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 </footer>
 
 <script src="datos.js"></script>
+<script src="../../assets/cronologia-tipada.js"></script>
 <script>
 (() => {
   'use strict';
@@ -261,13 +292,33 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
     ley.appendChild(s);
   });
 
+  // 11-12-2026 · Tipo de datación de cada entrada, desde la cronología revisada común (assets/cronologia-tipada.js).
+  const REL = { direct: 'directa: se fechó el propio fósil', indirect: 'indirecta: se fecharon los sedimentos, tobas, coladas o fauna asociados', mixed: 'mixta: fechas directas e indirectas' };
+  const REL_CORTA = { direct: 'Directa', indirect: 'Indirecta', mixed: 'Mixta' };
+  const crono = (t) => (window.PBCronologia && window.PBCronologia.registro(t.id)) || null;
+  const datacion = (t) => {
+    const r = crono(t);
+    if (!r) return { clase: ['rel-none'], texto: 'Sin datación revisada', corta: 'Sin datación revisada' };
+    const clase = [];
+    if (REL[r.rel]) clase.push('rel-' + r.rel);
+    if (r.clase === 'minimum_age') clase.push('minima');
+    if (r.clase === 'alternative_intervals') clase.push('alternativas');
+    let texto = REL[r.rel] ? 'Datación ' + REL[r.rel] : '';
+    if (r.clase === 'minimum_age') texto += (texto ? '; ' : '') + 'edad mínima';
+    if (r.clase === 'alternative_intervals') texto += (texto ? '; ' : '') + 'hay otra edad publicada';
+    let corta = REL_CORTA[r.rel] || 'No indicado';
+    if (r.clase === 'minimum_age') corta += ' (edad mínima)';
+    if (r.clase === 'alternative_intervals') corta += ' (otra edad publicada)';
+    return { clase, texto, corta };
+  };
+
   // Panel de detalle
   const panel = document.getElementById('panel');
   function mostrar(t) {
     const doiHtml = `<p class="fuente">Fuente: ${citarFuentes(t, true).join('<br>')}</p>`;
     panel.innerHTML = `<h3><em>${t.n}</em></h3>
       <p class="meta">${CLADOS[t.c].nombre} · ${rango(t)}</p>
-      <p>${t.nota}</p>${doiHtml}
+      <p>${t.nota}</p>${window.PBCronologia ? window.PBCronologia.html(t.id, 4) : ''}${doiHtml}
       <p><a href="ficha.html?id=${t.id}">Ver ficha completa</a></p>`;
     document.querySelectorAll('.barra-taxon').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === t.id)));
   }
@@ -287,9 +338,11 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
       const izq = maX(t.desde), der = maX(t.hasta);
       let ancho = der - izq; if (ancho < 1.5) ancho = 1.5; // ancho mínimo usable
       b.style.left = izq + '%'; b.style.width = ancho + '%';
-      b.style.background = CLADOS[ck].color;
+      b.style.backgroundColor = CLADOS[ck].color; // backgroundColor, no background: el atajo borraría el patrón de la datación
       b.setAttribute('aria-pressed', 'false');
-      b.setAttribute('aria-label', `${t.n}. ${CLADOS[t.c].nombre}. Rango aproximado ${rango(t)}.`);
+      const dt = datacion(t);
+      dt.clase.forEach((c) => b.classList.add(c));
+      b.setAttribute('aria-label', `${t.n}. ${CLADOS[t.c].nombre}. Rango aproximado ${rango(t)}.${dt.texto ? ' ' + dt.texto + '.' : ''}`);
       b.textContent = t.n.split(' ')[1] || t.n; // epíteto, para no saturar
       b.addEventListener('click', () => mostrar(t));
       pista.appendChild(b);
@@ -303,7 +356,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   TAXONES.forEach(t => {
     const tr = document.createElement('tr');
     const fuente = citarFuentes(t, false).join(' ');
-    tr.innerHTML = `<td><em><a href="ficha.html?id=${t.id}">${t.n}</a></em></td><td>${CLADOS[t.c].nombre}</td><td class="rango">${rango(t)}</td><td>${fuente}</td>`;
+    tr.innerHTML = `<td><em><a href="ficha.html?id=${t.id}">${t.n}</a></em></td><td>${CLADOS[t.c].nombre}</td><td class="rango">${rango(t)}</td><td>${datacion(t).corta}</td><td>${fuente}</td>`;
     cuerpo.appendChild(tr);
   });
   // Resaltado por identidad: cronologia.html?taxon=<id>

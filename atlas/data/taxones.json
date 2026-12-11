@@ -14,8 +14,8 @@
       "nombre": "Proconsul",
       "clado": "basales",
       "rangoMa": {
-        "desde": 23,
-        "hasta": 14
+        "desde": 22.5,
+        "hasta": 19
       },
       "region": "victoria",
       "regionNombre": "Cuenca del lago Victoria, Kenia",
@@ -23,12 +23,12 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "mcnulty2015"
       ],
-      "notasIncertidumbre": "Hominoideo africano del Mioceno temprano y medio incluido como contexto evolutivo. No es un hominino y su posición interna varía entre análisis.",
+      "notasIncertidumbre": "Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) va de unos 22,5 a 19 Ma; los fósiles de Rusinga y Mfangano pasaron al género Ekembo. Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -60,8 +60,8 @@
       "nombre": "Dryopithecus",
       "clado": "basales",
       "rangoMa": {
-        "desde": 12,
-        "hasta": 9
+        "desde": 12.5,
+        "hasta": 11.1
       },
       "region": "europa",
       "regionNombre": "Europa",
@@ -69,13 +69,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016",
+        "casanovasvilar2011",
         "alba2012"
       ],
-      "notasIncertidumbre": "Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado.",
+      "notasIncertidumbre": "Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado. La barra es la edad de la localidad tipo de D. fontani (Saint-Gaudens), por correlación faunística (MN7+8).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -177,7 +177,7 @@
       "clado": "basales",
       "rangoMa": {
         "desde": 7.24,
-        "hasta": 7.18
+        "hasta": 7.17
       },
       "region": "balcanes",
       "regionNombre": "Grecia y Bulgaria",
@@ -185,7 +185,7 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "bohme2017",
       "fuentes": [
         "bohme2017",
@@ -310,8 +310,8 @@
       "nombre": "Australopithecus africanus",
       "clado": "austra",
       "rangoMa": {
-        "desde": 3.3,
-        "hasta": 2.1
+        "desde": 3.4,
+        "hasta": 2
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -319,12 +319,16 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "macho2026",
+        "granger2022",
+        "frost2022",
+        "madupe2025sajs"
       ],
-      "notasIncertidumbre": "Primer australopiteco descrito (Taung, Sudáfrica).",
+      "notasIncertidumbre": "Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -376,8 +380,8 @@
       "nombre": "Homo habilis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 2.4,
-        "hasta": 1.5
+        "desde": 2.3,
+        "hasta": 1.44
       },
       "region": "turkana",
       "regionNombre": "Rift oriental (Turkana y Olduvai)",
@@ -385,12 +389,14 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "spoor2007",
+        "spoor2015"
       ],
-      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses.",
+      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -474,12 +480,14 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "green2010",
       "fuentes": [
-        "green2010"
+        "green2010",
+        "arsuaga2014",
+        "deviese2021"
       ],
-      "notasIncertidumbre": "Neandertales. El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.",
+      "notasIncertidumbre": "Neandertales. El intervalo va de la Sima de los Huesos (unos 430 ka), que documenta el linaje neandertal temprano, a las últimas fechas directas de huesos neandertales (unos 40 ka). El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -510,7 +518,7 @@
       "nombre": "Homo sapiens",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.3,
+        "desde": 0.315,
         "hasta": 0
       },
       "region": "africa",
@@ -519,13 +527,13 @@
       "debatido": false,
       "nivelEvidencia": "alta",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "hublin2017",
       "fuentes": [
         "hublin2017",
         "richter2017"
       ],
-      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, como los de Jebel Irhoud (Marruecos), se sitúan hacia 0,3 Ma, lo que apunta a un origen panafricano.",
+      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -709,8 +717,8 @@
       "nombre": "Homo antecessor",
       "clado": "homo",
       "rangoMa": {
-        "desde": 1.2,
-        "hasta": 0.8
+        "desde": 0.95,
+        "hasta": 0.77
       },
       "region": "europa",
       "regionNombre": "Europa",
@@ -718,12 +726,14 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "duval2018",
+        "huguet2025"
       ],
-      "notasIncertidumbre": "Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo.",
+      "notasIncertidumbre": "Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. La barra es la edad del nivel TD6 de Gran Dolina (950-770 ka). Los restos más antiguos de la Sima del Elefante (~1,2 Ma) no se incluyen: hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -798,8 +808,8 @@
       "nombre": "Homo juluensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.22,
-        "hasta": 0.1
+        "desde": 0.199,
+        "hasta": 0.138
       },
       "region": "xujiayao",
       "regionNombre": "Xujiayao, norte de China",
@@ -807,12 +817,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "wuBae2025",
       "fuentes": [
-        "wuBae2025"
+        "wuBae2025",
+        "shao2026"
       ],
-      "notasIncertidumbre": "Hipótesis taxonómica reciente para agrupar fósiles del Pleistoceno medio y tardío de Asia oriental, incluidos los de Xujiayao. Se presenta como propuesta en revisión, no como especie consensuada.",
+      "notasIncertidumbre": "Hipótesis taxonómica reciente para agrupar fósiles del Pleistoceno medio y tardío de Asia oriental, incluidos los de Xujiayao. Se presenta como propuesta en revisión, no como especie consensuada. La barra es la edad de los homininos de Xujiayao, su localidad tipo.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -865,8 +876,8 @@
       "nombre": "Australopithecus prometheus",
       "clado": "austra",
       "rangoMa": {
-        "desde": 3.7,
-        "hasta": 3.3
+        "desde": 3.83,
+        "hasta": 3.51
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -874,12 +885,15 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "granger2015",
+        "kramers_dirks2017",
+        "martin2025"
       ],
-      "notasIncertidumbre": "Nombre aplicado al esqueleto de Little Foot (Sterkfontein, Sudáfrica). Su reconocimiento como especie distinta de A. africanus es objeto de fuerte controversia.",
+      "notasIncertidumbre": "Nombre aplicado al esqueleto de Little Foot (StW 573, Sterkfontein). La barra es su edad cosmogénica, 3,67 ± 0,16 Ma; otra lectura de los mismos datos la deja en 2,8 Ma como máximo. Martin et al. (2025) rechazan atribuirlo a A. prometheus.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -887,8 +901,8 @@
       "nombre": "Homo gautengensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 2,
-        "hasta": 0.8
+        "desde": 1.78,
+        "hasta": 1.49
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -896,12 +910,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "curnoe2010",
+        "herries2011"
       ],
-      "notasIncertidumbre": "Propuesto en 2010 para restos sudafricanos atribuidos antes a Homo habilis; su validez está discutida.",
+      "notasIncertidumbre": "Propuesto en 2010 para restos sudafricanos atribuidos antes a Homo habilis; su validez está discutida. La barra es la edad del relleno de Sterkfontein que contiene el holotipo, StW 53.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -909,8 +924,8 @@
       "nombre": "Homo georgicus",
       "clado": "homo",
       "rangoMa": {
-        "desde": 1.85,
-        "hasta": 1.77
+        "desde": 1.78,
+        "hasta": 1.76
       },
       "region": "caucaso",
       "regionNombre": "Dmanisi, Cáucaso (Georgia)",
@@ -918,12 +933,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "ferring2011"
       ],
-      "notasIncertidumbre": "Nombre aplicado a los fósiles de Dmanisi (Georgia), la salida más temprana de África documentada. Con frecuencia se incluye en un Homo erectus de sentido amplio.",
+      "notasIncertidumbre": "Nombre aplicado a los fósiles de Dmanisi (Georgia), la salida más temprana de África documentada. Los fósiles tienen unos 1,78-1,76 Ma; las primeras herramientas del yacimiento, 1,85-1,78 Ma. Con frecuencia se incluyen en un Homo erectus de sentido amplio.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -999,8 +1015,8 @@
       "nombre": "Homo helmei",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.26,
-        "hasta": 0.26
+        "desde": 0.294,
+        "hasta": 0.224
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -1008,12 +1024,14 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-11",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "grun1996",
+        "berger_hawks2023"
       ],
-      "notasIncertidumbre": "Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens. Su validez es debatida.",
+      "notasIncertidumbre": "Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad de un molar fechado directamente (259 ± 35 ka), cuya asociación con el cráneo se discute.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
