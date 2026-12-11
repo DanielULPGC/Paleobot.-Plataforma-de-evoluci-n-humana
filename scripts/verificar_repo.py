@@ -38,7 +38,7 @@ class Page(HTMLParser):
 # estáticas, sin navegador; el humo de scripts/atlas/ (Chromium, ~10 min) no se ejecuta aquí (véase scripts/atlas/README.md).
 CSP_ATLAS=("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; "
   "img-src 'self' data: blob: https://upload.wikimedia.org https://commons.wikimedia.org https://maps.wikimedia.org "
-  "https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self'; frame-src 'none'; object-src 'none'; "
+  "https://*.tile.openstreetmap.org https://server.arcgisonline.com https://paleobot-ulpgc.goatcounter.com; connect-src 'self'; frame-src 'none'; object-src 'none'; "
   "base-uri 'self'; form-action 'none'; worker-src 'self' blob:; media-src 'self' data: blob:; manifest-src 'self';")
 # Archivos de 95-sistema que, por diseño, NO van tras los importados (lista cerrada, con su motivo):
 # carga.css: en <head>, oculta <body> hasta carga-fin.css (fila 13, CLS de carga); sin-js.css: <noscript> en <head> (fila 24);
@@ -233,6 +233,15 @@ def verify(include_syntax=True):
     dea_js=(dea/'dea.js').read_text(encoding='utf-8') if (dea/'dea.js').is_file() else ''
     dea_srcs=re.findall(r'<(?:script|link)[^>]+(?:src|href)="([^"]+)"',dea_html)
     check('Entrada DEA completa y con recursos locales',bool(dea_html) and all(not s.startswith(('http:','https:','//')) and (dea/s).resolve().is_file() for s in dea_srcs) and (dea/'mapa-africa.js').is_file())
+    # 11-12-2026 · Contador de visitas (GoatCounter por píxel, decisión de la titular): solo en el recorrido (salvo la página
+    # de medición) y en el atlas; el DEA, la consulta ligera y el portal de redirección no lo cargan ni nombran el servicio.
+    contador_js=(ROOT/'assets/contador.js').read_text(encoding='utf-8') if (ROOT/'assets/contador.js').is_file() else ''
+    con_contador=[p for p in [*sorted((ROOT/'atlas/recorrido').glob('*.html')),ROOT/'atlas/index.html'] if 'assets/contador.js' in p.read_text(encoding='utf-8')]
+    sin_contador=[ROOT/'dea/index.html',ROOT/'ligera/index.html',ROOT/'index.html',ROOT/'atlas/recorrido/medir-rendimiento.html']
+    check('Contador de visitas acotado: recorrido y atlas sí; DEA, consulta ligera y portal no',
+          bool(contador_js) and 'goatcounter.com/count?p=' in contador_js and 'doNotTrack' in contador_js and 'cookie' not in contador_js.split('*/',1)[-1].lower()
+          and len(con_contador)==13 and not [p for p in sin_contador if re.search(r'contador\.js|goatcounter',p.read_text(encoding='utf-8'))],
+          f'{len(con_contador)} páginas con contador')
     check('Entrada DEA con CSP estricta y sin conexiones de red',"script-src 'self'" in dea_html and "connect-src 'none'" in dea_html and not re.search(r'fetch\(|XMLHttpRequest|sendBeacon|WebSocket',dea_js))
     gen=subprocess.run([node,str(ROOT/'scripts/generar_glosario_dea.cjs'),'--check'],capture_output=True,text=True,timeout=30) if node else None
     check('Glosario DEA sincronizado con el del atlas',bool(gen) and gen.returncode==0,(gen.stdout or gen.stderr).strip() if gen else 'sin Node')
