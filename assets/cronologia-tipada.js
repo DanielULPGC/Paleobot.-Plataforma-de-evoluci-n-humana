@@ -19,6 +19,7 @@
  "fecha": "10-12-2026",
  "registros": {
   "aethiopicus": {
+   "clase": "point_estimate",
    "dato": "Paranthropus aethiopicus, maxila de Upper Ndolanya Beds (Laetoli): ~2,66 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -34,10 +35,12 @@
    "incierta": false,
    "metodo": "Contexto geocronológico 40Ar/39Ar de Upper Ndolanya Beds y atribución publicada del espécimen; edad del horizonte/localidad, no duración del taxón",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "afarensis": {
+   "clase": "closed_interval",
    "dato": "Australopithecus afarensis: ocurrencias bien constreñidas ca. 3,85-2,95 Ma; envolvente del registro fósil seleccionado, no duración taxonómica continua",
    "entidad": "taxón",
    "fuentes": [
@@ -57,13 +60,19 @@
    "incierta": false,
    "metodo": "Límite antiguo por 40Ar/39Ar de las tobas del Laetolil Superior, que sustituye a las fechas K-Ar de 1976; límite reciente por la última aparición documentada (Kada Hadar 2, Hadar). Si se acepta el frontal de Belohdelie, el límite antiguo se acerca a 3,9 Ma. La envolvente no prueba ocupación continua",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "africanus": {
-   "dato": "Australopithecus africanus: cronología multi-yacimiento no reducible a un único intervalo aceptado; Sterkfontein conserva discrepancias metodológicas relevantes",
+   "clase": "closed_interval",
+   "dato": "Australopithecus africanus: de unos 3,4 a 2,0 Ma, con la parte antigua discutida. Taung, el holotipo, tiene 2,96-3,03 Ma; Sterkfontein (Miembro 4) da unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología",
    "entidad": "taxón",
    "fuentes": [
+    {
+     "cita": "Macho, G. A., Neubauer, S., Zanolli, C., et al. (2026). The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity. npj Palaeoecosystems, 1, 7.",
+     "doi": "10.1038/s44513-026-00008-2"
+    },
     {
      "cita": "Granger, D. E., Stratford, D., Bruxelles, L., et al. (2022). Cosmogenic nuclide dating of Australopithecus at Sterkfontein, South Africa. Proceedings of the National Academy of Sciences, 119(27), e2123516119.",
      "doi": "10.1073/pnas.2123516119"
@@ -77,13 +86,15 @@
      "doi": "10.1073/pnas.2210627119"
     }
    ],
-   "incierta": true,
-   "metodo": "Revisión de cronologías de depósitos sudafricanos y contraste entre datación cosmogénica, bioestratigrafía y arquitectura estratigráfica; no se colapsan sitios ni métodos en una duración única",
-   "orientativo": "de 3,6 a 2,0 Ma",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "Taung: U-Pb de una colada que cubre el depósito (edad mínima, 2,962 ± 0,059 Ma) y paleomagnetismo (máxima). Sterkfontein: enterramiento 26Al/10Be de los sedimentos frente a biocronología de cercopitécidos. Todas indirectas",
+   "orientativo": "",
+   "rel": "indirect",
+   "relacion": "indirecta",
+   "tipo": "Ventana publicada"
   },
   "anamensis": {
+   "clase": "closed_interval",
    "dato": "Australopithecus anamensis: ocurrencias fósiles asignadas ca. 4,2-3,8 Ma; envolvente del registro publicado, no duración ni presencia continua",
    "entidad": "taxón",
    "fuentes": [
@@ -99,10 +110,12 @@
    "incierta": false,
    "metodo": "Síntesis de ocurrencias asignadas en Kanapoi/Allia Bay y del cráneo MRD de Woranso-Mille con control geocronológico; no se infiere continuidad entre localidades",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "anoiapithecus": {
+   "clase": "point_estimate",
    "dato": "IPS 43000 (ACM/C3-Aj): ~12,0 Ma, subcrón C5r.3r",
    "entidad": "espécimen",
    "fuentes": [
@@ -122,10 +135,12 @@
    "incierta": false,
    "metodo": "Magnetoestratigrafía de la serie de Abocador de Can Mata (subcrón C5r.3r) y bioestratigrafía local; edad actualizada en la revisión de 2017",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "antecessor": {
+   "clase": "closed_interval",
    "dato": "ATD6-92, Homo antecessor (Gran Dolina TD6): 772-949 ka tras ESR directo y restricción magnetoestratigráfica",
    "entidad": "espécimen",
    "fuentes": [
@@ -137,10 +152,12 @@
    "incierta": false,
    "metodo": "ESR directo sobre el diente ATD6-92, combinado con magnetoestratigrafía de TD6 para restringir la cronología; intervalo del espécimen, no duración taxonómica",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "bahrelghazali": {
+   "clase": "point_estimate",
    "dato": "KT12/H1 (Abel), contexto del holotipo: 3,58 ± 0,27 Ma (incertidumbre publicada)",
    "entidad": "espécimen",
    "fuentes": [
@@ -156,10 +173,12 @@
    "incierta": false,
    "metodo": "Datación cosmogénica autigénica 10Be/9Be de una pelita situada dentro del nivel sedimentario que contiene el holotipo KT12/H1",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "bodoensis": {
+   "clase": "point_estimate",
    "dato": "Bodo 1, holotipo propuesto de Homo bodoensis: ~640 ± 30 ka",
    "entidad": "espécimen",
    "fuentes": [
@@ -175,10 +194,12 @@
    "incierta": false,
    "metodo": "40Ar/39Ar por fusión láser, tefrocronología y bioestratigrafía del Upper Bodo Sand Unit; se fecha el contexto del cráneo Bodo 1 sin convertir la propuesta Homo bodoensis en una duración taxonómica",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "boisei": {
+   "clase": "point_estimate",
    "dato": "OH 5, holotipo de Paranthropus boisei, FLK Bed I (Olduvai): ~1,84 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -198,10 +219,12 @@
    "incierta": false,
    "metodo": "Posición estratigráfica de OH 5 en FLK Bed I y marco geocronológico de la península FLK; fecha contextual del holotipo, no rango de P. boisei",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "cepranensis": {
+   "clase": "alternative_intervals",
    "dato": "Ceprano (CE 0001): cronología discutida; ~430-385 ka (MIS 11, marco multidisciplinar) o 353 ± 4 ka (1σ; 40Ar/39Ar en feldespatos potásicos de los sedimentos portadores, MIS 10)",
    "entidad": "espécimen",
    "fuentes": [
@@ -217,10 +240,12 @@
    "incierta": false,
    "metodo": "Dos estimaciones publicadas que discrepan en unos 100 ka: el marco geoestratigráfico, sedimentológico y palinológico de Campogrande y la datación 40Ar/39Ar de los sedimentos que contenían la calvaria; no duración de Homo cepranensis",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventanas alternativas"
   },
   "chororapithecus": {
+   "clase": "point_estimate",
    "dato": "Chororapithecus abyssinicus: fósiles del horizonte revisado en torno a ~8,0 Ma",
    "entidad": "taxón",
    "fuentes": [
@@ -232,10 +257,12 @@
    "incierta": false,
    "metodo": "Geología de campo, geoquímica, magnetoestratigrafía y geocronología radioisotópica de la Formación Chorora",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "daliensis": {
+   "clase": "closed_interval",
    "dato": "Cráneo de Dali (Dali 1): edad contextual inferida ~270-260 ka",
    "entidad": "espécimen",
    "fuentes": [
@@ -254,10 +281,12 @@
    "incierta": false,
    "metodo": "Cronoestratigrafía del loess-paleosuelo del lugar de hallazgo y luminiscencia pIRIR290 (267,7 ± 13,9 y 258,3 ± 14,2 ka), que sitúa el cráneo al final de L3 (MIS 8); edad inferida del espécimen, no duración de «Homo daliensis»",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "denisova": {
+   "clase": "closed_interval",
    "dato": "Linaje denisovano: sin duración única. Registro fósil publicado discontinuo de ca. 200 a 32 ka (cueva de Denisova, desde unos 195 ka; Baishiya, costilla de unos 48-32 ka; Harbin, al menos 146 ka), que no equivale a la duración del linaje",
    "entidad": "linaje",
    "fuentes": [
@@ -286,13 +315,15 @@
      "doi": "10.1016/j.cell.2025.05.040"
     }
    ],
-   "incierta": true,
+   "incierta": false,
    "metodo": "Evidencia genómica, fósil y contextual heterogénea; no se infiere un rango a partir de un solo espécimen",
-   "orientativo": "de 200 a 32 ka",
+   "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "tipo": "Ventana publicada"
   },
   "deyiremeda": {
+   "clase": "closed_interval",
    "dato": "Australopithecus deyiremeda, Woranso-Mille: depósitos fosilíferos ca. 3,5-3,3 Ma",
    "entidad": "taxón",
    "fuentes": [
@@ -308,10 +339,12 @@
    "incierta": false,
    "metodo": "Edad de los depósitos de Burtele (Woranso-Mille) que contienen el material diagnóstico, en el cron C2An.3n; se fecha el depósito, no el taxón",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "dryopithecus": {
+   "clase": "closed_interval",
    "dato": "Dryopithecus fontani, localidad tipo Saint-Gaudens: ca. 12,5-11,1 Ma (correlación MN7+8; precisión mayor no justificada)",
    "entidad": "taxón",
    "fuentes": [
@@ -323,10 +356,12 @@
    "incierta": false,
    "metodo": "Bioestratigrafía de la localidad tipo Saint-Gaudens; intervalo de correlación MN7+8",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "erectus": {
+   "clase": "closed_interval",
    "dato": "DNH 134 (Drimolen), cráneo con claras afinidades a Homo erectus: ~2,04-1,95 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -338,10 +373,12 @@
    "incierta": false,
    "metodo": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "ergaster": {
+   "clase": "point_estimate",
    "dato": "KNM-WT 15000 (Nariokotome), habitualmente atribuido a Homo ergaster/erectus: ~1,47 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -353,10 +390,12 @@
    "incierta": false,
    "metodo": "Edad estratigráfica del esqueleto en la secuencia de Nariokotome; la cifra de ~1,47 Ma se cita a partir del marco 40Ar/39Ar del Grupo Omo y falta localizarla en el texto primario. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "flores": {
+   "clase": "closed_interval",
    "dato": "Homo floresiensis, restos esqueléticos de Liang Bua: ~100-60 ka",
    "entidad": "población",
    "fuentes": [
@@ -368,10 +407,12 @@
    "incierta": false,
    "metodo": "Estratigrafía revisada de Liang Bua; IRSL y TL de sedimentos, 40Ar/39Ar de tefras y 234U/230Th por ablación láser en huesos de H. floresiensis y en espeleotemas. Restos esqueléticos ~100-60 ka; los artefactos (~190-50 ka) se mantienen aparte; no duración del taxón",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "garhi": {
+   "clase": "point_estimate",
    "dato": "Australopithecus garhi, conjunto de los Hata beds (Bouri): ~2,5 Ma",
    "entidad": "población",
    "fuentes": [
@@ -391,10 +432,12 @@
    "incierta": false,
    "metodo": "Edad estratigráfica y geocronológica del Hata Member de la Formación Bouri que contiene los restos asignados; estimación contextual, no duración taxonómica",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "gautengensis": {
+   "clase": "closed_interval",
    "dato": "StW 53, holotipo propuesto de Homo gautengensis: infill fosilífero ~1,78-1,49 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -410,11 +453,13 @@
    "incierta": false,
    "metodo": "Paleomagnetismo y marco geocronológico del StW 53 infill (Member 5A) de Sterkfontein; se fecha el contexto del holotipo propuesto sin validar la duración ni la aceptación de Homo gautengensis",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "georgicus": {
-   "dato": "«Homo georgicus»: el paleodeme de Dmanisi está firmemente situado hacia 1,77 Ma, pero la validez y el alcance del nombre específico no se convierten aquí en un rango taxonómico",
+   "clase": "closed_interval",
+   "dato": "Fósiles de Dmanisi (estrato B): ~1,78-1,76 Ma; las primeras herramientas del yacimiento son algo anteriores (1,85-1,78 Ma). Muchos autores incluyen estos fósiles en Homo erectus",
    "entidad": "taxón",
    "fuentes": [
     {
@@ -426,14 +471,16 @@
      "doi": "10.1073/pnas.1106638108"
     }
    ],
-   "incierta": true,
-   "metodo": "Geocronología y magnetoestratigrafía de Dmanisi combinadas con una taxonomía discutida (H. georgicus frente a early H. erectus); se evita asignar al nombre una duración propia",
-   "orientativo": "de 1,85 a 1,77 Ma",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "40Ar/39Ar del basalto de Masavera, tobas y paleomagnetismo del inicio del Matuyama superior (indirecta)",
+   "orientativo": "",
+   "rel": "indirect",
+   "relacion": "indirecta",
+   "tipo": "Ventana publicada"
   },
   "graecopithecus": {
-   "dato": "Graecopithecus: ocurrencias publicadas en Pyrgos (7,18-7,17 Ma) y Azmaka (~7,24 Ma); no se convierten en una duración continua",
+   "clase": "closed_interval",
+   "dato": "Graecopithecus freybergi, hominino posible: Pyrgos (7,18-7,17 Ma) y Azmaka (~7,24 Ma)",
    "entidad": "taxón",
    "fuentes": [
     {
@@ -445,28 +492,36 @@
      "doi": "10.1371/journal.pone.0177347"
     }
    ],
-   "incierta": true,
+   "incierta": false,
    "metodo": "Magnetoestratigrafía y bioestratigrafía de dos localidades distintas; no se fusionan en un intervalo continuo ni se tratan como alternativas del mismo espécimen",
-   "orientativo": "de 7,24 a 7,18 Ma",
+   "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
-   "tipo": "Sin estimación única"
+   "tipo": "Ventana publicada"
   },
   "habilis": {
-   "dato": "Homo habilis: cronología taxonómica no colapsada. El holotipo OH 7 tiene ~1,8 Ma; los extremos propuestos dependen de atribuciones discutidas (p. ej., A.L. 666-1 y KNM-ER 42703)",
+   "clase": "closed_interval",
+   "dato": "Homo habilis: de unos 2,3 Ma (A.L. 666-1, atribuido a Homo aff. habilis) a unos 1,44 Ma (KNM-ER 42703); el holotipo OH 7 tiene ~1,8 Ma",
    "entidad": "taxón",
    "fuentes": [
     {
      "cita": "Spoor, F., et al. (2015). Reconstructed Homo habilis type OH 7 suggests deep-rooted species diversity in early Homo. Nature, 519, 83-86.",
      "doi": "10.1038/nature14224"
+    },
+    {
+     "cita": "Spoor, F., Leakey, M. G., Gathogo, P. N., et al. (2007). Implications of new early Homo fossils from Ileret, east of Lake Turkana, Kenya. Nature, 448, 688-691.",
+     "doi": "10.1038/nature05986"
     }
    ],
-   "incierta": true,
-   "metodo": "Revisión del hipodigma y de las edades de early Homo; se conserva la incertidumbre de atribución en vez de fabricar un rango único 2,3-1,4 Ma",
-   "orientativo": "de 2,3 a 1,4 Ma",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "Ambos extremos se fechan por las tobas volcánicas y la estratigrafía de los yacimientos (indirecta); la atribución del extremo antiguo es discutida",
+   "orientativo": "",
+   "rel": "indirect",
+   "relacion": "indirecta",
+   "tipo": "Ventana publicada"
   },
   "heidelbergensis": {
+   "clase": "point_estimate",
    "dato": "Mandíbula de Mauer, holotipo de Homo heidelbergensis: 609 ± 40 ka",
    "entidad": "espécimen",
    "fuentes": [
@@ -478,29 +533,33 @@
    "incierta": false,
    "metodo": "ESR/series de uranio en dientes de mamíferos y radiofluorescencia infrarroja (IR-RF) en granos de feldespato potásico del horizonte de Mauer; edad del nivel tipo, no duración del taxón",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "helmei": {
-   "dato": "Calvaria de Florisbad (holotipo de Homo helmei): cronología no resuelta; 259 ± 35 ka procede de un molar cuya asociación con la calvaria es discutida",
+   "clase": "closed_interval",
+   "dato": "Florisbad: 259 ± 35 ka por ESR directa sobre un molar; como su asociación con el cráneo es discutida, la edad del cráneo no está resuelta",
    "entidad": "espécimen",
    "fuentes": [
     {
-     "cita": "Berger, L. R., y Hawks, J. (2023). Revisiting the age of the Florisbad hominin material. HOMO, 74(1), 55-60.",
-     "doi": "10.1127/homo/2023/1541"
-    },
-    {
      "cita": "Grün, R., Brink, J. S., Spooner, N. A., et al. (1996). Direct dating of Florisbad hominid. Nature, 382, 500-501.",
      "doi": "10.1038/382500a0"
+    },
+    {
+     "cita": "Berger, L. R., y Hawks, J. (2023). Revisiting the age of the Florisbad hominin material. HOMO, 74(1), 55-60.",
+     "doi": "10.1127/homo/2023/1541"
     }
    ],
-   "incierta": true,
-   "metodo": "Revisión de los registros de excavación y de la atribución del molar datado por ESR; no se transfiere su edad a la calvaria mientras la asociación individual/estratigráfica siga sin demostrarse",
-   "orientativo": "hacia 260 ka",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "ESR sobre el esmalte de un molar atribuido al mismo individuo que el cráneo (directa sobre el diente, no sobre el cráneo)",
+   "orientativo": "",
+   "rel": "direct",
+   "relacion": "directa",
+   "tipo": "Ventana publicada"
   },
   "idaltu": {
+   "clase": "closed_interval",
    "dato": "Herto (H. sapiens idaltu), Upper Herto Member: ventana publicada 160-154 ka; el límite joven de 154 ± 7 ka fue posteriormente cuestionado",
    "entidad": "población",
    "fuentes": [
@@ -528,10 +587,12 @@
    "incierta": false,
    "metodo": "40Ar/39Ar y marco estratigráfico del Upper Herto Member: Clark et al. publicaron 160-154 ka; Faupl et al. cuestionaron el límite joven de 154 ± 7 ka, que descansa en una correlación tefroquímica, y Vidal et al. (2022) recogen ~160-155 ka como estimación previa, pendiente de confirmar. Ventana publicada y discutida, no duración de H. sapiens idaltu",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "jebel_irhoud": {
+   "clase": "point_estimate",
    "dato": "Jebel Irhoud, conjunto de Homo sapiens y MSA asociado: 315 ± 34 ka",
    "entidad": "población",
    "fuentes": [
@@ -543,10 +604,12 @@
    "incierta": false,
    "metodo": "Termoluminiscencia de sílex calentado directamente asociado al conjunto y apoyo por US-ESR recalculado en Irhoud 3; edad del conjunto/localidad, no duración taxonómica",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Estimación puntual"
   },
   "juluensis": {
+   "clase": "closed_interval",
    "dato": "Homininos de Xujiayao, nivel cultural superior: límites bayesianos centrales ~199-138 ka (199 ± 8 / 138 ± 10 ka, 1σ)",
    "entidad": "población",
    "fuentes": [
@@ -562,10 +625,12 @@
    "incierta": false,
    "metodo": "U-series directo en fósiles homininos, ESR/U-series en fauna asociada y modelo bayesiano; el intervalo operativo usa los valores centrales de los límites publicados y conserva sus incertidumbres en el texto, sin representar duración global de Homo juluensis",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "kadabba": {
+   "clase": "closed_interval",
    "dato": "Ardipithecus kadabba: registro fósil publicado del Middle Awash ca. 5,8-5,2 Ma; no representa duración taxonómica continua",
    "entidad": "taxón",
    "fuentes": [
@@ -581,10 +646,12 @@
    "incierta": false,
    "metodo": "Contexto geocronológico y bioestratigráfico de las colecciones del Middle Awash asignadas a Ardipithecus kadabba; se conserva la envolvente de ocurrencias publicadas, no una ocupación continua",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "kenyanthropus": {
+   "clase": "point_estimate",
    "dato": "KNM-WT 40000, holotipo de Kenyanthropus platyops: edad contextual ~3,5 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -596,10 +663,12 @@
    "incierta": false,
    "metodo": "Interpolación lineal de la posición estratigráfica del holotipo entre la toba Lokochot (3,57 Ma) y la toba Tulu Bor (3,40 Ma); no se agregan otros ejemplares en una duración taxonómica",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "longi": {
+   "clase": "minimum_age",
    "dato": "Harbin: al menos 146 ka (series de uranio directas sobre el cráneo); horizonte regional de procedencia de 309 a 138 ka (OSL)",
    "entidad": "espécimen",
    "fuentes": [
@@ -619,10 +688,12 @@
    "incierta": false,
    "metodo": "Series de uranio aplicadas directamente sobre el cráneo (n = 10), que dan una edad mínima; la luminiscencia (OSL) de la Formación Upper Huangshan acota el horizonte regional de procedencia. No equivale a una fecha puntual ni a la duración de la especie",
    "orientativo": "",
+   "rel": "direct",
    "relacion": "directa",
    "tipo": "Edad mínima"
   },
   "luzon": {
+   "clase": "minimum_age",
    "dato": "CCH1, paratipo de Homo luzonensis: edad mínima U-series 66,7 ± 1 ka; CCH6-a (individuo holotipo) ≥50 ka",
    "entidad": "espécimen",
    "fuentes": [
@@ -638,10 +709,12 @@
    "incierta": false,
    "metodo": "U-series directa en CCH1 y CCH6-a; se codifica la edad mínima de CCH1 y se conserva ≥50 ka para CCH6-a en el texto, sin fabricar un intervalo cerrado ni duración de Homo luzonensis",
    "orientativo": "",
+   "rel": "direct",
    "relacion": "directa",
    "tipo": "Edad mínima"
   },
   "morotopithecus": {
+   "clase": "minimum_age",
    "dato": "Moroto II: al menos unos 21 Ma (40Ar/39Ar de los basaltos que cubren los sedimentos fosilíferos: 20,950 ± 0,046 Ma); la propuesta bioestratigráfica de ~17,5 Ma queda descartada",
    "entidad": "taxón",
    "fuentes": [
@@ -657,10 +730,12 @@
    "incierta": false,
    "metodo": "40Ar/39Ar de los basaltos que cubren directamente los sedimentos fosilíferos de Moroto II; da una edad mínima para el yacimiento, no la duración del taxón",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Edad mínima"
   },
   "nakalipithecus": {
+   "clase": "closed_interval",
    "dato": "Nakalipithecus nakayamai, Upper Member de la Formación Nakali: 9,9-9,8 Ma",
    "entidad": "taxón",
    "fuentes": [
@@ -672,10 +747,12 @@
    "incierta": false,
    "metodo": "40Ar/39Ar en anortoclasa de pómez del techo del Miembro Inferior (9,82 ± 0,09 y 9,90 ± 0,09 Ma) y magnetoestratigrafía; intervalo de ocurrencia local, no duración taxonómica",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "naledi": {
+   "clase": "closed_interval",
    "dato": "Homo naledi, depósito fosilífero de Dinaledi Chamber: 335-236 ka",
    "entidad": "población",
    "fuentes": [
@@ -687,11 +764,13 @@
    "incierta": false,
    "metodo": "OSL de sedimentos, U-Th/paleomagnetismo de flowstones y US-ESR directo en dientes de H. naledi; intervalo deposicional del conjunto Dinaledi",
    "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
    "tipo": "Ventana publicada"
   },
   "neander": {
-   "dato": "Homo neanderthalensis: no se fija una duración taxonómica única; la Sima de los Huesos (~430 ka) documenta raíces neandertales, y el final del Musteriense se modeliza en 41,0-39,3 ka cal BP en Europa",
+   "clase": "closed_interval",
+   "dato": "Homo neanderthalensis: de unos 430 ka (Sima de los Huesos, linaje neandertal temprano) a unos 40 ka",
    "entidad": "taxón",
    "fuentes": [
     {
@@ -699,17 +778,23 @@
      "doi": "10.1126/science.1253958"
     },
     {
+     "cita": "Devièse, T., Abrams, G., Hajdinjak, M., et al. (2021). Reevaluating the timing of Neanderthal disappearance in Northwest Europe. PNAS, 118(12), e2022466118.",
+     "doi": "10.1073/pnas.2022466118"
+    },
+    {
      "cita": "Higham, T., et al. (2014). The timing and spatiotemporal patterning of Neanderthal disappearance. Nature, 512, 306-309.",
      "doi": "10.1038/nature13621"
     }
    ],
-   "incierta": true,
-   "metodo": "Morfología y cronología de la Sima de los Huesos combinadas con modelos bayesianos de radiocarbono de 40 yacimientos. Esos modelos fechan el final del Musteriense, un indicador arqueológico, no restos neandertales",
-   "orientativo": "de 430 a 40 ka",
+   "incierta": false,
+   "metodo": "Extremo antiguo: sedimentos y espeleotemas que encierran los fósiles de la Sima de los Huesos (indirecta). Extremo reciente: radiocarbono directo de huesos neandertales de Spy, Engis y Fonds-de-Forêt (44,2-40,6 ka cal BP, 95,4 %; directa), coherente con el final del Musteriense en Europa (41,0-39,3 ka cal BP)",
+   "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "tipo": "Ventana publicada"
   },
   "omo_i": {
+   "clase": "minimum_age",
    "dato": "Omo I: edad mínima inferida de 233 ± 22 ka (2σ)",
    "entidad": "espécimen",
    "fuentes": [
@@ -721,10 +806,12 @@
    "incierta": false,
    "metodo": "Correlación geoquímica de la toba KHS, que se superpone al Miembro I unos 1,4 m por encima de Omo I, con las pómez proximales de la erupción del Shala, datadas por 40Ar/39Ar en sanidina",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Edad mínima"
   },
   "orrorin": {
+   "clase": "point_estimate",
    "dato": "Orrorin tugenensis, Formación Lukeino: edad aproximada ~6,0 Ma para los restos homininos publicados",
    "entidad": "taxón",
    "fuentes": [
@@ -739,10 +826,12 @@
    "incierta": false,
    "metodo": "K-Ar de lavas y magnetoestratigrafía de la Formación Lukeino, acumulada entre 6,0 y 5,7 Ma; se conserva como estimación aproximada, no como duración",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "penghu": {
+   "clase": "alternative_intervals",
    "dato": "Penghu 1: menos de 450 ka; ventanas más probables de 190 a 130 ka o de 70 a 10 ka",
    "entidad": "espécimen",
    "fuentes": [
@@ -754,10 +843,12 @@
    "incierta": false,
    "metodo": "Contenido en elementos traza, bioestratigrafía y cambios del nivel del mar; la datación directa por series de uranio no fue satisfactoria",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventanas alternativas"
   },
   "pierolapithecus": {
+   "clase": "point_estimate",
    "dato": "IPS 21350 (ACM/BCV1): edad estimada ~12,0 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -777,25 +868,33 @@
    "incierta": false,
    "metodo": "Interpolación magnetoestratigráfica en la serie de Abocador de Can Mata, según su revisión de 2017",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "proconsul": {
-   "dato": "Proconsul sensu stricto: la cronología agregada heredada no se traslada como intervalo único tras la revisión taxonómica de Kisingiri/Ekembo",
+   "clase": "minimum_age",
+   "dato": "Proconsul sensu stricto (Tinderet y Uganda): al menos 20 Ma, por la fauna asociada de Meswa Bridge (P. meswae). Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar",
    "entidad": "taxón",
    "fuentes": [
+    {
+     "cita": "Harrison, T., y Andrews, P. (2009). The anatomy and systematic position of the early Miocene proconsulid from Meswa Bridge, Kenya. Journal of Human Evolution, 56(5), 479-496.",
+     "doi": "10.1016/j.jhevol.2009.02.005"
+    },
     {
      "cita": "McNulty, K. P., Begun, D. R., Kelley, J., Manthi, F. K., y Mbua, E. N. (2015). A systematic revision of Proconsul with the description of a new genus of early Miocene hominoid. Journal of Human Evolution, 84, 42-61.",
      "doi": "10.1016/j.jhevol.2015.03.009"
     }
    ],
-   "incierta": true,
-   "metodo": "Revisión taxonómica y geocronológica de conjuntos de Tinderet/Koru frente a Kisingiri; no se infiere una duración taxonómica continua",
-   "orientativo": "de 23 a 14 Ma",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "Edad mínima por la fauna asociada (biocronología; indirecta)",
+   "orientativo": "",
+   "rel": "indirect",
+   "relacion": "indirecta",
+   "tipo": "Edad mínima"
   },
   "prometheus": {
+   "clase": "alternative_intervals",
    "dato": "StW 573 («Little Foot»): edad y atribución discutidas; 3,67 ± 0,16 Ma por datación cosmogénica (Granger et al., 2015), como máximo 2,8 Ma según otra lectura de esos datos (Kramers y Dirks, 2017) y ~2,6-2,0 Ma por biocronología (Frost et al., 2022). Martin et al. (2025) rechazan atribuirlo a A. prometheus",
    "entidad": "espécimen",
    "fuentes": [
@@ -816,13 +915,15 @@
      "doi": "10.1002/ajpa.70177"
     }
    ],
-   "incierta": true,
-   "metodo": "Contraste entre datación cosmogénica de enterramiento del depósito de StW 573 y propuestas cronológicas alternativas; la etiqueta Australopithecus prometheus no convierte el resultado en duración de taxón",
-   "orientativo": "de 3,7 a 3,3 Ma",
-   "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "incierta": false,
+   "metodo": "Enterramiento 26Al/10Be de los sedimentos de la Silberberg Grotto y su reinterpretación, más biocronología del Miembro 2 (todas indirectas). Ventanas alternativas de un solo fósil, no duración de A. prometheus",
+   "orientativo": "",
+   "rel": "indirect",
+   "relacion": "indirecta",
+   "tipo": "Ventanas alternativas"
   },
   "ramidus": {
+   "clase": "point_estimate",
    "dato": "Ardipithecus ramidus, conjunto de Aramis: ~4,4 Ma para los sedimentos fosilíferos",
    "entidad": "población",
    "fuentes": [
@@ -838,10 +939,12 @@
    "incierta": false,
    "metodo": "Contexto estratigráfico del miembro inferior de Aramis, constreñido por niveles de toba correlacionados y datados mediante 40Ar/39Ar",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "rhodesiensis": {
+   "clase": "point_estimate",
    "dato": "Kabwe 1: 299 ± 25 ka (media ± 2σ)",
    "entidad": "espécimen",
    "fuentes": [
@@ -853,10 +956,12 @@
    "incierta": false,
    "metodo": "Datación directa del cráneo por series de uranio (LA-ICP-MS) en el fragmento basioccipital: media ponderada de dos análisis. La combinación de series de uranio y ESR en el esmalte solo fija un límite superior de 322 ka (2σ)",
    "orientativo": "",
+   "rel": "direct",
    "relacion": "directa",
    "tipo": "Estimación puntual"
   },
   "robustus": {
+   "clase": "closed_interval",
    "dato": "Paranthropus robustus en Swartkrans: ocurrencias en depósitos datados ~2,22-0,96 Ma; envolvente local, no presencia continua",
    "entidad": "taxón",
    "fuentes": [
@@ -871,10 +976,12 @@
    "incierta": false,
    "metodo": "Datación cosmogénica 26Al/10Be por enterramiento (simple e isócrona) de los miembros 1 y 3 de Swartkrans, que contienen fósiles asignados a P. robustus; envolvente del registro local sin inferir ocupación continua",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "rudolfensis": {
+   "clase": "point_estimate",
    "dato": "KNM-ER 1470, holotipo de Homo rudolfensis: 2,058 ± 0,034 Ma",
    "entidad": "espécimen",
    "fuentes": [
@@ -886,10 +993,12 @@
    "incierta": false,
    "metodo": "Extrapolación de la tasa de acumulación sedimentaria desde la base del subcrón Olduvai hasta la posición de KNM-ER 1470, con una tasa de 23,0 cm/ka (magnetoestratigrafía y estratigrafía isotópica de Sr); fecha contextual del holotipo, no duración de H. rudolfensis",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "sahel": {
+   "clase": "closed_interval",
    "dato": "Sahelanthropus tchadensis, Toros-Menalla: 7,2-6,8 Ma para los sedimentos que contienen los fósiles",
    "entidad": "taxón",
    "fuentes": [
@@ -905,33 +1014,37 @@
    "incierta": false,
    "metodo": "Datación cosmogénica 10Be/9Be de la unidad sedimentaria fosilífera, contrastada con biochronología",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   },
   "sapiens": {
-   "dato": "Homo sapiens: la emergencia taxonómica no se reduce a un intervalo cerrado; Jebel Irhoud (315 ± 34 ka) documenta una fase temprana del clado y Omo I tiene una edad mínima ≥233 ± 22 ka",
+   "clase": "closed_interval",
+   "dato": "Homo sapiens: registro fósil desde unos 315 ka (Jebel Irhoud) hasta el presente; Omo I tiene una edad mínima de 233 ± 22 ka",
    "entidad": "taxón",
    "fuentes": [
     {
-     "cita": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546(7657), 289-292.",
-     "doi": "10.1038/nature22336"
-    },
-    {
      "cita": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546(7657), 293-296.",
      "doi": "10.1038/nature22335"
+    },
+    {
+     "cita": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546(7657), 289-292.",
+     "doi": "10.1038/nature22336"
     },
     {
      "cita": "Vidal, C. M., et al. (2022). Age of the oldest known Homo sapiens from eastern Africa. Nature, 601, 579-583.",
      "doi": "10.1038/s41586-021-04275-8"
     }
    ],
-   "incierta": true,
-   "metodo": "Múltiples contextos fósiles y criterios morfológicos; Jebel Irhoud y Omo I permanecen como evidencias contextuales específicas y no se proyectan como ocupación continua ni duración 315 ka–presente",
-   "orientativo": "de 300 ka al presente",
+   "incierta": false,
+   "metodo": "Jebel Irhoud: termoluminiscencia de sílex quemados del mismo nivel (315 ± 34 ka; indirecta) y US-ESR en un diente de Irhoud 3 (286 ± 32 ka; directa). Omo I: toba que lo cubre (edad mínima; indirecta)",
+   "orientativo": "",
+   "rel": "mixed",
    "relacion": "mixta",
-   "tipo": "Sin estimación única"
+   "tipo": "Ventana publicada"
   },
   "sediba": {
+   "clase": "point_estimate",
    "dato": "Australopithecus sediba, conjunto de Malapa: 1,977 ± 0,002 Ma",
    "entidad": "población",
    "fuentes": [
@@ -943,10 +1056,12 @@
    "incierta": false,
    "metodo": "U-Pb de la colada estalagmítica que sella los sedimentos fosilíferos, combinado con paleomagnetismo y estratigrafía; fecha del evento deposicional, no duración taxonómica",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Estimación puntual"
   },
   "soloensis": {
+   "clase": "closed_interval",
    "dato": "Homo erectus de Ngandong (“soloensis”), bone bed: 117-108 ka",
    "entidad": "población",
    "fuentes": [
@@ -958,6 +1073,7 @@
    "incierta": false,
    "metodo": "Modelo bayesiano de 52 estimaciones radiométricas: luminiscencia, 40Ar/39Ar y series de uranio para las terrazas, US-ESR en fauna y series de uranio en espeleotemas; ventana del bone bed de Ngandong, no duración de una subespecie",
    "orientativo": "",
+   "rel": "indirect",
    "relacion": "indirecta",
    "tipo": "Ventana publicada"
   }

@@ -100,16 +100,7 @@ def chronology_type(entry: dict) -> str:
 # orientativo que usan el atlas y el recorrido (atlas/recorrido/datos.js, en Ma). La construcción es aislada y no lee
 # datos.js: los valores se copian aquí y tests/test_coherencia_y_trato.py comprueba que coinciden con datos.js.
 INTERVALOS_ORIENTATIVOS = {
-    "denisova": (0.2, 0.032),
-    "proconsul": (23, 14),
-    "graecopithecus": (7.24, 7.18),
-    "africanus": (3.6, 2),
-    "prometheus": (3.7, 3.3),
-    "habilis": (2.3, 1.4),
-    "georgicus": (1.85, 1.77),
-    "helmei": (0.26, 0.26),
-    "neander": (0.43, 0.04),
-    "sapiens": (0.3, 0)
+    # 11-12-2026 · Vacío: ninguna entrada queda sin estimación tipada (véase CORRECCIONES_CRONOLOGIA_2026_12_11).
 }
 
 
@@ -137,6 +128,10 @@ FUENTES_CRONOLOGIA = {
     "detroit2019": {"cita": "Détroit, F., Mijares, A. S., Corny, J., Daver, G., Zanolli, C., Dizon, E., Robles, E., Grün, R., y Piper, P. J. (2019). A new species of Homo from the Late Pleistocene of the Philippines. Nature, 568(7751), 181-186.", "doi": "10.1038/s41586-019-1067-9"},
     "dirks2017": {"cita": "Dirks, P. H. G. M., et al. (2017). The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa. eLife, 6, e24231.", "doi": "10.7554/eLife.24231"},
     "douka2019": {"cita": "Douka, K., et al. (2019). Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave. Nature, 565, 640-644.", "doi": "10.1038/s41586-018-0870-z"},
+    "deviese2021": {"cita": "Devièse, T., Abrams, G., Hajdinjak, M., et al. (2021). Reevaluating the timing of Neanderthal disappearance in Northwest Europe. PNAS, 118(12), e2022466118.", "doi": "10.1073/pnas.2022466118"},
+    "harrison_andrews2009": {"cita": "Harrison, T., y Andrews, P. (2009). The anatomy and systematic position of the early Miocene proconsulid from Meswa Bridge, Kenya. Journal of Human Evolution, 56(5), 479-496.", "doi": "10.1016/j.jhevol.2009.02.005"},
+    "macho2026": {"cita": "Macho, G. A., Neubauer, S., Zanolli, C., et al. (2026). The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity. npj Palaeoecosystems, 1, 7.", "doi": "10.1038/s44513-026-00008-2"},
+    "spoor2007": {"cita": "Spoor, F., Leakey, M. G., Gathogo, P. N., et al. (2007). Implications of new early Homo fossils from Ileret, east of Lake Turkana, Kenya. Nature, 448, 688-691.", "doi": "10.1038/nature05986"},
     "duval2018": {"cita": "Duval, M., et al. (2018). The first direct ESR dating of a hominin tooth from Atapuerca Gran Dolina TD-6 (Spain) supports the antiquity of Homo antecessor. Quaternary Geochronology, 47, 120-137.", "doi": "10.1016/j.quageo.2018.05.001"},
     "faupl2003": {"cita": "Faupl, P., Richter, W., y Urbanek, C. (2003). Dating of the Herto hominin fossils. Nature, 426, 621-622.", "doi": "10.1038/426621a"},
     "ferring2011": {"cita": "Ferring, R., et al. (2011). Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85-1.78 Ma. PNAS, 108(26), 10432-10436.", "doi": "10.1073/pnas.1106638108"},
@@ -389,6 +384,67 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "_fuente": "Sutikna et al. (2016)"},
     "luzon": {"source_ids": ["mijares2010", "detroit2019"], "_fuente": "Mijares et al. (2010)"},
 }
+# 11-12-2026 · Decisión de la titular: ninguna entrada del recorrido queda como «cronología no determinada» mientras el
+# recorrido le da un intervalo (el alumnado veía dos respuestas según la puerta). Cada una pasa a un intervalo del
+# registro fósil datado, con sus extremos y el tipo de datación; lo que no se ha podido verificar se retira.
+# Informe: docs/validacion/resultados/2026-12-11_cronologia-diez-entradas.md
+CORRECCIONES_CRONOLOGIA_2026_12_11: dict = {
+    "sapiens": {
+        "kind": "closed_interval", "intervals_ka": [[0, 315]], "dating_relation": "mixed",
+        "display": "Homo sapiens: registro fósil desde unos 315 ka (Jebel Irhoud) hasta el presente; Omo I tiene una edad mínima de 233 ± 22 ka",
+        "method": "Jebel Irhoud: termoluminiscencia de sílex quemados del mismo nivel (315 ± 34 ka; indirecta) y US-ESR en un diente de Irhoud 3 (286 ± 32 ka; directa). Omo I: toba que lo cubre (edad mínima; indirecta)",
+        "source_ids": ["richter2017", "hublin2017", "vidal2022"],
+        "_fuente": "Richter et al. (2017); Vidal et al. (2022)"},
+    "neander": {
+        "kind": "closed_interval", "intervals_ka": [[40, 430]], "dating_relation": "mixed",
+        "display": "Homo neanderthalensis: de unos 430 ka (Sima de los Huesos, linaje neandertal temprano) a unos 40 ka",
+        "method": "Extremo antiguo: sedimentos y espeleotemas que encierran los fósiles de la Sima de los Huesos (indirecta). Extremo reciente: radiocarbono directo de huesos neandertales de Spy, Engis y Fonds-de-Forêt (44,2-40,6 ka cal BP, 95,4 %; directa), coherente con el final del Musteriense en Europa (41,0-39,3 ka cal BP)",
+        "source_ids": ["arsuaga2014", "deviese2021", "higham2014"],
+        "_fuente": "Arsuaga et al. (2014); Devièse et al. (2021)"},
+    "habilis": {
+        "kind": "closed_interval", "intervals_ka": [[1440, 2300]], "dating_relation": "indirect",
+        "display": "Homo habilis: de unos 2,3 Ma (A.L. 666-1, atribuido a Homo aff. habilis) a unos 1,44 Ma (KNM-ER 42703); el holotipo OH 7 tiene ~1,8 Ma",
+        "method": "Ambos extremos se fechan por las tobas volcánicas y la estratigrafía de los yacimientos (indirecta); la atribución del extremo antiguo es discutida",
+        "source_ids": ["spoor2015", "spoor2007"],
+        "_fuente": "Spoor et al. (2007, 2015)"},
+    "africanus": {
+        "kind": "closed_interval", "intervals_ka": [[2000, 3400]], "dating_relation": "indirect",
+        "display": "Australopithecus africanus: de unos 3,4 a 2,0 Ma, con la parte antigua discutida. Taung, el holotipo, tiene 2,96-3,03 Ma; Sterkfontein (Miembro 4) da unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología",
+        "method": "Taung: U-Pb de una colada que cubre el depósito (edad mínima, 2,962 ± 0,059 Ma) y paleomagnetismo (máxima). Sterkfontein: enterramiento 26Al/10Be de los sedimentos frente a biocronología de cercopitécidos. Todas indirectas",
+        "source_ids": ["macho2026", "granger2022", "granger2023", "frost2022"],
+        "_fuente": "Macho et al. (2026); Granger et al. (2022); Frost et al. (2022)"},
+    "prometheus": {
+        "kind": "alternative_intervals", "intervals_ka": [[2000, 2800], [3510, 3830]], "dating_relation": "indirect",
+        "method": "Enterramiento 26Al/10Be de los sedimentos de la Silberberg Grotto y su reinterpretación, más biocronología del Miembro 2 (todas indirectas). Ventanas alternativas de un solo fósil, no duración de A. prometheus",
+        "_fuente": "Granger et al. (2015); Kramers y Dirks (2017)"},
+    "georgicus": {
+        "kind": "closed_interval", "intervals_ka": [[1760, 1780]], "dating_relation": "indirect",
+        "display": "Fósiles de Dmanisi (estrato B): ~1,78-1,76 Ma; las primeras herramientas del yacimiento son algo anteriores (1,85-1,78 Ma). Muchos autores incluyen estos fósiles en Homo erectus",
+        "method": "40Ar/39Ar del basalto de Masavera, tobas y paleomagnetismo del inicio del Matuyama superior (indirecta)",
+        "_fuente": "Ferring et al. (2011)"},
+    "helmei": {
+        "kind": "closed_interval", "intervals_ka": [[224, 294]], "dating_relation": "direct",
+        "display": "Florisbad: 259 ± 35 ka por ESR directa sobre un molar; como su asociación con el cráneo es discutida, la edad del cráneo no está resuelta",
+        "method": "ESR sobre el esmalte de un molar atribuido al mismo individuo que el cráneo (directa sobre el diente, no sobre el cráneo)",
+        "source_ids": ["grun1996", "berger_hawks2023"],
+        "_fuente": "Grün et al. (1996); Berger y Hawks (2023)"},
+    "denisova": {
+        "kind": "closed_interval", "intervals_ka": [[32, 200]], "dating_relation": "mixed",
+        "_fuente": "Douka et al. (2019); Xia et al. (2024)"},
+    "proconsul": {
+        "kind": "minimum_age", "estimate_ka": 20000, "dating_relation": "indirect",
+        "display": "Proconsul sensu stricto (Tinderet y Uganda): al menos 20 Ma, por la fauna asociada de Meswa Bridge (P. meswae). Se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar",
+        "method": "Edad mínima por la fauna asociada (biocronología; indirecta)",
+        "source_ids": ["harrison_andrews2009", "mcnulty2015"],
+        "_fuente": "Harrison y Andrews (2009); McNulty et al. (2015)"},
+    "graecopithecus": {
+        "kind": "closed_interval", "intervals_ka": [[7170, 7240]], "dating_relation": "indirect",
+        "display": "Graecopithecus freybergi, hominino posible: Pyrgos (7,18-7,17 Ma) y Azmaka (~7,24 Ma)",
+        "_fuente": "Böhme et al. (2017); Fuss et al. (2017)"},
+}
+for _k, _v in CORRECCIONES_CRONOLOGIA_2026_12_11.items():
+    CORRECCIONES_CRONOLOGIA.setdefault(_k, {}).update(_v)
+
 FECHA_REVISION_CRONOLOGIA = "10-12-2026"
 
 

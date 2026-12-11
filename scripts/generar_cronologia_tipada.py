@@ -40,6 +40,9 @@ def generar() -> str:
             "relacion": b.RELACION_DATACION.get(r.get("dating_relation"), r.get("dating_relation")) or "No indicada",
             "orientativo": b.texto_orientativo(clave, r, b.INTERVALOS_ORIENTATIVOS),
             "fuentes": [fuentes[s] for s in r.get("source_ids", [])],
+            # 11-12-2026 · Para la línea del tiempo: qué se fechó (direct/indirect/mixed) y si es edad mínima o ventanas alternativas.
+            "rel": r.get("dating_relation") or "",
+            "clase": r.get("kind") or "",
         }
     # Identificadores del recorrido y del DEA (datos.js) que difieren de los del catálogo y del atlas.
     alias = {"sahelanthropus": "sahel", "ardipithecus": "ramidus", "platyops": "kenyanthropus", "neanderthalensis": "neander",

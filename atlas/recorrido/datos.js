@@ -104,6 +104,78 @@
       cita: 'Gebo, D. L., et al. (1997). A hominoid genus from the early Miocene of Uganda. Science, 276(5311), 401-404.',
       doi: '10.1126/science.276.5311.401'
     },
+    arsuaga2014: {
+      cita: 'Arsuaga, J. L., et al. (2014). Neandertal roots: Cranial and chronological evidence from Sima de los Huesos. Science, 344(6190), 1358-1363.',
+      doi: '10.1126/science.1253958'
+    },
+    deviese2021: {
+      cita: 'Devièse, T., Abrams, G., Hajdinjak, M., et al. (2021). Reevaluating the timing of Neanderthal disappearance in Northwest Europe. PNAS, 118(12), e2022466118.',
+      doi: '10.1073/pnas.2022466118'
+    },
+    macho2026: {
+      cita: 'Macho, G. A., Neubauer, S., Zanolli, C., et al. (2026). The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity. npj Palaeoecosystems, 1, 7.',
+      doi: '10.1038/s44513-026-00008-2'
+    },
+    frost2022: {
+      cita: 'Frost, S. R., White, F. J., Reda, H. G., y Gilbert, C. C. (2022). Biochronology of South African hominin-bearing sites: A reassessment using cercopithecid primates. PNAS, 119(45), e2210627119.',
+      doi: '10.1073/pnas.2210627119'
+    },
+    granger2015: {
+      cita: 'Granger, D. E., Gibbon, R. J., Kuman, K., et al. (2015). New cosmogenic burial ages for Sterkfontein Member 2 Australopithecus and Member 5 Oldowan. Nature, 522, 85-88.',
+      doi: '10.1038/nature14268'
+    },
+    kramers_dirks2017: {
+      cita: 'Kramers, J. D., y Dirks, P. H. G. M. (2017). The age of fossil StW573 (\'Little Foot\'): An alternative interpretation of 26Al/10Be burial data. South African Journal of Science, 113(3/4).',
+      doi: '10.17159/sajs.2017/20160085'
+    },
+    martin2025: {
+      cita: 'Martin, J. M., Morris-Obst, L., Leece, A. B., Baker, S., Herries, A. I. R., y Strait, D. S. (2025). The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus. American Journal of Biological Anthropology, 188(4), e70177.',
+      doi: '10.1002/ajpa.70177'
+    },
+    ferring2011: {
+      cita: 'Ferring, R., et al. (2011). Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85-1.78 Ma. PNAS, 108(26), 10432-10436.',
+      doi: '10.1073/pnas.1106638108'
+    },
+    grun1996: {
+      cita: 'Grün, R., Brink, J. S., Spooner, N. A., et al. (1996). Direct dating of Florisbad hominid. Nature, 382, 500-501.',
+      doi: '10.1038/382500a0'
+    },
+    berger_hawks2023: {
+      cita: 'Berger, L. R., y Hawks, J. (2023). Revisiting the age of the Florisbad hominin material. HOMO, 74(1), 55-60.',
+      doi: '10.1127/homo/2023/1541'
+    },
+    harrison_andrews2009: {
+      cita: 'Harrison, T., y Andrews, P. (2009). The anatomy and systematic position of the early Miocene proconsulid from Meswa Bridge, Kenya. Journal of Human Evolution, 56(5), 479-496.',
+      doi: '10.1016/j.jhevol.2009.02.005'
+    },
+    mcnulty2015: {
+      cita: 'McNulty, K. P., Begun, D. R., Kelley, J., Manthi, F. K., y Mbua, E. N. (2015). A systematic revision of Proconsul with the description of a new genus of early Miocene hominoid. Journal of Human Evolution, 84, 42-61.',
+      doi: '10.1016/j.jhevol.2015.03.009'
+    },
+    spoor2015: {
+      cita: 'Spoor, F., et al. (2015). Reconstructed Homo habilis type OH 7 suggests deep-rooted species diversity in early Homo. Nature, 519, 83-86.',
+      doi: '10.1038/nature14224'
+    },
+    casanovasvilar2011: {
+      cita: 'Casanovas-Vilar, I., et al. (2011). Updated chronology for the Miocene hominoid radiation in Western Eurasia. PNAS, 108(14), 5554-5559.',
+      doi: '10.1073/pnas.1018562108'
+    },
+    herries2011: {
+      cita: 'Herries, A. I. R., y Shaw, J. (2011). Palaeomagnetic analysis of the Sterkfontein palaeocave deposits. Journal of Human Evolution, 60(5).',
+      doi: '10.1016/j.jhevol.2010.09.001'
+    },
+    curnoe2010: {
+      cita: 'Curnoe, D. (2010). A review of early Homo in southern Africa focusing on cranial, mandibular and dental remains, with the description of a new species (Homo gautengensis sp. nov.). HOMO, 61(3), 151-177.',
+      doi: '10.1016/j.jchb.2010.04.002'
+    },
+    shao2026: {
+      cita: 'Shao, Q., Wang, F., Ge, J., Bahain, J.-J., Voinchet, P., Hu, G., Jin, X., Grün, R., Bae, C. J., y Song, X. (2026). New U-series and coupled ESR/U-series dating of Xujiayao (northern China), the type site for Homo juluensis. Quaternary Science Reviews, 373, 109742.',
+      doi: '10.1016/j.quascirev.2025.109742'
+    },
+    duval2018: {
+      cita: 'Duval, M., et al. (2018). The first direct ESR dating of a hominin tooth from Atapuerca Gran Dolina TD-6 (Spain) supports the antiquity of Homo antecessor. Quaternary Geochronology, 47, 120-137.',
+      doi: '10.1016/j.quageo.2018.05.001'
+    },
     matsuura2020: {
       cita: 'Matsu\'ura, S., et al. (2020). Age control of the first appearance datum for Javanese Homo erectus in the Sangiran area. Science, 367(6474), 210-214.',
       doi: '10.1126/science.aau8556'
@@ -271,15 +343,15 @@
   // Taxones. desde = límite más antiguo; hasta = más reciente (0 = presente).
   // fuentes = lista de identificadores de la tabla `fuentes`.
   var taxones = [
-    { id:'proconsul', n:'Proconsul', c:'basales', desde:23.0, hasta:14.0, debatido:true,
-      nota:'Hominoideo africano del Mioceno temprano y medio incluido como contexto evolutivo. No es un hominino y su posición interna varía entre análisis.',
-      fuentes:['woodBoyle2016'] },
+    { id:'proconsul', n:'Proconsul', c:'basales', desde:20.0, hasta:20.0, debatido:true,
+      nota:'Hominoideo africano del Mioceno temprano incluido como contexto evolutivo; no es un hominino. En sentido estricto (Tinderet y Uganda) tiene al menos 20 Ma; se retira el intervalo heredado de 23-14 Ma, que no se ha podido verificar.',
+      fuentes:['harrison_andrews2009','mcnulty2015'] },
     { id:'morotopithecus', n:'Morotopithecus bishopi', c:'basales', desde:21.0, hasta:20.95, debatido:true,
       nota:'Hominoideo del Mioceno temprano de Uganda; los basaltos que cubren el yacimiento le dan una edad mínima de unos 21 Ma. Su anatomía axial ha sido relevante para discutir el origen de la postura ortógrada, pero su posición filogenética sigue debatida.',
       fuentes:['gebo1997','maclatchy2000','maclatchy2023'] },
-    { id:'dryopithecus', n:'Dryopithecus', c:'basales', desde:12.0, hasta:9.0, debatido:true,
-      nota:'Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado.',
-      fuentes:['woodBoyle2016','alba2012'] },
+    { id:'dryopithecus', n:'Dryopithecus', c:'basales', desde:12.5, hasta:11.1, debatido:true,
+      nota:'Género de grandes simios europeos del Mioceno. Se incorpora como contexto de la radiación de hominoideos, no como antepasado humano directo demostrado. La barra es la edad de la localidad tipo de D. fontani (Saint-Gaudens), por correlación faunística (MN7+8).',
+      fuentes:['casanovasvilar2011','alba2012'] },
     { id:'pierolapithecus', n:'Pierolapithecus catalaunicus', c:'basales', desde:12.0, hasta:11.9, debatido:true,
       nota:'Hominoideo del Mioceno medio de Cataluña con un mosaico de rasgos asociados a la locomoción ortógrada. Su relación con los grandes simios actuales es discutida.',
       fuentes:['moyaSola2004','alba2012','alba2017'] },
@@ -292,7 +364,7 @@
     { id:'chororapithecus', n:'Chororapithecus abyssinicus', c:'basales', desde:8.0, hasta:7.8, debatido:true,
       nota:'Hominoideo etíope conocido principalmente por dientes. Se ha propuesto una afinidad con el linaje de los gorilas, interpretación todavía controvertida.',
       fuentes:['suwa2007','katoh2016'] },
-    { id:'graecopithecus', n:'Graecopithecus freybergi', c:'basales', desde:7.24, hasta:7.18, debatido:true,
+    { id:'graecopithecus', n:'Graecopithecus freybergi', c:'basales', desde:7.24, hasta:7.17, debatido:true,
       nota:'Hominoideo del Mioceno final de Grecia y Bulgaria. Su propuesta como posible hominino es muy discutida y no constituye un consenso.',
       fuentes:['bohme2017','fuss2017'] },
     { id:'sahelanthropus', n:'Sahelanthropus tchadensis', c:'basales', desde:7.2, hasta:6.8, debatido:true,
@@ -310,18 +382,18 @@
     { id:'afarensis', n:'Australopithecus afarensis', c:'austra', desde:3.9, hasta:2.9,
       nota:'Especie de Lucy. Bipedismo consolidado con capacidades arbóreas.',
       fuentes:['woodBoyle2016'] },
-    { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.6, hasta:2.0, debatido:true,
-      nota:'Primer australopiteco descrito (Taung, Sudáfrica). La edad de sus fósiles de Sterkfontein se discute según el método: entre unos 3,5 y 2,0 Ma para el Miembro 4, de donde procede la mayoría, y unos 3,6 Ma para la cueva Jacovec.',
-      fuentes:['woodBoyle2016','granger2022','madupe2025sajs'] },
+    { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.4, hasta:2.0, debatido:true,
+      nota:'Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología.',
+      fuentes:['woodBoyle2016','macho2026','granger2022','frost2022','madupe2025sajs'] },
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
       nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
       fuentes:['woodBoyle2016','mongle2025'] },
     { id:'robustus', n:'Paranthropus robustus', c:'paran', desde:2.2, hasta:1.0,
       nota:'Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.',
       fuentes:['woodBoyle2016','madupe2025'] },
-    { id:'habilis', n:'Homo habilis', c:'homo', desde:2.3, hasta:1.4,
+    { id:'habilis', n:'Homo habilis', c:'homo', desde:2.3, hasta:1.44,
       nota:'Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar AL 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
-      fuentes:['woodBoyle2016','spoor2007'] },
+      fuentes:['woodBoyle2016','spoor2007','spoor2015'] },
     { id:'erectus', n:'Homo erectus', c:'homo', desde:2.0, hasta:0.1,
       nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma.',
       fuentes:['woodBoyle2016','martin2026'] },
@@ -332,13 +404,13 @@
       nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
       fuentes:['dirks2017','martinonTorres2023'] },
     { id:'neanderthalensis', n:'Homo neanderthalensis', c:'homo', desde:0.43, hasta:0.04,
-      nota:'Neandertales. El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',
-      fuentes:['green2010'] },
+      nota:'Neandertales. El intervalo va de la Sima de los Huesos (unos 430 ka), que documenta el linaje neandertal temprano, a las últimas fechas directas de huesos neandertales (unos 40 ka). El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',
+      fuentes:['green2010','arsuaga2014','deviese2021'] },
     { id:'floresiensis', n:'Homo floresiensis', c:'homo', desde:0.10, hasta:0.06, debatido:true,
       nota:'Forma de talla reducida de la isla de Flores. Su cronología fue revisada a 100-60 ka para los restos esqueléticos. Un estudio tafonómico de 2026 atribuye a los dragones de Komodo el acceso primario a los grandes herbívoros del yacimiento, lo que matiza las conductas avanzadas que antes se le suponían.',
       fuentes:['sutikna2016','veatch2026'] },
-    { id:'sapiens', n:'Homo sapiens', c:'homo', desde:0.3, hasta:0.0,
-      nota:'Nuestra especie. Los fósiles más antiguos conocidos, como los de Jebel Irhoud (Marruecos), se sitúan hacia 0,3 Ma, lo que apunta a un origen panafricano.',
+    { id:'sapiens', n:'Homo sapiens', c:'homo', desde:0.315, hasta:0.0,
+      nota:'Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano.',
       fuentes:['hublin2017','richter2017'] },
     { id:'kadabba', n:'Ardipithecus kadabba', c:'basales', desde:5.8, hasta:5.2,
       nota:'Del Mioceno final del Afar etíope; conocido sobre todo por dientes y fragmentos poscraneales. A veces se considera subespecie de Ar. ramidus.',
@@ -364,9 +436,9 @@
     { id:'ergaster', n:'Homo ergaster', c:'homo', desde:1.9, hasta:1.4,
       nota:'Homo temprano africano de cuerpo moderno; con frecuencia se considera la forma africana de H. erectus.',
       fuentes:['woodBoyle2016'] },
-    { id:'antecessor', n:'Homo antecessor', c:'homo', desde:1.2, hasta:0.8,
-      nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. El extremo antiguo del intervalo (~1,2 Ma) procede de restos de la Sima del Elefante que hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus: pendiente de revisión experta.',
-      fuentes:['woodBoyle2016','huguet2025'] },
+    { id:'antecessor', n:'Homo antecessor', c:'homo', desde:0.95, hasta:0.77,
+      nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. La barra es la edad del nivel TD6 de Gran Dolina (950-770 ka). Los restos más antiguos de la Sima del Elefante (~1,2 Ma) no se incluyen: hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus.',
+      fuentes:['woodBoyle2016','duval2018','huguet2025'] },
     { id:'luzonensis', n:'Homo luzonensis', c:'homo', desde:0.067, hasta:0.05,
       nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados hacia 67 ka. Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
       fuentes:['detroit2019'] },
@@ -376,24 +448,24 @@
     { id:'daliensis', n:'Homo daliensis', c:'homo', desde:0.30, hasta:0.25, debatido:true,
       nota:'Nombre propuesto para el cráneo de Dali (China). Su combinación de rasgos arcaicos y derivados es informativa, pero Homo daliensis no cuenta con aceptación taxonómica general.',
       fuentes:['wuAthreya2013','athreyaWu2017'] },
-    { id:'juluensis', n:'Homo juluensis', c:'homo', desde:0.22, hasta:0.10, debatido:true,
-      nota:'Hipótesis taxonómica reciente para agrupar fósiles del Pleistoceno medio y tardío de Asia oriental, incluidos los de Xujiayao. Se presenta como propuesta en revisión, no como especie consensuada.',
-      fuentes:['wuBae2025'] },
+    { id:'juluensis', n:'Homo juluensis', c:'homo', desde:0.199, hasta:0.138, debatido:true,
+      nota:'Hipótesis taxonómica reciente para agrupar fósiles del Pleistoceno medio y tardío de Asia oriental, incluidos los de Xujiayao. Se presenta como propuesta en revisión, no como especie consensuada. La barra es la edad de los homininos de Xujiayao, su localidad tipo.',
+      fuentes:['wuBae2025','shao2026'] },
     { id:'penghu', n:'Homo sp. (Penghu 1)', c:'homo', desde:0.19, hasta:0.01, debatido:true,
       nota:'Mandíbula fósil recuperada en el canal de Penghu, Taiwán. La paleoproteómica la relaciona con el linaje denisovano; Homo sp. indica que no se asigna aquí a una especie formal.',
       fuentes:['chang2015','tsutaya2025'] },
     { id:'deyiremeda', n:'Australopithecus deyiremeda', c:'austra', desde:3.5, hasta:3.3, debatido:true,
       nota:'Descrito en 2015 a partir de restos mandibulares del Afar; sugiere la coexistencia de varias especies de australopitecos. Su validez es debatida.',
       fuentes:['woodBoyle2016'] },
-    { id:'prometheus', n:'Australopithecus prometheus', c:'austra', desde:3.7, hasta:3.3, debatido:true,
-      nota:'Nombre aplicado al esqueleto de Little Foot (Sterkfontein, Sudáfrica). Su reconocimiento como especie distinta de A. africanus es objeto de fuerte controversia.',
-      fuentes:['woodBoyle2016'] },
-    { id:'gautengensis', n:'Homo gautengensis', c:'homo', desde:2.0, hasta:0.8, debatido:true,
-      nota:'Propuesto en 2010 para restos sudafricanos atribuidos antes a Homo habilis; su validez está discutida.',
-      fuentes:['woodBoyle2016'] },
-    { id:'georgicus', n:'Homo georgicus', c:'homo', desde:1.85, hasta:1.77, debatido:true,
-      nota:'Nombre aplicado a los fósiles de Dmanisi (Georgia), la salida más temprana de África documentada. Con frecuencia se incluye en un Homo erectus de sentido amplio.',
-      fuentes:['woodBoyle2016'] },
+    { id:'prometheus', n:'Australopithecus prometheus', c:'austra', desde:3.83, hasta:3.51, debatido:true,
+      nota:'Nombre aplicado al esqueleto de Little Foot (StW 573, Sterkfontein). La barra es su edad cosmogénica, 3,67 ± 0,16 Ma; otra lectura de los mismos datos la deja en 2,8 Ma como máximo. Martin et al. (2025) rechazan atribuirlo a A. prometheus.',
+      fuentes:['woodBoyle2016','granger2015','kramers_dirks2017','martin2025'] },
+    { id:'gautengensis', n:'Homo gautengensis', c:'homo', desde:1.78, hasta:1.49, debatido:true,
+      nota:'Propuesto en 2010 para restos sudafricanos atribuidos antes a Homo habilis; su validez está discutida. La barra es la edad del relleno de Sterkfontein que contiene el holotipo, StW 53.',
+      fuentes:['curnoe2010','herries2011'] },
+    { id:'georgicus', n:'Homo georgicus', c:'homo', desde:1.78, hasta:1.76, debatido:true,
+      nota:'Nombre aplicado a los fósiles de Dmanisi (Georgia), la salida más temprana de África documentada. Los fósiles tienen unos 1,78-1,76 Ma; las primeras herramientas del yacimiento, 1,85-1,78 Ma. Con frecuencia se incluyen en un Homo erectus de sentido amplio.',
+      fuentes:['woodBoyle2016','ferring2011'] },
     { id:'rhodesiensis', n:'Homo rhodesiensis', c:'homo', desde:0.6, hasta:0.3, debatido:true,
       nota:'Nombre del cráneo de Kabwe (Zambia). Su uso está en revisión: se ha propuesto abandonarlo, en parte por su asociación colonial, en favor de otras denominaciones.',
       fuentes:['woodBoyle2016'] },
@@ -403,9 +475,9 @@
     { id:'cepranensis', n:'Homo cepranensis', c:'homo', desde:0.45, hasta:0.35, debatido:true,
       nota:'Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido.',
       fuentes:['woodBoyle2016'] },
-    { id:'helmei', n:'Homo helmei', c:'homo', desde:0.26, hasta:0.26, debatido:true,
-      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens. Su validez es debatida.',
-      fuentes:['woodBoyle2016'] },
+    { id:'helmei', n:'Homo helmei', c:'homo', desde:0.294, hasta:0.224, debatido:true,
+      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad de un molar fechado directamente (259 ± 35 ka), cuya asociación con el cráneo se discute.',
+      fuentes:['woodBoyle2016','grun1996','berger_hawks2023'] },
     { id:'idaltu', n:'Homo sapiens idaltu', c:'homo', desde:0.16, hasta:0.154,
       nota:'Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka; considerada antecesora inmediata de los humanos anatómicamente modernos.',
       fuentes:['white2003idaltu'] },

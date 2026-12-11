@@ -219,3 +219,33 @@ class CronologiaComun(unittest.TestCase):
         self.assertEqual(sin_cita, [])
         for clave, corr in b.CORRECCIONES_CRONOLOGIA.items():
             self.assertTrue(corr.get("_fuente"), f"la corrección de {clave} no indica su fuente")
+
+
+class UnaSolaRespuestaPorEntrada(unittest.TestCase):
+    """Decisión de la titular (11-12-2026): una entrada no puede figurar como «cronología no determinada» en la
+    cronología revisada mientras el recorrido le da un intervalo, y en las entradas revisadas ese día la barra del
+    recorrido coincide con el dato revisado."""
+
+    REVISADAS = {  # id del recorrido -> (desde, hasta) en ka, igual que CORRECCIONES_CRONOLOGIA
+        "sapiens": (315, 0), "neanderthalensis": (430, 40), "habilis": (2300, 1440), "africanus": (3400, 2000),
+        "georgicus": (1780, 1760), "helmei": (294, 224), "denisovanos": (200, 32), "proconsul": (20000, 20000),
+        "graecopithecus": (7240, 7170), "dryopithecus": (12500, 11100), "gautengensis": (1780, 1490),
+        "juluensis": (199, 138), "prometheus": (3830, 3510),
+    }
+
+    def setUp(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_ligera", ROOT / "src/entrada_ligera/build.py")
+        b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(b)
+        cat = json.loads((ROOT / "src/entrada_ligera/catalog.json").read_text(encoding="utf-8"))
+        self.reg = b.cronologia_revisada(cat["chronology"]["records"])
+
+    def test_ninguna_indeterminada(self):
+        self.assertEqual(sorted(k for k, r in self.reg.items() if r.get("kind") == "unknown"), [])
+
+    def test_barras_revisadas(self):
+        rec = rangos_recorrido()
+        for k, (desde, hasta) in self.REVISADAS.items():
+            d, h = rec[k]
+            self.assertEqual((round(d * 1000), round(h * 1000)), (desde, hasta), k)
