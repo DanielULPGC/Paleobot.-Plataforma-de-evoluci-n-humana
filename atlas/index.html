@@ -71,7 +71,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
   <!-- CSP docente restrictiva: conserva scripts inline heredados, pero bloquea
        conexiones IA directas. Para IA externa usar proxy institucional same-origin. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://upload.wikimedia.org https://commons.wikimedia.org https://maps.wikimedia.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self' blob:; media-src 'self' data: blob:; manifest-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://upload.wikimedia.org https://commons.wikimedia.org https://maps.wikimedia.org https://*.tile.openstreetmap.org https://server.arcgisonline.com https://paleobot-ulpgc.goatcounter.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self' blob:; media-src 'self' data: blob:; manifest-src 'self';">
 <title>PaleoBot — Atlas Paleoantropológico Interactivo (DEA · ULPGC)</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
@@ -2934,6 +2934,7 @@
 <link id="pb-herramientas-css" rel="stylesheet" href="assets/css/95-sistema/herramientas.css?v=pbgh11">
 <!-- PB-GH-11 (T5) · rótulos de interfaz sin pictogramas; el texto se conserva (fila 34). -->
 <script id="pb-pictogramas" src="assets/js/95-sistema/pictogramas.js?v=pbgh11" defer></script>
+<script id="pb-contador" src="../assets/contador.js?v=pbgh11" defer></script>
 <script id="pb-cronologia-tipada" src="../assets/cronologia-tipada.js?v=pbgh11" defer></script>
 <script id="pb-cronologia-ficha" src="assets/js/95-sistema/cronologia-ficha.js?v=pbgh11" defer></script>
 <script id="pb-suelo-letra" src="assets/js/95-sistema/suelo-letra.js?v=pbgh11" defer></script>

@@ -185,5 +185,6 @@ a{color:var(--acento)}
   else{const obs=new IntersectionObserver((es)=>{es.forEach((e,i)=>{if(e.isIntersecting){const el=e.target;setTimeout(()=>el.classList.add('visible'),i*90);obs.unobserve(el);}});},{threshold:.2});rev.forEach(el=>obs.observe(el));}
 })();
 </script>
+<script src="../../assets/contador.js" defer></script>
 </body>
 </html>

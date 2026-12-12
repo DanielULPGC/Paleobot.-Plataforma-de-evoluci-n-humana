@@ -53,6 +53,17 @@ recorrido guiado, glosario de 359 términos y bibliografía con DOI. Está en
   solo tiene modo claro. Su CSP ya no admite scripts en línea, pero sí estilos en línea y
   más orígenes de imagen que el resto del repositorio.
 
+## Contador de visitas
+
+Decisión de la titular (11-12-2026). El recorrido (portadas incluidas) y el atlas interactivo cuentan las visitas con
+[GoatCounter](https://www.goatcounter.com/), mediante su píxel `/count` (`assets/contador.js`):
+
+- **Sin código de terceros, cookies ni almacenamiento local.** Solo se envían la ruta de la página y su título.
+- **Sin recuento** si el navegador pide no ser rastreado (Do Not Track o Global Privacy Control), ni en copias locales.
+- **Sin contador** en la entrada del DEA, la consulta ligera y el portal de redirección, que siguen sin peticiones externas.
+
+Las cifras se consultan en el panel del sitio `paleobot-ulpgc` en GoatCounter, cuya cuenta gestiona la titular.
+
 ## Abrir PaleoBot
 
 La raíz del sitio (`index.html`) redirige a la portada Sylva (`atlas/recorrido/portada-sylva.html`), que permite acceder al Atlas v1.0 (`atlas/`). La consulta ligera v11 está en `ligera/index.html`.

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!--
+  Lectura didáctica: bloque de clima y ecología del Atlas de paleoantropología.
+  Presenta el contexto paleoambiental de la evolución humana, con la variabilidad
+  climática como marco. Diales: VARIANZA_VISUAL 4 / INTENSIDAD 1 / DENSIDAD 7.
+
+  HONESTIDAD EPISTÉMICA. La relación entre clima y evolución se presenta como
+  contexto y correlación, no como causa lineal: ningún indicador apunta a un
+  motor climático único ni a una tendencia simple, y el registro está sesgado por
+  las condiciones de conservación. Cada idea se ancla a estudios revisados por
+  pares con DOI verificado. Se mencionan otras hipótesis del debate sin transcribir
+  sus referencias primarias.
+
+  Consume la fuente única (datos.js). Accesibilidad: HTML semántico, jerarquía de
+  encabezados, foco visible, enlace de salto. Licencia CC BY-NC 4.0 · ULPGC.
+-->
+<html lang="es" class="pb-recorrido">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clima y ecología · Atlas de paleoantropología</title>
+<meta name="description" content="Bloque 03 del recorrido: clima y ecología del pasado en relación con la evolución humana.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
+<meta property="og:title" content="Clima y ecología · Atlas de paleoantropología">
+<meta property="og:description" content="Bloque 03 del recorrido: clima y ecología del pasado en relación con la evolución humana.">
+<meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/recorrido/clima.html">
+<meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="Molde craneal de Australopithecus afarensis (Naturmuseum Senckenberg; fotografía de Daderot, CC0)">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/paleobot-base.css">
+<style>
+:root{--fondo:var(--papel);--fondo-alt:var(--superficie);--tinta-suave:var(--tinta-2);--radio:var(--r-contenedor);
+  --ft:var(--f-titulo);--fc:var(--f-lectura)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--tinta);font-family:var(--fc);line-height:1.65}
+a{color:var(--acento)}
+.salto{position:absolute;left:-999px;top:0;background:var(--acento);color:var(--sobre-acento);padding:var(--e-3) var(--e-4);z-index:50;font-weight:600}
+.salto:focus{left:0}
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:var(--e-4);padding:var(--e-4) var(--margen);background:var(--papel);border-bottom:1px solid var(--borde)}
+.volver{display:inline-flex;align-items:center;gap:var(--e-2);color:var(--tinta);text-decoration:none;font-weight:600;padding:var(--e-2) var(--e-4);border-radius:var(--r-control);border:1px solid var(--borde-control)}
+.volver:hover{border-color:var(--acento);color:var(--acento)}
+.volver:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
+.volver svg{width:18px;height:18px}
+.barra .marca{font-weight:600;color:var(--tinta-suave);font-size:var(--t-s)}
+.barra nav{display:flex;gap:var(--e-4)}
+.barra nav a{color:var(--acento);text-decoration:none;font-weight:600;font-size:var(--t-s)}
+
+.envoltorio{max-width:980px;margin:0 auto;padding:var(--e-7) var(--margen) var(--e-8)}
+.cabecera .k{font-size:var(--t-xs);letter-spacing:.22em;text-transform:uppercase;color:var(--acento);font-weight:600;margin-bottom:var(--e-3)}
+.cabecera h1{font-family:var(--ft);font-weight:700;font-size:var(--t-h1);margin-bottom:var(--e-2)}
+.cabecera p{color:var(--tinta-suave);max-width:72ch}
+.aviso{margin:var(--e-5) 0}
+.aviso .caja{background:var(--acento-suave);border:0;border-radius:var(--radio);padding:var(--e-4) var(--e-4);font-size:var(--t-s);color:var(--tinta-suave)}
+
+.idea{background:var(--superficie);border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:var(--radio);padding:var(--e-5) var(--e-6);margin-top:var(--e-5)}
+.idea .num{font-weight:700;color:var(--acento);font-size:var(--t-xs);letter-spacing:.12em;margin-bottom:var(--e-2)}
+.idea h2{font-family:var(--ft);font-weight:700;font-size:var(--t-l);margin-bottom:var(--e-2)}
+.idea p{color:var(--tinta)}
+.idea .fuentes{font-size:var(--t-xs);color:var(--tinta-3);margin-top:var(--e-4);border-top:1px solid var(--borde);padding-top:var(--e-3)}
+.idea .fuentes a{word-break:break-all}
+
+.cierre{margin-top:var(--e-6);background:var(--superficie);border:1px solid var(--borde);border-radius:var(--radio);padding:var(--e-5) var(--e-5);color:var(--tinta-suave)}
+.cierre a{font-weight:600}
+
+.pie{border-top:1px solid var(--borde);margin-top:var(--e-7);padding:var(--e-6) var(--margen);text-align:center;color:var(--tinta-3);font-size:var(--t-xs);line-height:1.7}
+.pie a{color:var(--acento);word-break:break-all}
+/* PB-GH-10: reserva de altura para el bloque que pinta el script (CLS de carga); menor que su altura real en teléfono, tableta y escritorio */
+#ideas{min-height:80vh}
+</style>
+<link rel="stylesheet" href="integracion.css">
+</head>
+<body>
+<a class="salto" href="#ideas">Saltar al contenido</a>
+
+<div class="barra" role="navigation" aria-label="Navegación del recorrido">
+  <a class="volver" href="atlas.html" id="volver">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Volver al atlas
+  </a>
+  <span class="marca">Clima y ecología</span>
+  <nav aria-label="Otras vistas">
+    <a href="territorio.html" id="ir-territorio">Territorio</a>
+    <a href="metodos.html">Métodos</a>
+  </nav>
+</div>
+<script src="integracion.js"></script>
+
+<main class="envoltorio">
+  <header class="cabecera">
+    <p class="k">Bloque 03 · Clima</p>
+    <h1>En qué mundo vivieron</h1>
+    <p>El clima no es un simple telón de fondo de la evolución humana, sino uno de los factores que la contextualizan. La investigación reciente ha desplazado el foco de los paisajes fijos a la variabilidad ambiental como marco de la adaptación.</p>
+  </header>
+
+  <div class="aviso">
+    <div class="caja">
+      <strong>Nota epistemológica.</strong> La relación entre clima y evolución es de contexto y correlación, no de causa lineal. Ningún indicador apunta a un motor climático único ni a una tendencia simple, y el registro está sesgado por las condiciones de conservación. Otras hipótesis del debate, como el pulso de recambio de Vrba o la variabilidad climática pulsada de Maslin y Trauth, se mencionan sin transcribir aquí sus referencias primarias.
+    </div>
+  </div>
+
+<script src="guia.js"></script>
+  <section id="ideas" aria-label="Ideas clave sobre clima y evolución"></section>
+
+  <div class="cierre">
+    Este contexto se entrelaza con el resto del atlas: la concentración del registro en el <a href="territorio.html">Rift oriental de África</a> y la cautela sobre lo que se conserva, propia de la <a href="metodos.html">tafonomía</a>. Puede ver las especies afectadas por esta variabilidad en la <a href="cronologia.html">línea del tiempo</a>.
+  </div>
+</main>
+
+<footer class="pie">
+  Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
+  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+</footer>
+
+<script src="datos.js"></script>
+<script>
+(() => {
+  'use strict';
+  const D = window.AtlasPaleo;
+  const cont = document.getElementById('ideas');
+  if (!D || !D.clima) { cont.innerHTML = '<p>No se pudo cargar datos.js.</p>'; return; }
+
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const doiHref = (d) => 'https://doi.org/' + d.replace(/</g, '%3C').replace(/>/g, '%3E');
+  const citar = (o) => o.fuentes.map(id => {
+    const f = D.fuentes[id]; if (!f) return '';
+    return f.doi ? `${esc(f.cita)} DOI: <a href="${doiHref(f.doi)}" target="_blank" rel="noopener">${esc(f.doi)}</a>` : esc(f.cita);
+  }).filter(Boolean).join('<br>');
+
+  D.clima.forEach((c, i) => {
+    const art = document.createElement('article');
+    art.className = 'idea';
+    art.id = c.id;
+    art.innerHTML = `
+      <div class="num">Idea ${String(i + 1).padStart(2, '0')}</div>
+      <h2>${esc(c.titulo)}</h2>
+      <p>${esc(c.idea)}</p>
+      <p class="fuentes">Fuente: ${citar(c)}</p>`;
+    cont.appendChild(art);
+  });
+})();
+</script>
+</body>
+</html>
