@@ -22,3 +22,4 @@
 - Nombres de los agentes: Estratígrafo (auditoría), Excavador (cambios y PR),
   Datador (verificación independiente) y Prospector (observatorio de novedades).
   Funciones y límites, en `docs/validacion/VERIFICACION_INDEPENDIENTE.md`.
+  Sus prompts, en `docs/validacion/PROMPTS_SUBAGENTES.md`.

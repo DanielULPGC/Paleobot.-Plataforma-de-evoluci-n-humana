@@ -8,6 +8,7 @@ La compuerta «uso docente» de `scripts/verificar_publicacion.py` sigue en **NO
 | `GUIA_DISPOSITIVOS.md` | Guion y hoja de registro para iPhone, Android, tableta, Firefox, proyector, lector de pantalla y teclado | Listo para aplicar |
 | `PILOTO_DEA_MATERIALES.md` | Hoja de información y consentimiento, guion literal, hoja del observador, SUS, cuestionario y vaciado del piloto con el DEA | Borrador; necesita las decisiones de la titular y la validación de protección de datos |
 | `VERIFICACION_INDEPENDIENTE.md` | Protocolo de verificación independiente de las PR de contenido científico o didáctico (decisión de la titular, 06-12-2026); los informes van a `resultados/` | En vigor desde la PR n.º 56 |
+| `PROMPTS_SUBAGENTES.md` | Prompts de los cuatro agentes (Estratígrafo, Excavador, Datador y Prospector), con los niveles L1, L2 y L3; reconstruidos el 13-12-2026, porque el original del 12-11-2026 no se conserva | Reconstruido; pendiente de comparar con el original |
 
 **Protocolo de referencia:** «Protocolo de piloto de usabilidad · DEA», borrador del 27-11-2026, en el proyecto de la titular.
 
