@@ -480,7 +480,7 @@
     { id:'jebel_irhoud', n:'H. sapiens (Jebel Irhoud)', c:'homo', desde:0.315, hasta:0.300,
       nota:'Serie fósil marroquí fundamental para investigar las fases tempranas de Homo sapiens. Es una entrada paleopoblacional y no una especie distinta.',
       fuentes:['hublin2017','richter2017'] },
-    { id:'omo_i', n:'H. sapiens (Omo I)', c:'homo', desde:0.233, hasta:0.200,
+    { id:'omo_i', n:'H. sapiens (Omo I)', c:'homo', desde:0.233, hasta:0.233,
       nota:'Esqueleto parcial de Kibish, Etiopía, con una edad mínima revisada de unos 233 ka. Es un espécimen de Homo sapiens, no un taxón separado.',
       fuentes:['mcdougall2005','vidal2022'] },
     { id:'denisovanos', n:'Linaje denisovano', c:'homo', desde:0.20, hasta:0.032, debatido:true,

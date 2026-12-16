@@ -3972,6 +3972,32 @@
       "evidence": "atlas/recorrido/figuras.js; woodBoyle2016; Russo y Kirk (2013), doi:10.1016/j.jhevol.2013.07.007; Ward (2002), doi:10.1002/ajpa.10185; Harcourt-Smith y Aiello (2004), doi:10.1111/j.0021-8782.2004.00296.x; dea/glosario.js",
       "impact": "El bloque de parentesco explica cómo leer un árbol y por qué es ramificado, y enseña a reconocer el bipedismo en el esqueleto, el tema que más ocupa en la presentación del DEA.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "678c5c7523c8d25dbd550f517de06b2c0460db217a12e987bd9b9697b568b85e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzt/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "47fbace0dd7e1f02b5f1127a1d3fb29f16e2d80e977b9a33180daa6d1ec047b8",
+      "change": "Omo I: hasta 0,200 → 0,233 Ma, de modo que la barra no queda por debajo de su edad mínima (233 ± 22 ka).",
+      "reason": "Verificación independiente de la PR n.º 77 y decisión de la titular («corregimos y fusionamos», 16-12-2026).",
+      "evidence": "Vidal et al. (2022), doi:10.1038/s41586-021-04275-8; atlas/assets/js/00-core/002-script.js («≥233 ka»); build.py (registro omo_i: edad mínima)",
+      "impact": "La línea del tiempo, la corona de la portada y las fichas dejan de sugerir que Omo I pudiera ser más joven que 233 ka.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "392a1d598552696d5740c2970bc64727cd94be554e8f8a101231b8d29f81af37",
+      "previous_snapshot": "docs/historial/PB_GH_11zzt/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "4ca45185970f909692de6c2efdf515dca27c394186db0f3d16c703dc000e84a9",
+      "change": "La flecha de edad mínima no se dibuja en Harbin (H. longi), donde el extremo antiguo de la barra (309 ka) no es la edad mínima (146 ka).",
+      "reason": "Verificación independiente de la PR n.º 77, que señaló el mismo fallo en la corona de la portada; decisión de la titular (16-12-2026).",
+      "evidence": "Shao et al. (2021) a través de la nota y el registro de H. longi en datos.js y la cronología revisada; estrato.js (misma excepción)",
+      "impact": "La línea del tiempo deja de sugerir que el cráneo de Harbin pudiera tener más de 309 ka.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
