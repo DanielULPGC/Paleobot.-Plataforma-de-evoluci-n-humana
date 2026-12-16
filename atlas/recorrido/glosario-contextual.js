@@ -34,6 +34,16 @@
         [/edad mínima/, 'edad mínima'],
         [/bioturbación/, 'bioturbación']
       ]
+    },
+    'clima.html': {
+      zona: '#ideas, .cabecera, .aviso',
+      lista: [
+        [/sabana/, 'sabana'],
+        [/sedimentos lacustres/, 'sedimento lacustre'],
+        [/isótopos del carbono/, 'isótopos estables'],
+        [/plantas C3/, 'C3'],
+        [/plantas C4/, 'C4']
+      ]
     }
   };
 

@@ -3932,6 +3932,19 @@
       "evidence": "atlas/recorrido/figuras.js; atlas/recorrido/glosario-contextual.js; fuentes de datos.js (deinoRenneSwisher1998, woldegabriel2009, blasco2022, green2010); dea/glosario.js",
       "impact": "El bloque de métodos pasa de solo texto a texto con seis figuras explicadas y términos técnicos definidos en contexto.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/clima.html",
+      "import_sha256": "e72d108e062bada515360eea2169e7f97253b1559d0ca34ab150659d6b114276",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/clima.html.snapshot",
+      "previous_sha256": "447ef87ca3703b02f7bae06fecaf70d0f6093d843e222cbf45c3804aabb2a358",
+      "previous_snapshot": "docs/historial/PB_GH_11zzq/atlas/recorrido/clima.html.snapshot",
+      "corrected_sha256": "79701ecb958ea530b8b9b44644e8d4a4523c19a00928a3c9102a12a22d8d4f65",
+      "change": "Enlaza figuras.css, figuras.js, dea/glosario.js y glosario-contextual.js: cinco esquemas propios (SVG) con pie «Cómo leer esta figura» y glosario contextual. No cambia ningún texto del bloque.",
+      "reason": "Petición de la titular (16-12-2026): añadir imágenes y hacer el aplicativo más didáctico, una PR por vista. Segunda vista: Clima.",
+      "evidence": "atlas/recorrido/figuras.js; fuentes de datos.js (potts1998ajpa, potts1998ea, pottsFaith2015); Cerling et al. (2011), doi:10.1038/nature10306; dea/glosario.js",
+      "impact": "El bloque de clima pasa de solo texto a texto con cinco figuras explicadas y términos definidos en contexto.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -191,6 +191,133 @@
       '</svg>';
   }
 
+  // ── Clima ──
+
+  // Figura: tres maneras de explicar el cambio evolutivo por el ambiente.
+  function svgTresHipotesis(id) {
+    function panel(x, titulo, sub, d) {
+      return '<rect x="' + x + '" y="40" width="160" height="150" rx="10" class="f-caja"/>' +
+        '<text x="' + (x + 80) + '" y="24" text-anchor="middle" class="f-rot f-neg">' + titulo + '</text>' +
+        '<line x1="' + (x + 14) + '" y1="170" x2="' + (x + 148) + '" y2="170" class="f-eje"/>' +
+        '<path d="' + d + '" class="f-curva" transform="translate(' + x + ' 0)"/>' +
+        '<text x="' + (x + 80) + '" y="212" text-anchor="middle" class="f-peq f-suave">' + sub + '</text>';
+    }
+    var osc = 'M14 110', amp;
+    for (var i = 0; i <= 26; i++) {
+      amp = 6 + i * 1.6;
+      osc += ' L' + (14 + i * 5.2).toFixed(1) + ' ' + (110 + (i % 2 ? amp : -amp)).toFixed(1);
+    }
+    return '' +
+      '<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Tres hipótesis sobre el papel del ambiente en la evolución humana</title>' +
+      '<desc id="' + id + '-d">Tres paneles con una curva del ambiente a lo largo del tiempo. Hábitat fijo: una línea plana, como una sabana estable. Tendencia: una línea que desciende de forma continua, como un enfriamiento o una aridez crecientes. Variabilidad: una línea que oscila cada vez con más amplitud. Esquema sin escala.</desc>' +
+      panel(4, 'Hábitat fijo', 'un paisaje concreto', 'M14 100 H148') +
+      panel(180, 'Tendencia', 'más frío o más árido', 'M14 70 C 60 82, 100 118, 148 145') +
+      panel(356, 'Variabilidad', 'oscilación creciente', osc) +
+      '<text x="14" y="246" class="f-peq f-suave">El eje horizontal es el tiempo. Esquema sin escala.</text>' +
+      '</svg>';
+  }
+
+  // Figura: cobertura arbórea en yacimientos con homininos (Cerling et al., 2011).
+  function svgCobertura(id) {
+    return '' +
+      '<svg viewBox="0 0 520 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Escala de cobertura arbórea, de paisaje abierto a bosque cerrado</title>' +
+      '<desc id="' + id + '-d">Una barra horizontal de 0 a 100 % de cobertura arbórea. Por debajo del 40 %, paisajes abiertos; entre 40 y 80 %, arbolado; por encima del 80 %, bosque. Una llave sobre el tramo de 0 a 40 % indica dónde se situó la mayoría de los yacimientos con homininos estudiados en las cuencas del Awash y del Omo-Turkana, según los isótopos del carbono de unos 1300 paleosuelos.</desc>' +
+      '<path d="M40 70 q0 -12 12 -12 H116 q12 0 12 -12 q0 12 12 12 H204 q12 0 12 12" class="f-llave"/>' +
+      '<text x="128" y="30" text-anchor="middle" class="f-rot f-acento f-neg">la mayoría de los yacimientos</text>' +
+      '<rect x="40" y="84" width="176" height="44" class="f-abierto"/>' +
+      '<rect x="216" y="84" width="176" height="44" class="f-arbolado"/>' +
+      '<rect x="392" y="84" width="88" height="44" class="f-bosque"/>' +
+      '<rect x="40" y="84" width="440" height="44" class="f-contorno"/>' +
+      '<text x="128" y="112" text-anchor="middle" class="f-rot f-neg">abierto</text>' +
+      '<text x="304" y="112" text-anchor="middle" class="f-rot f-neg">arbolado</text>' +
+      '<text x="436" y="112" text-anchor="middle" class="f-peq f-sobre f-neg">bosque</text>' +
+      '<text x="40" y="150" text-anchor="middle" class="f-peq">0 %</text>' +
+      '<text x="216" y="150" text-anchor="middle" class="f-peq">40 %</text>' +
+      '<text x="392" y="150" text-anchor="middle" class="f-peq">80 %</text>' +
+      '<text x="480" y="150" text-anchor="middle" class="f-peq">100 %</text>' +
+      '<text x="260" y="176" text-anchor="middle" class="f-peq f-suave">proporción del suelo cubierta por árboles y arbustos</text>' +
+      '<text x="14" y="208" class="f-peq f-suave">Cuencas del Awash y del Omo-Turkana:</text>' +
+      '<text x="14" y="226" class="f-peq f-suave">isótopos del carbono de unos 1300 paleosuelos</text>' +
+      '</svg>';
+  }
+
+  // Figura: variabilidad alternante (esquema sin fechas).
+  function svgAlternancia(id) {
+    var d = 'M20 120', x = 20, fase, amp, i, marcas = '';
+    var tramos = [[0, 60, 8], [60, 170, 34], [170, 260, 9], [260, 380, 38], [380, 480, 10]];
+    for (i = 0; i <= 96; i++) {
+      x = 20 + i * 5;
+      fase = tramos.filter(function (t) { return i * 5 >= t[0] && i * 5 < t[1]; })[0] || tramos[4];
+      amp = fase[2];
+      d += ' L' + x + ' ' + (120 + (i % 2 ? amp : -amp));
+    }
+    [[75, 1], [130, 1], [300, 1], [340, 1], [210, 0]].forEach(function (m) {
+      marcas += '<path d="M' + (20 + m[0]) + ' 196 l7 -12 l7 12 z" class="' + (m[1] ? 'f-marca' : 'f-marca-fuera') + '" transform="translate(-7 0)"/>';
+    });
+    return '' +
+      '<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Fases alternas de alta y baja variabilidad del clima, con marcas de cambios evolutivos</title>' +
+      '<desc id="' + id + '-d">Una curva oscila con poca amplitud en tres tramos y con mucha amplitud en otros dos, sombreados como fases de alta variabilidad. Debajo, triángulos que representan apariciones o desapariciones de linajes e innovaciones técnicas: cuatro caen en las fases de alta variabilidad y uno fuera de ellas. Esquema sin fechas.</desc>' +
+      '<rect x="80" y="40" width="110" height="160" class="f-sombra"/><rect x="280" y="40" width="120" height="160" class="f-sombra"/>' +
+      '<text x="135" y="32" text-anchor="middle" class="f-peq f-acento f-neg">alta variabilidad</text>' +
+      '<text x="340" y="32" text-anchor="middle" class="f-peq f-acento f-neg">alta variabilidad</text>' +
+      '<path d="' + d + '" class="f-curva"/>' +
+      marcas +
+      '<line x1="20" y1="206" x2="500" y2="206" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<defs><marker id="' + id + '-fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-flecha"/></marker></defs>' +
+      '<text x="500" y="224" text-anchor="end" class="f-peq f-suave">tiempo</text>' +
+      '<path d="M24 238 l7 -12 l7 12 z" class="f-marca"/><text x="46" y="238" class="f-peq">aparición o desaparición de un linaje, o innovación técnica</text>' +
+      '</svg>';
+  }
+
+  // Figura: ciclos orbitales (un ciclo corto modulado por uno largo).
+  function svgOrbital(id) {
+    var d = '', env1 = '', env2 = '', x, y, e, i;
+    for (i = 0; i <= 240; i++) {
+      x = 20 + i * 2;
+      e = 14 + 34 * (0.5 + 0.5 * Math.sin(i / 240 * 2 * Math.PI * 2 - Math.PI / 2));
+      y = 110 - e * Math.sin(i / 240 * 2 * Math.PI * 14);
+      d += (i ? ' L' : 'M') + x + ' ' + y.toFixed(1);
+      env1 += (i ? ' L' : 'M') + x + ' ' + (110 - e).toFixed(1);
+      env2 += (i ? ' L' : 'M') + x + ' ' + (110 + e).toFixed(1);
+    }
+    return '' +
+      '<svg viewBox="0 0 520 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Insolación modulada por los ciclos orbitales</title>' +
+      '<desc id="' + id + '-d">Una curva que sube y baja rápidamente, el ciclo orbital corto, dentro de una envolvente que se ensancha y se estrecha despacio, el ciclo largo. Donde la envolvente es ancha, la insolación varía mucho; donde es estrecha, poco. Esquema sin escala.</desc>' +
+      '<path d="' + env1 + '" class="f-envolvente"/><path d="' + env2 + '" class="f-envolvente"/>' +
+      '<path d="' + d + '" class="f-curva"/>' +
+      '<text x="20" y="22" class="f-peq f-suave">insolación</text>' +
+      '<text x="140" y="196" text-anchor="middle" class="f-peq f-acento f-neg">envolvente ancha: mucha variación</text>' +
+      '<text x="260" y="52" text-anchor="middle" class="f-peq f-suave">envolvente estrecha: poca variación</text>' +
+      '<text x="20" y="222" class="f-peq f-suave">El eje horizontal es el tiempo. Esquema sin escala.</text>' +
+      '</svg>';
+  }
+
+  // Figura: el ambiente condiciona lo que se conserva.
+  function svgConservacion(id) {
+    return '' +
+      '<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Corte de un paisaje: los restos se conservan mejor junto al lago que en la ladera</title>' +
+      '<desc id="' + id + '-d">A la izquierda, una ladera donde la erosión arrastra los huesos: rara vez se conservan. A la derecha, la orilla de un lago donde el sedimento cubre los huesos poco a poco: se conservan mejor. Así, el registro fósil sobrerrepresenta los ambientes con sedimentación.</desc>' +
+      '<path d="M0 70 C 90 60, 170 110, 250 160 L 520 160 L 520 260 L 0 260 Z" class="f-suelo"/>' +
+      '<path d="M250 160 C 300 190, 470 190, 520 175 L 520 160 Z" class="f-agua"/>' +
+      '<path d="M250 160 C 320 200, 460 210, 520 200 L520 230 C 440 236, 320 230, 250 190 Z" class="f-lodo"/>' +
+      '<g transform="translate(118 92) rotate(18)"><rect x="-18" y="-4" width="36" height="8" rx="4" class="f-hueso"/></g>' +
+      '<path d="M140 104 c 16 10 30 18 46 30" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<defs><marker id="' + id + '-fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-flecha"/></marker></defs>' +
+      '<g transform="translate(400 206)"><rect x="-18" y="-4" width="36" height="8" rx="4" class="f-hueso"/></g>' +
+      '<text x="20" y="34" class="f-rot f-neg">Ladera</text>' +
+      '<text x="20" y="54" class="f-peq f-suave">la erosión arrastra los restos: rara vez se conservan</text>' +
+      '<text x="290" y="100" class="f-rot f-neg">Orilla de un lago</text>' +
+      '<text x="290" y="120" class="f-peq f-suave">el sedimento los cubre:</text>' +
+      '<text x="290" y="137" class="f-peq f-suave">se conservan mejor</text>' +
+      '<text x="14" y="252" class="f-peq f-suave">Esquema ilustrativo</text>' +
+      '</svg>';
+  }
+
   /* ── Figuras por página ────────────────────────────────────────────── */
 
   var FIGURAS = {
@@ -249,6 +376,54 @@
         noMuestra: 'Que en la práctica también intervienen la anatomía comparada, la geología o la arqueología, ni que pocas veces se dispone de los tres métodos para un mismo resto: el ADN antiguo, por ejemplo, solo se conserva en contextos favorables.',
         nota: 'Elaboración propia a partir de este bloque.',
         fuentes: []
+      }
+    ],
+    'clima.html': [
+      {
+        id: 'fig-tres-hipotesis', ancla: '#variabilidad', svg: svgTresHipotesis,
+        titulo: 'Tres maneras de explicar el papel del ambiente',
+        lectura: 'Cada panel representa cómo cambia el ambiente con el tiempo según una hipótesis. Las dos primeras proponen un ambiente concreto o una tendencia única; la tercera, que lo decisivo fue la propia inestabilidad.',
+        muestra: 'La diferencia entre las hipótesis de hábitat o de tendencia y la hipótesis de la selección por variabilidad.',
+        noMuestra: 'Datos de ningún registro concreto ni cuál de las hipótesis es correcta: es un esquema para comparar razonamientos. La oscilación creciente resume la propuesta de 1998; Potts y Faith (2015) la precisan como una alternancia de fases de alta y baja variabilidad (figuras 3 y 4).',
+        nota: 'Esquema ilustrativo, sin escala.',
+        fuentes: ['potts1998ajpa', 'potts1998ea']
+      },
+      {
+        id: 'fig-cobertura', ancla: '#variabilidad', svg: svgCobertura,
+        titulo: 'Un dato de los paleosuelos: cuánta cubierta de árboles había donde vivieron los homininos',
+        lectura: 'La barra va de un paisaje sin árboles (0 %) a un bosque cerrado (100 %). Los paleosuelos son suelos antiguos enterrados en los sedimentos. Sus isótopos del carbono permiten estimar la cobertura arbórea, porque los árboles y los arbustos (plantas C3) y las gramíneas tropicales (plantas C4) dejan en el suelo proporciones distintas de carbono-13. En la mayoría de los yacimientos estudiados, la cobertura quedó por debajo del 40 %: predominaban los paisajes abiertos.',
+        muestra: 'Una estimación basada en mediciones, no un supuesto: en la mayoría de los yacimientos con homininos de las cuencas del Awash y del Omo-Turkana predominaron los ambientes abiertos a lo largo de los últimos seis millones de años.',
+        noMuestra: 'Las diferencias entre periodos y entre yacimientos, que las hubo, ni los ambientes de otras regiones de África. Tampoco permite, por sí solo, elegir entre las hipótesis de la figura 1: indica qué paisaje predominaba en la mayoría de los yacimientos, no cuánto cambiaba ese paisaje de un milenio a otro.',
+        nota: 'Umbrales tomados de la fuente; barra sin datos de yacimientos concretos. La relación con las hipótesis de la figura 1 es una lectura del Atlas, no de la fuente.',
+        fuentes: [],
+        fuentesExtra: [['Cerling, T. E., Wynn, J. G., Andanje, S. A., Bird, M. I., Korir, D. K., Levin, N. E., Mace, W., Macharia, A. N., Quade, J., y Remien, C. H. (2011). Woody cover and hominin environments in the past 6 million years. Nature, 476(7358), 51-56.', '10.1038/nature10306']]
+      },
+      {
+        id: 'fig-alternancia', ancla: '#pulsos', svg: svgAlternancia,
+        titulo: 'Fases de alta y baja variabilidad del clima',
+        lectura: 'La curva representa un indicador del clima: oscila poco en unos tramos y mucho en otros (sombreados). Los triángulos son cambios evolutivos o técnicos; la mayoría cae en las fases sombreadas, pero no todos. Para simplificar, el esquema dibuja cambios de fase bruscos; en realidad, la amplitud cambia de forma gradual (figura 4).',
+        muestra: 'La idea de que los cambios del registro tienden a concentrarse en los intervalos de mayor variabilidad.',
+        noMuestra: 'Fechas reales ni una relación de causa: coincidir en el tiempo no demuestra que el clima provocara el cambio.',
+        nota: 'Esquema ilustrativo, sin fechas.',
+        fuentes: ['pottsFaith2015']
+      },
+      {
+        id: 'fig-orbital', ancla: '#pulsos', svg: svgOrbital,
+        titulo: 'Por qué alterna la variabilidad: los ciclos orbitales',
+        lectura: 'La curva rápida es la insolación, es decir, la energía del Sol que llega a una latitud, que cambia con un ciclo orbital corto. La línea discontinua, la envolvente, marca su amplitud y sigue un ciclo más largo: cuando se ensancha, el clima varía mucho; cuando se estrecha, poco.',
+        muestra: 'El mecanismo que modula las fases de alta y baja variabilidad: los ciclos orbitales de la insolación.',
+        noMuestra: 'La duración de cada ciclo ni cómo responde a la insolación cada región, que no es igual en todas.',
+        nota: 'Esquema ilustrativo, sin escala.',
+        fuentes: ['pottsFaith2015']
+      },
+      {
+        id: 'fig-conservacion', ancla: '#sesgo', svg: svgConservacion,
+        titulo: 'El ambiente condiciona qué se conserva',
+        lectura: 'Compare las dos zonas del paisaje: en la ladera, la erosión dispersa los restos; junto al lago, el sedimento los entierra pronto. Por eso hay más fósiles de ambientes con sedimentación.',
+        muestra: 'Por qué el registro fósil no es una muestra fiel de todos los ambientes en que vivieron los homininos.',
+        noMuestra: 'Otros factores de conservación, como la química del suelo, ni los casos de cuevas, que siguen reglas propias.',
+        nota: 'Esquema ilustrativo de manual: contraste entre una zona de erosión y una de sedimentación. La fuente citada respalda la idea general del bloque, no este dibujo concreto.',
+        fuentes: ['potts1998ajpa']
       }
     ]
   };
