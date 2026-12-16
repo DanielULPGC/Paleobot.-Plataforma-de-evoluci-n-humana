@@ -3945,6 +3945,19 @@
       "evidence": "atlas/recorrido/figuras.js; fuentes de datos.js (potts1998ajpa, potts1998ea, pottsFaith2015); Cerling et al. (2011), doi:10.1038/nature10306; dea/glosario.js",
       "impact": "El bloque de clima pasa de solo texto a texto con cinco figuras explicadas y términos definidos en contexto.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "dc39793831bd5269360160d94c675ed47c1348f1a16added8999cad6fe8c1f4d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzr/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "638ad43759093c36f6ff206593adf5901a30dcc444d61c82a4df63f32941cf69",
+      "change": "Enlaza figuras.css, figuras.js, dea/glosario.js y glosario-contextual.js: dos figuras propias bajo el mapa (recuento del corpus por continente, calculado de datos.js, y corte esquemático del Rift) con pie «Cómo leer esta figura» y glosario contextual. No cambia ningún texto del bloque.",
+      "reason": "Petición de la titular (16-12-2026): añadir imágenes y hacer el aplicativo más didáctico, una PR por vista. Tercera vista: Territorio.",
+      "evidence": "atlas/recorrido/figuras.js; datos.js; Wood y Boyle (2016), doi:10.1002/ajpa.22902; woldegabriel2009; deinoRenneSwisher1998; dea/glosario.js",
+      "impact": "El bloque de territorio añade al mapa un recuento visual del corpus y una explicación del sesgo geológico del registro.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

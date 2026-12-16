@@ -44,6 +44,14 @@
         [/plantas C3/, 'C3'],
         [/plantas C4/, 'C4']
       ]
+    },
+    'territorio.html': {
+      zona: '.cabecera, .aviso, .pb-figuras-suelta',
+      lista: [
+        [/dispersiones/, 'dispersal', 'dispersión'],
+        [/tobas/, 'tobas volcánicas'],
+        [/brechas/, 'brecha osifera', 'brecha osífera']
+      ]
     }
   };
 

@@ -318,6 +318,91 @@
       '</svg>';
   }
 
+  // ── Territorio ──
+
+  // Figura: el corpus por continente y grupo, calculada en el momento a partir de datos.js.
+  function svgCorpusContinentes(id) {
+    var D = window.AtlasPaleo || {}, T = D.taxones || [];
+    var CONT = {
+      'África': ['victoria', 'uganda', 'nakali', 'chorora', 'chad', 'tugen', 'turkana', 'afar', 'sudafrica', 'africa', 'magreb', 'omo'],
+      'Europa': ['europa', 'cataluna', 'balcanes'],
+      'Asia': ['caucaso', 'altai', 'china', 'shaanxi', 'xujiayao', 'taiwan', 'java', 'flores', 'filipinas']
+    };
+    var it = function (s) { return '<tspan font-style="italic">' + s + '</tspan>'; };
+    var grupos = [['basales', 'Hominoideos miocenos y formas basales', 'f-g1'], ['pre', it('Australopithecus') + ', ' + it('Kenyanthropus') + ' y ' + it('Paranthropus'), 'f-g2'], ['homo', it('Homo'), 'f-g3']];
+    var grupo = function (c) { return c === 'basales' ? 'basales' : c === 'homo' ? 'homo' : (c === 'austra' || c === 'kenya' || c === 'paran') ? 'pre' : null; };
+    var filas = Object.keys(CONT).map(function (k) {
+      var n = { basales: 0, pre: 0, homo: 0 };
+      T.forEach(function (t) { var g = grupo(t.c); if (g && CONT[k].indexOf(t.region) >= 0) n[g]++; });
+      return [k, n];
+    });
+    var total = filas.reduce(function (s, f) { return s + f[1].basales + f[1].pre + f[1].homo; }, 0);
+    if (total !== T.length && window.console) console.warn('Figura de continentes: ' + (T.length - total) + ' entradas sin continente o grupo asignado');
+    var max = Math.max.apply(null, filas.map(function (f) { return f[1].basales + f[1].pre + f[1].homo; })) || 1;
+    var escala = 330 / max, barras = '', desc = [];
+    filas.forEach(function (f, i) {
+      var y = 34 + i * 58, x = 96, s = f[1].basales + f[1].pre + f[1].homo;
+      barras += '<text x="86" y="' + (y + 25) + '" text-anchor="end" class="f-rot f-neg">' + f[0] + '</text>';
+      grupos.forEach(function (g) {
+        var w = f[1][g[0]] * escala;
+        if (w > 0) {
+          barras += '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="36" class="' + g[2] + '"/>';
+          if (w >= 22) barras += '<text x="' + (x + w / 2) + '" y="' + (y + 24) + '" text-anchor="middle" class="f-peq f-neg ' + (g[2] === 'f-g3' ? 'f-sobre' : '') + '">' + f[1][g[0]] + '</text>';
+        }
+        x += w;
+      });
+      barras += '<text x="' + (x + 8) + '" y="' + (y + 24) + '" class="f-peq f-suave">' + s + '</text>';
+      desc.push(f[0] + ': ' + s + ' (' + f[1].basales + ' de hominoideos miocenos o formas basales, ' + f[1].pre + ' de Australopithecus, Kenyanthropus o Paranthropus, ' + f[1].homo + ' de Homo)');
+    });
+    var ley = '';
+    grupos.forEach(function (g, i) {
+      ley += '<rect x="96" y="' + (212 + i * 20) + '" width="14" height="14" class="' + g[2] + '"/><text x="116" y="' + (224 + i * 20) + '" class="f-peq">' + g[1] + '</text>';
+    });
+    return '' +
+      '<svg viewBox="0 0 520 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Entradas del corpus por continente y grupo</title>' +
+      '<desc id="' + id + '-d">Barras horizontales con las ' + total + ' entradas contabilizadas del corpus, según el continente de su región principal. ' + desc.join('. ') + '.</desc>' +
+      barras + ley +
+      '<text x="14" y="282" class="f-peq f-suave">Recuento de las entradas de este Atlas, no de todos los fósiles conocidos</text>' +
+      '</svg>';
+  }
+
+  // Figura: por qué el Rift oriental concentra el registro (corte esquemático).
+  function svgRift(id) {
+    var capas = '', capasIzq = '';
+    [['f-sed2', 0], ['f-capa-toba', 1], ['f-sed1', 2], ['f-sed2', 3]].forEach(function (c) {
+      var y = 120 + c[1] * 14;
+      capasIzq += '<path d="M0 ' + y + ' L150 ' + y + ' L150 ' + (y + 14) + ' L0 ' + (y + 14) + ' Z" class="' + c[0] + '"/>';
+    });
+    [['f-sed1', 0], ['f-capa-toba', 1], ['f-sed2', 2], ['f-sed1', 3], ['f-capa-toba', 4], ['f-sed2', 5]].forEach(function (c) {
+      var y = 236 - c[1] * 14;
+      capas += '<path d="M150 ' + y + ' L370 ' + y + ' L370 ' + (y - 14) + ' L150 ' + (y - 14) + ' Z" class="' + c[0] + '"/>';
+    });
+    return '' +
+      '<svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Corte esquemático de una fosa del Rift con sedimentos, tobas volcánicas y capas expuestas</title>' +
+      '<desc id="' + id + '-d">Entre dos bloques elevados por fallas, la fosa central se hunde y acumula capas de sedimento con un lago encima. Un volcán a la derecha intercala capas de ceniza, o tobas, entre los sedimentos. A la izquierda, la erosión corta las capas y deja un fósil al descubierto. Tres rótulos numerados: 1, la fosa acumula sedimentos; 2, los volcanes intercalan tobas datables; 3, las fallas y la erosión exponen capas antiguas.</desc>' +
+      '<path d="M0 120 L150 120 L150 260 L0 260 Z" class="f-suelo"/>' +
+      capasIzq +
+      '<path d="M370 120 L520 120 L520 260 L370 260 Z" class="f-suelo"/>' +
+      '<path d="M150 260 L370 260 L370 236 L150 236 Z" class="f-suelo"/>' +
+      capas +
+      '<path d="M150 152 L370 152 L370 144 L150 144 Z" class="f-agua"/>' +
+      '<path d="M150 118 L150 262 M370 118 L370 262" class="f-falla"/>' +
+      '<path d="M410 120 L445 66 L480 120 Z" class="f-volcan"/>' +
+      '<path d="M445 60 c -10 -14, 6 -22, -4 -36" class="f-envolvente"/>' +
+      '<path d="M40 120 L58 152 L76 152 L94 120 Z" class="f-papel"/>' +
+      '<g transform="translate(66 148)"><rect x="-10" y="-3" width="20" height="6" rx="3" class="f-hueso"/></g>' +
+      '<circle cx="260" cy="182" r="11" class="f-num"/><text x="260" y="187" text-anchor="middle" class="f-peq f-sobre f-neg">1</text>' +
+      '<circle cx="445" cy="140" r="11" class="f-num"/><text x="445" y="145" text-anchor="middle" class="f-peq f-sobre f-neg">2</text>' +
+      '<circle cx="66" cy="104" r="11" class="f-num"/><text x="66" y="109" text-anchor="middle" class="f-peq f-sobre f-neg">3</text>' +
+      '<text x="14" y="22" class="f-peq"><tspan class="f-neg">1</tspan> La fosa se hunde y acumula sedimentos, a menudo bajo un lago.</text>' +
+      '<text x="14" y="42" class="f-peq"><tspan class="f-neg">2</tspan> Los volcanes intercalan tobas, que se pueden datar.</text>' +
+      '<text x="14" y="62" class="f-peq"><tspan class="f-neg">3</tspan> Las fallas y la erosión exponen capas antiguas.</text>' +
+      '<text x="14" y="290" class="f-peq f-suave">Esquema ilustrativo, sin escala</text>' +
+      '</svg>';
+  }
+
   /* ── Figuras por página ────────────────────────────────────────────── */
 
   var FIGURAS = {
@@ -425,6 +510,26 @@
         nota: 'Esquema ilustrativo de manual: contraste entre una zona de erosión y una de sedimentación. La fuente citada respalda la idea general del bloque, no este dibujo concreto.',
         fuentes: ['potts1998ajpa']
       }
+    ],
+    'territorio.html': [
+      {
+        id: 'fig-corpus-continentes', ancla: '.detalle', posicion: 'despues', suelta: true, svg: svgCorpusContinentes,
+        titulo: 'Cuántas entradas del Atlas hay en cada continente',
+        lectura: 'Cada barra suma las entradas del corpus cuya región principal está en ese continente; los colores separan tres grupos. Fíjese en qué grupo aparece en un solo continente y en cuáles se reparten.',
+        muestra: 'El peso de África en el corpus y un dato que el mapa no deja ver de un vistazo: en este Atlas, <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> solo aparecen en África. En Europa figuran hominoideos miocenos y entradas de <em>Homo</em>; en Asia, solo entradas de <em>Homo</em>.',
+        noMuestra: 'Todos los fósiles conocidos: es el recuento de las entradas de este Atlas, que es una selección; por ejemplo, no incluye los hominoideos miocenos de Asia. Tampoco muestra la distribución más amplia de algunas especies, que el mapa indica en el detalle. Dmanisi (Georgia), en el Cáucaso meridional, se cuenta en Asia.',
+        nota: 'Recuento calculado a partir de los datos del propio Atlas (datos.js), que siguen la compilación de Wood y Boyle (2016) y los estudios primarios de la línea del tiempo.',
+        fuentes: ['woodBoyle2016']
+      },
+      {
+        id: 'fig-rift', ancla: '#fig-corpus-continentes', posicion: 'despues', suelta: true, svg: svgRift,
+        titulo: 'Por qué tantos hallazgos proceden del Rift oriental',
+        lectura: 'Siga los números: la fosa acumula sedimentos que entierran los restos (1), los volcanes intercalan tobas que permiten acotar su edad (2) y las fallas y la erosión acaban exponiendo esas capas en superficie (3).',
+        muestra: 'Tres condiciones geológicas que se dan juntas en el Rift oriental: enterramiento, materiales datables y exposición. Por eso allí se encuentran y se datan muchos fósiles.',
+        noMuestra: 'Que los homininos vivieran solo allí: donde faltan estas condiciones, los restos se conservan o se encuentran menos, y la falta de fósiles en una región no prueba que allí no vivieran poblaciones. Tampoco muestra que la búsqueda se ha concentrado en el Rift y en las cuevas sudafricanas, ni representa esas cuevas kársticas, donde los restos suelen conservarse en brechas cementadas, sin tobas volcánicas que datar.',
+        nota: 'Esquema ilustrativo de manual. Las fuentes citadas documentan tobas datadas en yacimientos del Rift; no describen este dibujo concreto.',
+        fuentes: ['woldegabriel2009', 'deinoRenneSwisher1998']
+      }
     ]
   };
 
@@ -472,7 +577,12 @@
       var ancla = document.querySelector(def.ancla);
       if (!ancla || document.getElementById(def.id)) return;
       var fig = figura(def, i + 1);
-      if (def.posicion === 'despues') ancla.parentNode.insertBefore(fig, ancla.nextSibling);
+      if (def.posicion === 'despues') {
+        var nodo = fig;
+        if (def.suelta) { nodo = document.createElement('div'); nodo.className = 'pb-figuras-suelta'; nodo.appendChild(fig); }
+        var tras = ancla.closest('.pb-figuras-suelta') || ancla;
+        tras.parentNode.insertBefore(nodo, tras.nextSibling);
+      }
       else {
         var fuentes = ancla.querySelector('.fuentes');
         if (fuentes) ancla.insertBefore(fig, fuentes); else ancla.appendChild(fig);

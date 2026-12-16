@@ -69,6 +69,16 @@
 .pb-figura .f-bosque{fill:var(--acento)}
 .pb-figura .f-agua{fill:var(--mar)}
 
+/* Territorio */
+.pb-figuras-suelta{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
+.pb-figura .f-g1{fill:color-mix(in srgb,var(--tinta-3) 40%,var(--superficie))}
+.pb-figura .f-g2{fill:color-mix(in srgb,var(--acento) 45%,var(--superficie))}
+.pb-figura .f-g3{fill:var(--acento)}
+.pb-figura .f-capa-toba{fill:color-mix(in srgb,var(--tinta) 55%,var(--superficie))}
+.pb-figura .f-falla{fill:none;stroke:var(--tinta);stroke-width:2.5;stroke-dasharray:8 5}
+.pb-figura .f-volcan{fill:color-mix(in srgb,var(--tinta-3) 55%,var(--superficie));stroke:var(--tinta-3)}
+.pb-figura .f-papel{fill:var(--superficie)}
+
 /* Glosario contextual */
 .pb-termino{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;
   text-decoration:underline dotted var(--acento);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:2px}
