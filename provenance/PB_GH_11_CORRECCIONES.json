@@ -3958,6 +3958,19 @@
       "evidence": "atlas/recorrido/figuras.js; datos.js; Wood y Boyle (2016), doi:10.1002/ajpa.22902; woldegabriel2009; deinoRenneSwisher1998; dea/glosario.js",
       "impact": "El bloque de territorio añade al mapa un recuento visual del corpus y una explicación del sesgo geológico del registro.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "7e080369d40feed0bf59e25c7a9b561b1227eb26382b67b8b0ee1ed8dc8ccff9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzs/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "282a2dbfc3ec27718535911995fe0b837d84e5d5ff9fef37da62024e8124a086",
+      "change": "Enlaza figuras.css, figuras.js, dea/glosario.js y glosario-contextual.js: tres figuras propias bajo las relaciones (escalera frente a arbusto, cómo se lee un cladograma y cómo se reconoce el bipedismo en el esqueleto) con pie «Cómo leer esta figura» y glosario contextual. No cambia ningún texto del bloque.",
+      "reason": "Petición de la titular (16-12-2026): añadir imágenes y hacer el aplicativo más didáctico, una PR por vista; esquema del bipedismo aprobado por la titular a partir de la presentación del DEA.",
+      "evidence": "atlas/recorrido/figuras.js; woodBoyle2016; Russo y Kirk (2013), doi:10.1016/j.jhevol.2013.07.007; Ward (2002), doi:10.1002/ajpa.10185; Harcourt-Smith y Aiello (2004), doi:10.1111/j.0021-8782.2004.00296.x; dea/glosario.js",
+      "impact": "El bloque de parentesco explica cómo leer un árbol y por qué es ramificado, y enseña a reconocer el bipedismo en el esqueleto, el tema que más ocupa en la presentación del DEA.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

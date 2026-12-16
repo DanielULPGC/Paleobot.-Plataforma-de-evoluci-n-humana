@@ -79,12 +79,14 @@
         ['saber', 'Distinguir en el diagrama una relación establecida de una hipótesis.'],
         ['interpretar', 'Explicar por qué la cercanía en el diagrama o en el tiempo no basta para afirmar descendencia.']
       ],
-      tiempo: '15 minutos',
+      tiempo: '20-25 minutos',
       tareas: [
         { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).', accion: { tipo: 'leyenda' } },
         'Elija dos entradas con círculo discontinuo y lea en su detalle por qué se discuten.',
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
-        'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.'
+        'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.',
+        'Con la figura 2 (debajo de «Relaciones establecidas y cuestiones abiertas»), explique por qué dos puntas de un cladograma son parientes y no antepasado y descendiente.',
+        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, pulse en el diagrama la entrada <em>Orrorin tugenensis</em> (rótulo «tugenensis», primera columna): ¿qué dice de su bipedismo?'
       ],
       preguntas: [
         {
