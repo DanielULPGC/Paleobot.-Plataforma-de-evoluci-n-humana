@@ -172,7 +172,8 @@
         { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
         'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este corpus.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
-        'Relea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.'
+        'Relea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
+        'Observe las figuras 1 y 2 bajo el mapa: ¿qué grupo aparece en este corpus solo en África? ¿Basta ese dato para afirmar que nunca salió de allí? Piense en qué indica la ausencia de fósiles y en dónde se conservan y se buscan.'
       ],
       preguntas: [
         {
