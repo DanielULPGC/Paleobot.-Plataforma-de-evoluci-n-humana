@@ -1,0 +1,52 @@
+"""Portada «Estrato»: auditoría didáctica aprobada por la titular (16-12-2026).
+
+Comprueba sin navegador que la corona 3D lee la cronología revisada común, que la leyenda distingue la
+incertidumbre cronológica de la taxonómica, que la escena se puede recorrer con teclado y que la vitrina
+no recorta las piezas.
+"""
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+HTML = (ROOT / "atlas/recorrido/portada-estrato.html").read_text(encoding="utf-8")
+JS = (ROOT / "atlas/recorrido/estrato/estrato.js").read_text(encoding="utf-8")
+CSS = (ROOT / "atlas/recorrido/estrato/estrato.css").read_text(encoding="utf-8")
+
+
+class PortadaEstrato(unittest.TestCase):
+    def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
+        i = HTML.index('src="../../assets/cronologia-tipada.js"')
+        self.assertLess(HTML.index('src="datos.js"'), i)
+        self.assertLess(i, HTML.index('src="estrato/estrato.js"'))
+        self.assertIn("PBCronologia", JS)
+        for clase in ("minimum_age", "alternative_intervals"):
+            self.assertIn(clase, JS)
+
+    def test_leyenda_separa_las_dos_incertidumbres(self):
+        self.assertIn("incertidumbre cronológica", JS)
+        self.assertIn("incertidumbre taxonómica", JS)
+
+    def test_teclado_y_movimiento(self):
+        self.assertRegex(HTML, r'id="columna"[^>]*tabindex="0"')
+        self.assertIn('id="corona-anuncio" aria-live="polite"', HTML)
+        for clave in ("ArrowRight", "ArrowLeft", "Enter", "Escape", "pointercancel"):
+            self.assertIn(clave, JS)
+        self.assertIn("addEventListener('change'", JS)
+        self.assertRegex(JS, r"addEventListener\('pointerdown', function \(e\) \{\s*if \(teclado\) \{ teclado = false;")
+        self.assertIn("function sinEscena()", JS)
+
+    def test_punta_solo_donde_desde_es_la_edad_minima(self):
+        self.assertIn("MINIMA_FUERA_DE_DESDE = { longi: true }", JS)
+
+    def test_textos_y_vitrina(self):
+        self.assertNotIn("especie a especie", HTML)
+        self.assertNotIn(">Taxones<", HTML)
+        self.assertIn("5 bloques", HTML)
+        self.assertIn("¿Por qué la escala es logarítmica?", HTML)
+        self.assertEqual(HTML.count('class="pieza-lee"'), HTML.count('class="pieza"'))
+        self.assertRegex(CSS, r"\.pieza img \{[^}]*object-fit: contain")
+
+
+if __name__ == "__main__":
+    unittest.main()

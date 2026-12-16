@@ -2,7 +2,12 @@
    Cada entrada de datos.js es una barra vertical entre su registro más antiguo (desde) y el más reciente (hasta),
    en escala logarítmica de Ma. Las entradas con atribución en debate se dibujan punteadas. Las barras se
    disponen en corona, agrupadas por grupo (los cinco grupos del atlas; «formas basales» no es un clado), y la corona gira despacio; se puede detener, arrastrar y, al
-   señalar una barra, ver su nombre y abrir su ficha. Sin WebGL o sin datos, la figura remite a la cronología. */
+   señalar una barra, ver su nombre y abrir su ficha. Sin WebGL o sin datos, la figura remite a la cronología.
+   16-12-2026 · Auditoría didáctica de la portada, aprobada por la titular: la corona lee la cronología revisada
+   común (assets/cronologia-tipada.js), igual que la línea del tiempo desde la PR n.º 69. Las edades mínimas llevan
+   una punta hacia lo más antiguo; las entradas con otra edad publicada se dibujan con doble trazo. La leyenda
+   separa la incertidumbre cronológica (forma de la barra) de la taxonómica (barra punteada). Se puede recorrer con
+   el teclado (flechas, Intro, Escape), se atiende pointercancel y el cambio de preferencia de movimiento. */
 (function () {
   'use strict';
   var D = window.AtlasPaleo;
@@ -12,7 +17,11 @@
   var flotante = document.getElementById('ficha-flotante');
   var botonPausa = document.getElementById('pausa');
   var leyenda = document.querySelector('.leyenda');
-  if (!D || !window.THREE || !lienzo) return;
+  function sinEscena() {
+    if (!marco) return;
+    ['tabindex', 'role', 'aria-label', 'aria-describedby'].forEach(function (a) { marco.removeAttribute(a); });
+  }
+  if (!D || !window.THREE || !lienzo) { sinEscena(); return; }
 
   var ORDEN = ['basales', 'kenya', 'austra', 'paran', 'homo'];
   var NOMBRES = { basales: 'Hominoideos miocenos y formas basales (grupo no natural)', kenya: 'Kenyanthropus', austra: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
@@ -20,22 +29,46 @@
   var COLOR = {};
   ORDEN.forEach(function (c) { COLOR[c] = (css.getPropertyValue('--c-' + c) || '#e9dcc0').trim(); });
 
-  // Leyenda (siempre, también sin WebGL).
+  // Tipo de datación de cada entrada (cronología revisada común); sin registro, la barra se dibuja como siempre.
+  var CRONO = window.PBCronologia;
+  var claseDe = function (t) { var r = CRONO && CRONO.registro(t.id); return r ? r.clase : null; };
+  var REL = { direct: 'datación directa', indirect: 'datación indirecta', mixed: 'datación mixta' };
+  var tipoDe = function (t) {
+    var r = CRONO && CRONO.registro(t.id);
+    if (!r) return '';
+    var partes = [];
+    if (REL[r.rel]) partes.push(REL[r.rel]);
+    if (r.clase === 'minimum_age') partes.push('edad mínima');
+    if (r.clase === 'alternative_intervals') partes.push('hay otra edad publicada');
+    return partes.join(' · ');
+  };
+  var datoDe = function (t) { var r = CRONO && CRONO.registro(t.id); return r && r.dato ? r.dato : ''; };
+  // La punta solo tiene sentido si el extremo antiguo de la barra es la propia edad mínima. En Harbin (longi) la edad
+  // mínima directa es 146 ka (hasta) y 309 ka es el límite antiguo del horizonte OSL de procedencia (Shao et al., 2021).
+  var MINIMA_FUERA_DE_DESDE = { longi: true };
+
+  // Leyenda (siempre, también sin WebGL): grupos, y dos clases de incertidumbre que no son la misma.
   if (leyenda) {
     leyenda.innerHTML = ORDEN.map(function (c) {
       return '<li><span class="muestra" data-grupo="' + c + '"></span>' + NOMBRES[c] + '</li>';
-    }).join('') + '<li><span class="muestra punteada"></span>Atribución en debate</li>';
+    }).join('') +
+      (CRONO ? '<li class="leyenda-k">Fecha (incertidumbre cronológica)</li>' +
+        '<li><span class="muestra minima"></span>Edad mínima: podría ser más antigua</li>' +
+        '<li><span class="muestra doble"></span>Hay otra edad publicada</li>' : '') +
+      '<li class="leyenda-k">Clasificación (incertidumbre taxonómica)</li>' +
+      '<li><span class="muestra punteada"></span>Atribución en debate</li>';
     // Color por CSSOM (compatible con style-src 'self').
     Array.prototype.forEach.call(leyenda.querySelectorAll('.muestra[data-grupo]'), function (m) {
       m.style.background = COLOR[m.getAttribute('data-grupo')];
     });
   }
 
-  var reducido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mqReducido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  var reducido = !!(mqReducido && mqReducido.matches);
   var renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas: lienzo, antialias: true, alpha: true }); }
   catch (e) { renderer = null; }
-  if (!renderer) { if (botonPausa) botonPausa.hidden = true; lienzo.hidden = true; return; }
+  if (!renderer) { sinEscena(); if (botonPausa) botonPausa.hidden = true; lienzo.hidden = true; return; }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 
   var escena = new THREE.Scene();
@@ -62,7 +95,7 @@
   var paso = (Math.PI * 2 - HUECO * nClados) / n;
 
   // Barras: un cilindro unitario instanciado; las punteadas se trocean en segmentos.
-  var segmentos = [];
+  var segmentos = [], puntas = [];
   var angulo = 0, cladoPrevio = null;
   lista.forEach(function (t, i) {
     if (t.c !== cladoPrevio) { angulo += HUECO; cladoPrevio = t.c; }
@@ -70,9 +103,18 @@
     var y0 = yDe(t.desde), y1 = yDe(t.hasta);
     if (y1 - y0 < 0.08) { var m = (y0 + y1) / 2; y0 = m - 0.04; y1 = m + 0.04; }
     var x = Math.sin(angulo) * RADIO, z = Math.cos(angulo) * RADIO;
-    if (t.debatido) {
-      for (var y = y0; y < y1; y += 0.13) segmentos.push({ t: t, x: x, z: z, a: y, b: Math.min(y + 0.075, y1) });
-    } else segmentos.push({ t: t, x: x, z: z, a: y0, b: y1 });
+    var clase = claseDe(t);
+    t._angulo = angulo; t._y1 = y1;
+    // Doble trazo para «hay otra edad publicada»: dos barras finas, separadas en sentido tangencial.
+    var dx = clase === 'alternative_intervals' ? Math.cos(angulo) * 0.05 : 0, dz = clase === 'alternative_intervals' ? -Math.sin(angulo) * 0.05 : 0;
+    var trazos = dx || dz ? [[x - dx, z - dz], [x + dx, z + dz]] : [[x, z]];
+    var grosor = trazos.length > 1 ? 0.024 : 0.045;
+    trazos.forEach(function (p) {
+      if (t.debatido) {
+        for (var y = y0; y < y1; y += 0.13) segmentos.push({ t: t, x: p[0], z: p[1], a: y, b: Math.min(y + 0.075, y1), r: grosor });
+      } else segmentos.push({ t: t, x: p[0], z: p[1], a: y0, b: y1, r: grosor });
+    });
+    if (clase === 'minimum_age' && !MINIMA_FUERA_DE_DESDE[t.id]) puntas.push({ t: t, x: x, z: z, y: y0 });
   });
   var geo = new THREE.CylinderGeometry(1, 1, 1, 10, 1);
   var mat = new THREE.MeshBasicMaterial({ color: 0xffffff, fog: true });
@@ -80,11 +122,24 @@
   var mtx = new THREE.Matrix4(), col = new THREE.Color();
   segmentos.forEach(function (s, i) {
     var alto = s.b - s.a;
-    mtx.compose(new THREE.Vector3(s.x, (s.a + s.b) / 2, s.z), new THREE.Quaternion(), new THREE.Vector3(0.045, alto, 0.045));
+    mtx.compose(new THREE.Vector3(s.x, (s.a + s.b) / 2, s.z), new THREE.Quaternion(), new THREE.Vector3(s.r, alto, s.r));
     barras.setMatrixAt(i, mtx);
     barras.setColorAt(i, col.set(COLOR[s.t.c] || '#e9dcc0'));
   });
   corona.add(barras);
+
+  // Edad mínima: una punta bajo el registro más antiguo, que señala hacia el pasado (abajo).
+  if (puntas.length) {
+    var geoPunta = new THREE.ConeGeometry(1, 1, 10, 1);
+    var conos = new THREE.InstancedMesh(geoPunta, mat, puntas.length);
+    var abajo = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI);
+    puntas.forEach(function (p, i) {
+      mtx.compose(new THREE.Vector3(p.x, p.y - 0.11, p.z), abajo, new THREE.Vector3(0.085, 0.16, 0.085));
+      conos.setMatrixAt(i, mtx);
+      conos.setColorAt(i, col.set(COLOR[p.t.c] || '#e9dcc0'));
+    });
+    corona.add(conos);
+  }
 
   // Estratos: anillos en las marcas de la escala y bandas alternas muy tenues.
   var MARCAS = [[0, 'presente'], [0.1, '100 ka'], [0.5, '500 ka'], [1, '1 Ma'], [2, '2 Ma'], [4, '4 Ma'], [7, '7 Ma'], [15, '15 Ma'], [23, '23 Ma']];
@@ -133,10 +188,13 @@
   var girando = !reducido, arrastre = null, giroManual = 0, puntero = new THREE.Vector2(-9, -9), sobre = -1;
   var rayo = new THREE.Raycaster();
   function fmt(ma) { return ma >= 1 ? (Math.round(ma * 10) / 10).toString().replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka'; }
-  function rango(t) { return t.hasta === 0 ? fmt(t.desde) + '-presente' : (t.desde === t.hasta ? fmt(t.desde) : fmt(t.desde) + '-' + fmt(t.hasta)); }
+  function rango(t) { return t.hasta === 0 ? fmt(t.desde) + '-presente' : (fmt(t.desde) === fmt(t.hasta) ? fmt(t.desde) : fmt(t.desde) + '-' + fmt(t.hasta)); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
-  lienzo.addEventListener('pointerdown', function (e) { arrastre = { x: e.clientX, g: corona.rotation.y, movido: false }; lienzo.setPointerCapture(e.pointerId); });
+  lienzo.addEventListener('pointerdown', function (e) {
+    if (teclado) { teclado = false; elegida = -1; sobre = -1; flotante.hidden = true; }
+    arrastre = { x: e.clientX, g: corona.rotation.y, movido: false }; lienzo.setPointerCapture(e.pointerId);
+  });
   lienzo.addEventListener('pointermove', function (e) {
     var r = lienzo.getBoundingClientRect();
     puntero.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
@@ -151,34 +209,78 @@
     if (arrastre && !arrastre.movido && sobre >= 0) location.href = 'ficha.html?id=' + encodeURIComponent(segmentos[sobre].t.id);
     arrastre = null;
   });
-  lienzo.addEventListener('pointerleave', function () { puntero.set(-9, -9); arrastre = null; pedir(); });
+  function soltar() { puntero.set(-9, -9); arrastre = null; pedir(); }
+  lienzo.addEventListener('pointerleave', soltar);
+  lienzo.addEventListener('pointercancel', soltar);
 
-  if (botonPausa) {
-    if (reducido) { botonPausa.textContent = 'Hacer girar'; botonPausa.setAttribute('aria-pressed', 'true'); }
-    botonPausa.addEventListener('click', function () {
-      girando = !girando;
-      botonPausa.setAttribute('aria-pressed', String(!girando));
-      botonPausa.textContent = girando ? 'Detener el giro' : 'Hacer girar';
-      pedir();
+  // Teclado: el marco recibe el foco; las flechas recorren las entradas, Intro abre la ficha y Escape cierra.
+  var anuncio = document.getElementById('corona-anuncio');
+  var elegida = -1;
+  function elegir(k) {
+    elegida = (k + lista.length) % lista.length;
+    var t = lista[elegida];
+    corona.rotation.y = -t._angulo; // la barra elegida queda de frente a la cámara
+    teclado = true;
+    if (anuncio) anuncio.textContent = t.n + ', ' + rango(t) + (t.debatido ? ', atribución en debate' : '') + (tipoDe(t) ? ', ' + tipoDe(t) : '') + (datoDe(t) ? '. ' + datoDe(t) : '') + '. Intro abre la ficha.';
+    pedir();
+  }
+  var teclado = false;
+  if (marco) {
+    marco.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); detener(); elegir(elegida + 1); }
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); detener(); elegir(elegida < 0 ? 0 : elegida - 1); }
+      else if (e.key === 'Enter' && elegida >= 0) { location.href = 'ficha.html?id=' + encodeURIComponent(lista[elegida].id); }
+      else if (e.key === 'Escape') { elegida = -1; teclado = false; flotante.hidden = true; sobre = -1; pedir(); }
     });
+    marco.addEventListener('blur', function () { teclado = false; elegida = -1; flotante.hidden = true; sobre = -1; pedir(); });
+  }
+
+  function pintarBoton() {
+    if (!botonPausa) return;
+    botonPausa.setAttribute('aria-pressed', String(!girando));
+    botonPausa.textContent = girando ? 'Detener el giro' : 'Hacer girar';
+  }
+  function detener() { girando = false; pintarBoton(); }
+  if (botonPausa) {
+    pintarBoton();
+    botonPausa.addEventListener('click', function () { girando = !girando; pintarBoton(); pedir(); });
+  }
+  // Si la persona pide menos movimiento mientras la página está abierta, el giro se detiene.
+  if (mqReducido) {
+    var alCambiar = function (e) { if (e.matches) { detener(); pedir(); } };
+    if (mqReducido.addEventListener) mqReducido.addEventListener('change', alCambiar); else if (mqReducido.addListener) mqReducido.addListener(alCambiar);
   }
 
   function senalar() {
-    rayo.setFromCamera(puntero, camara);
-    var hit = rayo.intersectObject(barras, false)[0];
-    var id = hit ? hit.instanceId : -1;
+    var id = -1, sel = null;
+    if (teclado && elegida >= 0) {
+      sel = lista[elegida];
+      for (var k = 0; k < segmentos.length; k++) if (segmentos[k].t === sel) { id = k; break; }
+    } else {
+      rayo.setFromCamera(puntero, camara);
+      var hit = rayo.intersectObject(barras, false)[0];
+      id = hit ? hit.instanceId : -1;
+    }
     if (id !== sobre) {
       sobre = id;
       if (id >= 0) {
         var t = segmentos[id].t;
-        flotante.innerHTML = '<i>' + esc(t.n) + '</i><span>' + rango(t) + (t.debatido ? ' · en debate' : '') + '</span>';
+        var tipo = tipoDe(t);
+        flotante.innerHTML = '<i>' + esc(t.n) + '</i><span>' + rango(t) + (t.debatido ? ' · atribución en debate' : '') + '</span>' + (tipo ? '<span>' + esc(tipo) + '</span>' : '');
         flotante.hidden = false;
       } else flotante.hidden = true;
     }
     if (sobre >= 0) {
       var r = lienzo.getBoundingClientRect();
-      flotante.style.left = ((puntero.x + 1) / 2 * r.width) + 'px';
-      flotante.style.top = ((1 - puntero.y) / 2 * r.height) + 'px';
+      if (sel) {
+        corona.updateMatrixWorld();
+        v.set(Math.sin(sel._angulo) * RADIO, sel._y1, Math.cos(sel._angulo) * RADIO).applyMatrix4(corona.matrixWorld).project(camara);
+        flotante.style.left = ((v.x + 1) / 2 * r.width) + 'px';
+        flotante.style.top = ((1 - v.y) / 2 * r.height) + 'px';
+      } else {
+        flotante.style.left = ((puntero.x + 1) / 2 * r.width) + 'px';
+        flotante.style.top = ((1 - puntero.y) / 2 * r.height) + 'px';
+      }
     }
     lienzo.style.cursor = sobre >= 0 ? 'pointer' : 'grab';
   }
@@ -188,7 +290,7 @@
   function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(cuadro); } }
   function cuadro() {
     pendiente = false;
-    if (girando && !arrastre && sobre < 0 && visible) corona.rotation.y += 0.0022;
+    if (girando && !arrastre && sobre < 0 && !teclado && visible) corona.rotation.y += 0.0022;
     senalar();
     renderer.render(escena, camara);
     if (girando && visible) pedir();
