@@ -84,6 +84,7 @@
 .pb-figura .f-fin{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2}
 .pb-figura .f-sep{stroke:var(--borde);stroke-width:1}
 .pb-figura .f-agujero{fill:var(--papel);stroke:var(--tinta);stroke-width:2}
+.pb-figura .f-silueta{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2}
 .pb-figura .f-femur{stroke:var(--tinta-2);stroke-width:8;stroke-linecap:round;fill:none}
 
 /* Glosario contextual */

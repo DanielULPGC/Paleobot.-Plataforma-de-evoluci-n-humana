@@ -419,13 +419,13 @@
       esc +
       '<text x="390" y="26" text-anchor="middle" class="f-rot f-neg">Arbusto</text>' +
       '<text x="390" y="44" text-anchor="middle" class="f-peq f-suave">ramas que conviven y se extinguen</text>' +
-      '<path d="M390 230 V190 M390 190 L330 150 M390 190 L440 160 M330 150 L300 110 M330 150 L350 96 M440 160 L420 120 M440 160 L480 130 M420 120 L405 70 M420 120 L445 84 M405 70 L405 56" class="f-rama"/>' +
-      '<circle cx="300" cy="110" r="5" class="f-fin"/><circle cx="350" cy="96" r="5" class="f-fin"/><circle cx="480" cy="130" r="5" class="f-fin"/><circle cx="445" cy="84" r="5" class="f-fin"/>' +
+      '<path d="M390 230 V190 M390 190 L330 150 M390 190 L440 160 M330 150 L300 100 M330 150 L350 96 M440 160 L420 120 M440 160 L480 130 M420 120 L405 70 M420 120 L445 84 M405 70 L405 56" class="f-rama"/>' +
+      '<circle cx="300" cy="100" r="5" class="f-fin"/><circle cx="350" cy="96" r="5" class="f-fin"/><circle cx="480" cy="130" r="5" class="f-fin"/><circle cx="445" cy="84" r="5" class="f-fin"/>' +
       '<circle cx="405" cy="56" r="7" class="f-num"/>' +
       '<line x1="280" y1="112" x2="500" y2="112" class="f-envolvente"/>' +
       '<text x="416" y="60" class="f-peq">hoy</text>' +
       '<line x1="270" y1="246" x2="300" y2="246" class="f-envolvente"/><text x="306" y="250" class="f-peq f-suave">un mismo momento</text>' +
-      '<circle cx="428" cy="246" r="5" class="f-fin"/><text x="438" y="250" class="f-peq f-suave">rama extinta</text>' +
+      '<circle cx="436" cy="246" r="5" class="f-fin"/><text x="446" y="250" class="f-peq f-suave">rama extinta</text>' +
       '<text x="14" y="250" class="f-peq f-suave">Esquema sin escala</text>' +
       '</svg>';
   }
@@ -451,35 +451,38 @@
 
   // Figura: cómo se reconoce el bipedismo en el esqueleto (comparación esquemática).
   function svgBipedismo(id) {
-    function fila(y, titulo) { return '<text x="14" y="' + (y + 4) + '" class="f-rot f-neg">' + titulo + '</text><line x1="14" y1="' + (y + 52) + '" x2="506" y2="' + (y + 52) + '" class="f-sep"/>'; }
+    function fila(y, titulo, sinLinea) { return '<text x="14" y="' + (y + 4) + '" class="f-rot f-neg">' + titulo + '</text>' + (sinLinea ? '' : '<line x1="14" y1="' + (y + 60) + '" x2="506" y2="' + (y + 60) + '" class="f-sep"/>'); }
     var xA = 230, xB = 420;
     return '' +
       '<svg viewBox="0 0 520 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
-      '<title id="' + id + '-t">Cuatro rasgos del esqueleto que distinguen a un bípedo de un simio cuadrúpedo</title>' +
-      '<desc id="' + id + '-d">Comparación esquemática en cuatro filas, simio cuadrúpedo a la izquierda y humano bípedo a la derecha. 1, base del cráneo: el foramen magnum queda atrás en el simio y centrado debajo del cráneo en el bípedo. 2, pelvis: alta y estrecha en el simio; baja y ancha, en forma de cuenco, en el bípedo. 3, fémur: casi vertical en el simio; inclinado hacia dentro en el bípedo, de modo que la rodilla queda bajo el cuerpo. 4, pie: dedo gordo separado y oponible en el simio; dedo gordo alineado y pie con arco en el bípedo.</desc>' +
-      '<text x="' + xA + '" y="24" text-anchor="middle" class="f-rot f-neg">Simio cuadrúpedo</text>' +
-      '<text x="' + xB + '" y="24" text-anchor="middle" class="f-rot f-neg">Humano bípedo</text>' +
+      '<title id="' + id + '-t">Cuatro rasgos del esqueleto que distinguen al ser humano, bípedo, del chimpancé, un simio actual</title>' +
+      '<desc id="' + id + '-d">Comparación esquemática en cuatro filas, chimpancé (simio actual) a la izquierda y humano actual a la derecha. 1, base del cráneo, en vista lateral con la cara a la izquierda: el foramen magnum queda más atrás en el simio y adelantado, debajo del cráneo, en el bípedo. 2, pelvis: alta y plana en el simio; baja y ancha, en forma de cuenco, en el bípedo. 3, fémur: casi vertical en el simio; inclinado hacia dentro en el bípedo, de modo que la rodilla queda bajo el cuerpo. 4, pie: dedo gordo separado y oponible en el simio; dedo gordo alineado y pie con arco en el bípedo.</desc>' +
+      '<text x="' + xA + '" y="20" text-anchor="middle" class="f-rot f-neg">Chimpancé</text>' +
+      '<text x="' + xA + '" y="36" text-anchor="middle" class="f-peq f-suave">simio actual, cuadrúpedo</text>' +
+      '<text x="' + xB + '" y="20" text-anchor="middle" class="f-rot f-neg">Humano actual</text>' +
+      '<text x="' + xB + '" y="36" text-anchor="middle" class="f-peq f-suave">bípedo</text>' +
       // 1 cráneo
       fila(70, '1 · Base del cráneo') +
-      '<ellipse cx="' + xA + '" cy="76" rx="46" ry="30" class="f-hueso"/><circle cx="' + (xA + 30) + '" cy="88" r="7" class="f-agujero"/>' +
-      '<ellipse cx="' + xB + '" cy="76" rx="40" ry="34" class="f-hueso"/><circle cx="' + xB + '" cy="94" r="7" class="f-agujero"/>' +
-      '<text x="' + xA + '" y="118" text-anchor="middle" class="f-peq f-suave">agujero atrás</text><text x="' + xB + '" y="118" text-anchor="middle" class="f-peq f-suave">agujero centrado, debajo</text>' +
+      '<ellipse cx="' + xA + '" cy="76" rx="46" ry="30" class="f-silueta"/><circle cx="' + (xA + 30) + '" cy="88" r="7" class="f-agujero"/>' +
+      '<ellipse cx="' + xB + '" cy="76" rx="40" ry="34" class="f-silueta"/><circle cx="' + xB + '" cy="94" r="7" class="f-agujero"/>' +
+      '<text x="' + (xA - 34) + '" y="80" class="f-peq f-suave">cara</text><text x="' + (xB - 30) + '" y="80" class="f-peq f-suave">cara</text>' +
+      '<text x="' + xA + '" y="118" text-anchor="middle" class="f-peq f-suave">agujero más atrás</text><text x="' + xB + '" y="118" text-anchor="middle" class="f-peq f-suave">agujero adelantado, debajo</text>' +
       // 2 pelvis
       fila(170, '2 · Pelvis') +
-      '<path d="M' + (xA - 30) + ' 140 C ' + (xA - 34) + ' 170, ' + (xA - 20) + ' 200, ' + (xA - 8) + ' 208 L ' + (xA + 8) + ' 208 C ' + (xA + 20) + ' 200, ' + (xA + 34) + ' 170, ' + (xA + 30) + ' 140 Z" class="f-hueso"/>' +
-      '<path d="M' + (xB - 52) + ' 160 C ' + (xB - 50) + ' 192, ' + (xB - 20) + ' 206, ' + xB + ' 206 C ' + (xB + 20) + ' 206, ' + (xB + 50) + ' 192, ' + (xB + 52) + ' 160 C ' + (xB + 20) + ' 176, ' + (xB - 20) + ' 176, ' + (xB - 52) + ' 160 Z" class="f-hueso"/>' +
-      '<text x="' + xA + '" y="226" text-anchor="middle" class="f-peq f-suave">alta y estrecha</text><text x="' + xB + '" y="226" text-anchor="middle" class="f-peq f-suave">baja y ancha, en cuenco</text>' +
+      '<path d="M' + (xA - 30) + ' 140 C ' + (xA - 34) + ' 170, ' + (xA - 20) + ' 200, ' + (xA - 8) + ' 208 L ' + (xA + 8) + ' 208 C ' + (xA + 20) + ' 200, ' + (xA + 34) + ' 170, ' + (xA + 30) + ' 140 Z" class="f-silueta"/>' +
+      '<path d="M' + (xB - 52) + ' 160 C ' + (xB - 50) + ' 192, ' + (xB - 20) + ' 206, ' + xB + ' 206 C ' + (xB + 20) + ' 206, ' + (xB + 50) + ' 192, ' + (xB + 52) + ' 160 C ' + (xB + 20) + ' 176, ' + (xB - 20) + ' 176, ' + (xB - 52) + ' 160 Z" class="f-silueta"/>' +
+      '<text x="' + xA + '" y="226" text-anchor="middle" class="f-peq f-suave">alta y plana</text><text x="' + xB + '" y="226" text-anchor="middle" class="f-peq f-suave">baja y ancha, en cuenco</text>' +
       // 3 fémur
       fila(286, '3 · Fémur') +
       '<line x1="' + (xA - 22) + '" y1="246" x2="' + (xA - 22) + '" y2="318" class="f-femur"/><line x1="' + (xA + 22) + '" y1="246" x2="' + (xA + 22) + '" y2="318" class="f-femur"/>' +
       '<line x1="' + (xB - 34) + '" y1="246" x2="' + (xB - 10) + '" y2="318" class="f-femur"/><line x1="' + (xB + 34) + '" y1="246" x2="' + (xB + 10) + '" y2="318" class="f-femur"/>' +
       '<text x="' + xA + '" y="334" text-anchor="middle" class="f-peq f-suave">casi vertical</text><text x="' + xB + '" y="334" text-anchor="middle" class="f-peq f-suave">inclinado: rodillas bajo el cuerpo</text>' +
       // 4 pie
-      fila(392, '4 · Pie') +
-      '<path d="M' + (xA - 10) + ' 360 C ' + (xA - 24) + ' 380, ' + (xA - 22) + ' 410, ' + (xA - 4) + ' 420 C ' + (xA + 14) + ' 420, ' + (xA + 20) + ' 396, ' + (xA + 14) + ' 360 Z" class="f-hueso"/>' +
+      fila(392, '4 · Pie', true) +
+      '<path d="M' + (xA - 10) + ' 360 C ' + (xA - 24) + ' 380, ' + (xA - 22) + ' 410, ' + (xA - 4) + ' 420 C ' + (xA + 14) + ' 420, ' + (xA + 20) + ' 396, ' + (xA + 14) + ' 360 Z" class="f-silueta"/>' +
       '<path d="M' + (xA - 12) + ' 378 L ' + (xA - 40) + ' 362" class="f-femur"/>' +
-      '<path d="M' + (xB - 12) + ' 356 C ' + (xB - 22) + ' 380, ' + (xB - 18) + ' 410, ' + (xB - 2) + ' 422 C ' + (xB + 14) + ' 422, ' + (xB + 18) + ' 396, ' + (xB + 12) + ' 356 Z" class="f-hueso"/>' +
-      '<path d="M' + (xB - 10) + ' 358 L ' + (xB - 12) + ' 340" class="f-femur"/>' +
+      '<path d="M' + (xB - 12) + ' 356 C ' + (xB - 16) + ' 372, ' + (xB - 4) + ' 384, ' + (xB - 6) + ' 398 C ' + (xB - 8) + ' 410, ' + (xB - 12) + ' 422, ' + (xB + 2) + ' 422 C ' + (xB + 14) + ' 422, ' + (xB + 18) + ' 396, ' + (xB + 12) + ' 356 Z" class="f-silueta"/>' +
+      '<ellipse cx="' + (xB - 5) + '" cy="365" rx="5" ry="7" class="f-silueta"/>' +
       '<text x="' + xA + '" y="442" text-anchor="middle" class="f-peq f-suave">dedo gordo separado</text><text x="' + xB + '" y="442" text-anchor="middle" class="f-peq f-suave">dedo gordo alineado, con arco</text>' +
       '<text x="14" y="464" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>' +
       '</svg>';
@@ -619,31 +622,33 @@
         titulo: 'Escalera o arbusto: dos imágenes de la evolución humana',
         lectura: 'A la izquierda, la imagen popular: cada forma sustituye a la anterior. A la derecha, la que muestra el registro: ramas que conviven, muchas que se extinguen y una sola que llega hasta hoy. La línea discontinua corta cuatro ramas a la vez.',
         muestra: 'Por qué el diagrama de este bloque es ramificado: varias especies de homininos vivieron al mismo tiempo, y la evolución humana no fue una sucesión lineal.',
-        noMuestra: 'Qué especie corresponde a cada rama ni cuándo vivió: es un esquema para comparar dos maneras de pensar, no un árbol de especies reales.',
+        noMuestra: 'Qué especie corresponde a cada rama ni cuándo vivió: es un esquema para comparar dos maneras de pensar, no un árbol de especies reales. En este esquema la altura sí es tiempo (abajo, lo más antiguo; arriba, hoy); en un cladograma (figura 2) no lo es, y en el diagrama del bloque el tiempo corre de arriba (antiguo) abajo (reciente).',
         nota: 'Esquema ilustrativo, sin escala.',
         fuentes: ['woodBoyle2016']
       },
       {
         id: 'fig-cladograma', ancla: '#fig-escalera-arbusto', posicion: 'despues', suelta: true, svg: svgCladograma,
         titulo: 'Cómo se lee un cladograma',
-        lectura: 'Lea el árbol desde abajo. Cada nodo representa un antepasado común. Dos grupos son más parientes cuanto más reciente es el nodo que comparten: C y D lo son más entre sí que con B, y los tres más que con A. La marca señala un rasgo derivado que solo C y D comparten, que es el tipo de rasgo que permite agrupar.',
-        muestra: 'Las piezas para leer el diagrama de este bloque y cualquier árbol de parentesco: nodos, grupos hermanos y rasgos derivados compartidos.',
-        noMuestra: 'Tiempo: la altura de las ramas no indica edades. Tampoco que una punta descienda de otra: las puntas son parientes, no antepasados unas de otras.',
+        lectura: 'Lea el árbol desde abajo. Cada nodo representa un antepasado común. Dos grupos son más parientes cuanto más reciente es el nodo que comparten: C y D lo son más entre sí que con B, y B, C y D lo son más entre sí que con A. La marca señala un rasgo derivado que solo C y D comparten, que es el tipo de rasgo que permite agrupar.',
+        muestra: 'Las piezas para leer cualquier árbol de parentesco: nodos, grupos hermanos y rasgos derivados compartidos. El diagrama de este bloque es más sencillo: agrupa las entradas por afinidades y no dibuja nodos.',
+        noMuestra: 'Tiempo: a diferencia de la figura 1, la altura de las ramas no indica edades. Tampoco que una punta descienda de otra: las puntas son parientes, no antepasados unas de otras.',
         nota: 'Esquema de manual con grupos genéricos (A, B, C y D), sin especies reales.',
-        fuentes: []
+        fuentes: [],
+        fuentesExtra: [['Gregory, T. R. (2008). Understanding evolutionary trees. Evolution: Education and Outreach, 1(2), 121-137.', '10.1007/s12052-008-0035-x']]
       },
       {
         id: 'fig-bipedismo', ancla: '#fig-cladograma', posicion: 'despues', suelta: true, svg: svgBipedismo,
         titulo: 'Cómo se reconoce el bipedismo en el esqueleto',
-        lectura: 'Compare cada fila de izquierda a derecha. En un bípedo, el cráneo se apoya sobre la columna, con el foramen magnum centrado debajo (1), la pelvis sostiene el tronco erguido (2), el fémur lleva la rodilla bajo el cuerpo (3) y el pie, con el dedo gordo alineado y un arco, empuja al caminar (4).',
+        lectura: 'Compare cada fila de izquierda a derecha. En un bípedo, el cráneo se apoya sobre la columna, con el foramen magnum (el agujero de la base del cráneo por el que pasa la médula) adelantado y debajo (1), la pelvis sostiene el tronco erguido (2), el fémur lleva la rodilla bajo el cuerpo (3) y el pie, con el dedo gordo alineado y un arco, empuja al caminar (4; en la huella, el arco deja hundido el borde interno).',
         muestra: 'Los rasgos con que se identifica el bipedismo en los fósiles, aunque solo se conserve una parte del esqueleto: por eso un fémur o un fragmento de la base del cráneo pueden bastar para plantear si una especie caminaba erguida.',
-        noMuestra: 'Que estos rasgos aparecieran a la vez: los primeros homininos combinan rasgos de bípedo con otros de trepador, y su forma de caminar se discute. Tampoco reproduce la anatomía real: es un esquema.',
+        noMuestra: 'Que estos rasgos aparecieran a la vez: los primeros homininos combinan rasgos de bípedo con otros de trepador, y su forma de caminar se discute (el arco del pie, por ejemplo, se debate en <em>Australopithecus afarensis</em>). Tampoco reproduce la anatomía real: es un esquema. Ni que descendamos del chimpancé: es un pariente actual, no un antepasado (véase la figura 2).',
         nota: 'Esquema simplificado. Las fuentes revisan estos rasgos en el registro fósil.',
         fuentes: [],
         fuentesExtra: [
           ['Russo, G. A., y Kirk, E. C. (2013). Foramen magnum position in bipedal mammals. Journal of Human Evolution, 65(5), 656-670.', '10.1016/j.jhevol.2013.07.007'],
           ['Ward, C. V. (2002). Interpreting the posture and locomotion of Australopithecus afarensis: Where do we stand? American Journal of Physical Anthropology, 119(S35), 185-215.', '10.1002/ajpa.10185'],
-          ['Harcourt-Smith, W. E. H., y Aiello, L. C. (2004). Fossils, feet and the evolution of human bipedal locomotion. Journal of Anatomy, 204(5), 403-416.', '10.1111/j.0021-8782.2004.00296.x']
+          ['Harcourt-Smith, W. E. H., y Aiello, L. C. (2004). Fossils, feet and the evolution of human bipedal locomotion. Journal of Anatomy, 204(5), 403-416.', '10.1111/j.0021-8782.2004.00296.x'],
+          ['Gruss, L. T., y Schmitt, D. (2015). The evolution of the human pelvis: Changing adaptations to bipedalism, obstetrics and thermoregulation. Philosophical Transactions of the Royal Society B: Biological Sciences, 370(1663), 20140063.', '10.1098/rstb.2014.0063']
         ]
       }
     ]

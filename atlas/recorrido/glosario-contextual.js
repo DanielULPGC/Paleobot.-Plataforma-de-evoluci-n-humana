@@ -58,10 +58,10 @@
       lista: [
         [/monofilia/, 'monofilia'],
         [/cladograma/, 'cladograma'],
-        [/rasgo derivado que solo/, 'sinapomorfia', 'sinapomorfía'],
+        [/rasgo derivado(?= que solo)/, 'sinapomorfia', 'sinapomorfía'],
         [/bipedismo/, 'bipedismo'],
         [/foramen magnum/, 'foramen magnum'],
-        [/un arco/, 'arco longitudinal']
+        [/arco(?=, empuja)/, 'arco longitudinal']
       ]
     }
   };
