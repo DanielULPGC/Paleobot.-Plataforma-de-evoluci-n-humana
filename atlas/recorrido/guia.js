@@ -257,6 +257,7 @@
       tiempo: '20 minutos',
       tareas: [
         'Para cada método, anote su pregunta, lo que aporta y su límite principal.',
+        'Observe la figura 1: ¿qué toba da la edad máxima del fósil y cuál la mínima? Justifíquelo con el principio de superposición. ¿Qué podría afirmar de la edad del fósil si solo estuviera datada la toba A?',
         'Aplíquelo a un caso: en la ficha de <a href="ficha.html?id=naledi"><em>Homo naledi</em></a>, ¿qué tipo de método responde a «cuántos años tiene» y cuál a «cómo llegaron los restos a la cámara»?',
         'Explique por qué el ADN antiguo solo está disponible para una pequeña parte del corpus (consulte «Sus límites»).'
       ],
