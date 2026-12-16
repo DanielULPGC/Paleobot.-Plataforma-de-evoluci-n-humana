@@ -46,30 +46,36 @@
     <div class="portada-interior">
       <div class="portada-texto">
         <p class="rotulo">PaleoBot · Atlas de paleoantropología</p>
-        <h1 id="titular">El registro fósil de la evolución humana, <span class="h1-suave">especie a especie</span></h1>
-        <p class="entradilla">Un atlas para situar cada especie en el tiempo y en el territorio, y para distinguir lo que la evidencia sostiene de lo que sigue en debate.</p>
+        <h1 id="titular">El registro fósil de la evolución humana, <span class="h1-suave">entrada a entrada</span></h1>
+        <p class="entradilla">Un atlas para situar en el tiempo y en el territorio especies, poblaciones y fósiles de referencia, y para distinguir lo que la evidencia sostiene de lo que sigue en debate.</p>
         <div class="acciones">
           <a class="boton boton-principal" href="../index.html">Entrar al atlas</a>
           <a class="boton boton-secundario" href="../../dea/">Curso «África, cuna de la humanidad»</a>
         </div>
         <dl class="datos-portada">
-          <div><dt>Taxones</dt><dd>52 en el catálogo</dd></div>
-          <div><dt>Profundidad temporal</dt><dd>23 Ma</dd></div>
+          <div><dt>Entradas</dt><dd>52 en el catálogo</dd></div>
+          <div><dt>Contexto temporal</dt><dd>23 Ma, desde los hominoideos miocenos</dd></div>
         </dl>
       </div>
 
       <figure class="columna" aria-labelledby="columna-pie">
-        <div class="columna-lienzo" id="columna">
+        <div class="columna-lienzo" id="columna" tabindex="0" role="group" aria-label="Corona del tiempo. Use las flechas para recorrer las entradas, Intro para abrir su ficha y Escape para salir. Con lector de pantalla, la cronología en texto ofrece la misma información.">
           <canvas id="escena" aria-hidden="true"></canvas>
           <ol class="eje" aria-hidden="true"></ol>
           <div class="ficha-flotante" id="ficha-flotante" hidden></div>
+          <p class="solo-lector" id="corona-anuncio" aria-live="polite"></p>
         </div>
         <figcaption id="columna-pie">
           <span class="pie-titulo">Tabla de rangos en tres dimensiones.</span>
-          Cada barra es una entrada del atlas, desde su registro más antiguo hasta el más reciente; escala logarítmica en millones de años (Ma). Las barras punteadas son atribuciones en debate.
+          Cada barra es una entrada del atlas, desde su registro más antiguo hasta el más reciente: no es la duración de una especie. La escala es logarítmica, en millones de años (Ma); se suman 50 000 años a cada fecha para poder dibujar el presente. La punta inferior marca una edad mínima; el doble trazo, que hay otra edad publicada; las barras punteadas, atribuciones en debate. Las barras muy cortas se dibujan con una altura mínima para que se vean.
           <a href="cronologia.html">Ver la cronología en texto</a>.
         </figcaption>
-        <ul class="leyenda" aria-label="Grupos"></ul>
+        <ul class="leyenda" aria-label="Leyenda: grupos y tipos de incertidumbre"></ul>
+        <details class="escala-log">
+          <summary>¿Por qué la escala es logarítmica?</summary>
+          <svg class="escalas" viewBox="0 0 500 190" role="img" aria-labelledby="escalas-t escalas-d"><title id="escalas-t">La misma serie de fechas en escala lineal y en escala logarítmica</title><desc id="escalas-d">Dos ejes de hoy a 23 millones de años. En el eje lineal, el último millón de años ocupa una franja estrecha a la izquierda y Homo sapiens, hacia 0,3 millones de años, queda casi pegado al presente. En el eje logarítmico, el de la corona, ese último millón de años ocupa casi la mitad del eje y las fechas antiguas se apiñan a la derecha.</desc><text x="20" y="22" class="rot">Escala lineal</text><line x1="20" y1="46" x2="480" y2="46" class="eje-linea"/><rect x="20" y="37" width="20.0" height="18" class="banda-reciente"/><line x1="20.0" y1="40" x2="20.0" y2="52" class="eje-linea"/><text x="20.0" y="70" text-anchor="middle">hoy</text><line x1="40.0" y1="40" x2="40.0" y2="52" class="eje-linea"/><line x1="60.0" y1="40" x2="60.0" y2="52" class="eje-linea"/><line x1="100.0" y1="40" x2="100.0" y2="52" class="eje-linea"/><text x="100.0" y="70" text-anchor="middle">4</text><line x1="160.0" y1="40" x2="160.0" y2="52" class="eje-linea"/><text x="160.0" y="70" text-anchor="middle">7</text><line x1="320.0" y1="40" x2="320.0" y2="52" class="eje-linea"/><text x="320.0" y="70" text-anchor="middle">15</text><line x1="480.0" y1="40" x2="480.0" y2="52" class="eje-linea"/><text x="480.0" y="70" text-anchor="middle">23</text><circle cx="26.0" cy="46" r="5" class="punto-sapiens"/><text x="20" y="112" class="rot">Escala logarítmica (la de la corona)</text><line x1="20" y1="136" x2="480" y2="136" class="eje-linea"/><rect x="20" y="127" width="228.3" height="18" class="banda-reciente"/><line x1="20.0" y1="130" x2="20.0" y2="142" class="eje-linea"/><text x="20.0" y="160" text-anchor="middle">hoy</text><line x1="248.3" y1="130" x2="248.3" y2="142" class="eje-linea"/><text x="248.3" y="160" text-anchor="middle">1</text><line x1="298.5" y1="130" x2="298.5" y2="142" class="eje-linea"/><text x="298.5" y="160" text-anchor="middle">2</text><line x1="349.6" y1="130" x2="349.6" y2="142" class="eje-linea"/><text x="349.6" y="160" text-anchor="middle">4</text><line x1="391.2" y1="130" x2="391.2" y2="142" class="eje-linea"/><text x="391.2" y="160" text-anchor="middle">7</text><line x1="448.0" y1="130" x2="448.0" y2="142" class="eje-linea"/><text x="448.0" y="160" text-anchor="middle">15</text><line x1="480.0" y1="130" x2="480.0" y2="142" class="eje-linea"/><text x="480.0" y="160" text-anchor="middle">23</text><circle cx="165.9" cy="136" r="5" class="punto-sapiens"/><text x="480" y="184" text-anchor="end" class="nota">Ma · franja clara: último millón de años · punto: <tspan font-style="italic">Homo sapiens</tspan> (~0,3 Ma)</text></svg>
+          <p>En una escala lineal, el último millón de años, en el que empiezan la mayoría de las entradas de <i>Homo</i> de este atlas, ocuparía una franja diminuta. La escala logarítmica la amplía y comprime las fechas antiguas. Por eso, en la corona, distancias iguales no son intervalos de tiempo iguales: compare las fechas leyendo el eje, no midiendo las barras.</p>
+        </details>
         <button class="pausa" type="button" id="pausa" aria-pressed="false">Detener el giro</button>
       </figure>
     </div>
@@ -88,8 +94,8 @@
         <li class="tarjeta">
           <span class="tarjeta-num" aria-hidden="true">02</span>
           <h3><a href="index.html">Recorrido guiado</a></h3>
-          <p>Paso a paso y en orden: tiempo, parentesco, territorio, métodos y clima.</p>
-          <span class="tarjeta-dato">5 temas</span>
+          <p>Paso a paso y en orden: cronología (con parentesco y fichas), territorio, clima, métodos y aula.</p>
+          <span class="tarjeta-dato">5 bloques</span>
         </li>
         <li class="tarjeta">
           <span class="tarjeta-num" aria-hidden="true">03</span>
@@ -119,6 +125,11 @@
             <span class="pieza-nombre"><i>Sahelanthropus tchadensis</i></span>
           </a>
           <p class="pieza-etiqueta">Molde del cráneo TM 266-01-060-1, no fósil original.</p>
+          <details class="pieza-lee">
+            <summary>Leer la pieza</summary>
+            <p><strong>Observe.</strong> Es un molde, no el fósil. Fíjese en la forma de la cara y en el reborde óseo sobre las órbitas.</p>
+            <p><strong>Pregúntese.</strong> ¿Puede un cráneo, y además un molde, decir si <i>Sahelanthropus</i> caminaba erguido? ¿Qué parte del esqueleto lo indicaría mejor? Compárelo con la figura del bipedismo de la vista Parentesco (bloque Cronología).</p>
+          </details>
           <p class="pieza-credito">Didier Descouens · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
         </li>
         <li class="pieza">
@@ -128,6 +139,11 @@
             <span class="pieza-nombre"><i>Australopithecus afarensis</i></span>
           </a>
           <p class="pieza-etiqueta">Reconstrucción del cráneo de Lucy, no fósil original.</p>
+          <details class="pieza-lee">
+            <summary>Leer la pieza</summary>
+            <p><strong>Observe.</strong> Es una reconstrucción. Compare la imagen con la etiqueta: ¿qué partes cree que proceden del fósil y cuáles se han completado?</p>
+            <p><strong>Pregúntese.</strong> ¿Qué se gana y qué se arriesga al estudiar una reconstrucción en lugar del fósil?</p>
+          </details>
           <p class="pieza-credito">Pbuergler; recorte de Dunkleosteus77 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
         </li>
         <li class="pieza">
@@ -137,6 +153,11 @@
             <span class="pieza-nombre"><i>Homo naledi</i></span>
           </a>
           <p class="pieza-etiqueta">Reconstrucción a partir de moldes de dos individuos.</p>
+          <details class="pieza-lee">
+            <summary>Leer la pieza</summary>
+            <p><strong>Observe.</strong> La reconstrucción combina moldes de dos individuos.</p>
+            <p><strong>Pregúntese.</strong> ¿Por qué puede ser útil reunir dos individuos en una pieza y qué problema plantea? Compare su edad con la de los primeros <i>Homo sapiens</i> en la línea del tiempo.</p>
+          </details>
           <p class="pieza-credito">Martinvl · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
         </li>
         <li class="pieza">
@@ -146,6 +167,11 @@
             <span class="pieza-nombre"><i>Homo neanderthalensis</i></span>
           </a>
           <p class="pieza-etiqueta">Cráneo expuesto en Augsburgo; la fuente no aclara si es original o copia.</p>
+          <details class="pieza-lee">
+            <summary>Leer la pieza</summary>
+            <p><strong>Observe.</strong> La etiqueta de origen no aclara si es un original o una copia.</p>
+            <p><strong>Pregúntese.</strong> ¿Cambia eso lo que puede estudiarse a partir de la fotografía? ¿Qué preguntas solo podría responder el fósil original?</p>
+          </details>
           <p class="pieza-credito">Tiia Monto · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
         </li>
       </ul>
@@ -173,6 +199,7 @@
 
 <script src="inner-green-assets/three.min.js"></script>
 <script src="datos.js"></script>
+<script src="../../assets/cronologia-tipada.js"></script>
 <script src="estrato/estrato.js"></script>
 <script src="../../assets/contador.js" defer></script>
 </body>
