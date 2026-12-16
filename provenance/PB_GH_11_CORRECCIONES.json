@@ -129,7 +129,8 @@
     "atlas/recorrido/figuras.css",
     "atlas/recorrido/glosario-contextual.js",
     "tests/test_figuras_recorrido.py",
-    "tests/test_portada_estrato.py"
+    "tests/test_portada_estrato.py",
+    "tests/test_edades_minimas.py"
   ],
   "governance_paths_note": "Archivos de gobierno y documentación preexistentes modificados en la ronda, sin huella de importación propia. governance_changes guarda, para cada uno, su estado anterior (copia byte a byte de c971001 en docs/historial/PB_GH_10/), la huella al cierre de la T6 (informativa: rondas posteriores pueden cambiarlos) y motivo, evidencia, impacto y retorno; el verificador comprueba el estado anterior archivado y los cinco campos.",
   "governance_paths": [
@@ -143,7 +144,7 @@
     "LICENSE_STATUS.md",
     "provenance/PB_GH_02_MIGRACION.json"
   ],
-  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»). tests/test_coherencia_y_trato.py: coteja las fechas del recorrido con las del atlas y vigila el trato de usted (09-12-2026). 10-12-2026 · Cronología revisada común: assets/cronologia-tipada.js (generado por scripts/generar_cronologia_tipada.py desde catalog.json y la capa de correcciones de src/entrada_ligera/build.py), atlas/assets/js/95-sistema/cronologia-ficha.js y el registro de validación de las preguntas de la guía. 16-12-2026 · Figuras didácticas del recorrido (petición de la titular: «Vamos a añadir más imágenes y hacer el aplicativo más didáctico»): atlas/recorrido/figuras.js y figuras.css (esquemas SVG propios con pie «Cómo leer esta figura» y sus fuentes de datos.js), atlas/recorrido/glosario-contextual.js (definiciones tomadas del glosario del Atlas, dea/glosario.js) y su prueba, tests/test_figuras_recorrido.py. 16-12-2026 · Auditoría didáctica de la portada «Estrato», aprobada por la titular: tests/test_portada_estrato.py comprueba que la corona lee la cronología revisada, la leyenda de incertidumbres, el teclado y la vitrina.",
+  "new_paths_note": "Archivos nuevos de la ronda (sin huella de importación). atlas/assets/css/95-sistema/atlas-sistema.css y scripts/atlas/* nacieron en la T1 y se amplían en la T2. T4: scripts/generar_costas_atlas.cjs genera atlas/assets/js/95-sistema/costas-datos.js (Natural Earth 1:110m, dominio público, vía world-atlas@2.0.2; procedencia e integridad en la cabecera del script). T5: archivos nuevos en atlas/assets/{js,css}/95-sistema/, enlazados los últimos con ?v=pbgh11. T6: pruebas de las comprobaciones nuevas del verificador (tests/test_atlas_pbgh11.py), informe de la ronda (docs/diseno/AUDITORIA_PB_GH_11.md) y su evidencia visual reducida (docs/diseno/atlas/evidencia/PB_GH_11/). 09-12-2026: atlas/recorrido/guia.js, guía de estudio de cada bloque del recorrido (petición de la titular: «no es muy didáctico»). tests/test_coherencia_y_trato.py: coteja las fechas del recorrido con las del atlas y vigila el trato de usted (09-12-2026). 10-12-2026 · Cronología revisada común: assets/cronologia-tipada.js (generado por scripts/generar_cronologia_tipada.py desde catalog.json y la capa de correcciones de src/entrada_ligera/build.py), atlas/assets/js/95-sistema/cronologia-ficha.js y el registro de validación de las preguntas de la guía. 16-12-2026 · Figuras didácticas del recorrido (petición de la titular: «Vamos a añadir más imágenes y hacer el aplicativo más didáctico»): atlas/recorrido/figuras.js y figuras.css (esquemas SVG propios con pie «Cómo leer esta figura» y sus fuentes de datos.js), atlas/recorrido/glosario-contextual.js (definiciones tomadas del glosario del Atlas, dea/glosario.js) y su prueba, tests/test_figuras_recorrido.py. 16-12-2026 · Auditoría didáctica de la portada «Estrato», aprobada por la titular: tests/test_portada_estrato.py comprueba que la corona lee la cronología revisada, la leyenda de incertidumbres, el teclado y la vitrina. tests/test_edades_minimas.py vigila que Omo I no baje de su edad mínima, la excepción de Harbin y la comparación de la DEA con entradas puntuales (16-12-2026).",
   "governance_changes": [
     {
       "path": "scripts/verificar_repo.py",
@@ -3971,6 +3972,32 @@
       "reason": "Petición de la titular (16-12-2026): añadir imágenes y hacer el aplicativo más didáctico, una PR por vista; esquema del bipedismo aprobado por la titular a partir de la presentación del DEA.",
       "evidence": "atlas/recorrido/figuras.js; woodBoyle2016; Russo y Kirk (2013), doi:10.1016/j.jhevol.2013.07.007; Ward (2002), doi:10.1002/ajpa.10185; Harcourt-Smith y Aiello (2004), doi:10.1111/j.0021-8782.2004.00296.x; dea/glosario.js",
       "impact": "El bloque de parentesco explica cómo leer un árbol y por qué es ramificado, y enseña a reconocer el bipedismo en el esqueleto, el tema que más ocupa en la presentación del DEA.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "678c5c7523c8d25dbd550f517de06b2c0460db217a12e987bd9b9697b568b85e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzt/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "47fbace0dd7e1f02b5f1127a1d3fb29f16e2d80e977b9a33180daa6d1ec047b8",
+      "change": "Omo I: hasta 0,200 → 0,233 Ma, de modo que la barra no queda por debajo de su edad mínima (233 ± 22 ka).",
+      "reason": "Verificación independiente de la PR n.º 77 y decisión de la titular («corregimos y fusionamos», 16-12-2026).",
+      "evidence": "Vidal et al. (2022), doi:10.1038/s41586-021-04275-8; atlas/assets/js/00-core/002-script.js («≥233 ka»); build.py (registro omo_i: edad mínima)",
+      "impact": "La línea del tiempo, la corona de la portada y las fichas dejan de sugerir que Omo I pudiera ser más joven que 233 ka.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "392a1d598552696d5740c2970bc64727cd94be554e8f8a101231b8d29f81af37",
+      "previous_snapshot": "docs/historial/PB_GH_11zzt/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "4ca45185970f909692de6c2efdf515dca27c394186db0f3d16c703dc000e84a9",
+      "change": "La flecha de edad mínima no se dibuja en Harbin (H. longi), donde el extremo antiguo de la barra (309 ka) no es la edad mínima (146 ka).",
+      "reason": "Verificación independiente de la PR n.º 77, que señaló el mismo fallo en la corona de la portada; decisión de la titular (16-12-2026).",
+      "evidence": "Shao et al. (2021) a través de la nota y el registro de H. longi en datos.js y la cronología revisada; estrato.js (misma excepción)",
+      "impact": "La línea del tiempo deja de sugerir que el cráneo de Harbin pudiera tener más de 309 ka.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]

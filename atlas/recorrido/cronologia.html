@@ -295,13 +295,16 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   // 11-12-2026 · Tipo de datación de cada entrada, desde la cronología revisada común (assets/cronologia-tipada.js).
   const REL = { direct: 'directa: se fechó el propio fósil', indirect: 'indirecta: se fecharon los sedimentos, tobas, coladas o fauna asociados', mixed: 'mixta: fechas directas e indirectas' };
   const REL_CORTA = { direct: 'Directa', indirect: 'Indirecta', mixed: 'Mixta' };
+  const MINIMA_FUERA_DE_DESDE = { longi: true };
   const crono = (t) => (window.PBCronologia && window.PBCronologia.registro(t.id)) || null;
   const datacion = (t) => {
     const r = crono(t);
     if (!r) return { clase: ['rel-none'], texto: 'Sin datación revisada', corta: 'Sin datación revisada' };
     const clase = [];
     if (REL[r.rel]) clase.push('rel-' + r.rel);
-    if (r.clase === 'minimum_age') clase.push('minima');
+    // 16-12-2026 · Datador (PR n.º 77): la flecha de edad mínima va en el extremo antiguo de la barra. En Harbin (longi)
+    // ese extremo, 309 ka, es el límite antiguo del horizonte de procedencia; la edad mínima es 146 ka (Shao et al., 2021).
+    if (r.clase === 'minimum_age' && !MINIMA_FUERA_DE_DESDE[t.id]) clase.push('minima');
     if (r.clase === 'alternative_intervals') clase.push('alternativas');
     let texto = REL[r.rel] ? 'Datación ' + REL[r.rel] : '';
     if (r.clase === 'minimum_age') texto += (texto ? '; ' : '') + 'edad mínima';

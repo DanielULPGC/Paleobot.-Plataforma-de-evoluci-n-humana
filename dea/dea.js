@@ -42,7 +42,9 @@
     return 'hace ' + num(ma, 2) + ' millones de años';
   }
   function intervalo(t) {
-    if (t.desde === t.hasta) return 'Hace unos ' + hace(t.desde).replace('hace ', '');
+    // 16-12-2026 · Edad mínima (Omo I): «hace al menos unos…», según la cronología revisada común.
+    var minima = window.PBCronologia && window.PBCronologia.registro(t.id) && window.PBCronologia.registro(t.id).clase === 'minimum_age';
+    if (t.desde === t.hasta) return (minima ? 'Hace al menos unos ' : 'Hace unos ') + hace(t.desde).replace('hace ', '');
     if (t.hasta === 0) return 'Desde ' + hace(t.desde) + ' hasta hoy';
     return 'Desde ' + hace(t.desde) + ' hasta ' + hace(t.hasta);
   }
@@ -892,6 +894,8 @@
     else {
       ini = Math.min(a.desde, b.desde); fin = Math.max(a.hasta, b.hasta);
       if (ini > fin) frase = 'Coincidieron en el tiempo, aproximadamente ' + (fin === 0 ? 'desde ' + hace(ini) + ' hasta hoy.' : 'entre ' + hace(ini) + ' y ' + hace(fin) + '.');
+      // 16-12-2026 · Una entrada puntual (desde = hasta, como Omo I) dentro del intervalo de la otra sí coincide con ella.
+      else if (ini === fin && ((a.desde === a.hasta && b.desde > a.desde && b.hasta < a.desde) || (b.desde === b.hasta && a.desde > b.desde && a.hasta < b.desde))) frase = 'Coincidieron en el tiempo, aproximadamente ' + hace(ini) + '.';
       else if (ini === fin) frase = 'Sus intervalos se tocan ' + hace(ini) + ': con las fechas actuales no puede afirmarse que convivieran.';
       else frase = 'No coincidieron en el tiempo: entre una y otra median unos ' + (fin - ini < 1 ? num(Math.round((fin - ini) * 1000) * 1000, 0) + ' años.' : num(fin - ini, 2) + ' millones de años.');
     }
