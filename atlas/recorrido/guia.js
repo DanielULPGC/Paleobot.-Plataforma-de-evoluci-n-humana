@@ -84,7 +84,9 @@
         { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).', accion: { tipo: 'leyenda' } },
         'Elija dos entradas con círculo discontinuo y lea en su detalle por qué se discuten.',
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
-        'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.'
+        'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.',
+        'Con la figura 2 bajo el diagrama, explique por qué dos puntas de un cladograma son parientes y no antepasado y descendiente.',
+        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, lea en el diagrama el detalle de <em>Orrorin</em>: ¿qué dice de su bipedismo?'
       ],
       preguntas: [
         {

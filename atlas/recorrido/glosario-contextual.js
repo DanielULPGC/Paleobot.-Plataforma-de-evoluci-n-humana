@@ -52,6 +52,17 @@
         [/tobas/, 'tobas volcánicas'],
         [/brechas/, 'brecha osifera', 'brecha osífera']
       ]
+    },
+    'parentesco.html': {
+      zona: '.cabecera, .aviso, #relaciones, .pb-figuras-suelta',
+      lista: [
+        [/monofilia/, 'monofilia'],
+        [/cladograma/, 'cladograma'],
+        [/rasgo derivado que solo/, 'sinapomorfia', 'sinapomorfía'],
+        [/bipedismo/, 'bipedismo'],
+        [/foramen magnum/, 'foramen magnum'],
+        [/un arco/, 'arco longitudinal']
+      ]
     }
   };
 
@@ -82,7 +93,7 @@
     var paseo = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {
         var p = n.parentNode;
-        if (!p || p.closest('h1, h2, h3, a, button, .pb-def, .fuentes, svg, .pb-guia, dt')) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest('h1, h2, h3, a, button, .pb-def, .fuentes, svg, .pb-guia, dt, .pb-figura-titulo')) return NodeFilter.FILTER_REJECT;
         return expr.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
       }
     });
