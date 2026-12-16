@@ -215,7 +215,8 @@
       tareas: [
         'Lea las tres ideas y anote qué tipos de registro menciona la segunda para documentar la variabilidad del clima.',
         'Compare la explicación clásica (un hábitat fijo, como la sabana) con la de la variabilidad: ¿qué cambia en el razonamiento?',
-        'Relacione la tercera idea con la tafonomía del bloque Métodos: ¿por qué el ambiente condiciona lo que hoy podemos estudiar?'
+        'Relacione la tercera idea con la tafonomía del bloque Métodos: ¿por qué el ambiente condiciona lo que hoy podemos estudiar?',
+        'Observe las figuras 1 y 2: si en la mayoría de los yacimientos predominaba el paisaje abierto, ¿refuta eso la hipótesis de la variabilidad? Justifique la respuesta distinguiendo entre el paisaje medio y su estabilidad.'
       ],
       preguntas: [
         {
