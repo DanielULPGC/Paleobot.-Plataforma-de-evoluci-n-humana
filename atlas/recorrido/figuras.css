@@ -89,7 +89,8 @@
 .pb-figura .f-columna{stroke:var(--acento);stroke-width:4;stroke-linecap:round;fill:none;stroke-dasharray:3 8}
 
 /* Cronología */
-.pb-figura .f-debate{stroke:var(--tinta);stroke-width:1.5;stroke-dasharray:4 3}
+.pb-figura .f-borde{stroke:var(--tinta-3);stroke-width:1}
+.pb-figura .f-corte-halo{stroke:var(--superficie);stroke-width:6}
 .pb-figura .f-corte{stroke:var(--acento);stroke-width:2.5;stroke-dasharray:6 4}
 
 /* Glosario contextual */

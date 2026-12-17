@@ -27,8 +27,11 @@ const defs = window.PBFiguras.definiciones;
 const out = {fuentes: Object.keys(window.AtlasPaleo.fuentes), glosario: window.DEA_GLOSARIO.map(e => e[0]), figuras: {}};
 for (const [pag, lista] of Object.entries(defs)) {
   out.figuras[pag] = lista.map(d => ({id: d.id, ancla: d.ancla, fuentes: d.fuentes, nota: d.nota || '',
-    muestra: d.muestra, noMuestra: d.noMuestra, lectura: d.lectura, svg: d.svg(d.id + '-svg')}));
+    muestra: d.muestra, noMuestra: d.noMuestra, lectura: d.lectura, svg: d.svg(d.id + '-svg'),
+    dinamica: /AtlasPaleo/.test(d.svg.toString())}));
 }
+// Recuento independiente del corte de 3,5 Ma (mismo criterio inclusivo que la guía).
+out.corte35 = window.AtlasPaleo.taxones.filter(t => t.desde >= 3.5 && t.hasta <= 3.5).length;
 console.log(JSON.stringify(out));
 """
 
@@ -67,10 +70,21 @@ class FigurasRecorrido(unittest.TestCase):
     def test_cifras_hipoteticas_declaradas(self):
         for lista in self.d["figuras"].values():
             for f in lista:
-                # Cifras en el dibujo: o son hipotéticas y se declaran, o se calculan de datos.js y se dice.
+                # Cifras en el dibujo: o son hipotéticas y se declaran, o la figura lee datos.js y lo dice.
                 if re.search(r"\d,\d+ Ma", f["svg"]):
                     texto = (f["nota"] + f["svg"]).lower()
-                    self.assertTrue("hipot" in texto or "datos.js" in texto, f["id"])
+                    if f["dinamica"]:
+                        self.assertRegex(f["nota"].lower(), r"calculad[oa]s? a partir de datos\.js", f["id"])
+                    else:
+                        self.assertIn("hipot", texto, f["id"])
+
+    def test_corte_dibujado_coincide_con_datos(self):
+        figs = {f["id"]: f for lista in self.d["figuras"].values() for f in lista}
+        svg = figs["fig-corte"]["svg"]
+        n = self.d["corte35"]
+        self.assertGreater(n, 0)
+        self.assertIn(f"3,5 Ma: {n} entradas", svg)
+        self.assertEqual(svg.count("f-cruza"), n)
 
     def test_glosario_contextual_solo_usa_entradas_del_atlas(self):
         js = (REC / "glosario-contextual.js").read_text(encoding="utf-8")

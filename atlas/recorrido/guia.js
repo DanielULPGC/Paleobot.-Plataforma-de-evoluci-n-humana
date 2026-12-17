@@ -48,7 +48,7 @@
           enunciado: 'Hacia 1,9 Ma, ¿qué muestra la línea del tiempo?',
           opciones: [
             ['Que varias especies de <em>Homo</em> y de <em>Paranthropus</em> vivían en el mismo intervalo.', true,
-              'Correcto. Según el corpus, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em>, <em>H. erectus</em> y <em>H. gautengensis</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
+              'Correcto. Según el corpus, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em> y <em>H. erectus</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
             ['Que una única especie de <em>Homo</em> había sustituido ya a todas las formas anteriores.', false,
               'Esa es la imagen de la escalera. Las barras muestran lo contrario: varias formas se solapan en el tiempo.'],
             ['Que <em>Paranthropus</em> había desaparecido antes de que surgiera el género <em>Homo</em>.', false,
