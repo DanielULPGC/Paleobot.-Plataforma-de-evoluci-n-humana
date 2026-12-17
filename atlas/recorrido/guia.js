@@ -38,6 +38,7 @@
       tiempo: '15-20 minutos',
       tareas: [
         'Recorra la escala de izquierda (23 Ma) a derecha (presente) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>.',
+        'Lea las figuras «Cómo leer una barra» y «Un corte en el tiempo, resuelto», bajo la nota de criterio: le servirán de modelo para los dos cortes siguientes.',
         { t: 'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?', accion: { tipo: 'corte', ma: 1.9, rotulo: '1,9 Ma' } },
         { t: 'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?', accion: { tipo: 'corte', ma: 0.06, rotulo: '60 ka' } },
         { t: 'Localice las entradas cuya clasificación, cronología o posición se debate, pulse una y lea por qué se discute.', accion: { tipo: 'debatidas' } }

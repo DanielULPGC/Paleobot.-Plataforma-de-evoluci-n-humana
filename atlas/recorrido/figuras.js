@@ -517,6 +517,65 @@
       '</svg>';
   }
 
+  // ── Cronología ──
+
+  // Figura: cómo leer una barra de la línea del tiempo.
+  function svgLeerBarra(id) {
+    return '' +
+      '<svg viewBox="0 0 520 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Partes de una barra de la línea del tiempo</title>' +
+      '<desc id="' + id + '-d">Una barra horizontal. Su extremo izquierdo es el registro fósil más antiguo y el derecho, el más reciente. Unas líneas discontinuas antes y después de la barra recuerdan que la especie pudo aparecer antes y desaparecer después de lo que muestran sus fósiles. Una franja en la parte inferior indica qué se fechó: el propio fósil o lo que lo rodea. Una punta en el extremo izquierdo señalaría una edad mínima.</desc>' +
+      '<defs><marker id="' + id + '-fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-flecha"/></marker></defs>' +
+      '<line x1="40" y1="110" x2="130" y2="110" class="f-envolvente"/><line x1="390" y1="110" x2="480" y2="110" class="f-envolvente"/>' +
+      '<rect x="130" y="92" width="260" height="36" rx="5" class="f-g2"/>' +
+      '<rect x="130" y="122" width="260" height="6" class="f-g3"/>' +
+      '<line x1="130" y1="60" x2="130" y2="88" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<line x1="390" y1="60" x2="390" y2="88" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<text x="130" y="34" text-anchor="middle" class="f-rot f-neg">registro más antiguo</text>' +
+      '<text x="130" y="52" text-anchor="middle" class="f-peq f-suave">el fósil de más edad</text>' +
+      '<text x="390" y="34" text-anchor="middle" class="f-rot f-neg">registro más reciente</text>' +
+      '<text x="390" y="52" text-anchor="middle" class="f-peq f-suave">el fósil de menos edad</text>' +
+      '<line x1="260" y1="134" x2="260" y2="164" class="f-eje" marker-end="url(#' + id + '-fl)" transform="rotate(180 260 149)"/>' +
+      '<text x="260" y="184" text-anchor="middle" class="f-peq f-neg">franja inferior: qué se fechó</text>' +
+      '<text x="260" y="200" text-anchor="middle" class="f-peq f-suave">el propio fósil (directa) o lo que lo rodea (indirecta)</text>' +
+      '<text x="40" y="146" class="f-peq f-suave">¿antes?</text><text x="480" y="146" text-anchor="end" class="f-peq f-suave">¿después?</text>' +
+      '<line x1="20" y1="226" x2="500" y2="226" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<text x="20" y="244" class="f-peq f-suave">más antiguo</text><text x="500" y="244" text-anchor="end" class="f-peq f-suave">más reciente</text>' +
+      '</svg>';
+  }
+
+  // Figura: corte en 3,5 Ma, con los datos del propio Atlas (calculado en el momento). La guía deja al alumnado
+  // los cortes de 1,9 Ma y 60 ka; este es el ejemplo resuelto.
+  function svgCorte(id) {
+    var D = window.AtlasPaleo || {}, T = (D.taxones || []).filter(function (t) { return t.c !== 'basales' && t.desde > 2.5 && t.hasta < 4.5; });
+    var CORTE = 3.5, A = 4.5, B = 2.5, x0 = 170, x1 = 500;
+    var X = function (ma) { return x0 + (A - ma) / (A - B) * (x1 - x0); };
+    T.sort(function (a, b) { return b.desde - a.desde; });
+    var filas = '', cruzan = 0, alto = 18, y0 = 34;
+    T.forEach(function (t, i) {
+      var y = y0 + i * (alto + 4), cruza = t.desde >= CORTE && t.hasta <= CORTE;
+      if (cruza) cruzan++;
+      var partes = t.n.split(' '), corto = partes.length > 1 ? partes[0].charAt(0) + '. ' + partes.slice(1).join(' ') : t.n;
+      filas += '<text x="' + (x0 - 8) + '" y="' + (y + 13) + '" text-anchor="end" class="f-peq' + (cruza ? ' f-neg' : ' f-suave') + '" font-style="italic">' + corto + '</text>' +
+        '<rect x="' + X(Math.min(t.desde, A)) + '" y="' + y + '" width="' + Math.max(3, X(Math.max(t.hasta, B)) - X(Math.min(t.desde, A))) + '" height="' + alto + '" rx="3" class="' + (cruza ? 'f-g3' : 'f-g1') + (t.debatido ? ' f-debate' : '') + '"/>';
+    });
+    var yF = y0 + T.length * (alto + 4) + 6, marcas = '';
+    [4.5, 4.0, 3.5, 3.0, 2.5].forEach(function (m) {
+      marcas += '<line x1="' + X(m) + '" y1="' + yF + '" x2="' + X(m) + '" y2="' + (yF + 5) + '" class="f-eje"/>' +
+        '<text x="' + X(m) + '" y="' + (yF + 19) + '" text-anchor="middle" class="f-peq f-suave">' + String(m).replace('.', ',') + '</text>';
+    });
+    return '' +
+      '<svg viewBox="0 0 520 ' + (yF + 46) + '" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Entradas del Atlas con registro hace 3,5 millones de años</title>' +
+      '<desc id="' + id + '-d">Barras de las entradas de homininos del Atlas entre 4,5 y 2,5 millones de años. Una línea vertical marca 3,5 millones de años: la cortan ' + cruzan + ' barras, destacadas en color. Las de borde discontinuo son atribuciones en debate.</desc>' +
+      '<line x1="' + X(CORTE) + '" y1="20" x2="' + X(CORTE) + '" y2="' + yF + '" class="f-corte"/>' +
+      '<text x="' + X(CORTE) + '" y="14" text-anchor="middle" class="f-peq f-acento f-neg">3,5 Ma: ' + cruzan + ' entradas</text>' +
+      filas +
+      '<line x1="' + x0 + '" y1="' + yF + '" x2="' + x1 + '" y2="' + yF + '" class="f-eje"/>' + marcas +
+      '<text x="' + x1 + '" y="' + (yF + 38) + '" text-anchor="end" class="f-peq f-suave">millones de años (Ma) · escala lineal en esta ventana</text>' +
+      '</svg>';
+  }
+
   /* ── Figuras por página ────────────────────────────────────────────── */
 
   var FIGURAS = {
@@ -680,6 +739,26 @@
           ['Miller, C. K., y DeSilva, J. M. (2024). A review of the distal femur in Australopithecus. Evolutionary Anthropology, 33(1), e22012.', '10.1002/evan.22012'],
           ['Gruss, L. T., y Schmitt, D. (2015). The evolution of the human pelvis: Changing adaptations to bipedalism, obstetrics and thermoregulation. Philosophical Transactions of the Royal Society B: Biological Sciences, 370(1663), 20140063.', '10.1098/rstb.2014.0063']
         ]
+      }
+    ],
+    'cronologia.html': [
+      {
+        id: 'fig-leer-barra', ancla: '.criterio', posicion: 'despues', suelta: true, svg: svgLeerBarra,
+        titulo: 'Cómo leer una barra',
+        lectura: 'Cada barra va del fósil más antiguo al más reciente que el Atlas registra para esa entrada. La franja inferior dice qué se fechó, y los colores de la leyenda, de qué tipo es la datación.',
+        muestra: 'Que una barra resume un registro fósil, no la vida de una especie: es probable que la especie apareciera antes y desapareciera después de sus primeros y últimos fósiles conocidos.',
+        noMuestra: 'Cuánto antes apareció ni cuánto después desapareció: eso no se puede leer en la barra. Tampoco que la especie viviera en todo el territorio durante todo ese tiempo.',
+        nota: 'Esquema de lectura de esta línea del tiempo.',
+        fuentes: []
+      },
+      {
+        id: 'fig-corte', ancla: '#fig-leer-barra', posicion: 'despues', suelta: true, svg: svgCorte,
+        titulo: 'Un corte en el tiempo, resuelto: hace 3,5 millones de años',
+        lectura: 'Siga la línea vertical: cada barra de color que la cruza es una entrada con registro fósil en ese momento. Las barras en gris son de la misma ventana, pero no llegan a 3,5 Ma. El borde discontinuo marca una atribución en debate. Después, haga usted los cortes de 1,9 Ma y 60 ka que propone la guía.',
+        muestra: 'Con los datos del propio Atlas, que hace 3,5 millones de años había registro de varias entradas a la vez, de <em>Australopithecus</em> y de <em>Kenyanthropus</em>: la evolución humana no fue una sucesión de una especie tras otra.',
+        noMuestra: 'Que todas sean especies seguras: varias de esas atribuciones se debaten, y el número cambia según la clasificación que se adopte. Tampoco que se encontraran: sus fósiles proceden de regiones distintas de África, del Afar al Chad (véase Territorio).',
+        nota: 'Recuento calculado a partir de datos.js en el momento de abrir la página.',
+        fuentes: ['woodBoyle2016']
       }
     ]
   };

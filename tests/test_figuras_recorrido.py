@@ -67,8 +67,10 @@ class FigurasRecorrido(unittest.TestCase):
     def test_cifras_hipoteticas_declaradas(self):
         for lista in self.d["figuras"].values():
             for f in lista:
+                # Cifras en el dibujo: o son hipotéticas y se declaran, o se calculan de datos.js y se dice.
                 if re.search(r"\d,\d+ Ma", f["svg"]):
-                    self.assertIn("hipot", (f["nota"] + f["svg"]).lower(), f["id"])
+                    texto = (f["nota"] + f["svg"]).lower()
+                    self.assertTrue("hipot" in texto or "datos.js" in texto, f["id"])
 
     def test_glosario_contextual_solo_usa_entradas_del_atlas(self):
         js = (REC / "glosario-contextual.js").read_text(encoding="utf-8")
