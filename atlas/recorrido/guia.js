@@ -38,6 +38,7 @@
       tiempo: '15-20 minutos',
       tareas: [
         'Recorra la escala de izquierda (23 Ma) a derecha (presente) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>.',
+        'Lea las figuras «Cómo leer una barra» y «Un corte en el tiempo, resuelto», bajo la nota de criterio: le servirán de modelo para los dos cortes siguientes.',
         { t: 'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?', accion: { tipo: 'corte', ma: 1.9, rotulo: '1,9 Ma' } },
         { t: 'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?', accion: { tipo: 'corte', ma: 0.06, rotulo: '60 ka' } },
         { t: 'Localice las entradas cuya clasificación, cronología o posición se debate, pulse una y lea por qué se discute.', accion: { tipo: 'debatidas' } }
@@ -47,7 +48,7 @@
           enunciado: 'Hacia 1,9 Ma, ¿qué muestra la línea del tiempo?',
           opciones: [
             ['Que varias especies de <em>Homo</em> y de <em>Paranthropus</em> vivían en el mismo intervalo.', true,
-              'Correcto. Según el corpus, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em>, <em>H. erectus</em> y <em>H. gautengensis</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
+              'Correcto. Según el corpus, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em> y <em>H. erectus</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
             ['Que una única especie de <em>Homo</em> había sustituido ya a todas las formas anteriores.', false,
               'Esa es la imagen de la escalera. Las barras muestran lo contrario: varias formas se solapan en el tiempo.'],
             ['Que <em>Paranthropus</em> había desaparecido antes de que surgiera el género <em>Homo</em>.', false,

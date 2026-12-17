@@ -63,6 +63,12 @@
         [/foramen magnum/, 'foramen magnum'],
         [/arco(?=, empuja)/, 'arco longitudinal']
       ]
+    },
+    'cronologia.html': {
+      zona: '.criterio, .pb-figuras-suelta',
+      lista: [
+        [/registro fósil/, 'registro fósil']
+      ]
     }
   };
 

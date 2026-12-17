@@ -3999,6 +3999,19 @@
       "evidence": "Shao et al. (2021) a través de la nota y el registro de H. longi en datos.js y la cronología revisada; estrato.js (misma excepción)",
       "impact": "La línea del tiempo deja de sugerir que el cráneo de Harbin pudiera tener más de 309 ka.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "4ca45185970f909692de6c2efdf515dca27c394186db0f3d16c703dc000e84a9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzv/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "2ebdab01c29e576f2456376b5aa2ee7653af3fa36ec4363b571f82cf5b6a624d",
+      "change": "Enlaza figuras.css, figuras.js, dea/glosario.js y glosario-contextual.js: dos figuras bajo la nota «Cómo leer una fecha con criterio» (cómo leer una barra y un corte resuelto en 3,5 Ma calculado de datos.js) con pie «Cómo leer esta figura». No cambia ningún texto del bloque.",
+      "reason": "Petición de la titular (16-12-2026): añadir imágenes y hacer el aplicativo más didáctico, una PR por vista. Quinta vista: Cronología.",
+      "evidence": "atlas/recorrido/figuras.js; datos.js; woodBoyle2016; dea/glosario.js",
+      "impact": "La línea del tiempo explica qué es una barra (registro, no vida de la especie) y ofrece un ejemplo resuelto de corte antes de los dos que pide la guía.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

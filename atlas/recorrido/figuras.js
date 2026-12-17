@@ -8,8 +8,9 @@
 
    Cada figura lleva un pie «Cómo leer esta figura» con tres partes: qué muestra,
    qué no muestra y de qué fuente sale (las referencias de datos.js, con su DOI).
-   Los esquemas son ilustrativos: cuando llevan cifras, son hipotéticas y se
-   declaran como tales; no sustituyen a los datos de ningún yacimiento.
+   Los esquemas son ilustrativos: cuando llevan cifras, o son hipotéticas y se
+   declaran como tales, o se calculan de datos.js al abrir la página y se dice;
+   no sustituyen a los datos de ningún yacimiento.
 
    Colores tomados de las variables de assets/paleobot-base.css, de modo que las
    figuras siguen el tema claro u oscuro. Accesibilidad: cada esquema es una
@@ -517,6 +518,74 @@
       '</svg>';
   }
 
+  // ── Cronología ──
+
+  // Figura: cómo leer una barra de la línea del tiempo.
+  function svgLeerBarra(id) {
+    return '' +
+      '<svg viewBox="0 0 520 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Partes de una barra de la línea del tiempo</title>' +
+      '<desc id="' + id + '-d">Una barra horizontal. Su extremo izquierdo es el registro fósil más antiguo y el derecho, el más reciente. Unas líneas discontinuas antes y después de la barra recuerdan que la especie pudo aparecer antes y desaparecer después de lo que muestran sus fósiles. Una franja en la parte inferior indica qué se fechó: el propio fósil, lo que lo rodea o ambas cosas, según la leyenda de la línea del tiempo.</desc>' +
+      '<defs><marker id="' + id + '-fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-flecha"/></marker></defs>' +
+      '<line x1="40" y1="110" x2="130" y2="110" class="f-envolvente"/><line x1="390" y1="110" x2="480" y2="110" class="f-envolvente"/>' +
+      '<rect x="130" y="92" width="260" height="36" rx="5" class="f-g2 f-borde"/>' +
+      '<rect x="130" y="122" width="260" height="6" class="f-g3"/>' +
+      '<line x1="130" y1="60" x2="130" y2="88" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<line x1="390" y1="60" x2="390" y2="88" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<text x="130" y="34" text-anchor="middle" class="f-rot f-neg">registro más antiguo</text>' +
+      '<text x="130" y="52" text-anchor="middle" class="f-peq f-suave">el fósil de más edad</text>' +
+      '<text x="390" y="34" text-anchor="middle" class="f-rot f-neg">registro más reciente</text>' +
+      '<text x="390" y="52" text-anchor="middle" class="f-peq f-suave">el fósil de menos edad</text>' +
+      '<line x1="260" y1="134" x2="260" y2="164" class="f-eje" marker-end="url(#' + id + '-fl)" transform="rotate(180 260 149)"/>' +
+      '<text x="260" y="184" text-anchor="middle" class="f-peq f-neg">franja inferior: qué se fechó</text>' +
+      '<text x="260" y="200" text-anchor="middle" class="f-peq f-suave">el propio fósil, lo que lo rodea o ambos (véase la leyenda)</text>' +
+      '<text x="40" y="146" class="f-peq f-suave">¿antes?</text><text x="480" y="146" text-anchor="end" class="f-peq f-suave">¿después?</text>' +
+      '<line x1="20" y1="226" x2="500" y2="226" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+      '<text x="20" y="244" class="f-peq f-suave">más antiguo</text><text x="500" y="244" text-anchor="end" class="f-peq f-suave">más reciente</text>' +
+      '</svg>';
+  }
+
+  // Figura: corte en 3,5 Ma, con los datos del propio Atlas (calculado en el momento). La guía deja al alumnado
+  // los cortes de 1,9 Ma y 60 ka; este es el ejemplo resuelto.
+  function svgCorte(id) {
+    var D = window.AtlasPaleo || {};
+    if (!D.taxones || !D.taxones.length) {
+      return '<svg viewBox="0 0 520 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+        '<title id="' + id + '-t">Corte en el tiempo no disponible</title><desc id="' + id + '-d">No se han podido cargar los datos del Atlas, así que no se dibuja el corte.</desc>' +
+        '<text x="14" y="34" class="f-peq f-suave">No se han podido cargar los datos del Atlas.</text></svg>';
+    }
+    var CORTE = 3.5, A = 4.5, B = 2.5, x0 = 170, x1 = 500;
+    var T = D.taxones.filter(function (t) { return t.desde > B && t.hasta < A; });
+    var X = function (ma) { return x0 + (A - ma) / (A - B) * (x1 - x0); };
+    T.sort(function (a, b) { return b.desde - a.desde; });
+    var filas = '', nombres = [], alto = 18, y0 = 34;
+    T.forEach(function (t, i) {
+      // Mismo criterio que la acción «corte» de la guía: el rango incluye el momento.
+      var y = y0 + i * (alto + 4), cruza = t.desde >= CORTE && t.hasta <= CORTE;
+      var partes = t.n.split(' '), corto = (partes.length > 1 ? (partes[0] === 'Ardipithecus' ? 'Ar.' : partes[0].charAt(0) + '.') + ' ' + partes.slice(1).join(' ') : t.n) + (t.debatido ? ' (?)' : '');
+      if (cruza) nombres.push(t.n + (t.debatido ? ', en debate' : ''));
+      filas += '<text x="' + (x0 - 8) + '" y="' + (y + 13) + '" text-anchor="end" class="f-peq' + (cruza ? ' f-neg' : ' f-suave') + '" font-style="italic">' + corto + '</text>' +
+        '<rect x="' + X(Math.min(t.desde, A)) + '" y="' + y + '" width="' + Math.max(3, X(Math.max(t.hasta, B)) - X(Math.min(t.desde, A))) + '" height="' + alto + '" rx="3" class="' + (cruza ? 'f-g3 f-cruza' : 'f-g1 f-borde') + '"/>';
+    });
+    var cruzan = nombres.length;
+    var yF = y0 + T.length * (alto + 4) + 6, marcas = '';
+    [4.5, 4.0, 3.5, 3.0, 2.5].forEach(function (m) {
+      marcas += '<line x1="' + X(m) + '" y1="' + yF + '" x2="' + X(m) + '" y2="' + (yF + 5) + '" class="f-eje"/>' +
+        '<text x="' + X(m) + '" y="' + (yF + 19) + '" text-anchor="middle" class="f-peq f-suave">' + String(m).replace('.', ',') + '</text>';
+    });
+    return '' +
+      '<svg viewBox="0 0 520 ' + (yF + 46) + '" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Entradas del Atlas cuyo rango incluye hace 3,5 millones de años</title>' +
+      '<desc id="' + id + '-d">Barras de las entradas de homininos del Atlas cuyo registro cae, al menos en parte, entre 4,5 y 2,5 millones de años; las que se salen de la ventana se cortan en su borde. Una línea vertical marca 3,5 millones de años y la cruzan ' + cruzan + ' barras, destacadas en color: ' + nombres.join('; ') + '. El signo de interrogación tras un nombre marca una atribución en debate.</desc>' +
+      filas +
+      '<line x1="' + X(CORTE) + '" y1="20" x2="' + X(CORTE) + '" y2="' + yF + '" class="f-corte-halo"/>' +
+      '<line x1="' + X(CORTE) + '" y1="20" x2="' + X(CORTE) + '" y2="' + yF + '" class="f-corte"/>' +
+      '<text x="' + X(CORTE) + '" y="14" text-anchor="middle" class="f-peq f-acento f-neg">3,5 Ma: ' + cruzan + ' entradas</text>' +
+      '<line x1="' + x0 + '" y1="' + yF + '" x2="' + x1 + '" y2="' + yF + '" class="f-eje"/>' + marcas +
+      '<text x="' + x1 + '" y="' + (yF + 38) + '" text-anchor="end" class="f-peq f-suave">millones de años (Ma) · escala lineal en esta ventana</text>' +
+      '</svg>';
+  }
+
   /* ── Figuras por página ────────────────────────────────────────────── */
 
   var FIGURAS = {
@@ -679,6 +748,29 @@
           ['Harcourt-Smith, W. E. H., y Aiello, L. C. (2004). Fossils, feet and the evolution of human bipedal locomotion. Journal of Anatomy, 204(5), 403-416.', '10.1111/j.0021-8782.2004.00296.x'],
           ['Miller, C. K., y DeSilva, J. M. (2024). A review of the distal femur in Australopithecus. Evolutionary Anthropology, 33(1), e22012.', '10.1002/evan.22012'],
           ['Gruss, L. T., y Schmitt, D. (2015). The evolution of the human pelvis: Changing adaptations to bipedalism, obstetrics and thermoregulation. Philosophical Transactions of the Royal Society B: Biological Sciences, 370(1663), 20140063.', '10.1098/rstb.2014.0063']
+        ]
+      }
+    ],
+    'cronologia.html': [
+      {
+        id: 'fig-leer-barra', ancla: '.criterio', posicion: 'despues', suelta: true, svg: svgLeerBarra,
+        titulo: 'Cómo leer una barra',
+        lectura: 'En la mayoría de las entradas, la barra va del fósil más antiguo al más reciente que recoge el Atlas. Cuando solo hay un fósil fechado, la barra es el margen de esa fecha o un rango de compilación: lo dice su ficha al pulsar la barra. La franja inferior dice qué se fechó (la leyenda de encima distingue la lisa, la rayada y la punteada); el color de la barra indica el grupo, y la marca ◂, una edad mínima.',
+        muestra: 'Que una barra resume un registro fósil, no la vida de una especie (salvo en <em>Homo sapiens</em>, que llega al presente porque es una especie viva): es probable que la especie apareciera antes y desapareciera después de sus primeros y últimos fósiles conocidos.',
+        noMuestra: 'Cuánto antes apareció ni cuánto después desapareció: eso no se puede leer en la barra. Tampoco que la especie viviera en todo el territorio durante todo ese tiempo.',
+        nota: 'Esquema de lectura de esta línea del tiempo.',
+        fuentes: []
+      },
+      {
+        id: 'fig-corte', ancla: '#fig-leer-barra', posicion: 'despues', suelta: true, svg: svgCorte,
+        titulo: 'Un corte en el tiempo, resuelto: hace 3,5 millones de años',
+        lectura: 'Siga la línea vertical: cada barra de color que la cruza (o empieza en ella) es una entrada cuyo rango incluye ese momento, aunque no haya un fósil fechado justo en 3,5 Ma. Las barras en gris son de la misma ventana, pero su registro termina antes de 3,5 Ma o empieza después. El signo (?) tras el nombre marca una atribución en debate. Después, haga usted los cortes de 1,9 Ma y 60 ka que propone la guía.',
+        muestra: 'Que, según la clasificación que sigue el Atlas, hace 3,5 millones de años había varias entradas a la vez, de <em>Australopithecus</em> y de <em>Kenyanthropus</em>. Aunque varias se debaten, en el Afar hay pruebas de al menos dos formas contemporáneas. Es un indicio de que la evolución humana no fue una sucesión de una especie tras otra; los cortes de la guía permiten comprobarlo con otros grupos.',
+        noMuestra: 'Que todas sean especies seguras: varias de esas atribuciones se debaten, y el número cambia según la clasificación que se adopte y según el redondeo de las fechas (dos barras empiezan justo en 3,5 Ma y la de <em>A. prometheus</em> se queda a 0,01 Ma). Tampoco que se encontraran: coincidir en el tiempo no prueba que hubiera contacto. Unas proceden de regiones alejadas (Chad, Turkana) y otras comparten región (<em>A. afarensis</em> y <em>A. deyiremeda</em>, en el Afar); solo la estratigrafía de cada yacimiento permite saber si coincidieron en el mismo lugar (véase <a href="territorio.html">Territorio</a>).',
+        nota: 'Recuento calculado a partir de datos.js en el momento de abrir la página.',
+        fuentes: ['woodBoyle2016'],
+        fuentesExtra: [
+          ['Haile-Selassie, Y., Gibert, L., Melillo, S. M., Ryan, T. M., Alene, M., Deino, A., Levin, N. E., Scott, G., y Saylor, B. Z. (2015). New species from Ethiopia further expands Middle Pliocene hominin diversity. Nature, 521(7553), 483-488.', '10.1038/nature14448']
         ]
       }
     ]
