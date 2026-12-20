@@ -12,8 +12,8 @@
   --oliva-hondo: #2f3b2f;    /* fondo de las secciones */
   --oliva-capsula: rgba(26, 38, 26, .80);
   --tinta-clara: #ffffff;
-  --tinta-clara-2: rgba(255, 255, 255, .78);
-  --tinta-clara-3: rgba(255, 255, 255, .66);
+  --tinta-clara-2: rgba(255, 255, 255, .86);
+  --tinta-clara-3: rgba(255, 255, 255, .78);
   --filete: rgba(255, 255, 255, .12);
   --tarjeta: #f2f3ef;
   --tarjeta-tinta: #23261f;
@@ -128,6 +128,7 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 .pieza-lee summary:focus-visible { outline: 3px solid #8a5a00; outline-offset: 2px; }
 .pieza-lee p { margin: .3rem 0 0; line-height: 1.45; }
 .leyenda .muestra.punteada { background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .7) 0 4px, transparent 4px 7px) !important; }
+.columna-ayuda { margin: 0; font-size: .875rem; color: var(--tinta-clara-2); }
 .pausa { justify-self: start; display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .5rem 1.1rem; background: #23261f; color: #ffffff; border: 0; border-radius: 999px; font: inherit; font-size: .9375rem; font-weight: 500; cursor: pointer; }
 .pausa:hover { background: #111310; }
 
@@ -143,6 +144,7 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 .tarjeta { position: relative; background: var(--tarjeta); color: var(--tarjeta-tinta); border-radius: var(--r-grande); padding: 1.6rem 1.6rem 1.4rem; display: flex; flex-direction: column; gap: .55rem; min-width: 0; box-shadow: 0 10px 28px rgba(10, 14, 8, .22); transition: transform var(--m-medio) var(--m-curva); }
 .tarjeta:hover { transform: translateY(-3px); }
 .tarjeta-num { font-size: .875rem; color: var(--tarjeta-rotulo); }
+.tarjeta-guia { font-size: .875rem; font-weight: 500; color: var(--tarjeta-rotulo); margin-top: -.25rem; }
 .tarjeta h3 { font-size: 1.5rem; font-weight: 400; }
 .estrato .tarjeta h3 a { color: var(--tarjeta-tinta); text-decoration: none; }
 .tarjeta h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-grande); }

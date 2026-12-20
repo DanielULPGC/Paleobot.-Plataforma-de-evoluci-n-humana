@@ -15,6 +15,20 @@ CSS = (ROOT / "atlas/recorrido/estrato/estrato.css").read_text(encoding="utf-8")
 
 
 class PortadaEstrato(unittest.TestCase):
+    def test_vitrina_en_orden_cronologico_y_con_region(self):
+        # Segunda auditoría aprobada por la titular (20-12-2026): de la más antigua a la más reciente, por la
+        # edad inicial que muestra cada pieza, y con su región.
+        edades = re.findall(r'<span class="pieza-edad">([\d,]+)-[\d,]+ (Ma|ka) · [^<]+</span>', HTML)
+        self.assertEqual(len(edades), len(re.findall(r'<li class="pieza">', HTML)))
+        ma = [float(n.replace(",", ".")) / (1000 if u == "ka" else 1) for n, u in edades]
+        self.assertEqual(ma, sorted(ma, reverse=True))
+
+    def test_recuento_de_la_consulta_ligera_explicado(self):
+        self.assertIn("50 fichas + 2 subespecies", HTML)
+        self.assertIn("<dd>52 en el catálogo</dd>", HTML)
+        self.assertIn('id="columna-ayuda"', HTML)
+        self.assertIn("getElementById('columna-ayuda')", JS)
+
     def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
         i = HTML.index('src="../../assets/cronologia-tipada.js"')
         self.assertLess(HTML.index('src="datos.js"'), i)

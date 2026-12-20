@@ -20,6 +20,8 @@
   function sinEscena() {
     if (!marco) return;
     ['tabindex', 'role', 'aria-label', 'aria-describedby'].forEach(function (a) { marco.removeAttribute(a); });
+    var ayuda = document.getElementById('columna-ayuda');
+    if (ayuda) ayuda.hidden = true; // sin corona no hay nada que arrastrar ni señalar
   }
   if (!D || !window.THREE || !lienzo) { sinEscena(); return; }
 
