@@ -72,6 +72,8 @@
   catch (e) { renderer = null; }
   if (!renderer) { sinEscena(); if (botonPausa) botonPausa.hidden = true; lienzo.hidden = true; return; }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  var ayudaVisible = document.getElementById('columna-ayuda');
+  if (ayudaVisible) ayudaVisible.hidden = false; // solo se anuncia lo que de verdad se puede hacer
 
   var escena = new THREE.Scene();
   escena.fog = new THREE.Fog(0x3d4d3c, 10, 18);
@@ -187,19 +189,24 @@
   }
 
   // Interacción: arrastre horizontal para girar; señalar para ver nombre; pulsar para abrir la ficha.
-  var girando = !reducido, arrastre = null, giroManual = 0, puntero = new THREE.Vector2(-9, -9), sobre = -1;
+  // En pantalla táctil no hay «señalar»: el primer toque muestra el nombre y el segundo, sobre la misma barra, abre la ficha.
+  var girando = !reducido, arrastre = null, giroManual = 0, puntero = new THREE.Vector2(-9, -9), sobre = -1, tocada = -1;
   var rayo = new THREE.Raycaster();
   function fmt(ma) { return ma >= 1 ? (Math.round(ma * 10) / 10).toString().replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka'; }
   function rango(t) { return t.hasta === 0 ? fmt(t.desde) + '-presente' : (fmt(t.desde) === fmt(t.hasta) ? fmt(t.desde) : fmt(t.desde) + '-' + fmt(t.hasta)); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
+  function situar(e) {
+    var r = lienzo.getBoundingClientRect();
+    puntero.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  }
   lienzo.addEventListener('pointerdown', function (e) {
     if (teclado) { teclado = false; elegida = -1; sobre = -1; flotante.hidden = true; }
     arrastre = { x: e.clientX, g: corona.rotation.y, movido: false }; lienzo.setPointerCapture(e.pointerId);
+    if (e.pointerType !== 'mouse') { situar(e); senalar(); }
   });
   lienzo.addEventListener('pointermove', function (e) {
-    var r = lienzo.getBoundingClientRect();
-    puntero.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    situar(e);
     if (arrastre) {
       var dx = e.clientX - arrastre.x;
       if (Math.abs(dx) > 4) arrastre.movido = true;
@@ -207,12 +214,22 @@
     }
     pedir();
   });
-  lienzo.addEventListener('pointerup', function () {
-    if (arrastre && !arrastre.movido && sobre >= 0) location.href = 'ficha.html?id=' + encodeURIComponent(segmentos[sobre].t.id);
+  lienzo.addEventListener('pointerup', function (e) {
+    if (arrastre && !arrastre.movido) {
+      if (e.pointerType === 'mouse') {
+        if (sobre >= 0) location.href = 'ficha.html?id=' + encodeURIComponent(segmentos[sobre].t.id);
+      } else if (sobre >= 0 && sobre === tocada) {
+        location.href = 'ficha.html?id=' + encodeURIComponent(segmentos[sobre].t.id);
+      } else {
+        tocada = sobre; // primer toque: el nombre queda a la vista
+        if (sobre >= 0) detener();
+      }
+    }
     arrastre = null;
   });
-  function soltar() { puntero.set(-9, -9); arrastre = null; pedir(); }
-  lienzo.addEventListener('pointerleave', soltar);
+  function soltar() { puntero.set(-9, -9); arrastre = null; tocada = -1; pedir(); }
+  // Con el dedo, levantarlo produce «pointerleave»: no se borra la barra tocada.
+  lienzo.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') soltar(); else arrastre = null; });
   lienzo.addEventListener('pointercancel', soltar);
 
   // Teclado: el marco recibe el foco; las flechas recorren las entradas, Intro abre la ficha y Escape cierra.

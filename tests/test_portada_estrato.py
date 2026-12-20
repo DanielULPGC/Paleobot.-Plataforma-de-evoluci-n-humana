@@ -23,11 +23,27 @@ class PortadaEstrato(unittest.TestCase):
         ma = [float(n.replace(",", ".")) / (1000 if u == "ka" else 1) for n, u in edades]
         self.assertEqual(ma, sorted(ma, reverse=True))
 
-    def test_recuento_de_la_consulta_ligera_explicado(self):
-        self.assertIn("50 fichas + 2 subespecies", HTML)
-        self.assertIn("<dd>52 en el catálogo</dd>", HTML)
-        self.assertIn('id="columna-ayuda"', HTML)
-        self.assertIn("getElementById('columna-ayuda')", JS)
+    def test_recuento_de_la_consulta_ligera_coincide_con_los_datos(self):
+        # Cuenta las entradas en datos.js y las fichas en la consulta ligera, y exige que la portada diga eso.
+        datos = (ROOT / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
+        entradas = len(re.findall(r"\{ id:'[^']+', n:'", datos))
+        ligera = (ROOT / "ligera/index.html").read_text(encoding="utf-8")
+        fichas = int(re.search(r'id="search-status"[^>]*>(\d+) fichas', ligera).group(1))
+        self.assertIn(f"<dd>{entradas} en el catálogo</dd>", HTML)
+        self.assertIn(f"<span class=\"tarjeta-dato\">{fichas} de {entradas} entradas</span>", HTML)
+
+    def test_indicacion_de_la_corona_solo_si_hay_escena_y_tambien_tactil(self):
+        self.assertRegex(HTML, r'<p class="columna-ayuda" id="columna-ayuda" hidden>[^<]*toque[^<]*</p>')
+        self.assertRegex(JS, r"renderer\.setPixelRatio[^\n]*\n[^\n]*getElementById\('columna-ayuda'\);\n[^\n]*hidden = false")
+        cuerpo = JS[JS.index("function sinEscena()"):JS.index("if (!D || !window.THREE")]
+        self.assertIn("getElementById('columna-ayuda')", cuerpo)
+        self.assertIn("ayuda.hidden = true", cuerpo)
+        self.assertIn("touch-action: pan-y", CSS)
+        self.assertIn("sobre === tocada", JS)
+
+    def test_orientacion_del_recorrido_tras_su_titulo(self):
+        i = HTML.index('<h3><a href="index.html">Recorrido guiado</a></h3>')
+        self.assertLess(i, HTML.index('<span class="tarjeta-guia">'))
 
     def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
         i = HTML.index('src="../../assets/cronologia-tipada.js"')
