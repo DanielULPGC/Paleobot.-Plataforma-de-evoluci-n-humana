@@ -65,6 +65,7 @@
           <div class="ficha-flotante" id="ficha-flotante" hidden></div>
           <p class="solo-lector" id="corona-anuncio" aria-live="polite"></p>
         </div>
+        <p class="columna-ayuda" id="columna-ayuda" hidden>Arrastre en horizontal para girar · señale o toque una barra para ver su nombre, y púlsela o tóquela de nuevo para abrir su ficha · con el teclado: flechas e Intro.</p>
         <figcaption id="columna-pie">
           <span class="pie-titulo">Tabla de rangos en tres dimensiones.</span>
           Cada barra es una entrada del atlas, desde su registro más antiguo hasta el más reciente: no es la duración de una especie. La escala es logarítmica, en millones de años (Ma); se suman 50 000 años a cada fecha para poder dibujar el presente. La punta inferior marca una edad mínima; el doble trazo, que hay otra edad publicada; las barras punteadas, atribuciones en debate. Las barras muy cortas se dibujan con una altura mínima para que se vean.
@@ -94,6 +95,7 @@
         <li class="tarjeta">
           <span class="tarjeta-num" aria-hidden="true">02</span>
           <h3><a href="index.html">Recorrido guiado</a></h3>
+          <span class="tarjeta-guia">Recomendado para una primera visita</span>
           <p>Paso a paso y en orden: cronología (con parentesco y fichas), territorio, clima, métodos y aula.</p>
           <span class="tarjeta-dato">5 bloques</span>
         </li>
@@ -107,7 +109,7 @@
           <span class="tarjeta-num" aria-hidden="true">04</span>
           <h3><a href="../../ligera/">Consulta ligera</a></h3>
           <p>Las fichas en texto, sin animaciones. Funciona en cualquier dispositivo y se imprime bien.</p>
-          <span class="tarjeta-dato">50 fichas</span>
+          <span class="tarjeta-dato">50 de 52 entradas</span>
         </li>
       </ol>
     </div>
@@ -121,7 +123,7 @@
         <li class="pieza">
           <a href="ficha.html?id=sahelanthropus">
             <img src="../../img/taxones/sahel.jpg" alt="Molde del cráneo de Sahelanthropus tchadensis visto de frente" loading="lazy" decoding="async" width="500" height="500">
-            <span class="pieza-edad">7,2-6,8 Ma</span>
+            <span class="pieza-edad">7,2-6,8 Ma · Chad</span>
             <span class="pieza-nombre"><i>Sahelanthropus tchadensis</i></span>
           </a>
           <p class="pieza-etiqueta">Molde del cráneo TM 266-01-060-1, no fósil original.</p>
@@ -135,7 +137,7 @@
         <li class="pieza">
           <a href="ficha.html?id=afarensis">
             <img src="../../img/taxones/afarensis.jpg" alt="Reconstrucción del cráneo de Lucy, Australopithecus afarensis" loading="lazy" decoding="async" width="500" height="500">
-            <span class="pieza-edad">3,9-2,9 Ma</span>
+            <span class="pieza-edad">3,9-2,9 Ma · África oriental</span>
             <span class="pieza-nombre"><i>Australopithecus afarensis</i></span>
           </a>
           <p class="pieza-etiqueta">Reconstrucción del cráneo de Lucy, no fósil original.</p>
@@ -147,23 +149,9 @@
           <p class="pieza-credito">Pbuergler; recorte de Dunkleosteus77 · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
         </li>
         <li class="pieza">
-          <a href="ficha.html?id=naledi">
-            <img src="../../img/taxones/naledi.jpg" alt="Reconstrucción craneal de Homo naledi" loading="lazy" decoding="async" width="500" height="500">
-            <span class="pieza-edad">335-236 ka</span>
-            <span class="pieza-nombre"><i>Homo naledi</i></span>
-          </a>
-          <p class="pieza-etiqueta">Reconstrucción a partir de moldes de dos individuos.</p>
-          <details class="pieza-lee">
-            <summary>Leer la pieza</summary>
-            <p><strong>Observe.</strong> La reconstrucción combina moldes de dos individuos.</p>
-            <p><strong>Pregúntese.</strong> ¿Por qué puede ser útil reunir dos individuos en una pieza y qué problema plantea? Compare su edad con la de los primeros <i>Homo sapiens</i> en la línea del tiempo.</p>
-          </details>
-          <p class="pieza-credito">Martinvl · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-        </li>
-        <li class="pieza">
           <a href="ficha.html?id=neanderthalensis">
             <img src="../../img/taxones/neander.jpg" alt="Cráneo exhibido como Homo neanderthalensis en Augsburgo" loading="lazy" decoding="async" width="500" height="500">
-            <span class="pieza-edad">430-40 ka</span>
+            <span class="pieza-edad">430-40 ka · Europa y Asia occidental y central</span>
             <span class="pieza-nombre"><i>Homo neanderthalensis</i></span>
           </a>
           <p class="pieza-etiqueta">Cráneo expuesto en Augsburgo; la fuente no aclara si es original o copia.</p>
@@ -173,6 +161,20 @@
             <p><strong>Pregúntese.</strong> ¿Cambia eso lo que puede estudiarse a partir de la fotografía? ¿Qué preguntas solo podría responder el fósil original?</p>
           </details>
           <p class="pieza-credito">Tiia Monto · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+        </li>
+        <li class="pieza">
+          <a href="ficha.html?id=naledi">
+            <img src="../../img/taxones/naledi.jpg" alt="Reconstrucción craneal de Homo naledi" loading="lazy" decoding="async" width="500" height="500">
+            <span class="pieza-edad">335-236 ka · Sudáfrica</span>
+            <span class="pieza-nombre"><i>Homo naledi</i></span>
+          </a>
+          <p class="pieza-etiqueta">Reconstrucción a partir de moldes de dos individuos.</p>
+          <details class="pieza-lee">
+            <summary>Leer la pieza</summary>
+            <p><strong>Observe.</strong> La reconstrucción combina moldes de dos individuos.</p>
+            <p><strong>Pregúntese.</strong> ¿Por qué puede ser útil reunir dos individuos en una pieza y qué problema plantea? Compare su edad con la de los primeros <i>Homo sapiens</i> en la línea del tiempo.</p>
+          </details>
+          <p class="pieza-credito">Martinvl · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
         </li>
       </ul>
     </div>
