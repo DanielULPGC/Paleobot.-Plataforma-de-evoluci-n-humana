@@ -1,6 +1,6 @@
 {
   "status": "PARTIAL_VERIFIED_47_OF_50",
-  "basis": "Se contrastaron visualmente las tres incorporaciones nuevas con sus fichas de Wikimedia Commons y, para Xujiayao, con la licencia CC BY 4.0 del artículo de Ao et al. (2017); consulta del 2026-09-24. Son una ilustración de restos atribuidos a Au. deyiremeda, un mapa aproximado de un hallazgo de Au. bahrelghazali y una figura científica anterior a la propuesta taxonómica Homo juluensis. Los 47 recursos visuales no equivalen a 47 fotografías de fósiles. Persisten tres casos sin imagen apta. Las identificaciones no sustituyen un examen científico independiente. La prueba de los tres recursos nuevos en Moodle está pendiente. El 22-12-2026 se cambiaron las fotografías de H. sapiens, H. heidelbergensis, Au. africanus y H. luzonensis, se añadió la de Sangiran 17 (H. erectus erectus, bloque «verified_subspecies») y las copias pasaron de 500 a 960 px de ancho, salvo diez cuyo original no supera los 960 px, que conservan la copia anterior.",
+  "basis": "Se contrastaron visualmente las tres incorporaciones nuevas con sus fichas de Wikimedia Commons y, para Xujiayao, con la licencia CC BY 4.0 del artículo de Ao et al. (2017); consulta del 2026-09-24. Son una ilustración de restos atribuidos a Au. deyiremeda, un mapa aproximado de un hallazgo de Au. bahrelghazali y una figura científica anterior a la propuesta taxonómica Homo juluensis. Los 47 recursos visuales no equivalen a 47 fotografías de fósiles. Persisten tres casos sin imagen apta. Las identificaciones no sustituyen un examen científico independiente. La prueba de los tres recursos nuevos en Moodle está pendiente. El 22-12-2026 se cambiaron las fotografías de H. sapiens, H. heidelbergensis, Au. africanus y H. luzonensis, se añadió la de Sangiran 17 (H. erectus erectus, bloque «verified_subspecies») y las copias pasaron de 500 a 960 px de ancho, salvo diez cuyo original no superaba los 960 px, que conservaron la copia anterior. El 22-12-2026 (segunda ronda) se cambiaron las imágenes de O. tugenensis, los denisovanos y Au. bahrelghazali.",
   "pending": {
     "anoiapithecus": {
       "reason": "La ilustración propuesta en el catálogo solo nombra el taxón y no identifica qué ejemplar representa ni qué reconstrucción emplea; no se presenta como imagen documental de IPS 43000.",
@@ -47,13 +47,13 @@
       "changes": "Sin modificaciones locales"
     },
     "orrorin": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orrorin_tugenensis.jpg?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Orrorin_tugenensis.jpg",
-      "object": "Dibujo de restos fósiles atribuidos a Orrorin tugenensis, identificados con letras de la A a la G; no es una fotografía y no lleva escala",
-      "alt": "Dibujo de restos fósiles atribuidos a Orrorin tugenensis, identificados con letras de la A a la G",
-      "credit": "Elaboración de Lucius; indicaciones añadidas por Nachosan",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orrorin_NMNH.jpg?width=500",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orrorin_NMNH.jpg",
+      "object": "Réplica del fémur izquierdo BAR 1002'00, atribuido a Orrorin tugenensis (Kenia), en el Museo Nacional de Historia Natural del Smithsonian; no es el fósil original",
+      "alt": "Réplica de un fémur incompleto de Orrorin tugenensis: conserva la cabeza, el cuello y buena parte del cuerpo del hueso, sin el extremo de la rodilla",
+      "credit": "Fotografía de Jonathan Chen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Sin modificaciones locales"
     },
     "afarensis": {
@@ -107,13 +107,13 @@
       "changes": "Sin modificaciones locales"
     },
     "denisova": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denisova_Phalanx_distalis.jpg?width=960",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg",
-      "object": "Réplica de una falange denisovana hallada en 2008, no fósil original",
-      "alt": "Réplica museística de una falange denisovana expuesta en Bruselas",
-      "credit": "Fotografía de Thilo Parg / Wikimedia Commons",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denisova_4_molar_1.jpg?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Denisova_4_molar_1.jpg",
+      "object": "Molar Denisova 4, hallado en 2000 en la cueva de Denisova (Siberia); según su ficha en Commons, es el fósil original, mostrado en una exposición de 2017 en el Museo Nacional de Prehistoria de Les Eyzies (Francia)",
+      "alt": "Molar Denisova 4 visto de lado, con la corona clara y agrietada, una raíz con un número de inventario y una base blanca de sujeción",
+      "credit": "Fotografía de Thilo Parg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Sin modificaciones locales"
     },
     "nakalipithecus": {
@@ -487,13 +487,13 @@
       "changes": "Sin modificaciones locales; la ficha de Commons identifica los números de espécimen"
     },
     "bahrelghazali": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahr_el_Ghazal%2C_Chad_%3B_Australopithecus_bahrelghazali_1995_discovery_map.png?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Bahr_el_Ghazal%2C_Chad_%3B_Australopithecus_bahrelghazali_1995_discovery_map.png",
-      "object": "Mapa esquemático con marca aproximada del hallazgo de Abel en Chad; sirve para situar el contexto regional y no representa el fósil ni aporta coordenadas verificadas",
-      "alt": "Mapa esquemático de África con una marca en Chad, área del hallazgo de Australopithecus bahrelghazali",
-      "credit": "Mapa de En rouge; versión de 2016 del autor",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abel_australopithecus.png?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Abel_australopithecus.png",
+      "object": "Dibujo de la mandíbula KT 12/H1 («Abel»), de Chad, el fósil que define a Australopithecus bahrelghazali, de lado y de frente; no es una fotografía y su autor no indica en qué se basó",
+      "alt": "Dibujo de un fragmento de mandíbula de Australopithecus bahrelghazali, de lado y de frente, con varios dientes y una escala de 1 centímetro",
+      "credit": "Dibujo de Clumsystiggy",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Sin modificaciones locales"
     },
     "juluensis": {

@@ -14,3 +14,9 @@
 .pb-visor-nota { margin: 0; font-size: var(--t-xs); color: var(--tinta-2); }
 .pb-visor a { color: var(--acento); }
 @media print { .pb-ampliar-rotulo { display: none; } }
+
+/* El dibujo de «Abel» es un PNG de fondo transparente y líneas negras: necesita fondo blanco (22-12-2026). */
+.pb-visor img[src$="taxones/bahrelghazali.png"], .pb-ampliar img[src$="taxones/bahrelghazali.png"] { background: #fff; }
+/* Fémur de Orrorin: muy alargado; sin este límite desborda la ficha del curso DEA. */
+.cuerpo-ficha > .figura .pb-ampliar img[src$="taxones/orrorin.jpg"] { width: auto; max-height: 26rem; margin: 0 auto; }
+.cuerpo-ficha > .figura .pb-ampliar:has(img[src$="taxones/orrorin.jpg"]) { width: fit-content; margin: 0 auto; }
