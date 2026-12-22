@@ -336,3 +336,8 @@
 /* 07-12-2026 · Símbolos que distinguen mayúscula y minúscula (δ¹⁸O, ka, Ma) dentro de rótulos en versales: la δ
    minúscula pasaba a «Δ», que es otro símbolo. */
 :root:root:root body .pb-sin-mayus { text-transform: none !important; }
+
+/* 22-12-2026 · Gibraltar 1 es una foto cuadrada en un marco apaisado: se muestra entera, por encima del pie. */
+:root:root:root body #pb-hub .pb-evidence-item img[src$="gibraltar-1.jpg"] { box-sizing: border-box; padding: 8px 8px 36px; object-fit: contain; }
+/* La nota de Gibraltar 1 lleva un DOI, que no se partía y desbordaba la tarjeta en el teléfono. */
+:root:root:root body .biogeo-tag-note { overflow-wrap: anywhere; white-space: normal; }
