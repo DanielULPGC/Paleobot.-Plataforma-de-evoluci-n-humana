@@ -49,8 +49,8 @@
     "orrorin": {
       "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orrorin_tugenensis.jpg?width=500",
       "source_page": "https://commons.wikimedia.org/wiki/File:Orrorin_tugenensis.jpg",
-      "object": "Lámina de restos fósiles atribuidos a Orrorin tugenensis",
-      "alt": "Lámina compuesta con restos fósiles atribuidos a Orrorin tugenensis, identificados por letras",
+      "object": "Dibujo de restos fósiles atribuidos a Orrorin tugenensis, identificados con letras de la A a la G; no es una fotografía y no lleva escala",
+      "alt": "Dibujo de restos fósiles atribuidos a Orrorin tugenensis, identificados con letras de la A a la G",
       "credit": "Elaboración de Lucius; indicaciones añadidas por Nachosan",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -69,8 +69,8 @@
     "morotopithecus": {
       "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morotopithecus_bishopi_Tubingen.JPG?width=500",
       "source_page": "https://commons.wikimedia.org/wiki/File:Morotopithecus_bishopi_Tubingen.JPG",
-      "object": "Fósil de Morotopithecus en el Museo de Paleontología de Tubinga",
-      "alt": "Fósil atribuido a Morotopithecus bishopi fotografiado en Tubinga",
+      "object": "Paladar con dientes expuesto como Morotopithecus bishopi en el Museo de Paleontología de Tubinga; no se ha comprobado si es el fósil original o una réplica",
+      "alt": "Paladar con dientes expuesto como Morotopithecus bishopi en Tubinga",
       "credit": "Fotografía de Ghedoghedo",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -149,8 +149,8 @@
     "kadabba": {
       "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardipithecus_kadabba_fossils.jpg?width=500",
       "source_page": "https://commons.wikimedia.org/wiki/File:Ardipithecus_kadabba_fossils.jpg",
-      "object": "Composición de fósiles atribuida a Ardipithecus kadabba",
-      "alt": "Composición de restos fósiles atribuidos a Ardipithecus kadabba",
+      "object": "Dibujo de restos fósiles atribuidos a Ardipithecus kadabba; no es una fotografía y no lleva escala",
+      "alt": "Dibujo de restos fósiles atribuidos a Ardipithecus kadabba",
       "credit": "Imagen de Lucius (Wikimedia Commons)",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -239,7 +239,7 @@
     "heidelbergensis": {
       "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_heidelbergensis-Cranium_-5.jpg?width=500",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_heidelbergensis-Cranium_-5.jpg",
-      "object": "Cráneo 5 de Sima de los Huesos (Atapuerca); es un hallazgo distinto de la mandíbula de Mauer fechada en esta ficha. Atribución taxonómica por revisar",
+      "object": "Cráneo 5 de la Sima de los Huesos (Atapuerca). Se atribuyó a Homo heidelbergensis, pero el ADN nuclear de otros restos de la Sima los acerca a los neandertales (Meyer et al., 2016, doi:10.1038/nature17405; véase esa ficha). No es la mandíbula de Mauer, holotipo de la especie. No se ha comprobado si la pieza es el fósil original o una réplica",
       "alt": "Cráneo 5 de la Sima de los Huesos, yacimiento de Atapuerca",
       "credit": "Fotografía de José-Manuel Benito Álvarez",
       "license": "CC BY-SA 2.5",
@@ -359,7 +359,7 @@
     "erectus": {
       "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_erectus_Peking_man_skull.jpg?width=500",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_erectus_Peking_man_skull.jpg",
-      "object": "Vaciado de una bóveda craneal rotulado «Homo erectus Pekingmänniska» (Hombre de Pekín); la cartela visible, en sueco, lo describe como «Avgjutning skalltak» (vaciado de la bóveda craneal): no es el fósil original",
+      "object": "Vaciado de una bóveda craneal procedente de China, rotulado «Homo erectus Pekingmänniska» (Hombre de Pekín). La cartela visible, en sueco, lo describe como «Avgjutning skalltak» (vaciado de la bóveda craneal): no es el fósil original. La edad que da la cartela no es la que recoge el atlas",
       "alt": "Vaciado de una bóveda craneal rotulado Homo erectus, Hombre de Pekín, sobre un soporte y con su cartela",
       "credit": "Fotografía de Netha Hussain",
       "license": "CC BY-SA 4.0",

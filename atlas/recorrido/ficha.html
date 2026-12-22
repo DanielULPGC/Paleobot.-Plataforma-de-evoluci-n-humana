@@ -125,7 +125,7 @@ a{color:var(--acento)}
 
 <footer class="pie">
   Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
-  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>, salvo las imágenes, que llevan su propia licencia
 </footer>
 
 <script src="datos.js"></script>
@@ -216,13 +216,16 @@ a{color:var(--acento)}
       cred.append(nodo('a', { href: im.licenciaUrl, rel: 'license noopener noreferrer', target: '_blank' }, im.licencia), ' · ',
         nodo('a', { href: im.fuente, rel: 'noopener noreferrer', target: '_blank' }, 'Wikimedia Commons'));
       pie.append(cred);
-      const vista = window.PBVisor ? PBVisor.boton(img, { pie: im.objeto + '. ' + im.credito + ', ' + im.licencia + '.', fuente: im.fuente }) : img;
+      const vista = window.PBVisor ? PBVisor.boton(img, { pie: im.objeto + '. ' + im.credito + '. ', licencia: im.licencia, licenciaUrl: im.licenciaUrl, fuente: im.fuente }) : img;
+      // Hueco reservado antes de cargar: ancho según la proporción, sin pasar de 22rem de alto ni de su tamaño real.
+      img.style.width = `min(100%, ${im.w}px, calc(22rem * ${im.w} / ${im.h}))`; img.style.aspectRatio = `${im.w} / ${im.h}`;
+      if (vista !== img) { vista.style.width = img.style.width; img.style.width = '100%'; }
       img.addEventListener('error', () => { vista.replaceWith(nodo('p', {}, 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.')); });
       fig.append(vista, pie);
       hueco.replaceWith(fig);
     } else {
       const p = document.createElement('p'); p.className = 'sin-figura';
-      p.textContent = 'Sin imagen: no disponemos de una con identificación y derechos de uso comprobados para esta entrada.';
+      p.textContent = 'Sin imagen: todavía no tenemos una con identificación y derechos de uso comprobados para esta entrada.';
       hueco.replaceWith(p);
     }
   } else {
