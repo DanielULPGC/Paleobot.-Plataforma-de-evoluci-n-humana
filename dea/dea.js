@@ -756,16 +756,18 @@
     if (!im) return null;
     var img = el('img', { src: im.src, width: String(im.w), height: String(im.h), alt: im.alt, loading: 'lazy', decoding: 'async' });
     var pie = el('figcaption', null, [im.objeto + '. ']);
+    // 22-12-2026 · La imagen se amplía al pulsarla (assets/visor-imagen.js); las miniaturas compactas, no.
+    var vista = (!compacta && window.PBVisor) ? window.PBVisor.boton(img, { pie: im.objeto + '. ' + im.credito + ', ' + im.licencia + '.', fuente: im.fuente }) : img;
     // Si la imagen no carga: aviso en lugar del icono roto; el pie, con su crédito, se conserva.
     img.addEventListener('error', function () {
-      var fig = img.parentNode; if (!fig || fig.classList.contains('sin-imagen')) return;
-      fig.classList.add('sin-imagen'); img.hidden = true;
-      fig.insertBefore(el('p', { clase: 'aviso-imagen', texto: 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.' }), img);
+      var fig = img.closest('figure'); if (!fig || fig.classList.contains('sin-imagen')) return;
+      fig.classList.add('sin-imagen'); img.hidden = true; if (vista !== img) vista.hidden = true;
+      fig.insertBefore(el('p', { clase: 'aviso-imagen', texto: 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.' }), vista);
     });
     if (!compacta) {
       pie.appendChild(el('span', { clase: 'credito' }, [im.credito + ' · ', el('a', { href: im.licenciaUrl, rel: 'noopener noreferrer license', texto: im.licencia }), ' · ', el('a', { href: im.fuente, rel: 'noopener noreferrer', texto: 'Wikimedia Commons' })]));
     }
-    return el('figure', { clase: 'figura' + (compacta ? ' compacta' : '') }, [img, pie]);
+    return el('figure', { clase: 'figura' + (compacta ? ' compacta' : '') }, [vista, pie]);
   }
   function pintarEspecies() {
     var q = document.getElementById('buscar-especie').value.trim().toLowerCase();

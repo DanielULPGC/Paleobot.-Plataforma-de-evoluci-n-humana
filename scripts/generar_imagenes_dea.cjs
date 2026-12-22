@@ -20,7 +20,7 @@ const catalogo = Array.isArray(catalogoBruto) ? catalogoBruto : Object.values(ca
 const porNombre = new Map(catalogo.map((s) => [s.nombre.toLowerCase(), s.id]));
 
 // Identificadores que difieren entre el recorrido y el catálogo y cuyo nombre tampoco coincide.
-const EXPLICITAS = { neanderthalensis: 'neander', denisovanos: 'denisova', erectus_soloensis: 'soloensis' };
+const EXPLICITAS = { neanderthalensis: 'neander', denisovanos: 'denisova', erectus_soloensis: 'soloensis', erectus_pekinensis: 'erectus' }; // la foto de erectus es el Hombre de Pekín
 
 const correspondencias = {};
 const sinImagen = [];
