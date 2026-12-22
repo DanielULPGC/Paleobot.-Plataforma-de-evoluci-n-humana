@@ -135,7 +135,8 @@
     "assets/visor-imagen.css",
     "tests/test_imagenes_fichas.py",
     "atlas/assets/media/portada/gibraltar-1.jpg",
-    "atlas/assets/media/portada/canto-tallado-olduvai.jpg"
+    "atlas/assets/media/portada/canto-tallado-olduvai.jpg",
+    "atlas/assets/media/portada/sapiens-neandertal.png"
   ],
   "governance_paths_note": "Archivos de gobierno y documentación preexistentes modificados en la ronda, sin huella de importación propia. governance_changes guarda, para cada uno, su estado anterior (copia byte a byte de c971001 en docs/historial/PB_GH_10/), la huella al cierre de la T6 (informativa: rondas posteriores pueden cambiarlos) y motivo, evidencia, impacto y retorno; el verificador comprueba el estado anterior archivado y los cinco campos.",
   "governance_paths": [
@@ -4135,6 +4136,46 @@
       "reason": "Solo tenía permiso de uso educativo; la sustituye otra de licencia CC BY-SA 3.0 (aprobado por la titular, 22-12-2026).",
       "evidence": "docs/validacion/resultados/2026-12-22_verificacion_portada-fotos-libres.md",
       "impact": "Nada la enlaza ya; el archivo original queda en docs/historial como registro.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "a2b96b33622b3d92be4e970c3ff294bb9afeee356ecd71755af4b3177419c4cc",
+      "previous_snapshot": "docs/historial/PB_GH_11zzz/atlas/index.html.snapshot",
+      "corrected_sha256": "f63fb7bb7e14cd152dd4bdde9cefadfa05243b303e42c8f1a28c16ee7becb07c",
+      "change": "Portada, «01 · Observar»: comparación de H. sapiens y neandertal (CC BY-SA 2.0) en lugar de tres cráneos del Smithsonian; pie, crédito y rasgos que se piden comparar.",
+      "reason": "No se pudo comprobar que la anterior fuera de dominio público; criterio de la titular: lo no verificado se retira.",
+      "evidence": "docs/validacion/resultados/2026-12-22_verificacion_portada-comparacion-craneos.md",
+      "impact": "Misma pregunta; imagen de licencia libre.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/imsmanifest.xml",
+      "import_sha256": "f7b757706b78805c1700039fc88c189000896e4439f98f18cde6070a55c95369",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/imsmanifest.xml.snapshot",
+      "previous_sha256": "c822002c8221e8a3acc84312db0eaa69dc0a7b33cc609945fd3b70be7622faa6",
+      "previous_snapshot": "docs/historial/PB_GH_11zzz/atlas/imsmanifest.xml.snapshot",
+      "corrected_sha256": "40a987090c35b59049ca783f8448514e38e2a82545ba247732b56f99c7c2a393",
+      "change": "Ruta de la fotografía nueva.",
+      "reason": "Sustitución de fotografía (22-12-2026).",
+      "evidence": "docs/validacion/resultados/2026-12-22_verificacion_portada-comparacion-craneos.md",
+      "impact": "El manifiesto coincide con los archivos.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/media/institutional/smithsonian-hominin-crania.webp",
+      "import_sha256": "e8299fae196a543cce4cd22e42ae9448153fbfc6b56f0316c397a87333c28ce8",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/media/institutional/smithsonian-hominin-crania.webp.snapshot",
+      "previous_sha256": "e8299fae196a543cce4cd22e42ae9448153fbfc6b56f0316c397a87333c28ce8",
+      "previous_snapshot": "docs/historial/BASE_4D320EE/atlas/assets/media/institutional/smithsonian-hominin-crania.webp.snapshot",
+      "corrected_sha256": null,
+      "removed": true,
+      "change": "Se retira la fotografía del recurso.",
+      "reason": "No se pudo comprobar su licencia; la sustituye otra CC BY-SA 2.0 (aprobado por la titular, 22-12-2026).",
+      "evidence": "docs/validacion/resultados/2026-12-22_verificacion_portada-comparacion-craneos.md",
+      "impact": "Nada la enlaza ya; el original queda en docs/historial como registro.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]

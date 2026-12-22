@@ -1332,7 +1332,8 @@
       "git_blob_sha1": "2b2609533313114c952cf10ddc60a23ee863d98b",
       "sha256": "e8299fae196a543cce4cd22e42ae9448153fbfc6b56f0316c397a87333c28ce8",
       "retained_paths": [
-        "atlas/assets/media/institutional/smithsonian-hominin-crania.webp"
+        "atlas/assets/media/institutional/smithsonian-hominin-crania.webp",
+        "docs/historial/BASE_4D320EE/atlas/assets/media/institutional/smithsonian-hominin-crania.webp.snapshot"
       ]
     },
     {
