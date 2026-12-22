@@ -534,6 +534,8 @@ CORRECCIONES_DESCRIPCION = {
             "diversidad hominina insular del Pleistoceno tardío en el sudeste asiático",
             "diversidad hominina insular del Pleistoceno superior en el sudeste asiático",
         ),
+        # Détroit et al., 2019 (doi:10.1038/s41586-019-1067-9): siete dientes, cuatro falanges, un metatarsiano y un fémur.
+        ("13 fragmentos óseos (dientes y falanges)", "13 restos (dientes, falanges, un metatarsiano y un fémur)"),
     ],
     # CI-1: A. kadabba se describió en 2001 como subespecie de A. ramidus y se elevó a especie en 2004
     # (Haile-Selassie, Suwa y White, 2004, Science, 303[5663], 1503-1505).

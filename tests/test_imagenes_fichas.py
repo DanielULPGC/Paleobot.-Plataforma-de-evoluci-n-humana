@@ -53,7 +53,7 @@ class ImagenesFichas(unittest.TestCase):
             self.assertTrue(self.d["im"][i]["alt"].startswith("Dibujo de"), i)
         self.assertIn("holotipo", self.d["im"]["heidelbergensis"]["objeto"])
         for i, aviso in {"sapiens": "más reciente que las primeras evidencias", "africanus": "no es el fósil original",
-                         "luzonensis": "no aclara si son los fósiles originales", "erectus_erectus": "reconstrucción"}.items():
+                         "luzonensis": "no aclara si son los fósiles originales", "erectus_erectus": "como una reconstrucción"}.items():
             self.assertIn(aviso, self.d["im"][i]["objeto"], i)
 
     def test_copias_registradas_y_subespecie_fuera_del_atlas(self):

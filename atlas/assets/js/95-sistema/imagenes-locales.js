@@ -35,6 +35,8 @@
   // Fuente: img/taxones/MANIFIESTO.json (objeto, alt, crédito, licencia) y examen visual de cada copia local
   // (T8, 20-11-2026). Las páginas de Wikimedia Commons no pudieron abrirse en esta tanda: no se añade ningún dato que
   // no esté en el manifiesto o a la vista en la fotografía (p. ej., la cartela de erectus).
+  // 22-12-2026: cambian africanus, heidelbergensis, luzon y sapiens (fotografías nuevas, con sus fichas de Commons leídas).
+  // La de africanus es ya la misma obra que citaba la ficha, y su pie se muestra igualmente.
   var PIES = {
     afarensis: { titulo: 'Reconstrucción museística del cráneo de Lucy (Australopithecus afarensis), en vista frontal', nota: 'Fotografía de una reconstrucción del cráneo con la mandíbula; no es el fósil original.' },
     africanus: { titulo: 'Réplica del cráneo Sts 5 («Mrs Ples»), Australopithecus africanus, en el Museo de Historia Natural de Gotemburgo', nota: 'Fotografía de una réplica, según su ficha en Commons, no del fósil original de Sterkfontein (Sudáfrica).' },
@@ -55,7 +57,7 @@
     prometheus: { titulo: 'Molde del esqueleto StW 573 («Little Foot») en una vitrina del American Museum of Natural History', nota: 'Fotografía de un molde, no del fósil original. La atribución a Australopithecus prometheus está debatida.' },
     ramidus: { titulo: 'Cráneo expuesto como Ardipithecus ramidus en el Museo Nacional de Ciencias Naturales (Madrid), en vista frontal', nota: 'En la pieza se distinguen zonas pardas y zonas grises lisas; la ficha de origen no precisa si es original o reproducción.' },
     rhodesiensis: { titulo: 'Réplica del cráneo Kabwe 1 (Broken Hill) expuesta en Mauer, en vista frontal', nota: 'No es el fósil original; las atribuciones taxonómicas del cráneo son objeto de debate.' },
-    sapiens: { titulo: 'Réplica de un cráneo de Homo sapiens de Cromañón (Francia), en el World Museum de Liverpool', nota: 'Fotografía de una réplica; Commons la clasifica como Cro-Magnon 1. Las zonas blancas (frente y dientes) parecen partes reconstruidas. Es mucho más reciente que las primeras evidencias de la especie: no ilustra su origen (véanse en el atlas Jebel Irhoud y Omo I).' },
+    sapiens: { titulo: 'Réplica de un cráneo de Homo sapiens de Cromañón (Francia), en el World Museum de Liverpool', nota: 'Fotografía de una réplica; Commons la clasifica como Cro-Magnon 1. Los dientes blancos parecen reconstruidos; la fuente no explica la zona blanca de la frente. Es mucho más reciente que las primeras evidencias de la especie: no ilustra su origen (véanse en el atlas Jebel Irhoud y Omo I).' },
     sediba: { titulo: 'Molde del cráneo de un individuo juvenil de Australopithecus sediba en el Smithsonian, en vista frontal', nota: 'Fotografía de un molde, no del fósil original.' }
   };
 
@@ -91,14 +93,14 @@
     out.pbCopiaLocal = true;
     out.pbMismaObra = igual;
     out.pbAlt = copia.alt;
-    if (!igual) {
+    if (!igual || PIES[sp.id]) { // también si es la misma obra pero tiene pie propio (Au. africanus, 22-12-2026)
       // PB-GH-11 (T8): el pie describe la imagen que se ve (PIES) y ya no arrastra la nota de la imagen anterior; de
       // esta solo queda, rotulado, su título. Antes: titulo = copia.objeto; nota = 'Copia local de Wikimedia Commons.
       // Imagen remota que citaba antes esta ficha: «…». ' + nota anterior.
       var pie = PIES[sp.id];
       out.tipo = 'imagen de referencia';
       out.titulo = pie ? pie.titulo : copia.objeto;
-      out.nota = (pie ? pie.nota + ' ' : '') + 'Copia local de Wikimedia Commons. Antes, esta ficha citaba la imagen remota «' + media.titulo + '».';
+      out.nota = (pie ? pie.nota + ' ' : '') + 'Copia local de Wikimedia Commons.' + (igual ? '' : ' Antes, esta ficha citaba la imagen remota «' + media.titulo + '».');
       out.pbAlt = out.titulo;
     }
     return out;

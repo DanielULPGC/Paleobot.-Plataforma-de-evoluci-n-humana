@@ -4,7 +4,7 @@
 Fuente de verdad: src/entrada_ligera/image_audit.json (bloque «verified» y, para las subespecies que
 solo tienen ficha en el recorrido, «verified_subspecies»). Solo se descargan las direcciones que
 figuran allí, siempre de Wikimedia Commons, como miniatura de hasta 960 px de ancho (uno de los
-anchos que Wikimedia sirve ya preparados); si el original es más estrecho, de 500 px como máximo. Cada copia queda registrada en img/taxones/MANIFIESTO.json con su huella SHA-256,
+anchos que Wikimedia sirve ya preparados); si el original no supera los 960 px, de 500 px como máximo. Cada copia queda registrada en img/taxones/MANIFIESTO.json con su huella SHA-256,
 tamaño, dimensiones, autoría, licencia y página de origen.
 
 Uso:
@@ -66,7 +66,7 @@ def kind_and_size(data: bytes) -> tuple[str, int, int]:
 def thumb_url(image_url: str) -> str:
     if not image_url.startswith(PREFIX):
         raise ValueError("dirección fuera de Special:FilePath de Wikimedia Commons")
-    # El ancho sale del expediente: 960 px o, si el original es más estrecho, el siguiente ancho que sirve Wikimedia (500).
+    # El ancho sale del expediente: 960 px o, si el original no los supera, el siguiente ancho que sirve Wikimedia (500).
     base, _, consulta = image_url.partition("?")
     ancho = int(urllib.parse.parse_qs(consulta)["width"][0])
     if ancho > WIDTH:

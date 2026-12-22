@@ -4048,11 +4048,24 @@
       "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
       "previous_sha256": "a5ff8c83c3be2148bf4be124da78481b02ec513499998b627386a612a031cf0a",
       "previous_snapshot": "docs/historial/PB_GH_11zzx/ligera/index.html.snapshot",
-      "corrected_sha256": "d3c24ec2cd8254e488501779a35b62bbdb1ca0be14b82ede269241ab1bf5e65b",
+      "corrected_sha256": "9757eb2790cda9fc3fab6e54b4be9d793c5a0c5aea045d9d475d50ef6bf766c3",
       "change": "Regenerada desde src/entrada_ligera: medidas de las copias, cuatro fotografías y nota de 960 px.",
       "reason": "Petición de la titular (22-12-2026).",
       "evidence": "img/taxones/MANIFIESTO.json",
       "impact": "Mismas fichas y mismo catálogo.",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "7b482dc159d7cc02e22cd320c97648d1abf57d667c1f2bc23e50844eb1353581",
+      "previous_snapshot": "docs/historial/PB_GH_11zzx/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "b849c2c7a2649033ead2a310d1abe2ffd8946a0a3c012a0f1a2de9c92ea4763c",
+      "change": "Ficha de H. luzonensis: «13 fragmentos óseos (dientes y falanges)» → «13 restos (dientes, falanges, un metatarsiano y un fémur)».",
+      "reason": "La fotografía nueva muestra también el metatarsiano y el fémur.",
+      "evidence": "Détroit et al., 2019, doi:10.1038/s41586-019-1067-9; docs/validacion/resultados/2026-12-22_verificacion_imagenes-alta-resolucion.md",
+      "impact": "Solo cambia esa frase.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
