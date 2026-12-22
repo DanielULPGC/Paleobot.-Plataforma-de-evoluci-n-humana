@@ -1,6 +1,6 @@
 /* Visor de imágenes (22-12-2026): convierte una <img> en un botón que la abre ampliada, con su pie, en un <dialog>.
    Lo usan el curso DEA (dea/dea.js) y las fichas del recorrido (atlas/recorrido/ficha.html). Sin red ni dependencias.
-   Las copias locales miden 500 px o menos: ampliar no añade detalle, y el visor lo dice y enlaza el original.
+   Las copias locales miden 960 px de ancho o menos; el visor lo dice y enlaza el original.
    Uso: PBVisor.boton(img, { pie, licencia, licenciaUrl, fuente }) devuelve el botón, con la imagen dentro. */
 (function () {
   'use strict';
@@ -16,7 +16,7 @@
     marco = document.createElement('img'); marco.decoding = 'async';
     pieVisor = document.createElement('p'); pieVisor.className = 'pb-visor-pie';
     var nota = document.createElement('p'); nota.className = 'pb-visor-nota';
-    nota.appendChild(document.createTextNode('Copia local, de 500 px de ancho como máximo. '));
+    nota.appendChild(document.createTextNode('Copia local, de 960 px de ancho como máximo. '));
     enlace = document.createElement('a'); enlace.target = '_blank'; enlace.rel = 'noopener noreferrer';
     enlace.textContent = 'Ver el original en Wikimedia Commons (se abre en otra pestaña)';
     nota.appendChild(enlace);

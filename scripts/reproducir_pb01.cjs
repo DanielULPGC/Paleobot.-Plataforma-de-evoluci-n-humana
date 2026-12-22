@@ -37,10 +37,12 @@ const context=vm.createContext({window,document,HTMLImageElement:FakeImg,
 vm.runInContext(code,context,{timeout:1000,filename:path.basename(file)});
 window.PaleoBotV81MapAndSpeciesMediaRepair.repairSpeciesImages();
 const replaced=images.slice(0,-1).filter(i=>i.src.startsWith('data:image/svg')).map(i=>i.id).sort();
-assert.deepEqual(replaced,['boisei','proconsul','soloensis']);
+// 22-12-2026: la fotografía nueva de Au. africanus (réplica de Sts 5, Gotemburgo) está en la lista GENERIC_FALLBACK_RE del
+// módulo; son cuatro los casos. En el atlas publicado no se nota: las copias locales no coinciden con esa lista.
+assert.deepEqual(replaced,['africanus','boisei','proconsul','soloensis']);
 assert.equal(images.slice(0,-1).length,47);
 const preserved=images.slice(0,-1).filter(i=>i.src===audit.verified[i.id].image_url).length;
-assert.equal(preserved,44);assert.equal(map.src,audit.verified.proconsul.image_url);
+assert.equal(preserved,43);assert.equal(map.src,audit.verified.proconsul.image_url);
 const result={executed_at:new Date().toISOString(),scope:'MODULE_066_SYNTHETIC_DOM_ONLY',
  source:file,source_sha256:hash,known_defect_reproduced:true,affected_ids:replaced,
  documented_resources:47,urls_preserved:preserved,map_control_preserved:true,

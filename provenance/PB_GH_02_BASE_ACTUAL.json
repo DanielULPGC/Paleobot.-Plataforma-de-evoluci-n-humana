@@ -4379,7 +4379,8 @@
       "git_blob_sha1": "6c8317f89346b3faa5e0c5f0938cb477f11afb53",
       "sha256": "9a52ba3933eac1253d4be942de6771226295e48998f3691da9fdd455997cecd8",
       "retained_paths": [
-        "scripts/reproducir_pb01.cjs"
+        "scripts/reproducir_pb01.cjs",
+        "docs/historial/PB_GH_11zzx/scripts/reproducir_pb01.cjs.snapshot"
       ]
     },
     {

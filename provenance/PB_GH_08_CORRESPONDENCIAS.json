@@ -236,6 +236,11 @@
       "regla": "correspondencia explícita",
       "nombre": "Linaje denisovano"
     },
+    "erectus_erectus": {
+      "clave": "erectus_erectus",
+      "regla": "mismo identificador",
+      "nombre": "Homo erectus erectus"
+    },
     "erectus_pekinensis": {
       "clave": "erectus",
       "regla": "correspondencia explícita",
@@ -259,10 +264,6 @@
     {
       "id": "gautengensis",
       "nombre": "Homo gautengensis"
-    },
-    {
-      "id": "erectus_erectus",
-      "nombre": "Homo erectus erectus"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "status": "PARTIAL_VERIFIED_47_OF_50",
-  "basis": "Se contrastaron visualmente las tres incorporaciones nuevas con sus fichas de Wikimedia Commons y, para Xujiayao, con la licencia CC BY 4.0 del artículo de Ao et al. (2017); consulta del 2026-09-24. Son una ilustración de restos atribuidos a Au. deyiremeda, un mapa aproximado de un hallazgo de Au. bahrelghazali y una figura científica anterior a la propuesta taxonómica Homo juluensis. Los 47 recursos visuales no equivalen a 47 fotografías de fósiles. Persisten tres casos sin imagen apta. Las identificaciones no sustituyen un examen científico independiente. La prueba de los tres recursos nuevos en Moodle está pendiente.",
+  "basis": "Se contrastaron visualmente las tres incorporaciones nuevas con sus fichas de Wikimedia Commons y, para Xujiayao, con la licencia CC BY 4.0 del artículo de Ao et al. (2017); consulta del 2026-09-24. Son una ilustración de restos atribuidos a Au. deyiremeda, un mapa aproximado de un hallazgo de Au. bahrelghazali y una figura científica anterior a la propuesta taxonómica Homo juluensis. Los 47 recursos visuales no equivalen a 47 fotografías de fósiles. Persisten tres casos sin imagen apta. Las identificaciones no sustituyen un examen científico independiente. La prueba de los tres recursos nuevos en Moodle está pendiente. El 22-12-2026 se cambiaron las fotografías de H. sapiens, H. heidelbergensis, Au. africanus y H. luzonensis, se añadió la de Sangiran 17 (H. erectus erectus, bloque «verified_subspecies») y las copias pasaron de 500 a 960 px de ancho, salvo diez cuyo original no supera los 960 px, que conservan la copia anterior.",
   "pending": {
     "anoiapithecus": {
       "reason": "La ilustración propuesta en el catálogo solo nombra el taxón y no identifica qué ejemplar representa ni qué reconstrucción emplea; no se presenta como imagen documental de IPS 43000.",
@@ -37,7 +37,7 @@
   },
   "verified": {
     "proconsul": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proconsul_heseloni_Tubingen.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proconsul_heseloni_Tubingen.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Proconsul_heseloni_Tubingen.jpg",
       "object": "Pieza expuesta como Proconsul heseloni (hoy Ekembo heseloni) en la colección paleontológica de Tubinga: género próximo a Proconsul, no Proconsul en sentido estricto",
       "alt": "Pieza expuesta en un museo de Tubinga como Proconsul heseloni, hoy Ekembo heseloni; la ficha de origen no aclara si es un original o una réplica",
@@ -57,7 +57,7 @@
       "changes": "Sin modificaciones locales"
     },
     "afarensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_afarensis_reconstruction.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_afarensis_reconstruction.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_afarensis_reconstruction.JPG",
       "object": "Reconstrucción del cráneo de Lucy, no fósil original",
       "alt": "Reconstrucción museística del cráneo de Lucy, Australopithecus afarensis",
@@ -87,7 +87,7 @@
       "changes": "Sin modificaciones locales; archivo de Commons digitalizado y mejorado"
     },
     "pierolapithecus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierolapithecus_catalaunicus_%28Kopie%29.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierolapithecus_catalaunicus_%28Kopie%29.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Pierolapithecus_catalaunicus_%28Kopie%29.jpg",
       "object": "Réplica de Pierolapithecus catalaunicus en el museo de Sabadell, no fósil original",
       "alt": "Réplica museística de Pierolapithecus catalaunicus fotografiada en Sabadell",
@@ -97,7 +97,7 @@
       "changes": "Sin modificaciones locales"
     },
     "jebel_irhoud": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel_Irhoud-1_NMNH.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jebel_Irhoud-1_NMNH.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg",
       "object": "Molde del cráneo Jebel Irhoud 1 expuesto en el Smithsonian, no fósil original",
       "alt": "Molde museístico del cráneo Jebel Irhoud 1",
@@ -107,7 +107,7 @@
       "changes": "Sin modificaciones locales"
     },
     "denisova": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denisova_Phalanx_distalis.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denisova_Phalanx_distalis.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg",
       "object": "Réplica de una falange denisovana hallada en 2008, no fósil original",
       "alt": "Réplica museística de una falange denisovana expuesta en Bruselas",
@@ -117,7 +117,7 @@
       "changes": "Sin modificaciones locales"
     },
     "nakalipithecus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nakalipithecus_mandible.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nakalipithecus_mandible.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Nakalipithecus_mandible.jpg",
       "object": "Dibujo de dos vistas del holotipo de Nakalipithecus, basado en una publicación; no fotografía del fósil",
       "alt": "Dibujo en dos vistas de la mandíbula atribuida a Nakalipithecus nakayamai",
@@ -127,7 +127,7 @@
       "changes": "Sin modificaciones locales"
     },
     "graecopithecus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Graecopithecus_%28from_PLoS_ONE%29.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Graecopithecus_%28from_PLoS_ONE%29.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Graecopithecus_%28from_PLoS_ONE%29.jpg",
       "object": "Figura publicada de la mandíbula holotipo y un premolar de Graecopithecus freybergi",
       "alt": "Figura científica con mandíbula y premolar atribuidos a Graecopithecus freybergi",
@@ -137,7 +137,7 @@
       "changes": "Sin modificaciones locales; figura procedente del artículo enlazado en Commons"
     },
     "sahel": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg",
       "object": "Molde del cráneo TM 266-01-060-1 de Sahelanthropus, no fósil original",
       "alt": "Vista lateral de un molde del cráneo Toumaï atribuido a Sahelanthropus tchadensis",
@@ -167,7 +167,7 @@
       "changes": "Sin modificaciones locales"
     },
     "sediba": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_sediba_juvenile_male_skull_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_sediba_juvenile_male_skull_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_sediba_juvenile_male_skull_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg",
       "object": "Molde del cráneo de un individuo juvenil de Australopithecus sediba en el Smithsonian, no fósil original",
       "alt": "Molde museístico del cráneo juvenil atribuido a Australopithecus sediba",
@@ -177,7 +177,7 @@
       "changes": "Sin modificaciones locales"
     },
     "aethiopicus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paraustralopithecus_aethiopicus.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paraustralopithecus_aethiopicus.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Paraustralopithecus_aethiopicus.JPG",
       "object": "Cráneo expuesto como Paranthropus aethiopicus en Múnich; la fuente indica que probablemente es un molde",
       "alt": "Pieza craneal museística atribuida a Paranthropus aethiopicus, probablemente un molde",
@@ -187,7 +187,7 @@
       "changes": "Sin modificaciones locales"
     },
     "robustus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paranthropus_robustus_skull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paranthropus_robustus_skull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Paranthropus_robustus_skull.jpg",
       "object": "Cráneo exhibido como Paranthropus robustus en Augsburg; la fuente no aclara si es original o copia",
       "alt": "Cráneo museístico atribuido a Paranthropus robustus",
@@ -197,7 +197,7 @@
       "changes": "Sin modificaciones locales"
     },
     "rudolfensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_rudolfensis.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_rudolfensis.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_rudolfensis.jpg",
       "object": "Reconstrucción del cráneo KNM-ER 1470 expuesta en San Diego, no fósil original",
       "alt": "Reconstrucción museística del cráneo KNM-ER 1470 atribuido a Homo rudolfensis",
@@ -207,7 +207,7 @@
       "changes": "Sin modificaciones locales"
     },
     "ergaster": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_ergaster_skull_-_Naturmuseum_Senckenberg_-_DSC02098.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_ergaster_skull_-_Naturmuseum_Senckenberg_-_DSC02098.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_ergaster_skull_-_Naturmuseum_Senckenberg_-_DSC02098.JPG",
       "object": "Pieza craneal expuesta como Homo ergaster en el Senckenberg; la ficha de origen no aclara si es original o copia",
       "alt": "Pieza craneal museística rotulada Homo ergaster en el Senckenberg",
@@ -217,7 +217,7 @@
       "changes": "Sin modificaciones locales"
     },
     "georgicus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_georgicus-MGL_95212-P5030043-white.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_georgicus-MGL_95212-P5030043-white.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_georgicus-MGL_95212-P5030043-white.jpg",
       "object": "Molde de MGL 95212, Dmanisi. «Homo georgicus» es la etiqueta del catálogo; su delimitación taxonómica está discutida",
       "alt": "Molde del cráneo MGL 95212 procedente de Dmanisi",
@@ -227,7 +227,7 @@
       "changes": "Sin modificaciones locales"
     },
     "antecessor": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_antecessor_reconstruccion.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_antecessor_reconstruccion.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_antecessor_reconstruccion.jpg",
       "object": "Reconstrucción del cráneo de Homo antecessor en el Museo de Arqueología de Cataluña, no fósil original",
       "alt": "Reconstrucción museística del cráneo atribuido a Homo antecessor",
@@ -237,17 +237,17 @@
       "changes": "Sin modificaciones locales"
     },
     "heidelbergensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_heidelbergensis-Cranium_-5.jpg?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Homo_heidelbergensis-Cranium_-5.jpg",
-      "object": "Cráneo 5 de la Sima de los Huesos (Atapuerca). Se atribuyó a Homo heidelbergensis, pero el ADN nuclear de otros restos de la Sima los acerca a los neandertales (Meyer et al., 2016, doi:10.1038/nature17405; véase esa ficha). No es la mandíbula de Mauer, holotipo de la especie. No se ha comprobado si la pieza es el fósil original o una réplica",
-      "alt": "Cráneo 5 de la Sima de los Huesos, yacimiento de Atapuerca",
-      "credit": "Fotografía de José-Manuel Benito Álvarez",
-      "license": "CC BY-SA 2.5",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandibel_from_Mauer.JPG?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mandibel_from_Mauer.JPG",
+      "object": "Mandíbula de Mauer (Alemania), holotipo de Homo heidelbergensis; la ficha de Commons indica que es el fósil original",
+      "alt": "Mandíbula de Mauer, robusta, sin mentón y con dientes conservados",
+      "credit": "Fotografía de Gerbil",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "changes": "Sin modificaciones locales"
     },
     "daliensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dali_Man_Skull%2C_Replica.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dali_Man_Skull%2C_Replica.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Dali_Man_Skull%2C_Replica.jpg",
       "object": "Réplica del cráneo de Dali expuesta en Xi'an; no fósil original",
       "alt": "Réplica museística del cráneo de Dali",
@@ -257,7 +257,7 @@
       "changes": "Sin modificaciones locales"
     },
     "soloensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngandong_14._Homo_erectus.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngandong_14._Homo_erectus.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Ngandong_14._Homo_erectus.jpg",
       "object": "Ngandong 14, exhibido en el Smithsonian; la fuente no confirma si la pieza expuesta es el fósil original o una copia",
       "alt": "Pieza craneal Ngandong 14 exhibida en un museo",
@@ -267,7 +267,7 @@
       "changes": "Sin modificaciones locales"
     },
     "penghu": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fossil_of_Mandible_of_Penghu_1.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fossil_of_Mandible_of_Penghu_1.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Fossil_of_Mandible_of_Penghu_1.JPG",
       "object": "Mandíbula identificada como Penghu 1 en la fuente; no se documenta si la pieza fotografiada es original o réplica",
       "alt": "Mandíbula identificada en la fuente como Penghu 1",
@@ -277,7 +277,7 @@
       "changes": "Sin modificaciones locales"
     },
     "flores": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG",
       "object": "Pieza craneal expuesta como Homo floresiensis en Senckenberg; la ficha de origen no aclara si es original o copia",
       "alt": "Pieza craneal museística rotulada Homo floresiensis en el Senckenberg",
@@ -297,7 +297,7 @@
       "changes": "Sin modificaciones locales; Commons indica recorte y modificación respecto de la figura 1A original"
     },
     "ramidus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardipithecus_ramidus.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardipithecus_ramidus.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Ardipithecus_ramidus.jpg",
       "object": "Cráneo expuesto como Ardipithecus ramidus en el Museo Nacional de Ciencias Naturales de Madrid; la ficha de origen no precisa si es original o reproducción",
       "alt": "Cráneo museístico identificado como Ardipithecus ramidus",
@@ -307,7 +307,7 @@
       "changes": "Sin modificaciones locales"
     },
     "anamensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_anamensis_bone_%28University_of_Zurich%29.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_anamensis_bone_%28University_of_Zurich%29.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_anamensis_bone_%28University_of_Zurich%29.JPG",
       "object": "Extremo distal del húmero derecho KNM-KP 271 de Australopithecus anamensis, procedente de Kanapoi; la fotografía no muestra el cráneo MRD",
       "alt": "Húmero distal KNM-KP 271 atribuido a Australopithecus anamensis en el museo de Zúrich",
@@ -317,17 +317,17 @@
       "changes": "Sin modificaciones locales"
     },
     "africanus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_africanus._Museo_de_Prehistoria_de_Valencia.jpg?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_africanus._Museo_de_Prehistoria_de_Valencia.jpg",
-      "object": "Réplica de Sts 5 («Mrs Ples») en el Museo de Prehistoria de Valencia, no fósil original",
-      "alt": "Réplica museística del cráneo Sts 5 atribuido a Australopithecus africanus",
-      "credit": "Fotografía de Dorieo",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_africanus_%28Sts_5_cast%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8945.jpg?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_africanus_%28Sts_5_cast%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8945.jpg",
+      "object": "Réplica del cráneo Sts 5 («Mrs Ples»), de Sterkfontein (Sudáfrica), atribuido a Australopithecus africanus, en el Museo de Historia Natural de Gotemburgo; no es el fósil original",
+      "alt": "Réplica del cráneo Sts 5 de Australopithecus africanus, de perfil, con la cara proyectada hacia delante y sin dientes",
+      "credit": "Fotografía de Gunnar Creutz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Sin modificaciones locales"
     },
     "garhi": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_garhi-_white_background.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Australopithecus_garhi-_white_background.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Australopithecus_garhi-_white_background.jpg",
       "object": "Pieza identificada como Australopithecus garhi en la colección del Museo Nacional de Etiopía; la ficha no confirma si es original o copia",
       "alt": "Pieza museística identificada como Australopithecus garhi",
@@ -337,7 +337,7 @@
       "changes": "Sin modificaciones locales"
     },
     "boisei": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paranthropus_boisei_skull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paranthropus_boisei_skull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Paranthropus_boisei_skull.jpg",
       "object": "Reproducción museística de restos craneales atribuidos a Paranthropus boisei en San Diego, no fósiles originales",
       "alt": "Reproducción del cráneo atribuido a Paranthropus boisei",
@@ -347,7 +347,7 @@
       "changes": "Sin modificaciones locales"
     },
     "habilis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_habilis_skull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_habilis_skull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_habilis_skull.jpg",
       "object": "Cráneo exhibido como Homo habilis en Augsburg; la fuente no aclara si la pieza es original o copia",
       "alt": "Cráneo museístico rotulado Homo habilis",
@@ -357,7 +357,7 @@
       "changes": "Sin modificaciones locales"
     },
     "erectus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_erectus_Peking_man_skull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_erectus_Peking_man_skull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_erectus_Peking_man_skull.jpg",
       "object": "Vaciado de una bóveda craneal procedente de China, rotulado «Homo erectus Pekingmänniska» (Hombre de Pekín). La cartela visible, en sueco, lo describe como «Avgjutning skalltak» (vaciado de la bóveda craneal): no es el fósil original. La edad que da la cartela no es la que recoge el atlas",
       "alt": "Vaciado de una bóveda craneal rotulado Homo erectus, Hombre de Pekín, sobre un soporte y con su cartela",
@@ -377,7 +377,7 @@
       "changes": "Sin modificaciones locales"
     },
     "rhodesiensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_Hill_Skull_%28Replica01%29.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_Hill_Skull_%28Replica01%29.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Broken_Hill_Skull_%28Replica01%29.jpg",
       "object": "Réplica de Kabwe 1 (Broken Hill) expuesta en Mauer, no fósil original; las atribuciones taxonómicas del cráneo son objeto de debate",
       "alt": "Réplica museística del cráneo Kabwe 1 procedente de Broken Hill",
@@ -387,7 +387,7 @@
       "changes": "Sin modificaciones locales"
     },
     "naledi": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HomoNalediSkull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HomoNalediSkull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:HomoNalediSkull.jpg",
       "object": "Reconstrucción craneal de Homo naledi realizada a partir de moldes de dos individuos; no es un cráneo fósil completo de un solo individuo",
       "alt": "Reconstrucción del cráneo de Homo naledi compuesta con moldes de dos especímenes",
@@ -397,7 +397,7 @@
       "changes": "Sin modificaciones locales"
     },
     "neander": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_neanderthalensis_skull.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_neanderthalensis_skull.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_neanderthalensis_skull.jpg",
       "object": "Cráneo exhibido como Homo neanderthalensis en Augsburg; la fuente no aclara si la pieza es original o copia",
       "alt": "Pieza craneal museística rotulada Homo neanderthalensis",
@@ -407,17 +407,17 @@
       "changes": "Sin modificaciones locales"
     },
     "luzon": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_luzonensis_metatarsal.jpg?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Homo_luzonensis_metatarsal.jpg",
-      "object": "Imagen identificada en Commons como el tercer metatarsiano CCH1 hallado en Callao; el archivo no aclara si la pieza mostrada es el fósil original o una copia",
-      "alt": "Tercer metatarsiano CCH1 atribuido a Homo luzonensis",
-      "credit": "Imagen de Luzonensis",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_luzonensis_fossils_at_the_National_Museum_of_Anthropology%2C_Manila%2C_Philippines_%283%29.jpg?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Homo_luzonensis_fossils_at_the_National_Museum_of_Anthropology%2C_Manila%2C_Philippines_%283%29.jpg",
+      "object": "Dientes y huesos atribuidos a Homo luzonensis (siete dientes y seis huesos, según Commons), expuestos en el Museo Nacional de Antropología de Manila; la ficha no aclara si son los fósiles originales o réplicas",
+      "alt": "Dientes, falanges, un metatarsiano y una diáfisis de fémur en dos trozos, atribuidos a Homo luzonensis, sobre fondo negro",
+      "credit": "Fotografía de Petal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Sin modificaciones locales"
     },
     "prometheus": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Foot_cast.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Little_Foot_cast.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Little_Foot_cast.jpg",
       "object": "Molde del esqueleto StW 573 («Little Foot») en el American Museum of Natural History; la atribución a Australopithecus prometheus está debatida, no es el fósil original",
       "alt": "Molde museístico del esqueleto StW 573 conocido como Little Foot",
@@ -427,7 +427,7 @@
       "changes": "Sin modificaciones locales"
     },
     "bodoensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodo_NMNH.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodo_NMNH.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Bodo_NMNH.jpg",
       "object": "Molde del cráneo de Bodo en el Smithsonian, rotulado Homo heidelbergensis en la fuente; Homo bodoensis es una propuesta taxonómica discutida, no una identificación validada por la fotografía",
       "alt": "Molde museístico del cráneo de Bodo fotografiado en el Smithsonian",
@@ -447,7 +447,7 @@
       "changes": "Sin modificaciones locales"
     },
     "omo_i": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Omo_Kibish_-_MCN_4152_%28cropped%29.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Omo_Kibish_-_MCN_4152_%28cropped%29.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Omo_Kibish_-_MCN_4152_%28cropped%29.jpg",
       "object": "Réplica de un cráneo de Kibish en Dakar, clasificada como Omo I en Commons; no se ha fotografiado el fósil original ni verificado independientemente la identificación de la réplica",
       "alt": "Réplica de un cráneo de Kibish en el Museo de las Civilizaciones Negras, clasificada como Omo I",
@@ -457,7 +457,7 @@
       "changes": "Sin modificaciones locales; Commons publica un recorte de la fotografía original"
     },
     "idaltu": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_Sapiens_Idaltu.JPG?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_Sapiens_Idaltu.JPG?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Homo_Sapiens_Idaltu.JPG",
       "object": "Pieza craneal de Herto expuesta en el Museo Nacional de Adís Abeba; Commons la identifica como Homo sapiens idaltu y no aclara si es el fósil original o una reproducción",
       "alt": "Pieza craneal de Herto identificada como Homo sapiens idaltu en el Museo Nacional de Adís Abeba",
@@ -467,13 +467,13 @@
       "changes": "Sin modificaciones locales"
     },
     "sapiens": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cr%C3%A1neo_de_homo_sapiens_procedente_de_Sonseca_%28Laborcillas%2C_Granada%29._Calcol%C3%ADtico_-_M.A.N.jpg?width=500",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A1neo_de_homo_sapiens_procedente_de_Sonseca_%28Laborcillas%2C_Granada%29._Calcol%C3%ADtico_-_M.A.N.jpg",
-      "object": "Cráneo de Homo sapiens procedente de Sonseca, Granada, expuesto en el Museo Arqueológico Nacional; es del Calcolítico y mucho más reciente que las evidencias tempranas de la especie",
-      "alt": "Cráneo calcolítico de Homo sapiens procedente de Sonseca, Granada",
-      "credit": "Fotografía de Dorieo",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_sapiens_sapiens_%28Cro-Magnon_Man%29%2C_World_Museum_Liverpool_%281%29.JPG?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_sapiens_%28Cro-Magnon_Man%29%2C_World_Museum_Liverpool_%281%29.JPG",
+      "object": "Réplica de un cráneo de Homo sapiens de Cromañón (Francia), en el World Museum de Liverpool; Commons la clasifica como Cro-Magnon 1. Los dientes blancos parecen reconstruidos; la fuente no explica la zona blanca de la frente. Es mucho más reciente que las primeras evidencias de la especie, que son africanas (véanse Jebel Irhoud y Omo I)",
+      "alt": "Réplica del cráneo y la mandíbula de un Homo sapiens de Cromañón, con la frente y los dientes en blanco",
+      "credit": "Fotografía de Rept0n1x",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "changes": "Sin modificaciones locales"
     },
     "deyiremeda": {
@@ -497,7 +497,7 @@
       "changes": "Sin modificaciones locales"
     },
     "juluensis": {
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xujiayao_hominin.jpg?width=500",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xujiayao_hominin.jpg?width=960",
       "source_page": "https://commons.wikimedia.org/wiki/File:Xujiayao_hominin.jpg",
       "upstream_page": "https://doi.org/10.1016/j.jhevol.2017.01.014",
       "object": "Lámina de restos humanos de Xujiayao (maxilar, dientes, fragmentos craneales y mandíbula) publicada en 2017; anterior a la propuesta de Homo juluensis y no demuestra la validez de ese nombre ni la cronología revisada de la ficha",
@@ -506,6 +506,18 @@
       "license": "CC BY 4.0 (publicación de origen)",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Sin modificaciones locales; Commons indica CC BY-SA 4.0 para el archivo y enlaza al artículo original, publicado con CC BY 4.0"
+    }
+  },
+  "verified_subspecies": {
+    "erectus_erectus": {
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homo_erectus_Sangiran_17_IMG_5641_BMNH.jpg?width=960",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Homo_erectus_Sangiran_17_IMG_5641_BMNH.jpg",
+      "object": "Cráneo Sangiran 17 (Java), en el Museo de Historia Natural de Pekín; Commons lo describe como una reconstrucción",
+      "alt": "Reconstrucción del cráneo Sangiran 17 de Homo erectus, con cara y gruesos arcos sobre las órbitas",
+      "credit": "Fotografía de Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Sin modificaciones locales"
     }
   }
 }

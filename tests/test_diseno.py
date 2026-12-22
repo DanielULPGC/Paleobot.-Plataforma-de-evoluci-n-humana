@@ -101,7 +101,7 @@ class DisenoPBGH10(unittest.TestCase):
         self.assertFalse(self.result(LIGERA))
 
     def test_rechaza_imagen_sin_licencia_en_la_ligera(self):
-        self.editar('ligera/index.html','<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Sin modificaciones locales. Copia guardada en este sitio: miniatura de hasta 500 px de ancho servida por Wikimedia Commons; sin otros cambios.</figcaption></figure><p>Proconsul','Sin modificaciones locales.</figcaption></figure><p>Proconsul')
+        self.editar('ligera/index.html','<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Sin modificaciones locales. Copia guardada en este sitio: miniatura de hasta 960 px de ancho servida por Wikimedia Commons; sin otros cambios.</figcaption></figure><p>Proconsul','Sin modificaciones locales.</figcaption></figure><p>Proconsul')
         self.assertFalse(self.result(LIGERA))
 
     def test_rechaza_portada_sin_acceso_dea(self):
