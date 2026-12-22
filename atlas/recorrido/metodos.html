@@ -78,6 +78,8 @@ a{color:var(--acento)}
 </style>
 <link rel="stylesheet" href="integracion.css">
 <link rel="stylesheet" href="figuras.css">
+<link rel="stylesheet" href="../../assets/visor-imagen.css">
+<link rel="stylesheet" href="../../assets/herramientas-huellas.css">
 </head>
 <body>
 <a class="salto" href="#metodos">Saltar a los métodos</a>
@@ -110,6 +112,8 @@ a{color:var(--acento)}
 
 <script src="guia.js"></script>
   <section id="metodos" aria-label="Métodos inferenciales"></section>
+
+  <section id="herramientas-huellas" aria-label="Herramientas y huellas"></section>
 
   <div class="cierre">
     Cada método ilumina una faceta distinta del pasado. Puede ver cómo operan sobre las especies concretas en la <a href="cronologia.html">línea del tiempo</a>, el <a href="parentesco.html">árbol de parentesco</a> y el <a href="territorio.html">mapa de territorio</a>, o consultar las <a href="ficha.html">fichas de especie</a>.
@@ -152,6 +156,9 @@ a{color:var(--acento)}
   });
 })();
 </script>
+<script src="../../assets/visor-imagen.js"></script>
+<script src="../../assets/herramientas-huellas.js"></script>
+<script>PBHerramientas.pintar(document.getElementById('herramientas-huellas'), '../../');</script>
 <script src="figuras.js"></script>
 <script src="../../dea/glosario.js"></script>
 <script src="glosario-contextual.js"></script>

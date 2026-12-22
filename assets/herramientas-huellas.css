@@ -1,0 +1,28 @@
+/* Herramientas y huellas (assets/herramientas-huellas.js). Solo tokens de paleobot-base.css. */
+.pb-piezas { margin-top: var(--e-7); }
+.pb-piezas > h2 { font-family: var(--f-titulo); font-size: var(--t-xl); margin: 0 0 var(--e-2); }
+.pb-piezas-intro { max-width: 68ch; margin: 0 0 var(--e-5); color: var(--tinta-2); }
+.pb-piezas-lista { display: grid; gap: var(--e-4); }
+.pb-pieza { display: grid; gap: var(--e-4); padding: var(--e-5); border: 1px solid var(--borde); border-radius: var(--r-contenedor); background: var(--superficie); color: var(--tinta); }
+.pb-pieza-figura { margin: 0; min-width: 0; }
+.pb-pieza-figura img { display: block; width: auto; max-width: 100%; height: auto; max-height: 20rem; margin: 0 auto; border-radius: var(--r-control); }
+.pb-pieza-figura figcaption { margin-top: var(--e-2); font-size: var(--t-xs); color: var(--tinta-2); overflow-wrap: anywhere; }
+.pb-pieza-texto { min-width: 0; }
+.pb-pieza h3 { font-family: var(--f-titulo); font-size: var(--t-l); margin: 0 0 var(--e-1); }
+.pb-pieza-dato { margin: 0 0 var(--e-3); font-weight: 600; color: var(--tinta-2); }
+.pb-pieza dl { margin: 0; }
+.pb-pieza dt { font-weight: 700; margin-top: var(--e-3); color: var(--tinta); }
+.pb-pieza dd { margin: 0; }
+.pb-pieza-fuentes { margin-top: var(--e-4); font-size: var(--t-xs); color: var(--tinta-2); }
+.pb-pieza-fuentes summary { display: flex; align-items: center; gap: var(--e-2); width: fit-content; min-height: 2.75rem; list-style: none; cursor: pointer; font-weight: 600; color: var(--acento); }
+.pb-pieza-fuentes summary::-webkit-details-marker { display: none; }
+.pb-pieza-fuentes summary::before { content: ""; width: .5rem; height: .5rem; border-right: 2px solid var(--acento); border-bottom: 2px solid var(--acento); transform: rotate(-45deg); }
+.pb-pieza-fuentes[open] summary::before { transform: rotate(45deg); }
+.pb-pieza-fuentes summary:focus-visible { outline: var(--foco-ancho) solid var(--foco); outline-offset: 2px; }
+.pb-pieza-fuentes ul { margin: 0; padding-left: var(--e-5); }
+.pb-pieza-fuentes li { margin-bottom: var(--e-2); overflow-wrap: anywhere; }
+.pb-pieza a { color: var(--acento); }
+.pb-pieza-aviso { margin: 0; padding: var(--e-4); background: var(--hundido); border-radius: var(--r-control); font-size: var(--t-s); }
+.pb-piezas-idea { max-width: 68ch; margin: var(--e-4) 0 0; }
+@media (min-width: 48rem) { .pb-pieza { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); align-items: start; } }
+@media print { .pb-pieza { break-inside: avoid; } }

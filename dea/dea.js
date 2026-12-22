@@ -1140,6 +1140,7 @@
   ['comparar-a', 'comparar-b'].forEach(function (id) { document.getElementById(id).addEventListener('change', pintarComparar); });
   pintarComparar();
   pintarMetodos();
+  if (window.PBHerramientas) window.PBHerramientas.pintar(document.getElementById('herramientas-huellas'), '../'); // 22-12-2026
   pintarClima();
   document.getElementById('buscar-termino').addEventListener('input', pintarGlosario);
   pintarGlosario();
