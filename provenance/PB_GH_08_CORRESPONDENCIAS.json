@@ -236,6 +236,11 @@
       "regla": "correspondencia explícita",
       "nombre": "Linaje denisovano"
     },
+    "erectus_pekinensis": {
+      "clave": "erectus",
+      "regla": "correspondencia explícita",
+      "nombre": "Homo erectus pekinensis"
+    },
     "erectus_soloensis": {
       "clave": "soloensis",
       "regla": "correspondencia explícita",
@@ -258,10 +263,6 @@
     {
       "id": "erectus_erectus",
       "nombre": "Homo erectus erectus"
-    },
-    {
-      "id": "erectus_pekinensis",
-      "nombre": "Homo erectus pekinensis"
     }
   ]
 }

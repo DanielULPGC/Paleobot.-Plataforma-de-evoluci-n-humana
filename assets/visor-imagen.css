@@ -1,0 +1,16 @@
+/* Visor de imágenes (assets/visor-imagen.js). Solo tokens de paleobot-base.css, que cada superficie redefine. */
+.pb-ampliar { position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: zoom-in; border-radius: var(--r-control); }
+.pb-ampliar:focus-visible { outline: var(--foco-ancho) solid var(--foco); outline-offset: 2px; }
+.pb-ampliar-rotulo { position: absolute; right: var(--e-2); bottom: var(--e-2); padding: var(--e-1) var(--e-3); border-radius: var(--r-pildora); background: var(--superficie); color: var(--tinta); border: 1px solid var(--borde-control); font-size: var(--t-xs); font-weight: 600; }
+.cuerpo-ficha > .figura .pb-ampliar { width: 100%; } /* DEA: reserva el hueco de la imagen antes de cargar */
+.figura.miniatura .pb-ampliar { margin: 0; } /* Comparar: el rótulo va debajo, no sobre la miniatura */
+.figura.miniatura .pb-ampliar-rotulo { position: static; display: block; width: fit-content; margin-top: var(--e-1); }
+.pb-visor { width: min(60rem, 94vw); max-height: 94vh; margin: auto; padding: var(--e-5); overflow: auto; border: 1px solid var(--borde-control); border-radius: var(--r-control); background: var(--superficie); color: var(--tinta); }
+.pb-visor::backdrop { background: rgba(0, 0, 0, .75); }
+.pb-visor img { display: block; width: 100%; height: auto; max-height: 68vh; margin: var(--e-3) auto; object-fit: contain; }
+.pb-visor-cerrar { display: block; margin-left: auto; min-height: 2.75rem; padding: var(--e-2) var(--e-4); border: 1px solid var(--borde-control); border-radius: var(--r-control); background: var(--superficie); color: var(--tinta); font: inherit; font-weight: 600; cursor: pointer; }
+.pb-visor-cerrar:focus-visible { outline: var(--foco-ancho) solid var(--foco); outline-offset: 2px; }
+.pb-visor-pie { margin: 0 0 var(--e-2); }
+.pb-visor-nota { margin: 0; font-size: var(--t-xs); color: var(--tinta-2); }
+.pb-visor a { color: var(--acento); }
+@media print { .pb-ampliar-rotulo { display: none; } }

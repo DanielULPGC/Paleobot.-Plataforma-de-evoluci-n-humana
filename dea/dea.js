@@ -123,7 +123,7 @@
   // Escape para salir de ella: al salir de la pantalla completa se sale también de la proyección.
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape' || !ajustes.proyeccion || e.defaultPrevented) return;
-    if (document.querySelector('.ajustes.abierto, .panel-secciones.abierto')) return;
+    if (document.querySelector('.ajustes.abierto, .panel-secciones.abierto, dialog[open]')) return;
     alternarProyeccion(false); focoTrasProyeccion();
   });
   // Al salir, el foco vuelve a «Proyectar» o, si ese botón vuelve al menú plegado (teléfono), a «Ajustes».
@@ -756,16 +756,18 @@
     if (!im) return null;
     var img = el('img', { src: im.src, width: String(im.w), height: String(im.h), alt: im.alt, loading: 'lazy', decoding: 'async' });
     var pie = el('figcaption', null, [im.objeto + '. ']);
+    // 22-12-2026 · La imagen se amplía al pulsarla (assets/visor-imagen.js); las compactas, no.
+    var vista = (!compacta && window.PBVisor) ? window.PBVisor.boton(img, { pie: im.objeto + '. ' + im.credito + '. ', licencia: im.licencia, licenciaUrl: im.licenciaUrl, fuente: im.fuente }) : img;
     // Si la imagen no carga: aviso en lugar del icono roto; el pie, con su crédito, se conserva.
     img.addEventListener('error', function () {
-      var fig = img.parentNode; if (!fig || fig.classList.contains('sin-imagen')) return;
-      fig.classList.add('sin-imagen'); img.hidden = true;
-      fig.insertBefore(el('p', { clase: 'aviso-imagen', texto: 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.' }), img);
+      var fig = img.closest('figure'); if (!fig || fig.classList.contains('sin-imagen')) return;
+      fig.classList.add('sin-imagen'); img.hidden = true; if (vista !== img) vista.hidden = true;
+      fig.insertBefore(el('p', { clase: 'aviso-imagen', texto: 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.' }), vista);
     });
     if (!compacta) {
       pie.appendChild(el('span', { clase: 'credito' }, [im.credito + ' · ', el('a', { href: im.licenciaUrl, rel: 'noopener noreferrer license', texto: im.licencia }), ' · ', el('a', { href: im.fuente, rel: 'noopener noreferrer', texto: 'Wikimedia Commons' })]));
     }
-    return el('figure', { clase: 'figura' + (compacta ? ' compacta' : '') }, [img, pie]);
+    return el('figure', { clase: 'figura' + (compacta ? ' compacta' : '') }, [vista, pie]);
   }
   function pintarEspecies() {
     var q = document.getElementById('buscar-especie').value.trim().toLowerCase();
@@ -915,7 +917,9 @@
       hijos.push(el('ul', { clase: 'intervalos-comparar' }, [a, b].map(function (t) { return el('li', null, [el('i', { texto: t.n }), ' · ' + intervalo(t)]); })));
     }
     hijos.push(el('p', { clase: 'resumen', texto: 'Coincidir en el tiempo no significa que se encontraran: también cuentan el lugar y lo incompleto del registro. Las fechas son aproximadas.' }));
-    var figs = (misma ? [a] : [a, b]).map(function (t) { return figura(t, false); }).filter(Boolean);
+    // Dos entradas pueden compartir fotografía (H. erectus y H. erectus pekinensis): se muestra una sola vez.
+    var mismaFoto = !misma && IMAGENES[a.id] && IMAGENES[b.id] && IMAGENES[a.id].src === IMAGENES[b.id].src;
+    var figs = (misma || mismaFoto ? [a] : [a, b]).map(function (t) { return figura(t, false); }).filter(Boolean);
     if (figs.length) { figs.forEach(function (f) { f.classList.add('miniatura'); }); hijos.push(el('div', { clase: 'miniaturas' }, figs)); }
     res.appendChild(el('div', { clase: 'tarjeta resultado-comparar' }, hijos));
   }

@@ -61,6 +61,13 @@ a{color:var(--acento)}
 .campo h2{font-size:var(--t-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--acento);font-weight:700;margin-bottom:var(--e-2)}
 .campo p{color:var(--tinta);font-size:var(--t-m)}
 .campo p.sub{color:var(--tinta-suave);font-size:var(--t-s);margin-top:var(--e-1)}
+/* 22-12-2026 · Imagen de la entrada (la misma copia local y el mismo crédito que en el curso DEA) */
+.figura-f{display:grid;gap:var(--e-4);margin:0 0 var(--e-6);padding:var(--e-4);background:var(--superficie);border:1px solid var(--borde);border-radius:var(--radio)}
+.figura-f img{display:block;width:auto;height:auto;max-width:100%;max-height:22rem;border-radius:var(--r-control)}
+.figura-f figcaption{color:var(--tinta);font-size:var(--t-s);align-self:center}
+.figura-f .credito{display:block;margin-top:var(--e-2);color:var(--tinta-suave);font-size:var(--t-xs);overflow-wrap:anywhere}
+.sin-figura{margin:0 0 var(--e-6);color:var(--tinta-suave);font-size:var(--t-s)}
+@media (min-width:48rem){.figura-f{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .bloque-texto{margin-bottom:var(--e-5)}
 .bloque-texto h2{font-family:var(--ft);font-weight:700;font-size:var(--t-l);margin-bottom:var(--e-2)}
 .bloque-texto p{color:var(--tinta-suave)}
@@ -95,6 +102,7 @@ a{color:var(--acento)}
 #contenido{min-height:80vh}
 </style>
 <link rel="stylesheet" href="integracion.css">
+<link rel="stylesheet" href="../../assets/visor-imagen.css">
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -117,11 +125,13 @@ a{color:var(--acento)}
 
 <footer class="pie">
   Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
-  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>
+  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>, salvo las imágenes, que llevan su propia licencia
 </footer>
 
 <script src="datos.js"></script>
 <script src="../../assets/cronologia-tipada.js"></script>
+<script src="../../dea/imagenes.js"></script>
+<script src="../../assets/visor-imagen.js"></script>
 <script>
 (() => {
   'use strict';
@@ -165,6 +175,8 @@ a{color:var(--acento)}
     const nombreFicha = (x) => x.id === 'denisovanos' ? esc(x.n) : cursivaCientifica(x.n);
     const titulo = nombreFicha(t);
 
+    const im = (window.DEA_IMAGENES || {})[t.id];
+
     main.innerHTML = `
       <article class="ficha">
         <div class="cabecera-f">
@@ -176,6 +188,7 @@ a{color:var(--acento)}
           <div class="campo"><h2>Territorio</h2><p>${reg ? esc(reg.nombre) : 'Región no asignada'}</p>${t.geoNota ? `<p class="sub">${esc(t.geoNota)}</p>` : ''}</div>
           <div class="campo"><h2>Clado</h2><p>${cl.nombre}</p></div>
         </div>
+        <div id="hueco-figura"></div>
         ${window.PBCronologia && PBCronologia.registro(t.id) ? `<div class="bloque-texto">${PBCronologia.html(t.id, 2)}</div>` : ''}
         <div class="bloque-texto"><h2>Descripción</h2><p>${esc(t.nota)}</p></div>
         ${t.etimologia ? `<div class="bloque-texto"><h2>Etimología del nombre</h2><p>${esc(t.etimologia)}</p></div>` : ''}
@@ -190,6 +203,31 @@ a{color:var(--acento)}
           ${next ? `<a href="ficha.html?id=${next.id}" style="text-align:right"><span class="et">Siguiente</span><span class="nom">${nombreFicha(next)}</span></a>` : '<span></span>'}
         </nav>
       </article>`;
+
+    /* 22-12-2026 · Imagen de la entrada. Se construye con nodos (no con HTML) a partir de dea/imagenes.js, GENERADO del
+       manifiesto; las rutas de ese fichero son relativas a dea/. Sin imagen comprobada, se dice. */
+    const hueco = document.getElementById('hueco-figura');
+    if (im) {
+      const nodo = (etq, attrs, texto) => { const n = document.createElement(etq); Object.entries(attrs || {}).forEach(([k, v]) => n.setAttribute(k, v)); if (texto) n.textContent = texto; return n; };
+      const fig = nodo('figure', { class: 'figura-f' });
+      const img = nodo('img', { src: im.src.replace(/^\.\.\//, '../../'), width: im.w, height: im.h, alt: im.alt, decoding: 'async' });
+      const pie = nodo('figcaption', {}, im.objeto + '.');
+      const cred = nodo('span', { class: 'credito' }, im.credito + ' · ');
+      cred.append(nodo('a', { href: im.licenciaUrl, rel: 'license noopener noreferrer', target: '_blank' }, im.licencia), ' · ',
+        nodo('a', { href: im.fuente, rel: 'noopener noreferrer', target: '_blank' }, 'Wikimedia Commons'));
+      pie.append(cred);
+      const vista = window.PBVisor ? PBVisor.boton(img, { pie: im.objeto + '. ' + im.credito + '. ', licencia: im.licencia, licenciaUrl: im.licenciaUrl, fuente: im.fuente }) : img;
+      // Hueco reservado antes de cargar: ancho según la proporción, sin pasar de 22rem de alto ni de su tamaño real.
+      img.style.width = `min(100%, ${im.w}px, calc(22rem * ${im.w} / ${im.h}))`; img.style.aspectRatio = `${im.w} / ${im.h}`;
+      if (vista !== img) { vista.style.width = img.style.width; img.style.width = '100%'; }
+      img.addEventListener('error', () => { vista.replaceWith(nodo('p', {}, 'Imagen no disponible en este momento. Mostraba: ' + im.alt + '.')); });
+      fig.append(vista, pie);
+      hueco.replaceWith(fig);
+    } else {
+      const p = document.createElement('p'); p.className = 'sin-figura';
+      p.textContent = 'Sin imagen: todavía no tenemos una con identificación y derechos de uso comprobados para esta entrada.';
+      hueco.replaceWith(p);
+    }
   } else {
     // Índice del corpus, agrupado por clado
     document.title = 'Fichas del corpus · Atlas de paleoantropología';
