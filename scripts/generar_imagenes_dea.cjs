@@ -14,7 +14,7 @@ global.window = {};
 require(path.join(raiz, 'atlas/recorrido/datos.js'));
 const taxones = global.window.AtlasPaleo.taxones;
 const manifiesto = JSON.parse(leer('img/taxones/MANIFIESTO.json'));
-const copias = manifiesto.images;
+const copias = { ...manifiesto.images, ...(manifiesto.images_subspecies || {}) }; // las subespecies solo tienen ficha en el recorrido
 const catalogoBruto = JSON.parse(leer('src/entrada_ligera/catalog.json'));
 const catalogo = Array.isArray(catalogoBruto) ? catalogoBruto : Object.values(catalogoBruto).find(Array.isArray);
 const porNombre = new Map(catalogo.map((s) => [s.nombre.toLowerCase(), s.id]));

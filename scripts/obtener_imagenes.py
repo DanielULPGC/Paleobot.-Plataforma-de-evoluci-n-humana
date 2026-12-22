@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Obtiene copias locales de las imágenes verificadas del expediente visual.
 
-Fuente de verdad: src/entrada_ligera/image_audit.json (bloque «verified»). Solo se descargan
-las direcciones que figuran allí, siempre de Wikimedia Commons, como miniatura de hasta 500 px
-de ancho. Cada copia queda registrada en img/taxones/MANIFIESTO.json con su huella SHA-256,
+Fuente de verdad: src/entrada_ligera/image_audit.json (bloque «verified» y, para las subespecies que
+solo tienen ficha en el recorrido, «verified_subspecies»). Solo se descargan las direcciones que
+figuran allí, siempre de Wikimedia Commons, como miniatura de hasta 960 px de ancho (uno de los
+anchos que Wikimedia sirve ya preparados); si el original es más estrecho, de 500 px como máximo. Cada copia queda registrada en img/taxones/MANIFIESTO.json con su huella SHA-256,
 tamaño, dimensiones, autoría, licencia y página de origen.
 
 Uso:
@@ -26,8 +27,9 @@ ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / "src/entrada_ligera/image_audit.json"
 DEST = ROOT / "img/taxones"
 MANIFEST = DEST / "MANIFIESTO.json"
-WIDTH = 500  # el mismo ancho que la dirección verificada en el expediente
+WIDTH = 960  # el mismo ancho que la dirección verificada en el expediente
 MAX_BYTES = 1_500_000
+PAUSE = 20  # segundos entre descargas: Wikimedia limita las peticiones seguidas
 ALLOWED_HOSTS = {"commons.wikimedia.org", "upload.wikimedia.org", "thumb.wikimedia.org"}
 PREFIX = "https://commons.wikimedia.org/wiki/Special:FilePath/"
 USER_AGENT = "PaleoBotDEA/1.0 (https://github.com/DanielULPGC/Paleobot.-Plataforma-de-evoluci-n-humana; recurso docente)"
@@ -64,8 +66,12 @@ def kind_and_size(data: bytes) -> tuple[str, int, int]:
 def thumb_url(image_url: str) -> str:
     if not image_url.startswith(PREFIX):
         raise ValueError("dirección fuera de Special:FilePath de Wikimedia Commons")
-    base = image_url.split("?", 1)[0]
-    return f"{base}?width={WIDTH}"
+    # El ancho sale del expediente: 960 px o, si el original es más estrecho, el siguiente ancho que sirve Wikimedia (500).
+    base, _, consulta = image_url.partition("?")
+    ancho = int(urllib.parse.parse_qs(consulta)["width"][0])
+    if ancho > WIDTH:
+        raise ValueError(f"el expediente pide {ancho} px; el máximo es {WIDTH}")
+    return f"{base}?width={ancho}"
 
 
 def fetch(url: str) -> tuple[bytes, str]:
@@ -84,12 +90,18 @@ def fetch(url: str) -> tuple[bytes, str]:
                 return data, final
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             last = exc
-            time.sleep(5 * (attempt + 1))
+            espera = 5 * (attempt + 1)
+            if isinstance(exc, urllib.error.HTTPError) and exc.code == 429:  # respeta la espera que pide el servidor
+                pedida = exc.headers.get("Retry-After") or ""
+                espera = min(int(pedida), 900) + 5 if pedida.isdigit() else 60
+            time.sleep(espera)
     raise RuntimeError(f"no se pudo descargar tras varios intentos: {last}")
 
 
 def download() -> int:
-    verified = json.loads(AUDIT.read_text(encoding="utf-8"))["verified"]
+    audit = json.loads(AUDIT.read_text(encoding="utf-8"))
+    subspecies = audit.get("verified_subspecies", {})
+    verified = {**audit["verified"], **subspecies}
     DEST.mkdir(parents=True, exist_ok=True)
     images: dict[str, dict] = {}
     failures: list[str] = []
@@ -110,15 +122,16 @@ def download() -> int:
         except Exception as exc:  # se informa de todas las incidencias antes de terminar
             failures.append(f"{key}: {exc}")
             print(f"ERR {key}: {exc}")
-        time.sleep(1.5)
+        time.sleep(PAUSE)
     manifest = {
         "source": "src/entrada_ligera/image_audit.json",
-        "audit_status": json.loads(AUDIT.read_text(encoding="utf-8")).get("status"),
+        "audit_status": audit.get("status"),
         "retrieved": time.strftime("%Y-%m-%d", time.gmtime()),
         "width_requested": WIDTH,
         "note": "Copias de Wikimedia Commons bajo las licencias indicadas en cada entrada; la atribución se muestra junto a cada imagen.",
         "failures": failures,
-        "images": images,
+        "images": {k: v for k, v in images.items() if k not in subspecies},
+        "images_subspecies": {k: v for k, v in images.items() if k in subspecies},
     }
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(images)} imágenes, {len(failures)} incidencias")
@@ -130,9 +143,11 @@ def check() -> int:
         print("Falta img/taxones/MANIFIESTO.json")
         return 1
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    verified = json.loads(AUDIT.read_text(encoding="utf-8"))["verified"]
-    problems: list[str] = []
-    for key, item in manifest["images"].items():
+    audit = json.loads(AUDIT.read_text(encoding="utf-8"))
+    verified = {**audit["verified"], **audit.get("verified_subspecies", {})}
+    copies = {**manifest["images"], **manifest.get("images_subspecies", {})}
+    problems: list[str] = [f"{key}: verificada en el expediente, pero sin copia" for key in sorted(set(verified) - set(copies))]
+    for key, item in copies.items():
         path = DEST / item["file"]
         if key not in verified:
             problems.append(f"{key}: no figura como verificada en el expediente")
@@ -151,13 +166,13 @@ def check() -> int:
         for field in ("source_page", "credit", "license", "license_url", "object", "alt"):
             if item.get(field) != rec.get(field) or not item.get(field):
                 problems.append(f"{key}: el campo {field} no coincide con el expediente")
-    registered = {item["file"] for item in manifest["images"].values()} | {MANIFEST.name, "CREDITOS.md"}
+    registered = {item["file"] for item in copies.values()} | {MANIFEST.name, "CREDITOS.md"}
     extra = sorted(p.name for p in DEST.iterdir() if p.is_file() and p.name not in registered)
     if extra:
         problems.append("ficheros sin registrar: " + ", ".join(extra))
     for line in problems:
         print(line)
-    print(f"{len(manifest['images'])} imágenes registradas; {len(problems)} problemas")
+    print(f"{len(copies)} imágenes registradas; {len(problems)} problemas")
     return 1 if problems else 0
 
 

@@ -27,7 +27,7 @@ class ImagenesFichas(unittest.TestCase):
 
     def test_entradas_sin_imagen_declaradas(self):
         self.assertEqual({i for i in self.d["ids"] if i not in self.d["im"]},
-                         {"anoiapithecus", "chororapithecus", "gautengensis", "erectus_erectus"})
+                         {"anoiapithecus", "chororapithecus", "gautengensis"})
         self.assertIn("Sin imagen: todavía no tenemos", leer("atlas/recorrido/ficha.html"))
 
     def test_ficha_y_dea_cargan_el_visor(self):
@@ -51,7 +51,18 @@ class ImagenesFichas(unittest.TestCase):
         for i in ("orrorin", "kadabba"):
             self.assertTrue(self.d["im"][i]["objeto"].startswith("Dibujo de"), i)
             self.assertTrue(self.d["im"][i]["alt"].startswith("Dibujo de"), i)
-        self.assertIn("neandertales", self.d["im"]["heidelbergensis"]["objeto"])
+        self.assertIn("holotipo", self.d["im"]["heidelbergensis"]["objeto"])
+        for i, aviso in {"sapiens": "más reciente que las primeras evidencias", "africanus": "no es el fósil original",
+                         "luzonensis": "no aclara si son los fósiles originales", "erectus_erectus": "reconstrucción"}.items():
+            self.assertIn(aviso, self.d["im"][i]["objeto"], i)
+
+    def test_copias_registradas_y_subespecie_fuera_del_atlas(self):
+        m = json.loads(leer("img/taxones/MANIFIESTO.json"))
+        self.assertEqual(set(m["images_subspecies"]), {"erectus_erectus"})
+        self.assertNotIn("erectus_erectus", m["images"])  # el atlas solo admite las 50 claves del catálogo
+        anchos = [x["width"] for x in {**m["images"], **m["images_subspecies"]}.values()]
+        self.assertLessEqual(max(anchos), 960)
+        self.assertGreaterEqual(sum(a == 960 for a in anchos), 38)
 
     def test_la_ficha_monta_ruta_pie_y_credito(self):
         f = leer("atlas/recorrido/ficha.html")
