@@ -98,7 +98,7 @@ class PiesDeImagen(unittest.TestCase):
         locales = LOCALES.read_text(encoding='utf-8')
         bloque = re.search(r'var PIES = \{(.*?)\n  \};', locales, re.S).group(1)
         claves = re.findall(r'^    (\w+): \{', bloque, re.M)
-        self.assertEqual(len(claves), 21)
+        self.assertEqual(len(claves), 22)  # 22-12-2026: se añade denisova (molar Denisova 4)
         for clave in claves:
             self.assertIn(clave, datos)
 

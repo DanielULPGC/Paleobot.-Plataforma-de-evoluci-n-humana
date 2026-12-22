@@ -367,3 +367,7 @@ i { font-family: var(--f-display); }
   .hero nav a:hover { color: #ffffff; border-color: #ffffff; }
   .hero :focus-visible { outline-color: var(--sobre-noche); }
 }
+
+/* 22-12-2026 · El dibujo de «Abel» es transparente: fondo blanco. El fémur de Orrorin es muy alargado: se limita su altura. */
+.species-body .media img[src$="taxones/bahrelghazali.png"] { background: #fff; }
+.species-body .media img[src$="taxones/orrorin.jpg"] { width: auto; max-width: 100%; max-height: 26rem; margin: 0 auto; }

@@ -343,3 +343,6 @@
 :root:root:root body .biogeo-tag-note { overflow-wrap: anywhere; white-space: normal; }
 /* La comparación de H. sapiens y neandertal se muestra entera, sin recortar los cráneos. */
 :root:root:root body #pb-hub .pb-evidence-item img[src$="sapiens-neandertal.png"] { box-sizing: border-box; padding: 6px 0 64px; object-fit: contain; background: #000; }
+/* El dibujo de «Abel» es un PNG de fondo transparente y líneas negras: necesita fondo blanco (22-12-2026). */
+:root:root:root body img[src$="taxones/bahrelghazali.png"],
+:root:root:root body #main-content #timelineList .species-item img.sp-img-thumb[src$="taxones/bahrelghazali.png"] { background: #fff !important; }

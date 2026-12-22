@@ -511,6 +511,24 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 
 # 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
 # fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
+# Igual que CORRECCIONES_DESCRIPCION, para el campo «Características» (experto.descripcion_tecnica).
+CORRECCIONES_TECNICAS = {
+    # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).
+    "orrorin": [
+        (
+            "Tres fémures (BAR 1002'00, 1003'00, 1004'00) con cuello",
+            "Tres fragmentos de fémur (entre ellos, BAR 1002'00 y BAR 1003'00), con cuello",
+        ),
+    ],
+    # KT 12/H1 conserva C-P4 izquierdos e I2-P4 derechos (Guy et al., 2008, J. Hum. Evol. 55[1], 37-47).
+    "bahrelghazali": [
+        (
+            "Mandíbula parcial con tres premolares in situ.",
+            "Mandíbula parcial con los cuatro premolares, los dos caninos y el incisivo lateral derecho.",
+        ),
+    ],
+}
+
 CORRECCIONES_DESCRIPCION = {
     # 11-12-2026 · Proconsul en sentido estricto (Tinderet y Uganda): el material de Rusinga y Mfangano es hoy Ekembo
     # (McNulty et al., 2015, https://doi.org/10.1016/j.jhevol.2015.03.009), como dice el atlas.
@@ -560,12 +578,12 @@ COPIAS_LOCALES = {
     "africanus": ("africanus.jpg", 960, 625, "dfbe5a1fe0c4aaf0673dc1c2da1db4f66e9b6810360ec11b0959df9a8ddd5050"),
     "anamensis": ("anamensis.jpg", 960, 720, "ec7bfa03f634b8de8b6deea5b303ceaa736148617cb5fa09b35ab34451a45683"),
     "antecessor": ("antecessor.jpg", 960, 763, "5d09e2aff63c7a4d35aeca4dadaeec68075e76ab3af6c43cd4dc42cb3a7c5708"),
-    "bahrelghazali": ("bahrelghazali.png", 341, 341, "448b01a7443035f68625c5d4d433a9941381f5617ac3ffad92c22bf3f53dd59f"),
+    "bahrelghazali": ("bahrelghazali.png", 960, 436, "d8f822b627107da00af03134803fe576df6f52da4d7e1542ac3ff19fe737a194"),
     "bodoensis": ("bodoensis.jpg", 960, 1032, "eff8f07bde22418e38bd204891f0ec5d51a08a497fdb0cd0f5369483d03ff2bc"),
     "boisei": ("boisei.jpg", 960, 1475, "f09711b8b80d694e3501be7752f6edcb854becb8f637be32e0d6697a5906d8cc"),
     "cepranensis": ("cepranensis.png", 500, 404, "343a6b0b1755b47bfb195dd8624984b0a61cfdbcb9f7f799611403fb42910c06"),
     "daliensis": ("daliensis.jpg", 960, 922, "d07400c595794c1ae58d72ccc38e548bd71b8393c6f7994198bed974f9bfaa4b"),
-    "denisova": ("denisova.jpg", 960, 640, "67d1e4d5a49c38e19846c55446851464937e4481ef51c27e64f5bdf2f73fbe10"),
+    "denisova": ("denisova.jpg", 960, 1280, "88c4c6e9f6ffa9c4d84c93a0f6547c5413f76c36c3389f19c3bc40a3ed0387c7"),
     "deyiremeda": ("deyiremeda.png", 500, 500, "8d468866668e7f92ac596af83abf2c534a589ec5ed3ef3b3cb752c5b8939f5c9"),
     "dryopithecus": ("dryopithecus.jpg", 500, 469, "c56193ed1f6b6c70f5c52702d424a76280fb8dc3857b7216fa3b54b29d07fe31"),
     "erectus": ("erectus.jpg", 960, 1044, "6b62f580339765a97f96fb522f5649d29837051ecbf9cf7a3196fc7583718747"),
@@ -589,7 +607,7 @@ COPIAS_LOCALES = {
     "naledi": ("naledi.jpg", 960, 1441, "eab1a684b9692bbdb11682eb8f38df00152e1f70829fe964bcb63e34f8cf6905"),
     "neander": ("neander.jpg", 960, 1210, "6a915749054f77522bf5057a4185aa3d8a0f5718a610e9603fa5a2b5cb284be0"),
     "omo_i": ("omo_i.jpg", 960, 1049, "0d9e8981a2ebd23a5036c13df619cda9cbe6d94379518df59d7068218274e37e"),
-    "orrorin": ("orrorin.jpg", 370, 370, "114a1a3e048bc3e7d4a1950bf86b4d007c6a2fb9136dd61e9a73498a2a9729e7"),
+    "orrorin": ("orrorin.jpg", 500, 1521, "bf7df706922d7b65191a7beaf93d213a5955b6e8b95ed7423347f9108c62b232"),
     "penghu": ("penghu.jpg", 960, 677, "34bcca252ee3852e895b0a0dacf6c70ec81df2be51bc4710ee9046bfd216bcc3"),
     "pierolapithecus": ("pierolapithecus.jpg", 960, 1335, "f0a19af8082a4645c288e07c27f92902cc2fb0118fa28454b1055fc444b993ff"),
     "proconsul": ("proconsul.jpg", 960, 965, "ac32987e012b31a6bab5a85c69b9a3e3ca669ff80a46eacc7af2fcc993d61284"),
@@ -788,7 +806,11 @@ def build() -> None:
                     raise SystemExit(f"Corrección de {sp['id']}: el texto original ya no está en catalog.json")
                 texto_descripcion = texto_descripcion.replace(antes, despues, 1)
         description = prosa(texto_descripcion)
-        detail = sp.get("experto") or {}
+        detail = dict(sp.get("experto") or {})
+        for antes, despues in CORRECCIONES_TECNICAS.get(key, []):
+            if antes not in (detail.get("descripcion_tecnica") or ""):
+                raise SystemExit(f"Corrección técnica de {key}: el texto original ya no está en catalog.json")
+            detail["descripcion_tecnica"] = detail["descripcion_tecnica"].replace(antes, despues, 1)
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
             for field, label in (("descripcion_tecnica", "Características"), ("anatomia_craneal", "Anatomía craneal"), ("anatomia_postcraneal", "Anatomía poscraneal"), ("paleoecologia", "Paleoecología"), ("debate", "Debate"))

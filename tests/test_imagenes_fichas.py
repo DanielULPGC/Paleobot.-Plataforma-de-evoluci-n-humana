@@ -48,9 +48,11 @@ class ImagenesFichas(unittest.TestCase):
         self.assertTrue(self.d["im"]["erectus_pekinensis"]["src"].endswith("/erectus.jpg"))
 
     def test_dibujos_y_cautelas(self):
-        for i in ("orrorin", "kadabba"):
+        for i in ("bahrelghazali", "kadabba"):
             self.assertTrue(self.d["im"][i]["objeto"].startswith("Dibujo de"), i)
             self.assertTrue(self.d["im"][i]["alt"].startswith("Dibujo de"), i)
+        self.assertIn("no es el fósil original", self.d["im"]["orrorin"]["objeto"])
+        self.assertIn("es el fósil original", self.d["im"]["denisovanos"]["objeto"])
         self.assertIn("holotipo", self.d["im"]["heidelbergensis"]["objeto"])
         for i, aviso in {"sapiens": "más reciente que las primeras evidencias", "africanus": "no es el fósil original",
                          "luzonensis": "no aclara si son los fósiles originales", "erectus_erectus": "como una reconstrucción"}.items():
