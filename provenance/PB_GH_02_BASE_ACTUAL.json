@@ -1323,7 +1323,8 @@
       "git_blob_sha1": "c6d62d923bcd2d9d19e4c680825a85f8ca3c8bfc",
       "sha256": "82430d653837b64197f791f7eb7fa921f4fdaa700cf6fa97cd54aae7c1566468",
       "retained_paths": [
-        "atlas/assets/media/institutional/nhm-gibraltar-neanderthal.jpg"
+        "atlas/assets/media/institutional/nhm-gibraltar-neanderthal.jpg",
+        "docs/historial/BASE_4D320EE/atlas/assets/media/institutional/nhm-gibraltar-neanderthal.jpg.snapshot"
       ]
     },
     {
@@ -1339,7 +1340,8 @@
       "git_blob_sha1": "d51a1c909428a3a51f74c305cfb23efc8916fffe",
       "sha256": "a03a048a845b26e56da81cfdda08dcb3e42f3c4ca03c36638940b75670f375da",
       "retained_paths": [
-        "atlas/assets/media/institutional/smithsonian-olduvai-chopper.webp"
+        "atlas/assets/media/institutional/smithsonian-olduvai-chopper.webp",
+        "docs/historial/BASE_4D320EE/atlas/assets/media/institutional/smithsonian-olduvai-chopper.webp.snapshot"
       ]
     },
     {

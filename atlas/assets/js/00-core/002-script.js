@@ -9393,7 +9393,7 @@ const BIO_REGIONES = [
       { yacimiento:"Steinheim",                   especimen:"Cráneo de Steinheim",   elemento:"Cráneo",                      especie:"Homo heidelbergensis",  edad:"~350 000 a", edad_ma:0.35,  pais:"Alemania",  clado:"homo", db_id:"heidelbergensis", media_id:"steinheim",     nota:"Adscripción dual" },
       { yacimiento:"Petralona",                   especimen:"Petralona 1",           elemento:"Cráneo",                      especie:"Homo heidelbergensis",  edad:"~300 000 a", edad_ma:0.3,   pais:"Grecia",    clado:"homo", db_id:"heidelbergensis", media_id:"petralona_1",   nota:"Adscripción dual" },
       { yacimiento:"Neanderthal (valle)",         especimen:"Neanderthal 1",         elemento:"Calvaria",                    especie:"Homo neanderthalensis", edad:"~40 000 a",  edad_ma:0.04,  pais:"Alemania",  clado:"homo", db_id:"neander",        media_id:"neanderthal_1", nota:"Holotipo de la especie" },
-      { yacimiento:"Gibraltar",                   especimen:"Gibraltar 1",           elemento:"Cráneo",                      especie:"Homo neanderthalensis", edad:"~28 000 a",  edad_ma:0.028, pais:"Gibraltar", clado:"homo", db_id:"neander",        media_id:"gibraltar_1",   nota:"Uno de los últimos neandertales" }
+      { yacimiento:"Gibraltar",                   especimen:"Gibraltar 1",           elemento:"Cráneo",                      especie:"Homo neanderthalensis", edad:"Indeterminada", edad_ma:null, pais:"Gibraltar", clado:"homo", db_id:"neander",        media_id:"gibraltar_1",   nota:"Sin datación directa; su ADN se parece más al de neandertales de hace 60 000-120 000 años que al de otros más recientes (Bokelmann et al., 2019, doi:10.1073/pnas.1903984116)" }
     ]
   },
   {
@@ -9478,11 +9478,11 @@ const BIO_SPECIMEN_MEDIA = Object.freeze({
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Neandertal_1_Calvarium.jpg"
   },
   gibraltar_1: {
-    url: "assets/media/institutional/nhm-gibraltar-neanderthal.jpg",
+    url: "assets/media/portada/gibraltar-1.jpg",
     title: "Cráneo neandertal Gibraltar 1",
-    source: "Natural History Museum, London",
-    license: "Uso educativo sujeto a las condiciones del museo",
-    sourceUrl: "https://www.nhm.ac.uk/discover/first-adult-neanderthal-skull.html"
+    source: "Wikimedia Commons / Jononmac46",
+    license: "CC BY-SA 3.0",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Gibraltar_Skull_(1)a.jpg"
   },
   lantian_1: {
     url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lantian_Man_reconstruction.png?width=480",

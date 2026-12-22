@@ -17,3 +17,5 @@ El flujo de GitHub descarga la acción oficial de checkout para obtener su códi
 - Portada Sylva (`atlas/recorrido/portada-sylva.html`, `inner-green-assets/`): @designcodeio/threeui 1.2.0, MIT © 2026 Meng To; Lexend, SIL OFL 1.1; Three.js, MIT. Avisos en `atlas/recorrido/licencias/`.
 
 - Imágenes de `img/taxones/` (48 copias): fotografías, dibujos y un mapa de Wikimedia Commons bajo licencias CC BY, CC BY-SA, CC0 o dominio público, según cada caso. La autoría, la licencia y la página de origen de cada una están en [`img/taxones/CREDITOS.md`](img/taxones/CREDITOS.md) y se muestran junto a la imagen en la entrada DEA y en las fichas del recorrido. Son miniaturas de hasta 960 px de ancho, sin otros cambios.
+
+- Portada del Atlas (`atlas/assets/media/portada/`, 22-12-2026): «Gibraltar Skull (1)a», Jononmac46, CC BY-SA 3.0, y «Olduvai stone chopping tool at British Museum», BabelStone, CC BY-SA 3.0; miniaturas de 960 px servidas por Wikimedia Commons, sin otros cambios. Sustituyen a dos fotografías del Natural History Museum y del Smithsonian con permiso solo para uso educativo, retiradas del recurso y conservadas en `docs/historial/` como registro de procedencia.
