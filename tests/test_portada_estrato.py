@@ -37,6 +37,7 @@ class PortadaEstrato(unittest.TestCase):
         orden = ["../../dea/", "index.html", "../index.html"]
         self.assertEqual(re.findall(r'class="dock-item" href="([^"]+)"', HTML), orden)
         self.assertEqual(re.findall(r'<h3><a href="([^"]+)"', HTML), orden)
+        self.assertIn('class="boton boton-principal" href="../../dea/"', HTML)
         self.assertEqual(HTML.count('href="../../ligera/">versión en texto</a>') + HTML.count('href="../../ligera/">Versión en texto</a>'), 2)
 
     def test_indicacion_de_la_corona_solo_si_hay_escena_y_tambien_tactil(self):
