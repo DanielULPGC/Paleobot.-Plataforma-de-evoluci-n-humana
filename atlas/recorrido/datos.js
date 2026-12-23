@@ -88,6 +88,10 @@
       cita: 'Détroit, F., Mijares, A. S., Corny, J., Daver, G., Zanolli, C., Dizon, E., Robles, E., Grün, R., y Piper, P. J. (2019). A new species of Homo from the Late Pleistocene of the Philippines. Nature, 568(7751), 181-186.',
       doi: '10.1038/s41586-019-1067-9'
     },
+    grun2023: {
+      cita: 'Grün, R., y Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. Quaternary Science Reviews, 322, 108379.',
+      doi: '10.1016/j.quascirev.2023.108379'
+    },
     ji2021: {
       cita: 'Ji, Q., Wu, W., Ji, Y., Li, Q., y Ni, X. (2021). Late Middle Pleistocene Harbin cranium represents a new Homo species. The Innovation, 2(3), 100132.',
       doi: '10.1016/j.xinn.2021.100132'
@@ -435,9 +439,9 @@
     { id:'antecessor', n:'Homo antecessor', c:'homo', desde:0.95, hasta:0.77,
       nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. La barra es la edad del nivel TD6 de Gran Dolina (950-770 ka). Los restos más antiguos de la Sima del Elefante (~1,2 Ma) no se incluyen: hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus.',
       fuentes:['woodBoyle2016','duval2018','huguet2025'] },
-    { id:'luzonensis', n:'Homo luzonensis', c:'homo', desde:0.067, hasta:0.05,
-      nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados en 67 ka como mínimo (~134 ka según Grün y Stringer, 2023). Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
-      fuentes:['detroit2019'] },
+    { id:'luzonensis', n:'Homo luzonensis', c:'homo', desde:0.134, hasta:0.134,
+      nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), con una edad mínima de unos 134 ka (Grün y Stringer, 2023); antes se daban unos 67 ka. Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
+      fuentes:['detroit2019','grun2023'] },
     { id:'longi', n:'Homo longi', c:'homo', desde:0.309, hasta:0.146, debatido:true,
       nota:'Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.',
       fuentes:['ji2021','fu2025proteoma','fu2025adnmt'] },

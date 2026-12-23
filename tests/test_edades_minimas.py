@@ -28,6 +28,19 @@ class EdadesMinimas(unittest.TestCase):
         self.assertIn("Hace al menos unos ", DEA)
         self.assertIn("a.desde === a.hasta && b.desde > a.desde && b.hasta < a.desde", DEA)
 
+    def test_luzonensis_edad_minima_de_134_ka(self):
+        self.assertRegex(DATOS, r"id:'luzonensis'[^\n]*?desde:0\.134, hasta:0\.134")
+
+    def test_las_entradas_puntuales_son_edades_minimas(self):
+        # El recorrido escribe «≥» en toda entrada puntual: si se añade otra que no sea edad mínima, hay que revisarlo.
+        puntos = [m[0] for m in re.findall(r"id:'([^']+)'[^\n]*?desde:([\d.]+), hasta:([\d.]+)", DATOS) if m[1] == m[2]]
+        self.assertEqual(sorted(puntos), ["luzonensis", "omo_i"])
+
+    def test_dea_no_afirma_ni_niega_coincidencias_con_una_edad_minima(self):
+        self.assertIn("Pudieron coincidir: la edad mínima de ", DEA)
+        self.assertIn("No consta que coincidieran", DEA)
+        self.assertLess(DEA.index("soloMinima(a) || soloMinima(b)"), DEA.index("No coincidieron en el tiempo"))
+
 
 if __name__ == "__main__":
     unittest.main()

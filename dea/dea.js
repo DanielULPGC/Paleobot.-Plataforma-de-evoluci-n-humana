@@ -41,16 +41,21 @@
     if (ma < 1) return 'hace ' + num(Math.round(ma * 1000) * 1000, 0) + ' años';
     return 'hace ' + num(ma, 2) + ' millones de años';
   }
+  // Edad mínima sin intervalo (Omo I, H. luzonensis), según la cronología revisada común.
+  function soloMinima(t) {
+    var r = window.PBCronologia && window.PBCronologia.registro(t.id);
+    return !!r && r.clase === 'minimum_age' && t.desde === t.hasta;
+  }
   function intervalo(t) {
-    // 16-12-2026 · Edad mínima (Omo I): «hace al menos unos…», según la cronología revisada común.
-    var minima = window.PBCronologia && window.PBCronologia.registro(t.id) && window.PBCronologia.registro(t.id).clase === 'minimum_age';
+    // 16-12-2026 · Edad mínima (Omo I): «hace al menos unos…».
+    var minima = soloMinima(t);
     if (t.desde === t.hasta) return (minima ? 'Hace al menos unos ' : 'Hace unos ') + hace(t.desde).replace('hace ', '');
     if (t.hasta === 0) return 'Desde ' + hace(t.desde) + ' hasta hoy';
     return 'Desde ' + hace(t.desde) + ' hasta ' + hace(t.hasta);
   }
   function corto(t) {
     var f = function (v) { return v === 0 ? '0' : num(v, 3); };
-    return t.desde === t.hasta ? f(t.desde) + ' Ma' : f(t.desde) + '-' + f(t.hasta) + ' Ma';
+    return t.desde === t.hasta ? (soloMinima(t) ? '≥' : '') + f(t.desde) + ' Ma' : f(t.desde) + '-' + f(t.hasta) + ' Ma';
   }
   // Recuentos en palabras para la prosa de la interfaz («Tres métodos…»); a partir de once, en cifras.
   function palabra(n, femenino) {
@@ -897,7 +902,16 @@
       ini = Math.min(a.desde, b.desde); fin = Math.max(a.hasta, b.hasta);
       if (ini > fin) frase = 'Coincidieron en el tiempo, aproximadamente ' + (fin === 0 ? 'desde ' + hace(ini) + ' hasta hoy.' : 'entre ' + hace(ini) + ' y ' + hace(fin) + '.');
       // 16-12-2026 · Una entrada puntual (desde = hasta, como Omo I) dentro del intervalo de la otra sí coincide con ella.
-      else if (ini === fin && ((a.desde === a.hasta && b.desde > a.desde && b.hasta < a.desde) || (b.desde === b.hasta && a.desde > b.desde && a.hasta < b.desde))) frase = 'Coincidieron en el tiempo, aproximadamente ' + hace(ini) + '.';
+      else if (ini === fin && ((a.desde === a.hasta && b.desde > a.desde && b.hasta < a.desde) || (b.desde === b.hasta && a.desde > b.desde && a.hasta < b.desde))) {
+        // 23-12-2026 · Con una edad mínima solo es posible, no seguro: el fósil puede ser más antiguo (Datador).
+        var m = soloMinima(a) ? a : (soloMinima(b) ? b : null);
+        if ((a.id === 'omo_i' && b.id === 'sapiens') || (b.id === 'omo_i' && a.id === 'sapiens')) frase = 'Omo I es un fósil de Homo sapiens, no otra especie.';
+        else if (m) frase = 'Pudieron coincidir: la edad mínima de ' + m.n + ' (' + hace(ini) + ') cae dentro del intervalo de la otra especie.';
+        else frase = 'Coincidieron en el tiempo, aproximadamente ' + hace(ini) + '.';
+      }
+      // Una edad mínima tampoco permite negar la coincidencia: no fija ni el comienzo ni el final.
+      else if ((soloMinima(a) || soloMinima(b)) && fin - ini >= 0.5) frase = 'No consta que coincidieran: entre las fechas conocidas de una y otra median unos ' + num(fin - ini, 2) + ' millones de años.';
+      else if (soloMinima(a) || soloMinima(b)) frase = 'Con las fechas actuales no puede saberse si coincidieron: de ' + [a, b].filter(soloMinima).map(function (t) { return t.n; }).join(' y de ') + ' solo se conoce una edad mínima.';
       else if (ini === fin) frase = 'Sus intervalos se tocan ' + hace(ini) + ': con las fechas actuales no puede afirmarse que convivieran.';
       else frase = 'No coincidieron en el tiempo: entre una y otra median unos ' + (fin - ini < 1 ? num(Math.round((fin - ini) * 1000) * 1000, 0) + ' años.' : num(fin - ini, 2) + ' millones de años.');
     }

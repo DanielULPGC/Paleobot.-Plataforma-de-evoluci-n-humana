@@ -741,8 +741,8 @@
       "nombre": "Homo luzonensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.067,
-        "hasta": 0.05
+        "desde": 0.134,
+        "hasta": 0.134
       },
       "region": "filipinas",
       "regionNombre": "Luzón, Filipinas",
@@ -753,9 +753,10 @@
       "fechaActualizacion": "2026-07-08",
       "fuentePrincipal": "detroit2019",
       "fuentes": [
-        "detroit2019"
+        "detroit2019",
+        "grun2023"
       ],
-      "notasIncertidumbre": "Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados en 67 ka como mínimo (~134 ka según Grün y Stringer, 2023). Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.",
+      "notasIncertidumbre": "Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), con una edad mínima de unos 134 ka (Grün y Stringer, 2023); antes se daban unos 67 ka. Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

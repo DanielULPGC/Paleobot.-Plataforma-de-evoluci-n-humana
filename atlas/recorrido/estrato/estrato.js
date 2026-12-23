@@ -193,7 +193,8 @@
   var girando = !reducido, arrastre = null, giroManual = 0, puntero = new THREE.Vector2(-9, -9), sobre = -1, tocada = -1;
   var rayo = new THREE.Raycaster();
   function fmt(ma) { return ma >= 1 ? (Math.round(ma * 10) / 10).toString().replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka'; }
-  function rango(t) { return t.hasta === 0 ? fmt(t.desde) + '-presente' : (fmt(t.desde) === fmt(t.hasta) ? fmt(t.desde) : fmt(t.desde) + '-' + fmt(t.hasta)); }
+  // 23-12-2026 · Las entradas puntuales (desde = hasta: Omo I y H. luzonensis) son edades mínimas: «≥».
+  function rango(t) { return t.desde === t.hasta ? '≥' + fmt(t.desde) : t.hasta === 0 ? fmt(t.desde) + '-presente' : (fmt(t.desde) === fmt(t.hasta) ? fmt(t.desde) : fmt(t.desde) + '-' + fmt(t.hasta)); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
   function situar(e) {
