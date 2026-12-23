@@ -1,25 +1,37 @@
-# Estado de licencia
+# Licencia de PaleoBot
 
-La licencia global del código propio y de la documentación de PaleoBot queda
-pendiente de decisión del titular. PB-GH-01 no añade una licencia MIT, CC o similar
-al proyecto completo. La ausencia de licencia global no concede permisos de
-reutilización de todos sus componentes.
+**Decisión de la titular (23-12-2026):** los contenidos propios de PaleoBot se publican con licencia
+[Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
+El texto que obliga es el [código legal](https://creativecommons.org/licenses/by-nc/4.0/legalcode.es).
 
-La biblioteca Leaflet conserva su licencia original, la licencia BSD de 2 cláusulas
-(el mismo texto que `atlas/assets/vendor/leaflet/LICENSE`, salvo los finales de
-línea), en
-`experimental/atlas-r98/fuentes/Auditoria_R98/assets/vendor/leaflet/1.9.4/LICENSE.txt`.
-Ese permiso se refiere a Leaflet, no al catálogo, las fotografías o el proyecto.
+## Qué permite
 
-Los recursos visuales mantienen sus créditos y condiciones individuales en
-`src/entrada_ligera/image_audit.json`. Sus estados documentados no sustituyen la
-revisión científica de las identificaciones. Tres fichas siguen pendientes y
-cuatro candidatas constan como excluidas. No se han descargado las imágenes.
+Copiar, compartir y adaptar el material sin fines comerciales, siempre que se cite la autoría, se enlace
+la licencia y se indiquen los cambios.
 
-El archivo `docs/auditoria/` reúne documentos generados o aportados en el proyecto.
-Sus referencias a publicaciones no atribuyen al proyecto derechos sobre esos
-trabajos. Las fuentes, licencias y autorías declaradas deben conservarse.
+**Cita propuesta:** Becerra Romero, D. *PaleoBot. Atlas de paleoantropología*. Facultad de Ciencias de la
+Educación, Universidad de Las Palmas de Gran Canaria. CC BY-NC 4.0.
 
-Antes de decidir una distribución pública o una licencia global, delimite código
-propio, documentos propios, activos de terceros y las autorizaciones aplicables.
-No se cambia la audiencia de ningún servicio con esta preparación.
+## Qué cubre
+
+Los textos, los datos elaborados, las actividades, los esquemas y el código propios de la portada, el
+Atlas, el recorrido, el curso del DEA y la versión en texto, así como su documentación.
+
+## Qué no cubre
+
+Conservan su propia licencia y sus condiciones, que prevalecen sobre las anteriores:
+
+- **Imágenes de terceros:** cada una lleva su autoría y su licencia junto a la imagen, y en
+  `img/taxones/CREDITOS.md` y `img/herramientas/`.
+- **Código y tipografías de terceros:** Leaflet (BSD de 2 cláusulas), three.js (MIT) y las tipografías
+  (SIL OFL 1.1). Véanse `THIRD_PARTY_NOTICES.md`, `atlas/recorrido/licencias/` y `assets/fuentes/`.
+- **Mapas y modelos 3D externos,** que sirven sus proveedores.
+- **Publicaciones citadas:** la cita no concede ningún derecho sobre ellas.
+
+Los documentos de `docs/auditoria/` y `experimental/` pueden incluir materiales de otra procedencia:
+compruebe su origen antes de reutilizarlos.
+
+## Nota sobre el código
+
+Creative Commons no recomienda sus licencias para programas. Si en el futuro se quiere facilitar la
+reutilización del código, puede añadirse una licencia específica para él.

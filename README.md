@@ -142,8 +142,9 @@ acredita por sí solo funcionamiento docente ni permisos de reutilización.
 ## Derechos y fuentes
 
 Véase [el estado de licencias](LICENSE_STATUS.md) y
-[los avisos de terceros](THIRD_PARTY_NOTICES.md). No se impone una licencia global
-a materiales cuya titularidad o permiso no constan. Se conserva la licencia BSD
+[los avisos de terceros](THIRD_PARTY_NOTICES.md). Los contenidos propios se
+publican con licencia CC BY-NC 4.0 (decisión de la titular, 23-12-2026); los
+materiales de terceros conservan la suya. Se conserva la licencia BSD
 de 2 cláusulas de Leaflet (texto en `atlas/assets/vendor/leaflet/LICENSE`) y el
 expediente individual de imágenes. Las imágenes remotas no se
 incluyen como archivos descargados en esta preparación.

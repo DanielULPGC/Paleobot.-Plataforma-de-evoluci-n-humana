@@ -1243,7 +1243,7 @@ def build() -> None:
 <p id="image-status" role="status">Aún no se han solicitado imágenes en esta sesión.</p>
 <p id="image-security">Todavía no se ha detectado un bloqueo de imágenes por la política de seguridad del navegador.</p>
 <p>Si alguna falla, su ficha conserva el enlace a la fuente. El resultado indica qué ocurre en este navegador, no acredita por sí solo la causa de un fallo de red.</p></section></details>
-</main><footer><div class="wrap">PaleoBot · Autoría: Daniel Becerra Romero · Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria · Material experimental A3 · Integración docente pendiente de validación. La consulta básica funciona sin JavaScript.</div></footer>
+</main><footer><div class="wrap">PaleoBot · Autoría: Daniel Becerra Romero · Facultad de Ciencias de la Educación, Universidad de Las Palmas de Gran Canaria · Contenido propio bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">CC BY-NC 4.0</a>; las imágenes llevan la suya · Material experimental A3 · Integración docente pendiente de validación. La consulta básica funciona sin JavaScript.</div></footer>
 <script src="interaccion.js" defer></script></body></html>'''
     css = (ROOT / "estilos.css").read_text(encoding="utf-8")
     js = (ROOT / "interaccion.js").read_text(encoding="utf-8")
