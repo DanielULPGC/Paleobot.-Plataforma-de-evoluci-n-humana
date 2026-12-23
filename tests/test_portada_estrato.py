@@ -49,8 +49,9 @@ class PortadaEstrato(unittest.TestCase):
         self.assertIn("sobre === tocada", JS)
 
     def test_orientacion_del_recorrido_tras_su_titulo(self):
-        i = HTML.index('<h3><a href="index.html">Recorrido guiado</a></h3>')
-        self.assertLess(i, HTML.index('<span class="tarjeta-guia">'))
+        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Recomendado para una primera visita</span>')
+        # Toda etiqueta de tarjeta va justo detrás de un título.
+        self.assertEqual(len(re.findall(r'</h3>\s*<span class="tarjeta-guia">', HTML)), HTML.count('class="tarjeta-guia"'))
 
     def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
         i = HTML.index('src="../../assets/cronologia-tipada.js"')
