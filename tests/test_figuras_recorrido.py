@@ -27,7 +27,7 @@ const defs = window.PBFiguras.definiciones;
 const out = {fuentes: Object.keys(window.AtlasPaleo.fuentes), glosario: window.DEA_GLOSARIO.map(e => e[0]), figuras: {}};
 for (const [pag, lista] of Object.entries(defs)) {
   out.figuras[pag] = lista.map(d => ({id: d.id, ancla: d.ancla, fuentes: d.fuentes, nota: d.nota || '',
-    muestra: d.muestra, noMuestra: d.noMuestra, lectura: d.lectura, svg: d.svg(d.id + '-svg'),
+    muestra: d.muestra, noMuestra: d.noMuestra, lectura: d.lectura, svg: d.svg(d.id + '-svg'), movil: window.PBFiguras.dibujoMovil(d, d.id + '-svg'),
     dinamica: /AtlasPaleo/.test(d.svg.toString())}));
 }
 // Recuento independiente del corte de 3,5 Ma (mismo criterio inclusivo que la guía).
@@ -85,6 +85,27 @@ class FigurasRecorrido(unittest.TestCase):
         self.assertGreater(n, 0)
         self.assertIn(f"3,5 Ma: {n} entradas", svg)
         self.assertEqual(svg.count("f-cruza"), n)
+
+    def test_version_para_el_telefono(self):
+        # 24-12-2026: cada esquema tiene un dibujo de 320 unidades, bien formado y con las mismas cifras.
+        import xml.dom.minidom
+        for lista in self.d["figuras"].values():
+            for f in lista:
+                self.assertIn('viewBox="0 0 320 ', f["movil"], f["id"])
+                for version in ("svg", "movil"):
+                    xml.dom.minidom.parseString(f[version])
+                cifras = lambda s: set(re.findall(r"\d+(?:,\d+)?(?= ?(?:%|Ma\b))", re.sub(r"<(title|desc)[\s\S]*?</\1>", "", s)))
+                self.assertEqual(cifras(f["svg"]), cifras(f["movil"]), f["id"])
+                corchete = lambda s: re.search(r"<desc[^>]*>([^<]+)", s).group(1)
+                self.assertEqual(corchete(f["svg"]), corchete(f["movil"]), f["id"])
+
+    def test_parentesco_a_escala_y_enlaces_entre_grupos(self):
+        html = (REC / "parentesco.html").read_text(encoding="utf-8")
+        self.assertNotIn("No es proporcional al tiempo", html)
+        self.assertNotIn("hip(tail(", html, "los enlaces hipotéticos no deben salir de una especie concreta")
+        self.assertIn("Relación hipotética entre grupos", html)
+        for js in ("guia.js", "figuras.js"):
+            self.assertNotIn("proporcional al tiempo", (REC / js).read_text(encoding="utf-8"), js)
 
     def test_glosario_contextual_solo_usa_entradas_del_atlas(self):
         js = (REC / "glosario-contextual.js").read_text(encoding="utf-8")

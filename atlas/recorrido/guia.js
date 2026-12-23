@@ -85,9 +85,9 @@
         { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).', accion: { tipo: 'leyenda' } },
         'Elija dos entradas con círculo discontinuo y lea en su detalle por qué se discuten.',
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
-        'El diagrama no es proporcional al tiempo: compruebe en la línea del tiempo la cronología de una de las entradas que ha elegido.',
+        'Busque en el diagrama dos entradas de grupos distintos cuyas barras coincidan en el tiempo y explique por qué eso no prueba que se encontraran ni que una descienda de la otra.',
         'Con la figura 2 (debajo de «Relaciones establecidas y cuestiones abiertas»), explique por qué dos puntas de un cladograma son parientes y no antepasado y descendiente.',
-        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, pulse en el diagrama la entrada <em>Orrorin tugenensis</em> (rótulo «tugenensis», primera columna): ¿qué dice de su bipedismo?'
+        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, pulse en el diagrama la entrada <em>Orrorin tugenensis</em> (en el primer grupo): ¿qué dice de su bipedismo?'
       ],
       preguntas: [
         {
@@ -98,7 +98,7 @@
             ['Un parentesco ya confirmado mediante el ADN antiguo de ambos grupos.', false,
               'Para casi todas las entradas no se ha recuperado ADN: su conservación decae con el tiempo y se limita a los últimos cientos de miles de años (véase el bloque Métodos).'],
             ['Un intervalo de tiempo en el que no se ha encontrado ningún fósil.', false,
-              'El diagrama representa afinidades, no huecos del registro, y además no es proporcional al tiempo.']
+              'El trazo discontinuo une dos grupos por su posible parentesco; no señala huecos del registro.']
           ]
         },
         {
@@ -109,7 +109,7 @@
             ['Que comparten afinidad según la agrupación del esquema.', true,
               'Correcto. El esquema agrupa por afinidades convencionales, que pueden cambiar con nuevos hallazgos.'],
             ['Que vivieron en la misma región y en la misma época.', false,
-              'El diagrama no es un mapa ni una escala temporal; para eso están Territorio y la línea del tiempo.']
+              'Están juntas porque pertenecen al mismo grupo. La época se lee en la posición de cada barra, y la región, en Territorio.']
           ]
         }
       ],

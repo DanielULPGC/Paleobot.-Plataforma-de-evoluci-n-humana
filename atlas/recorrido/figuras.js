@@ -80,7 +80,7 @@
         '<rect x="' + x + '" y="' + (base - alto) + '" width="' + ancho + '" height="' + (alto - hp) + '" class="f-hijo"/>' +
         '<rect x="' + x + '" y="' + (base - hp) + '" width="' + ancho + '" height="' + hp + '" class="f-padre"/>' +
         '<rect x="' + x + '" y="' + (base - alto) + '" width="' + ancho + '" height="' + alto + '" class="f-contorno"/>' +
-        '<text x="' + (x + ancho / 2) + '" y="' + (base - hp - 6 < base - alto + 14 ? base - alto - 6 : base - hp - 6) + '" text-anchor="middle" class="f-peq f-neg">' + pct[n] + '</text>' +
+        '<text x="' + (x + ancho / 2) + '" y="' + (base - alto - 7) + '" text-anchor="middle" class="f-peq f-neg f-acento">' + pct[n] + '</text>' +
         '<text x="' + (x + ancho / 2) + '" y="' + (base + 20) + '" text-anchor="middle" class="f-rot">' + n + '</text>';
     }
     return '' +
@@ -90,8 +90,8 @@
       barras +
       '<line x1="70" y1="' + base + '" x2="500" y2="' + base + '" class="f-eje"/>' +
       '<text x="285" y="' + (base + 44) + '" text-anchor="middle" class="f-rot f-suave">periodos de semidesintegración transcurridos</text>' +
-      '<rect x="84" y="22" width="14" height="14" class="f-padre"/><text x="104" y="34" class="f-peq">isótopo original (abajo)</text>' +
-      '<rect x="300" y="22" width="14" height="14" class="f-hijo f-borde"/><text x="320" y="34" class="f-peq">isótopo resultante (arriba)</text>' +
+      '<rect x="60" y="14" width="14" height="14" class="f-padre"/><text x="80" y="26" class="f-peq">isótopo original que queda (%)</text>' +
+      '<rect x="318" y="14" width="14" height="14" class="f-hijo f-borde"/><text x="338" y="26" class="f-peq">isótopo resultante</text>' +
       '</svg>';
   }
 
@@ -163,13 +163,13 @@
       '<title id="' + id + '-t">Árbol simplificado con flujo génico de los neandertales hacia poblaciones no africanas</title>' +
       '<desc id="' + id + '-d">Un antepasado común se divide en el linaje neandertal y el de Homo sapiens. El linaje sapiens se divide después en poblaciones africanas y no africanas. Una flecha discontinua va del linaje neandertal a las poblaciones no africanas: el flujo génico que propuso el borrador del genoma neandertal. Sin escala temporal.</desc>' +
       '<defs><marker id="' + id + '-fl" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="f-flecha-ac"/></marker></defs>' +
-      '<path d="M14 150 H150 V60 H330" class="f-rama"/>' +
-      '<path d="M150 150 V200 H250 V170 H330 M250 200 V236 H330" class="f-rama"/>' +
+      '<path d="M14 150 H150 V60 H314" class="f-rama"/>' +
+      '<path d="M150 150 V200 H250 V170 H314 M250 200 V236 H314" class="f-rama"/>' +
       '<text x="8" y="138" class="f-peq f-suave">antepasado común</text>' +
-      '<text x="338" y="65" class="f-rot f-neg">Neandertales</text>' +
-      '<text x="338" y="84" class="f-peq f-suave">linaje extinto</text>' +
-      '<text x="338" y="175" class="f-rot">Poblaciones no africanas</text>' +
-      '<text x="338" y="241" class="f-rot">Poblaciones africanas</text>' +
+      '<text x="322" y="65" class="f-rot f-neg">Neandertales</text>' +
+      '<text x="322" y="84" class="f-peq f-suave">linaje extinto</text>' +
+      '<text x="322" y="175" class="f-rot">Poblaciones no africanas</text>' +
+      '<text x="322" y="241" class="f-rot">Poblaciones africanas</text>' +
       '<text x="156" y="192" class="f-peq f-suave" font-style="italic">Homo sapiens</text>' +
       '<path d="M290 64 C 300 110, 296 140, 300 162" class="f-flujo" marker-end="url(#' + id + '-fl)"/>' +
       '<text x="186" y="118" class="f-rot f-acento f-neg">flujo génico</text>' +
@@ -431,8 +431,8 @@
       '<circle cx="405" cy="56" r="7" class="f-num"/>' +
       '<line x1="280" y1="112" x2="500" y2="112" class="f-envolvente"/>' +
       '<text x="416" y="60" class="f-peq">hoy</text>' +
-      '<line x1="270" y1="246" x2="300" y2="246" class="f-envolvente"/><text x="306" y="250" class="f-peq f-suave">un mismo momento</text>' +
-      '<circle cx="436" cy="246" r="5" class="f-fin"/><text x="446" y="250" class="f-peq f-suave">rama extinta</text>' +
+      '<line x1="236" y1="246" x2="266" y2="246" class="f-envolvente"/><text x="272" y="250" class="f-peq f-suave">un mismo momento</text>' +
+      '<circle cx="412" cy="246" r="5" class="f-fin"/><text x="422" y="250" class="f-peq f-suave">rama extinta</text>' +
       '<text x="14" y="250" class="f-peq f-suave">Esquema sin escala</text>' +
       '</svg>';
   }
@@ -450,20 +450,20 @@
       '<text x="320" y="58" text-anchor="middle" class="f-rot f-neg">C</text><text x="420" y="58" text-anchor="middle" class="f-rot f-neg">D</text>' +
       '<text x="262" y="262" class="f-peq">nodo: antepasado común de todos</text>' +
       '<text x="372" y="136" class="f-peq">antepasado de C y D</text>' +
-      '<text x="345" y="182" class="f-peq f-acento f-neg">rasgo derivado compartido</text>' +
+      '<text x="332" y="184" class="f-peq f-acento f-neg">rasgo derivado compartido</text>' +
       '<text x="14" y="30" class="f-peq f-suave">C y D son grupos hermanos; B es pariente más cercano de C y D que A.</text>' +
       '<text x="14" y="292" class="f-peq f-suave">Girar las ramas sobre un nodo no cambia el parentesco.</text>' +
       '</svg>';
   }
 
   // Figura: cómo se reconoce el bipedismo en el esqueleto (comparación esquemática).
-  function svgBipedismo(id) {
-    var xA = 235, xB = 420;
+  function svgBipedismo(id, m) {
+    var xA = m ? 80 : 235, xB = m ? 240 : 420; // m: versión para el teléfono, con el título de cada fila encima
     function fila(y, titulo) { return '<text x="14" y="' + y + '" class="f-rot f-neg">' + titulo + '</text>'; }
     function sep(y) { return '<line x1="14" y1="' + y + '" x2="506" y2="' + y + '" class="f-sep"/>'; }
     function rot(x, y, t) { return '<text x="' + x + '" y="' + y + '" text-anchor="middle" class="f-peq f-suave">' + t + '</text>'; }
     // 1 · Cráneos en vista lateral, cara a la izquierda; la línea marca la dirección de la columna.
-    var cy = 86;
+    var cy = m ? 104 : 90;
     var craneoA = '<path d="M ' + (xA - 66) + ' ' + (cy + 14) + ' C ' + (xA - 64) + ' ' + (cy + 4) + ' ' + (xA - 56) + ' ' + (cy - 2) + ' ' + (xA - 50) + ' ' + (cy - 4) + ' C ' + (xA - 46) + ' ' + (cy - 14) + ' ' + (xA - 38) + ' ' + (cy - 16) + ' ' + (xA - 32) + ' ' + (cy - 14) + ' C ' + (xA - 10) + ' ' + (cy - 30) + ' ' + (xA + 30) + ' ' + (cy - 30) + ' ' + (xA + 46) + ' ' + (cy - 6) + ' C ' + (xA + 52) + ' ' + (cy + 4) + ' ' + (xA + 48) + ' ' + (cy + 16) + ' ' + (xA + 38) + ' ' + (cy + 18) + ' L ' + (xA - 6) + ' ' + (cy + 20) + ' C ' + (xA - 10) + ' ' + (cy + 30) + ' ' + (xA - 14) + ' ' + (cy + 34) + ' ' + (xA - 22) + ' ' + (cy + 34) + ' L ' + (xA - 56) + ' ' + (cy + 30) + ' C ' + (xA - 64) + ' ' + (cy + 28) + ' ' + (xA - 68) + ' ' + (cy + 22) + ' ' + (xA - 66) + ' ' + (cy + 14) + ' Z" class="f-silueta"/>' +
       '<circle cx="' + (xA - 38) + '" cy="' + (cy - 2) + '" r="6" class="f-agujero-claro"/>' +
       '<ellipse cx="' + (xA + 26) + '" cy="' + (cy + 19) + '" rx="7" ry="3" class="f-agujero"/>' +
@@ -473,7 +473,7 @@
       '<ellipse cx="' + (xB + 12) + '" cy="' + (cy + 20) + '" rx="7" ry="3" class="f-agujero"/>' +
       '<path d="M' + (xB + 12) + ' ' + (cy + 23) + ' L' + (xB + 12) + ' ' + (cy + 40) + '" class="f-columna"/>';
     // 2 · Pelvis en vista frontal.
-    var py = 186;
+    var py = m ? 236 : 186;
     // Palas ilíacas del chimpancé: altas, planas y en el plano frontal, por eso se ven anchas de frente.
     var pelvisA = '<path d="M' + (xA - 40) + ' ' + (py - 28) + ' L' + (xA - 30) + ' ' + (py + 30) + ' L' + (xA - 9) + ' ' + (py + 30) + ' L' + (xA - 9) + ' ' + (py - 28) + ' Z" class="f-silueta"/>' +
       '<path d="M' + (xA + 40) + ' ' + (py - 28) + ' L' + (xA + 30) + ' ' + (py + 30) + ' L' + (xA + 9) + ' ' + (py + 30) + ' L' + (xA + 9) + ' ' + (py - 28) + ' Z" class="f-silueta"/>' +
@@ -486,7 +486,7 @@
       '<path d="M' + (xB - 10) + ' ' + (py - 10) + ' L' + (xB + 10) + ' ' + (py - 10) + ' L' + (xB + 6) + ' ' + (py + 16) + ' L' + (xB - 6) + ' ' + (py + 16) + ' Z" class="f-silueta"/>' +
       '<ellipse cx="' + xB + '" cy="' + (py + 32) + '" rx="22" ry="7" class="f-silueta"/>';
     // 3 · Piernas en vista frontal: fémur y tibia.
-    var hy = 270, ky = 326, ay = 380;
+    var hy = m ? 334 : 270, ky = m ? 390 : 326, ay = m ? 444 : 380;
     var piernasA = huesoLargo(xA - 22, (hy + ky) / 2, ky - hy, 90, 0.9, 'f-silueta') + huesoLargo(xA + 22, (hy + ky) / 2, ky - hy, 90, 0.9, 'f-silueta') +
       huesoLargo(xA - 22, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') + huesoLargo(xA + 22, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') +
       '<line x1="' + (xA - 44) + '" y1="' + ky + '" x2="' + (xA + 44) + '" y2="' + ky + '" class="f-envolvente"/>';
@@ -496,7 +496,7 @@
       huesoLargo(xB - 12, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') + huesoLargo(xB + 12, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') +
       '<line x1="' + (xB - 40) + '" y1="' + ky + '" x2="' + (xB + 40) + '" y2="' + ky + '" class="f-envolvente"/>';
     // 4 · Pie derecho visto desde arriba (dedo gordo a la izquierda) y huella del humano.
-    var fy = 448;
+    var fy = m ? 536 : 448;
     var pieA = '<path d="M' + (xA - 4) + ' ' + (fy + 34) + ' C' + (xA - 22) + ' ' + (fy + 32) + ' ' + (xA - 20) + ' ' + (fy + 6) + ' ' + (xA - 14) + ' ' + (fy - 2) +
       ' C' + (xA - 26) + ' ' + (fy - 6) + ' ' + (xA - 44) + ' ' + (fy - 14) + ' ' + (xA - 46) + ' ' + (fy - 20) + ' C' + (xA - 44) + ' ' + (fy - 26) + ' ' + (xA - 30) + ' ' + (fy - 18) + ' ' + (xA - 12) + ' ' + (fy - 12) +
       ' C' + (xA - 10) + ' ' + (fy - 30) + ' ' + (xA + 20) + ' ' + (fy - 32) + ' ' + (xA + 22) + ' ' + (fy - 14) + ' C' + (xA + 22) + ' ' + (fy + 6) + ' ' + (xA + 16) + ' ' + (fy + 34) + ' ' + (xA - 4) + ' ' + (fy + 34) + ' Z" class="f-silueta"/>';
@@ -504,6 +504,17 @@
       ' C' + (xB - 2) + ' ' + (fy - 2) + ' ' + (xB - 20) + ' ' + (fy - 10) + ' ' + (xB - 18) + ' ' + (fy - 22) + ' C' + (xB - 16) + ' ' + (fy - 34) + ' ' + (xB + 18) + ' ' + (fy - 34) + ' ' + (xB + 20) + ' ' + (fy - 18) +
       ' C' + (xB + 22) + ' ' + (fy + 2) + ' ' + (xB + 16) + ' ' + (fy + 36) + ' ' + (xB - 2) + ' ' + (fy + 36) + ' Z" class="f-silueta"/>' +
       '<ellipse cx="' + (xB - 13) + '" cy="' + (fy - 30) + '" rx="6" ry="7" class="f-silueta"/>';
+    if (m) {
+      var tit = function (y, s) { return '<text x="160" y="' + y + '" text-anchor="middle" class="f-rot f-neg f-acento">' + s + '</text>'; };
+      var raya = function (y) { return '<line x1="6" y1="' + y + '" x2="314" y2="' + y + '" class="f-sep"/>'; };
+      return '<text x="80" y="18" text-anchor="middle" class="f-rot f-neg">Chimpancé</text><text x="240" y="18" text-anchor="middle" class="f-rot f-neg">Humano actual</text>' +
+        rot(80, 36, 'simio, cuadrúpedo') + rot(240, 36, 'bípedo') +
+        tit(54, '1 · Cráneo') + craneoA + craneoB + rot(80, 162, 'cara saliente,') + rot(80, 178, 'agujero atrás') + rot(240, 162, 'agujero adelantado,') + rot(240, 178, 'debajo') + raya(188) +
+        tit(206, '2 · Pelvis') + pelvisA + pelvisB + rot(80, 296, 'alta y plana') + rot(240, 296, 'baja y ancha: cuenco') + raya(306) +
+        tit(324, '3 · Piernas') + piernasA + piernasB + rot(80, 466, 'rodillas bajo') + rot(80, 482, 'las caderas') + rot(240, 466, 'rodillas') + rot(240, 482, 'más juntas') + raya(490) +
+        tit(507, '4 · Pie y huella') + pieA + pieB + rot(80, 592, 'pie: dedo gordo') + rot(80, 608, 'separado') + rot(240, 592, 'huella: dedo') + rot(240, 608, 'alineado, arco') +
+        '<text x="6" y="632" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>';
+    }
     return '' +
       '<svg viewBox="0 0 520 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
       '<title id="' + id + '-t">Cuatro rasgos del esqueleto que distinguen al ser humano, bípedo, del chimpancé, un simio actual</title>' +
@@ -547,14 +558,14 @@
 
   // Figura: corte en 3,5 Ma, con los datos del propio Atlas (calculado en el momento). La guía deja al alumnado
   // los cortes de 1,9 Ma y 60 ka; este es el ejemplo resuelto.
-  function svgCorte(id) {
+  function svgCorte(id, m) {
     var D = window.AtlasPaleo || {};
     if (!D.taxones || !D.taxones.length) {
       return '<svg viewBox="0 0 520 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
         '<title id="' + id + '-t">Corte en el tiempo no disponible</title><desc id="' + id + '-d">No se han podido cargar los datos del Atlas, así que no se dibuja el corte.</desc>' +
         '<text x="14" y="34" class="f-peq f-suave">No se han podido cargar los datos del Atlas.</text></svg>';
     }
-    var CORTE = 3.5, A = 4.5, B = 2.5, x0 = 170, x1 = 500;
+    var CORTE = 3.5, A = 4.5, B = 2.5, x0 = m ? 148 : 170, x1 = m ? 306 : 500;
     var T = D.taxones.filter(function (t) { return t.desde > B && t.hasta < A; });
     var X = function (ma) { return x0 + (A - ma) / (A - B) * (x1 - x0); };
     T.sort(function (a, b) { return b.desde - a.desde; });
@@ -582,7 +593,8 @@
       '<line x1="' + X(CORTE) + '" y1="20" x2="' + X(CORTE) + '" y2="' + yF + '" class="f-corte"/>' +
       '<text x="' + X(CORTE) + '" y="14" text-anchor="middle" class="f-peq f-acento f-neg">3,5 Ma: ' + cruzan + ' entradas</text>' +
       '<line x1="' + x0 + '" y1="' + yF + '" x2="' + x1 + '" y2="' + yF + '" class="f-eje"/>' + marcas +
-      '<text x="' + x1 + '" y="' + (yF + 38) + '" text-anchor="end" class="f-peq f-suave">millones de años (Ma) · escala lineal en esta ventana</text>' +
+      (m ? '<text x="314" y="' + (yF + 40) + '" text-anchor="end" class="f-peq f-suave">millones de años (Ma), escala lineal</text>' :
+      '<text x="' + x1 + '" y="' + (yF + 38) + '" text-anchor="end" class="f-peq f-suave">millones de años (Ma) · escala lineal en esta ventana</text>') +
       '</svg>';
   }
 
@@ -720,7 +732,7 @@
         titulo: 'Escalera o arbusto: dos imágenes de la evolución humana',
         lectura: 'A la izquierda, la imagen popular: cada forma sustituye a la anterior. A la derecha, la que muestra el registro: ramas que conviven, muchas que se extinguen y una sola que llega hasta hoy. La línea discontinua corta cuatro ramas a la vez.',
         muestra: 'Por qué el diagrama de este bloque es ramificado: varias especies de homininos vivieron al mismo tiempo, y la evolución humana no fue una sucesión lineal.',
-        noMuestra: 'Qué especie corresponde a cada rama ni cuándo vivió: es un esquema para comparar dos maneras de pensar, no un árbol de especies reales. En este esquema la altura sí es tiempo (abajo, lo más antiguo; arriba, hoy); en un cladograma (figura 2) no lo es, y en el diagrama del bloque el tiempo corre de arriba (antiguo) abajo (reciente).',
+        noMuestra: 'Qué especie corresponde a cada rama ni cuándo vivió: es un esquema para comparar dos maneras de pensar, no un árbol de especies reales. En este esquema la altura sí es tiempo (abajo, lo más antiguo; arriba, hoy); en un cladograma (figura 2) no lo es, y en el diagrama del bloque el tiempo corre de izquierda (antiguo) a derecha (reciente).',
         nota: 'Esquema ilustrativo, sin escala.',
         fuentes: ['woodBoyle2016']
       },
@@ -776,6 +788,152 @@
     ]
   };
 
+  /* ── Versiones para el teléfono (24-12-2026) ─────────────────────────
+     Los esquemas anchos (520 unidades) quedaban en el teléfono con letra de unos 10 px y había que desplazarlos.
+     Cada uno tiene aquí un dibujo de 320 unidades con los mismos elementos y textos; el nombre accesible, la
+     descripción y las flechas se toman de la versión ancha, para que no haya dos redacciones. */
+  function T(x, y, s, clase, ancla) { return '<text x="' + x + '" y="' + y + '"' + (ancla ? ' text-anchor="' + ancla + '"' : '') + ' class="' + (clase || 'f-peq') + '">' + s + '</text>'; }
+  function lineas(x, y, l, clase, ancla) { return l.map(function (s, i) { return T(x, y + i * 17, s, clase, ancla); }).join(''); }
+  var S = 'f-peq f-suave', M = 'middle';
+  var MOVIL = {
+    'fig-horquilla': [340, function (id) {
+      return '<line x1="26" y1="300" x2="26" y2="42" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+        '<text x="14" y="171" class="' + S + '" transform="rotate(-90 14 171)" text-anchor="middle">más reciente hacia arriba</text>' +
+        '<rect x="42" y="30" width="86" height="50" class="f-sed2"/><rect x="42" y="80" width="86" height="28" fill="url(#' + id + '-toba)" class="f-borde"/>' +
+        '<rect x="42" y="108" width="86" height="94" class="f-sed1"/><rect x="42" y="202" width="86" height="28" fill="url(#' + id + '-toba)" class="f-borde"/>' +
+        '<rect x="42" y="230" width="86" height="70" class="f-sed3"/><rect x="42" y="30" width="86" height="270" class="f-contorno"/>' +
+        huesoLargo(85, 156, 62, -8, 1.1) +
+        T(138, 60, 'sedimentos posteriores', S) + '<text x="138" y="96" class="f-peq"><tspan class="f-neg">Toba B</tspan> · 1,5 Ma</text>' + T(138, 113, 'edad mínima', S) +
+        T(138, 146, 'Nivel del fósil:') + T(138, 164, 'entre 1,5 y 1,8 Ma', 'f-peq f-acento f-neg') +
+        '<text x="138" y="215" class="f-peq"><tspan class="f-neg">Toba A</tspan> · 1,8 Ma</text>' + T(138, 232, 'edad máxima', S) + T(138, 270, 'sedimentos anteriores', S) +
+        '<path d="M284 94 q10 0 10 10 v42 q0 10 10 10 q-10 0 -10 10 v42 q0 10 -10 10" class="f-llave"/>' +
+        lineas(6, 318, ['Esquema ilustrativo, valores hipotéticos', 'Ma: millones de años'], S);
+    }],
+    'fig-reloj': [330, function () {
+      var o = '', b = 262, h = 180;
+      ['100 %', '50 %', '25 %', '12,5 %', '6,25 %'].forEach(function (p, n) {
+        var x = 12 + n * 62, q = h * Math.pow(.5, n);
+        o += '<rect x="' + x + '" y="' + (b - h) + '" width="46" height="' + (h - q) + '" class="f-hijo"/><rect x="' + x + '" y="' + (b - q) + '" width="46" height="' + q + '" class="f-padre"/>' +
+          '<rect x="' + x + '" y="' + (b - h) + '" width="46" height="' + h + '" class="f-contorno"/>' + T(x + 23, b - h - 7, p, 'f-peq f-neg f-acento', M) + T(x + 23, b + 20, n, 'f-rot', M);
+      });
+      return o + '<line x1="4" y1="262" x2="316" y2="262" class="f-eje"/>' + lineas(160, 302, ['periodos de semidesintegración', 'transcurridos'], S, M) +
+        '<rect x="12" y="6" width="14" height="14" class="f-padre"/>' + T(32, 18, 'isótopo original que queda (%)') + '<rect x="12" y="28" width="14" height="14" class="f-hijo f-borde"/>' + T(32, 40, 'isótopo resultante');
+    }],
+    'fig-tafonomia': [506, function (id) {
+      var o = '';
+      [['Muerte', 'el organismo muere'], ['Descomposición', 'se pierden los tejidos blandos;', 'los carroñeros pueden dispersar huesos'], ['Transporte', 'el agua o la gravedad desplazan los restos'], ['Enterramiento', 'el sedimento cubre los restos'], ['Fosilización', 'los minerales alteran o sustituyen el hueso'], ['Hallazgo', 'la erosión los expone;', 'se excavan y se registran']].forEach(function (p, i) {
+        var y = 4 + i * 78, a = p[2] ? 62 : 54;
+        o += '<rect x="2" y="' + y + '" width="316" height="' + a + '" rx="10" class="f-caja"/><circle cx="20" cy="' + (y + 17) + '" r="11" class="f-num"/>' + T(20, y + 22, i + 1, 'f-peq f-sobre f-neg', M) +
+          T(38, y + 22, p[0], 'f-rot f-neg') + T(12, y + 42, p[1], S) + (p[2] ? T(12, y + 57, p[2], S) : '') +
+          (i < 5 ? '<line x1="160" y1="' + (y + a + 1) + '" x2="160" y2="' + (y + 74) + '" class="f-eje" marker-end="url(#' + id + '-fl)"/>' : '');
+      });
+      return o + lineas(160, 480, ['En cada etapa puede perderse,', 'moverse o alterarse información'], 'f-peq f-acento f-neg', M);
+    }],
+    'fig-equifinalidad': [262, function () {
+      var h = function (x) { return huesoLargo(x, 92, 124, 0, 1.8) + '<path transform="translate(' + x + ' 92)" d="M-20 -8 l8 16 M-11 -8 l8 16 M-2 -8 l8 16 M7 -8 l8 16" class="f-estria"/>'; };
+      return lineas(74, 22, ['Corte con', 'herramienta'], 'f-rot f-neg', M) + lineas(246, 22, ['Pisoteo sobre', 'sedimento'], 'f-rot f-neg', M) + h(72) + h(248) +
+        '<circle cx="160" cy="92" r="14" class="f-num"/>' + T(160, 98, '?', 'f-rot f-sobre f-neg', M) + T(160, 146, 'Marcas semejantes, causas distintas', 'f-rot', M) +
+        lineas(160, 174, ['Para decidir hacen falta más datos:', 'la forma de cada marca, su posición en', 'el hueso y el resto del conjunto.'], S, M) + T(6, 250, 'Esquema ilustrativo', S);
+    }],
+    'fig-flujo': [290, function (id) {
+      return '<path d="M8 150 H92 V60 H196" class="f-rama"/><path d="M92 150 V200 H146 V170 H196 M146 200 V236 H196" class="f-rama"/>' +
+        lineas(4, 122, ['antepasado', 'común'], S) + T(204, 62, 'Neandertales', 'f-peq f-neg') + T(204, 79, 'linaje extinto', S) + lineas(204, 166, ['Poblaciones', 'no africanas']) + lineas(204, 232, ['Poblaciones', 'africanas']) +
+        '<text x="34" y="222" class="' + S + '" font-style="italic">Homo sapiens</text><path d="M172 64 C 182 110, 178 140, 180 160" class="f-flujo" marker-end="url(#' + id + '-fl)"/>' +
+        lineas(104, 102, ['flujo', 'génico'], 'f-rot f-acento f-neg') + T(4, 282, 'Esquema sin escala temporal ni proporciones', S);
+    }],
+    'fig-convergencia': [250, function (id) {
+      var o = '';
+      [['Datación', '¿cuándo?'], ['Tafonomía', '¿cómo', 'llegó ahí?'], ['ADN antiguo', '¿qué relación', 'genética?']].forEach(function (c, i) {
+        var x = 2 + i * 107;
+        o += '<rect x="' + x + '" y="6" width="102" height="70" rx="10" class="f-caja"/>' + T(x + 51, 28, c[0], 'f-peq f-neg', M) + lineas(x + 51, 48, c.slice(1), S, M) +
+          '<line x1="' + (x + 51) + '" y1="80" x2="' + [110, 160, 210][i] + '" y2="154" class="f-eje" marker-end="url(#' + id + '-fl)"/>';
+      });
+      return o + '<rect x="40" y="162" width="240" height="66" rx="12" class="f-meta"/>' + T(160, 190, 'Conclusión más sólida', 'f-rot f-sobre f-neg', M) + T(160, 212, 'pero siempre revisable', 'f-peq f-sobre', M);
+    }],
+    'fig-tres-hipotesis': [324, function () {
+      var osc = 'M10 0', i, a;
+      for (i = 0; i <= 26; i++) { a = 4 + i * 1.1; osc += ' L' + (10 + i * 5) + ' ' + (i % 2 ? a : -a).toFixed(1); }
+      return [['Hábitat fijo', 'un paisaje concreto', 'M10 0 H140'], ['Tendencia', 'más frío o más árido', 'M10 -26 C 50 -18, 95 8, 140 24'], ['Variabilidad', 'oscilación creciente', osc]].map(function (p, i) {
+        var y = 4 + i * 94;
+        return '<rect x="2" y="' + y + '" width="150" height="84" rx="10" class="f-caja"/><path d="' + p[2] + '" class="f-curva" transform="translate(0 ' + (y + 38) + ')"/><line x1="10" y1="' + (y + 75) + '" x2="142" y2="' + (y + 75) + '" class="f-eje"/>' +
+          T(164, y + 38, p[0], 'f-rot f-neg') + T(164, y + 58, p[1], S);
+      }).join('') + lineas(4, 300, ['El eje horizontal es el tiempo.', 'Esquema sin escala.'], S);
+    }],
+    'fig-cobertura': [240, function () {
+      return '<path d="M12 62 q0 -12 12 -12 H62 q12 0 12 -12 q0 12 12 12 H120 q12 0 12 12" class="f-llave"/>' + T(6, 24, 'la mayoría de los yacimientos', 'f-rot f-acento f-neg') +
+        '<rect x="12" y="74" width="120" height="44" class="f-abierto"/><rect x="132" y="74" width="120" height="44" class="f-arbolado"/><rect x="252" y="74" width="60" height="44" class="f-bosque"/><rect x="12" y="74" width="300" height="44" class="f-contorno"/>' +
+        T(72, 101, 'abierto', 'f-peq f-neg', M) + T(192, 101, 'arbolado', 'f-peq f-neg', M) + T(282, 101, 'bosque', 'f-peq f-sobre f-neg', M) +
+        T(4, 138, '0 %') + T(132, 138, '40 %', '', M) + T(252, 138, '80 %', '', M) + T(318, 138, '100 %', '', 'end') +
+        lineas(160, 162, ['proporción del suelo cubierta', 'por árboles y arbustos'], S, M) + lineas(4, 212, ['Cuencas del Awash y del Omo-Turkana:', 'isótopos del carbono de unos 1300 paleosuelos'], S);
+    }],
+    'fig-alternancia': [272, function (id) {
+      var d = 'M8 124', i, x, a, o = '';
+      for (i = 0; i <= 74; i++) { x = i * 4; a = x < 36 ? 8 : x < 104 ? 34 : x < 160 ? 9 : x < 234 ? 38 : 10; d += ' L' + (8 + x) + ' ' + (124 + (i % 2 ? a : -a)); }
+      [48, 84, 132, 186, 212].forEach(function (m) { o += '<path d="M' + (8 + m - 7) + ' 200 l7 -12 l7 12 z" class="f-marca"/>'; });
+      return '<rect x="44" y="40" width="68" height="164" class="f-sombra"/><rect x="168" y="40" width="74" height="164" class="f-sombra"/>' + T(143, 28, 'fases de alta variabilidad', 'f-peq f-acento f-neg', M) +
+        '<path d="' + d + '" class="f-curva"/>' + o + '<line x1="8" y1="210" x2="308" y2="210" class="f-eje" marker-end="url(#' + id + '-fl)"/>' + T(312, 230, 'tiempo', S, 'end') +
+        '<path d="M6 252 l7 -12 l7 12 z" class="f-marca"/>' + lineas(28, 250, ['aparición o desaparición de un linaje,', 'o innovación técnica']);
+    }],
+    'fig-orbital': [250, function () {
+      var d = '', a = '', b = '', i, x, e;
+      for (i = 0; i <= 240; i++) {
+        x = 8 + i * 1.267; e = 14 + 34 * (.5 - .5 * Math.cos(i / 240 * 4 * Math.PI));
+        d += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 - e * Math.sin(i / 240 * 28 * Math.PI)).toFixed(1); a += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 - e).toFixed(1); b += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 + e).toFixed(1);
+      }
+      return '<path d="' + a + '" class="f-envolvente"/><path d="' + b + '" class="f-envolvente"/><path d="' + d + '" class="f-curva"/>' + T(4, 20, 'insolación', S) +
+        T(160, 46, 'envolvente estrecha: poca variación', S, M) + T(160, 184, 'envolvente ancha: mucha variación', 'f-peq f-acento f-neg', M) + lineas(4, 220, ['El eje horizontal es el tiempo.', 'Esquema sin escala.'], S);
+    }],
+    'fig-conservacion': [262, function (id) {
+      return T(4, 20, 'Ladera', 'f-rot f-neg') + lineas(4, 40, ['la erosión arrastra', 'los restos: rara vez', 'se conservan'], S) + T(172, 20, 'Orilla de un lago', 'f-rot f-neg') + lineas(172, 40, ['el sedimento los', 'cubre: se conservan', 'mejor'], S) +
+        '<path d="M0 104 C 55 98, 105 122, 154 154 H320 V240 H0 Z" class="f-suelo"/><path d="M154 154 C 185 174, 290 174, 320 164 V154 Z" class="f-agua"/><path d="M154 154 C 197 184, 283 190, 320 183 V206 C 270 210, 197 206, 154 176 Z" class="f-lodo"/>' +
+        huesoLargo(70, 116, 32, 16, .8) + '<path d="M88 126 c 10 6 20 12 30 22" class="f-eje" marker-end="url(#' + id + '-fl)"/>' + huesoLargo(240, 192, 32, -4, .8) + T(4, 256, 'Esquema ilustrativo', S);
+    }],
+    'fig-corpus-continentes': [336, function (id, ancho) {
+      // Mismo recuento que la versión ancha: se leen sus barras y se reescalan (330 unidades pasan a 230).
+      var o = '', k = 230 / 330, y;
+      ancho.replace(/<rect x="([\d.]+)" y="(\d+)" width="([\d.]+)" height="36" class="([^"]+)"\/>/g, function (_, x, y0, w, c) { o += '<rect x="' + (62 + (x - 96) * k) + '" y="' + y0 + '" width="' + w * k + '" height="36" class="' + c + '"/>'; return ''; });
+      ancho.replace(/<text x="([\d.]+)" y="(\d+)" (?:text-anchor="(\w+)" )?class="([^"]+)">(África|Europa|Asia|\d+)<\/text>/g, function (_, x, y0, an, c, s) { o += /\d/.test(s) ? T(62 + (x - 96) * k + (an ? 0 : 2), y0, s, c, an) : T(56, y0, s, 'f-peq f-neg', 'end'); return ''; });
+      y = 212;
+      return o + '<rect x="6" y="212" width="14" height="14" class="f-g1"/>' + T(28, 224, 'Hominoideos miocenos y formas basales') + '<rect x="6" y="234" width="14" height="14" class="f-g2"/><g font-style="italic">' + T(28, 246, 'Australopithecus, Kenyanthropus') + '</g><text x="28" y="263" class="f-peq">y <tspan font-style="italic">Paranthropus</tspan></text>' +
+        '<rect x="6" y="272" width="14" height="14" class="f-g3"/><g font-style="italic">' + T(28, 284, 'Homo') + '</g>' + lineas(6, 310, ['Recuento de las entradas de este Atlas,', 'no de todos los fósiles conocidos'], S);
+    }],
+    'fig-rift': [356, function (id, ancho) {
+      // El corte se toma de la versión ancha, reducido; números y textos conservan su tamaño.
+      var dib = ancho.slice(ancho.indexOf('</desc>') + 7).replace(/<circle[\s\S]*$/, ''), n = function (x, y, s) { return '<circle cx="' + x + '" cy="' + y + '" r="11" class="f-num"/>' + T(x, y + 5, s, 'f-peq f-sobre f-neg', M); };
+      return '<g transform="translate(0 -8) scale(.6154)">' + dib + '</g>' + n(160, 105, 1) + n(274, 84, 2) + n(41, 50, 3) +
+        [['1', 'La fosa se hunde y acumula sedimentos,', 'a menudo bajo un lago.'], ['2', 'Los volcanes intercalan tobas,', 'que se pueden datar.'], ['3', 'Las fallas y la erosión exponen', 'capas antiguas.']].map(function (l, i) { return n(14, 180 + i * 48, l[0]) + lineas(32, 177 + i * 48, l.slice(1)); }).join('') + T(4, 340, 'Esquema ilustrativo, sin escala', S);
+    }],
+    'fig-escalera-arbusto': [292, function (id, ancho) {
+      var dib = ancho.slice(ancho.indexOf('</defs>') + 7).replace('</svg>', '').replace(/<text[\s\S]*?<\/text>/g, '').replace(/<line x1="236"[^>]*>/, '').replace(/<circle cx="412"[^>]*>/, '');
+      return T(78, 20, 'Escalera', 'f-rot f-neg', M) + lineas(78, 40, ['una forma', 'sustituye a otra'], S, M) + T(240, 20, 'Arbusto', 'f-rot f-neg', M) + lineas(240, 40, ['ramas que conviven', 'y se extinguen'], S, M) +
+        '<g transform="translate(0 40) scale(.6154)">' + dib + '</g>' + T(257, 78, 'hoy') +
+        '<line x1="6" y1="220" x2="36" y2="220" class="f-envolvente"/>' + T(44, 224, 'un mismo momento', S) + '<circle cx="21" cy="244" r="5" class="f-fin"/>' + T(44, 248, 'rama extinta', S) + T(6, 280, 'Esquema sin escala', S);
+    }],
+    'fig-cladograma': [334, function () {
+      return lineas(4, 18, ['C y D son grupos hermanos; B es pariente', 'más cercano de C y D que A.'], S) +
+        '<path d="M130 250 L24 80 M130 250 L236 80 M161 200 L96 80 M198 141 L168 80" class="f-rama"/><circle cx="130" cy="250" r="7" class="f-num"/><circle cx="161" cy="200" r="7" class="f-num"/><circle cx="198" cy="141" r="7" class="f-num"/>' +
+        '<rect x="168" y="167" width="24" height="8" class="f-marca" transform="rotate(-58 180 171)"/>' + [['A', 24], ['B', 96], ['C', 168], ['D', 236]].map(function (p) { return T(p[1], 68, p[0], 'f-rot f-neg', M); }).join('') +
+        lineas(212, 138, ['antepasado', 'de C y D']) + lineas(196, 184, ['rasgo derivado', 'compartido'], 'f-peq f-acento f-neg') + lineas(144, 252, ['nodo: antepasado', 'común de todos']) + lineas(4, 306, ['Girar las ramas sobre un nodo', 'no cambia el parentesco.'], S);
+    }],
+    'fig-bipedismo': [640, function (id) { return svgBipedismo(id, true); }],
+    'fig-corte': [0, function (id) { var s = svgCorte(id, true); return s.slice(s.indexOf('</desc>') + 7, s.lastIndexOf('</svg>')); }],
+    'fig-leer-barra': [286, function (id) {
+      return '<line x1="8" y1="110" x2="62" y2="110" class="f-envolvente"/><line x1="258" y1="110" x2="312" y2="110" class="f-envolvente"/><rect x="62" y="92" width="196" height="36" rx="5" class="f-g2 f-borde"/><rect x="62" y="122" width="196" height="6" class="f-g3"/>' +
+        '<line x1="62" y1="62" x2="62" y2="86" class="f-eje" marker-end="url(#' + id + '-fl)"/><line x1="258" y1="62" x2="258" y2="86" class="f-eje" marker-end="url(#' + id + '-fl)"/>' +
+        lineas(4, 18, ['registro', 'más antiguo'], 'f-peq f-neg') + T(4, 52, 'el fósil de más edad', S) + lineas(316, 18, ['registro', 'más reciente'], 'f-peq f-neg', 'end') + T(316, 52, 'el fósil de menos edad', S, 'end') +
+        '<line x1="160" y1="164" x2="160" y2="135" class="f-eje" marker-end="url(#' + id + '-fl)"/>' + T(160, 182, 'franja inferior: qué se fechó', 'f-peq f-neg', M) + lineas(160, 200, ['el propio fósil, lo que lo rodea o ambos', '(véase la leyenda)'], S, M) +
+        T(4, 146, '¿antes?', S) + T(316, 146, '¿después?', S, 'end') + '<line x1="6" y1="252" x2="308" y2="252" class="f-eje" marker-end="url(#' + id + '-fl)"/>' + T(6, 274, 'más antiguo', S) + T(314, 274, 'más reciente', S, 'end');
+    }]
+  };
+  // Dibujo de una figura para el teléfono; si no tiene versión propia, la ancha.
+  function dibujoMovil(def, id) {
+    var ancho = def.svg(id), m = MOVIL[def.id];
+    if (!m || ancho.indexOf('<desc') < 0) return ancho;
+    var cab = ancho.slice(0, ancho.indexOf('</desc>') + 7).replace(/viewBox="[^"]+"/, 'class="movil" viewBox="0 0 320 ' + (m[0] || ancho.match(/viewBox="0 0 520 (\d+)"/)[1]) + '"');
+    var cuerpo = m[1](id, ancho), defs = (ancho.match(/<defs>[\s\S]*?<\/defs>/g) || []).filter(function (d) { return cuerpo.indexOf(d) < 0; }).join('');
+    return cab + defs + cuerpo + '</svg>';
+  }
+
   /* ── Montaje ───────────────────────────────────────────────────────── */
 
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
@@ -789,6 +947,16 @@
     }).filter(Boolean);
   }
 
+  // Ancho del teléfono: se cambia de dibujo al girarlo o al ensanchar la ventana.
+  var ESTRECHA = window.matchMedia ? window.matchMedia('(max-width: 560px)') : null;
+  function dibujo(def) { return ESTRECHA && ESTRECHA.matches ? dibujoMovil(def, def.id + '-svg') : def.svg(def.id + '-svg'); }
+  function redibujar() {
+    (FIGURAS[pagina] || []).forEach(function (def) {
+      var l = document.querySelector('[data-figura="' + def.id + '"]');
+      if (l) l.innerHTML = dibujo(def);
+    });
+  }
+
   function figura(def, n) {
     var fig = document.createElement('figure');
     fig.className = 'pb-figura';
@@ -797,8 +965,7 @@
       return esc(r[0]) + ' DOI: <a href="' + doiHref(r[1]) + '" target="_blank" rel="noopener">' + esc(r[1]) + '</a>';
     }));
     fig.innerHTML =
-      '<div class="pb-figura-lienzo" tabindex="0" aria-label="Figura ' + n + '; en pantallas estrechas se puede desplazar en horizontal">' + def.svg(def.id + '-svg') + '</div>' +
-      '<p class="pb-figura-desliza" aria-hidden="true">Deslice en horizontal para ver toda la figura.</p>' +
+      '<div class="pb-figura-lienzo" data-figura="' + def.id + '">' + dibujo(def) + '</div>' +
       '<figcaption>' +
       '<p class="pb-figura-titulo"><span class="pb-figura-num">Figura ' + n + '.</span> ' + def.titulo + '</p>' +
       '<div class="pb-figura-leer">' +
@@ -834,7 +1001,8 @@
     document.dispatchEvent(new CustomEvent('pb:figuras'));
   }
 
-  window.PBFiguras = { definiciones: FIGURAS, montar: montar };
+  if (ESTRECHA && ESTRECHA.addEventListener) ESTRECHA.addEventListener('change', redibujar);
+  window.PBFiguras = { definiciones: FIGURAS, montar: montar, dibujoMovil: dibujoMovil };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);
   else montar();
 })();
