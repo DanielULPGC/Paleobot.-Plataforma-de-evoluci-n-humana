@@ -30,7 +30,15 @@ class PortadaEstrato(unittest.TestCase):
         ligera = (ROOT / "ligera/index.html").read_text(encoding="utf-8")
         fichas = int(re.search(r'id="search-status"[^>]*>(\d+) fichas', ligera).group(1))
         self.assertIn(f"<dd>{entradas} en el catálogo</dd>", HTML)
-        self.assertIn(f"<span class=\"tarjeta-dato\">{fichas} de {entradas} entradas</span>", HTML)
+        self.assertIn(f"sin animaciones, {fichas} de {entradas} entradas.", HTML)
+
+    def test_menu_de_tres_entradas(self):
+        # Decisión de la titular (23-12-2026): curso, recorrido y atlas, en el mismo orden en el menú y en las tarjetas.
+        orden = ["../../dea/", "index.html", "../index.html"]
+        self.assertEqual(re.findall(r'class="dock-item" href="([^"]+)"', HTML), orden)
+        self.assertEqual(re.findall(r'<h3><a href="([^"]+)"', HTML), orden)
+        self.assertIn('class="boton boton-principal" href="../../dea/"', HTML)
+        self.assertEqual(HTML.count('href="../../ligera/">versión en texto</a>') + HTML.count('href="../../ligera/">Versión en texto</a>'), 2)
 
     def test_indicacion_de_la_corona_solo_si_hay_escena_y_tambien_tactil(self):
         self.assertRegex(HTML, r'<p class="columna-ayuda" id="columna-ayuda" hidden>[^<]*toque[^<]*</p>')
@@ -42,8 +50,9 @@ class PortadaEstrato(unittest.TestCase):
         self.assertIn("sobre === tocada", JS)
 
     def test_orientacion_del_recorrido_tras_su_titulo(self):
-        i = HTML.index('<h3><a href="index.html">Recorrido guiado</a></h3>')
-        self.assertLess(i, HTML.index('<span class="tarjeta-guia">'))
+        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Recomendado para una primera visita</span>')
+        # Toda etiqueta de tarjeta va justo detrás de un título.
+        self.assertEqual(len(re.findall(r'</h3>\s*<span class="tarjeta-guia">', HTML)), HTML.count('class="tarjeta-guia"'))
 
     def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
         i = HTML.index('src="../../assets/cronologia-tipada.js"')

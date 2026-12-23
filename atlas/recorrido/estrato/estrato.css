@@ -1,7 +1,7 @@
 /* PaleoBot · portada «Estrato» con los tonos y la tipología de la portada 3D anterior (portada-sylva.html), 02-12-2026.
    De la anterior: verde oliva #3d4d3c (más verde que el #4a4d44 de la anterior) con su suelo de luz, Lexend fina en grande, menú en cápsula flotante,
    tarjetas claras #f2f3ef de radio amplio, palabra de fondo «ATLAS» y rótulo vertical. De la actual: tabla de
-   rangos en 3D con datos.js, cuatro entradas, vitrina con créditos y cifras. Fuentes locales (SIL OFL 1.1).
+   rangos en 3D con datos.js, tres entradas, vitrina con créditos y cifras. Fuentes locales (SIL OFL 1.1).
    Contrastes (WCAG 2.x): #ffffff sobre #3d4d3c = 9,0:1; rgba(255,255,255,.78) sobre #3d4d3c ≈ 6,5:1;
    #23261f sobre #f2f3ef = 14,6:1; #5b6056 sobre #f2f3ef = 5,9:1; #ffffff sobre #2f3b2f = 11,7:1. */
 
@@ -139,8 +139,8 @@ body.estrato { margin: 0; background: var(--oliva-hondo); color: var(--tinta-cla
 .seccion-entradilla { max-width: 40rem; margin: -.75rem 0 2rem; color: var(--tinta-clara-2); }
 
 .tarjetas { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
-@media (min-width: 40rem) { .tarjetas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .tarjetas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 48rem) { .tarjetas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.entradas-texto { max-width: 40rem; margin: 1.75rem 0 0; color: var(--tinta-clara-2); }
 .tarjeta { position: relative; background: var(--tarjeta); color: var(--tarjeta-tinta); border-radius: var(--r-grande); padding: 1.6rem 1.6rem 1.4rem; display: flex; flex-direction: column; gap: .55rem; min-width: 0; box-shadow: 0 10px 28px rgba(10, 14, 8, .22); transition: transform var(--m-medio) var(--m-curva); }
 .tarjeta:hover { transform: translateY(-3px); }
 .tarjeta-num { font-size: .875rem; color: var(--tarjeta-rotulo); }
