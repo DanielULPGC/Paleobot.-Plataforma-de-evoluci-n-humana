@@ -4433,6 +4433,19 @@
       "evidence": "docs/validacion/resultados/2026-12-23_edad_luzonensis.md",
       "impact": "Solo el texto de Homo luzonensis y Omo I",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "b65a98f87d261ff48e96a9bd04e903bd1384b3e06bfd4d78ac9acc34282b7248",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzf/ligera/index.html.snapshot",
+      "corrected_sha256": "cece55a18cc2f2eaa28f26cef9811646de9f02791b3d1ced276911b41ccdddc5",
+      "change": "Pie con la licencia CC BY-NC 4.0 del contenido propio",
+      "reason": "Decisión de la titular del 23-12-2026",
+      "evidence": "LICENSE_STATUS.md",
+      "impact": "Solo el pie; contenido y datos sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
