@@ -64,7 +64,7 @@ En la tabla de hallazgos: Penghu 1, 2015 (ya se conocía en 2008); *H. ergaster*
 - *H. helmei*: el conjunto de Florisbad se publicó como MSA temprano (279 ± 47 ka; Kuman et al., 1999), no como Fauresmith.
 - *H. luzonensis*: las raíces múltiples no son exclusivas; son raras en *H. sapiens* (Détroit et al., 2019).
 - *Au. deyiremeda*: el holotipo se halló el 4-3-2011 (Leakey Foundation).
-- KNM-ER 992: 1971 (Australian Museum; eFossils). Stw 53: agosto de 1976 (10.1038/265310a0).
+- KNM-ER 992: 1971, por el equipo de R. Leakey (Australian Museum; eFossils). Stw 53: agosto de 1976 (10.1038/265310a0).
 
 ## Rectificación de la propia auditoría
 
@@ -77,7 +77,7 @@ En la tabla de hallazgos: Penghu 1, 2015 (ya se conocía en 2008); *H. ergaster*
 
 ## Queda sin cambiar
 
-- La edad de cabecera de *H. luzonensis* (67 ka) y su registro en la cronología tipada y en el recorrido: pasar a un mínimo de ~134 ka es una decisión de la titular.
+- La edad de cabecera de *H. luzonensis* (67 ka) y sus intervalos en la cronología tipada y en el recorrido: pasar a un mínimo de ~134 ka es una decisión de la titular.
 - Los cuatro DOI inexistentes siguen en la bibliografía con su aviso, como se decidió en PB-GH-09.
 
 ## F. DOI

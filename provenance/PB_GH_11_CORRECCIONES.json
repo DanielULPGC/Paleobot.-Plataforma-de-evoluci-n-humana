@@ -4258,7 +4258,7 @@
       "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
       "previous_sha256": "7f8d605020ca7f5b17bbc0e06d8a85ec50f15e62790041cedbb386ee56688170",
       "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/assets/js/00-core/002-script.js.snapshot",
-      "corrected_sha256": "18d94f8882654f61a84d8a5654c041ad94148ec90f3223a7768397f6d5dffef0",
+      "corrected_sha256": "0c3f04ed792afffcff3ecc7646de439ef4724522b8048d89b5bcb8b8b7ef5036",
       "change": "Corrige en las fichas errores de especímenes, hallazgos, autores y rasgos; añade sus fuentes a las referencias y corrige la tabla de hallazgos",
       "reason": "La auditoría de las 50 fichas encontró datos que la bibliografía contradice",
       "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
@@ -4271,11 +4271,37 @@
       "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
       "previous_sha256": "a09dfb2288f9e1e2c32fa0f1508f0c8282bef1e6b76f46b67ca3ee6bcef20825",
       "previous_snapshot": "docs/historial/PB_GH_11zzzc/ligera/index.html.snapshot",
-      "corrected_sha256": "a5799b6a46cfce508f9a6893e9f500ccbb80e7bde690723d3c88b2ccaf001624",
+      "corrected_sha256": "59b7dd9ee7df8df6efc331e1dcd8f60f219cadc7eb6925b88df7dfaf5db9e07f",
       "change": "Aplica las mismas correcciones al construir la entrada ligera",
       "reason": "Mantener la entrada ligera de acuerdo con el Atlas sin editar catalog.json",
       "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
       "impact": "Texto y referencias de las fichas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "47fbace0dd7e1f02b5f1127a1d3fb29f16e2d80e977b9a33180daa6d1ec047b8",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "1e9dd44aff2c04637b7eb3b750f6f3e0a8b43e63eaed2e4b1238b10c2089b685",
+      "change": "Ajusta las notas de Homo ergaster y Homo luzonensis",
+      "reason": "Decían «de cuerpo moderno» y daban 67 ka sin indicar que es una edad mínima",
+      "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
+      "impact": "Dos notas; no cambian los intervalos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "12b055357a009d74139f7a62d8eeaa2c626b0f230c5ad0bf9dbec569f1cb0ad4",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "82f72a0d88b5d50bf756fe20433d943dc5ebf12d47fb512ec980f1ab92e9b3cf",
+      "change": "Ajusta las notas de Homo ergaster y Homo luzonensis",
+      "reason": "Decían «de cuerpo moderno» y daban 67 ka sin indicar que es una edad mínima",
+      "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
+      "impact": "Dos notas; no cambian los intervalos",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]

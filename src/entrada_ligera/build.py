@@ -570,9 +570,9 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                              'El análisis del sarro dental, los isótopos y el desgaste de los dientes reveló consumo '
                              'de corteza, hojas y fruta (Henry et al., 2012)')]},
  'boisei': {'anatomia_postcraneal': [('Cuerpo robusto. Escápula con morfología diferente a la de australopitecos.',
-                                      'Brazo y mano conocidos por KNM-ER 47000 (Richmond et al., 2020) y KNM-ER '
-                                      '101000 (Mongle et al., 2025): brazo fuerte, compatible con cierta trepa, y '
-                                      'mano capaz de usar herramientas.')]},
+                                      'Brazo y mano conocidos por KNM-ER 47000, atribuido con reservas (Richmond et '
+                                      'al., 2020), y KNM-ER 101000 (Mongle et al., 2025): brazo fuerte, compatible '
+                                      'con cierta trepa, y mano capaz de usar herramientas.')]},
  'robustus': {'anatomia_postcraneal': [('Mano con pulgar corto y dedos largos para agarre de potencia.',
                                         'Los huesos de la mano de Swartkrans se interpretaron como aptos para el '
                                         'agarre de precisión (Susman, 1988).')]},
@@ -580,9 +580,11 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                                   'publicaron tres fósiles nuevos de Koobi Fora (una cara y dos mandíbulas) que '
                                   'confirman')],
                  'debate': [('Los nuevos cráneos de 2012', 'Los fósiles publicados en 2012')]},
- 'ergaster': {'descripcion': [('de un cuerpo indistinguible del humano actual en proporciones de extremidades y '
-                               'estatura',
-                               'de proporciones de las extremidades próximas a las actuales'),
+ 'ergaster': {'descripcion': [('caracterizado por una anatomía postcraneal prácticamente moderna que supone la '
+                               'primera aparición en el registro de un cuerpo indistinguible del humano actual en '
+                               'proporciones de extremidades y estatura.',
+                               'caracterizado por unas piernas largas, de proporciones próximas a las actuales, y '
+                               'por un tórax distinto del nuestro.'),
                               ('revela una estatura adulta estimada de ~1.8 m, piernas largas adaptadas a la marcha '
                                'y carrera de resistencia, y una caja torácica cilíndrica.',
                                'tiene piernas largas adaptadas a la marcha. Su estatura adulta se discute (~1,85 m '
@@ -598,7 +600,10 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                               'Wonderwerk Cave (Sudáfrica).',
                               'El uso del fuego está documentado hace ~1 Ma en Wonderwerk Cave (Sudáfrica; Berna et '
                               'al., 2012); Zhoukoudian (China) es más reciente, de ~0,77 Ma en sus niveles '
-                              'inferiores (Shen et al., 2009).')]},
+                              'inferiores (Shen et al., 2009).')],
+             'anatomia_postcraneal': [('Cuerpo moderno en proporciones, ligeramente más robusto que H. sapiens.',
+                                       'Piernas largas; cuerpo más robusto que el de H. sapiens, con un tórax más '
+                                       'ancho y profundo en el Niño del Turkana (Bastir et al., 2020).')]},
  'antecessor': {'descripcion': [('El registro incluye 96 especímenes de al menos 11 individuos con marcas de '
                                  'canibalismo extenso, las más antiguas documentadas en el género Homo.',
                                  'El nivel TD6 ha dado unos 170 restos humanos (Campaña et al., 2016) de al menos 11 '
@@ -622,7 +627,8 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                                       'único yacimiento del mundo—',
                                       '—29 individuos identificados por sus dientes (Pablos y Arsuaga, 2024)—'),
                                      ('(Alemania, ~300 ka) demuestran',
-                                      '(Alemania; ~300 ka, o ~200 ka según Hutson et al., 2025) indican')],
+                                      '(Alemania; ~300 ka, o ~200 ka según Hutson et al., 2025, que las atribuyen a '
+                                      'neandertales) indican')],
                      'descripcion_tecnica': [('Estatura superior a H. sapiens moderno en muchos individuos.',
                                               'Estatura media de ~1,64 m en la Sima de los Huesos (Carretero et al., '
                                               '2012).')],
@@ -662,7 +668,7 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                               "'El Origen de las Especies').",
                               'fue nombrada por King en 1864 a partir del esqueleto hallado en 1856 en el valle de '
                               'Neander.'),
-                             ('hace ~50–65 ka', 'sobre todo hace ~50-43 ka (Iasi et al., 2024)')]},
+                             (' hace ~50–65 ka', ', sobre todo hace ~50,5-43,5 ka (Iasi et al., 2024)')]},
  'flores': {'descripcion': [('fue descubierto en 2004 por Morwood et al. en la cueva Liang Bua (isla de Flores, '
                              'Indonesia) y su publicación provocó',
                              'fue hallado en 2003 en la cueva Liang Bua (isla de Flores, Indonesia) y su publicación '
@@ -675,7 +681,8 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                            ('pero los premolares muestran una morfología multiradicular única no vista en ningún '
                             'otro Homo conocido',
                             'y los premolares superiores tienen dos o tres raíces, algo raro en H. sapiens y '
-                            'conocido en homininos más antiguos')],
+                            'conocido en homininos más antiguos'),
+                           ('insular del Pleistoceno superior', 'insular del Pleistoceno medio final o superior')],
            'descripcion_tecnica': [('(únicos en el género Homo)', '(raros en H. sapiens)'),
                                    ('solo dientes y falanges de tres individuos',
                                     'dientes, falanges, un metatarsiano y un fémur de al menos tres individuos')]}}
@@ -704,7 +711,12 @@ REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
              'y': 2020,
              't': 'The upper limb of Paranthropus boisei from Ileret, Kenya',
              'j': 'Journal of Human Evolution',
-             'd': '10.1016/j.jhevol.2020.102727'}],
+             'd': '10.1016/j.jhevol.2019.102727'},
+            {'a': 'Mongle et al.',
+             'y': 2025,
+             't': 'New fossils reveal the hand of Paranthropus boisei',
+             'j': 'Nature',
+             'd': '10.1038/s41586-025-09594-8'}],
  'robustus': [{'a': 'Susman',
                'y': 1988,
                't': 'Hand of Paranthropus robustus from Member 1, Swartkrans: fossil evidence for tool behavior',
@@ -721,7 +733,13 @@ REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
                     'shape',
                'j': 'Nature Ecology & Evolution',
                'd': '10.1038/s41559-020-1240-4'}],
- 'erectus': [{'a': 'Berna et al.',
+ 'erectus': [{'a': 'Bastir et al.',
+              'y': 2020,
+              't': 'Rib cage anatomy in Homo erectus suggests a recent evolutionary origin of modern human body '
+                   'shape',
+              'j': 'Nature Ecology & Evolution',
+              'd': '10.1038/s41559-020-1240-4'},
+             {'a': 'Berna et al.',
               'y': 2012,
               't': 'Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern '
                    'Cape province, South Africa',
@@ -743,7 +761,12 @@ REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
                   't': 'A corrected reconstruction and interpretation of the Homo erectus calvaria from Ceprano, '
                        'Italy',
                   'j': 'Journal of Human Evolution',
-                  'd': '10.1006/jhev.2000.0426'}],
+                  'd': '10.1006/jhev.2000.0426'},
+                 {'a': 'Nomade et al.',
+                  'y': 2011,
+                  't': 'First 40Ar/39Ar age of the Ceprano man (central Italy)',
+                  'j': 'Quaternary Geochronology',
+                  'd': '10.1016/j.quageo.2011.03.008'}],
  'heidelbergensis': [{'a': 'Carretero et al.',
                       'y': 2012,
                       't': 'Stature estimation from complete long bones in the Middle Pleistocene humans from the '

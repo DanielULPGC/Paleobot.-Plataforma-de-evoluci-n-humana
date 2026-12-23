@@ -709,7 +709,7 @@
       "fuentes": [
         "woodBoyle2016"
       ],
-      "notasIncertidumbre": "Homo temprano africano de cuerpo moderno; con frecuencia se considera la forma africana de H. erectus.",
+      "notasIncertidumbre": "Homo temprano africano de piernas largas y proporciones próximas a las actuales; con frecuencia se considera la forma africana de H. erectus.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -755,7 +755,7 @@
       "fuentes": [
         "detroit2019"
       ],
-      "notasIncertidumbre": "Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados hacia 67 ka. Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.",
+      "notasIncertidumbre": "Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados en 67 ka como mínimo (134 ka según una revisión de 2023). Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
