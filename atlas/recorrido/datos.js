@@ -436,7 +436,7 @@
       nota:'Del Pleistoceno inferior de Atapuerca (Gran Dolina, España); primer hominino europeo bien documentado, con evidencias de canibalismo. La barra es la edad del nivel TD6 de Gran Dolina (950-770 ka). Los restos más antiguos de la Sima del Elefante (~1,2 Ma) no se incluyen: hoy se atribuyen a Homo sp. y, en el caso de la cara ATE7-1, a Homo aff. erectus.',
       fuentes:['woodBoyle2016','duval2018','huguet2025'] },
     { id:'luzonensis', n:'Homo luzonensis', c:'homo', desde:0.067, hasta:0.05,
-      nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados en 67 ka como mínimo (134 ka según una revisión de 2023). Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
+      nota:'Descrito en 2019 a partir de restos de la cueva de Callao (Luzón, Filipinas), datados en 67 ka como mínimo (~134 ka según Grün y Stringer, 2023). Combina rasgos primitivos y derivados y refuerza el papel del sudeste asiático insular.',
       fuentes:['detroit2019'] },
     { id:'longi', n:'Homo longi', c:'homo', desde:0.309, hasta:0.146, debatido:true,
       nota:'Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.',

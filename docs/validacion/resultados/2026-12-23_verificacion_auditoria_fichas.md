@@ -28,8 +28,13 @@ Un hallazgo bloqueante, siete para corregir y ocho menores. Confirmó el resto d
 
 KNM-ER 992: el Datador no pudo confirmar el autor; se atribuye al equipo de R. Leakey.
 
+## Segunda pasada (sobre `4906df2`)
+
+Sin hallazgos bloqueantes. Cinco menores, todos corregidos: dos frases mal construidas (Schöningen y canibalismo), la coma decimal en el mapa de introgresión, la fuente de los ~134 ka en la nota del recorrido y la edad alternativa de Ceprano en el listado de fósiles.
+
 ## No comprobado por el Datador
 
+- Nomade et al. (2011): solo cotejado con la cronología tipada del recurso.
 - El texto de Clarke (2000), del que solo se consultó el título.
 - El texto completo de Clark et al. (2003) sobre Herto.
 - Las raíces del resto de premolares de Callao. La diagnosis publicada indica «dos o tres raíces» en los superiores (Détroit et al., 2019), consultada por el Excavador.

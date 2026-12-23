@@ -44,7 +44,7 @@
     const cards = (events.length ? events : Object.keys(EVENT_IMAGES).map(id => ({ id }))).map((ev, index) => {
       const meta = EVENT_IMAGES[ev.id] || {};
       const title = meta.title || `${ev.from || 'Linaje'} -> ${String(ev.to || 'población').replace(/\n/g,' ')}`;
-      const note = meta.note || `${ev.pct_min || ''}-${ev.pct_max || ''}% · ${ev.ka_min || ''}-${ev.ka_max || ''} ka`;
+      const note = meta.note || `${ev.pct_min || ''}-${ev.pct_max || ''}% · ${String(ev.ka_min || '').replace('.', ',')}-${String(ev.ka_max || '').replace('.', ',')} ka`;
       const img = meta.img || FALLBACKS[index % FALLBACKS.length];
       return `<button type="button" class="introg-photo-card" data-introg-event="${esc(ev.id)}">
         <img src="${esc(img)}" alt="${esc(title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">

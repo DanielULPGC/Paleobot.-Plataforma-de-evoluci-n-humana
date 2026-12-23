@@ -4258,7 +4258,7 @@
       "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
       "previous_sha256": "7f8d605020ca7f5b17bbc0e06d8a85ec50f15e62790041cedbb386ee56688170",
       "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/assets/js/00-core/002-script.js.snapshot",
-      "corrected_sha256": "0c3f04ed792afffcff3ecc7646de439ef4724522b8048d89b5bcb8b8b7ef5036",
+      "corrected_sha256": "368325af2c34da2cb843b4b616b810aec40abcdc29c741c3cbc9fb49e060d11f",
       "change": "Corrige en las fichas errores de especímenes, hallazgos, autores y rasgos; añade sus fuentes a las referencias y corrige la tabla de hallazgos",
       "reason": "La auditoría de las 50 fichas encontró datos que la bibliografía contradice",
       "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
@@ -4284,7 +4284,7 @@
       "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
       "previous_sha256": "47fbace0dd7e1f02b5f1127a1d3fb29f16e2d80e977b9a33180daa6d1ec047b8",
       "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/recorrido/datos.js.snapshot",
-      "corrected_sha256": "1e9dd44aff2c04637b7eb3b750f6f3e0a8b43e63eaed2e4b1238b10c2089b685",
+      "corrected_sha256": "f4de37b61f0c65095ee459e2c029093d91f00a713cdfa217120261c7de4aafae",
       "change": "Ajusta las notas de Homo ergaster y Homo luzonensis",
       "reason": "Decían «de cuerpo moderno» y daban 67 ka sin indicar que es una edad mínima",
       "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
@@ -4297,11 +4297,24 @@
       "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
       "previous_sha256": "12b055357a009d74139f7a62d8eeaa2c626b0f230c5ad0bf9dbec569f1cb0ad4",
       "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/data/taxones.json.snapshot",
-      "corrected_sha256": "82f72a0d88b5d50bf756fe20433d943dc5ebf12d47fb512ec980f1ab92e9b3cf",
+      "corrected_sha256": "ed5aa209e6195747bda2724904f42b836612f2b867c0d808c7a85dae8b44d93e",
       "change": "Ajusta las notas de Homo ergaster y Homo luzonensis",
       "reason": "Decían «de cuerpo moderno» y daban 67 ka sin indicar que es una edad mínima",
       "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
       "impact": "Dos notas; no cambian los intervalos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js",
+      "import_sha256": "cb1dcdfd825972df56706e79ac240355cb35d457085970509b449e245bf2efd5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "previous_sha256": "c9a2acbdd5e7d64cdd363493cfa3827b132a2c9992cc03fc06953822f07c2089",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "corrected_sha256": "fe2ce0f39c9289624f569c52d4c4b0c430455636b9d42916ef2178fc42000a8e",
+      "change": "Muestra con coma decimal las edades del mapa de introgresión",
+      "reason": "El episodio neandertal pasa a 43,5-50,5 ka",
+      "evidence": "docs/validacion/resultados/2026-12-23_verificacion_auditoria_fichas.md",
+      "impact": "Solo el formato del número",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
