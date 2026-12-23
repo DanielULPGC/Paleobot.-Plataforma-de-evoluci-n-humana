@@ -149,7 +149,8 @@ a{color:var(--acento)}
   /* Tercera pasada del Datador: si dos extremos distintos se redondean igual («7,2 Ma a 7,2 Ma»), se muestran con
      dos decimales («7,24 Ma a 7,18 Ma»); si el valor es el mismo, una sola vez. */
   const rango = (t) => {
-    if (t.desde === t.hasta) return fmt(t.desde);
+    // 23-12-2026 · Las entradas puntuales (desde = hasta: Omo I y H. luzonensis) son edades mínimas: «≥».
+    if (t.desde === t.hasta) return '≥' + fmt(t.desde);
     const fin = t.hasta === 0 ? 'presente' : fmt(t.hasta);
     return fmt(t.desde) === fin ? `${fmt2(t.desde)} a ${fmt2(t.hasta)}` : `${fmt(t.desde)} a ${fin}`;
   };

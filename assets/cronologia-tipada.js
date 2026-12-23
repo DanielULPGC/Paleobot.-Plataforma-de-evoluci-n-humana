@@ -694,9 +694,13 @@
   },
   "luzon": {
    "clase": "minimum_age",
-   "dato": "CCH1, paratipo de Homo luzonensis: edad mínima U-series 66,7 ± 1 ka; CCH6-a (individuo holotipo) ≥50 ka",
+   "dato": "Homo luzonensis (cueva de Callao): edad mínima por series de uranio de 134 ± 14 ka (2σ)",
    "entidad": "espécimen",
    "fuentes": [
+    {
+     "cita": "Grün, R., y Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. Quaternary Science Reviews, 322, 108379.",
+     "doi": "10.1016/j.quascirev.2023.108379"
+    },
     {
      "cita": "Mijares, A. S., Détroit, F., Piper, P., et al. (2010). New evidence for a 67,000-year-old human presence at Callao Cave, Luzon, Philippines. Journal of Human Evolution, 59(1).",
      "doi": "10.1016/j.jhevol.2010.04.008"
@@ -707,7 +711,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "U-series directa en CCH1 y CCH6-a; se codifica la edad mínima de CCH1 y se conserva ≥50 ka para CCH6-a en el texto, sin fabricar un intervalo cerrado ni duración de Homo luzonensis",
+   "metodo": "Series de uranio directas en el fósil CCH9, media de los análisis por ablación láser. Los autores consideran probable que todos los restos tengan edades similares y atribuyen las más jóvenes (66,7 ± 1 ka en CCH1; unos 50 ka en CCH6-a) a uranio incorporado después. Es una edad mínima: no fija ni el comienzo ni el final de la especie",
    "orientativo": "",
    "rel": "direct",
    "relacion": "directa",

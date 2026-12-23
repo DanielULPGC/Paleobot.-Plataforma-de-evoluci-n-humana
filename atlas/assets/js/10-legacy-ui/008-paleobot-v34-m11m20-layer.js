@@ -287,14 +287,17 @@
       const host = document.getElementById('paleoecologyContent'); if (!host) return;
       const cellFor = (b,mis) => {
         const n = Number(mis.replace('MIS ',''));
-        if (b==='Sabana abierta' && n>=6) return ['ergaster','erectus','heidelbergensis'];
+        // 23-12-2026 · Solo especies cuyo rango en el recurso incluye esa etapa (MIS 7-17, ~700-200 ka, para heidelbergensis); ergaster y afarensis son anteriores al MIS 22.
+        if (b==='Sabana abierta' && n>=6) return n>=7 && n<=17 ? ['erectus','heidelbergensis'] : ['erectus'];
         if (b==='Bosque cerrado' && n<=7 && n>=3) return ['neander','denisova'];
-        if (b==='Ribera' && [1,5,7,11].includes(n)) return ['sapiens','afarensis'];
-        if (b==='Montaña' && n<=6) return ['denisova','sapiens'];
-        if (b==='Costal' && n<=5) return ['sapiens','flores','luzon'];
+        if (b==='Ribera' && [1,5,7].includes(n)) return ['sapiens'];
+        if (b==='Montaña' && n<=6) return n>=3 ? ['denisova','sapiens'] : ['sapiens'];
+        // H. floresiensis: restos de ~100-60 ka (MIS 5-4). H. luzonensis: edad mínima de ~134 ka (MIS 6).
+        if (b==='Costal' && n===6) return ['luzon'];
+        if (b==='Costal' && n<=5) return n>=4 ? ['sapiens','flores'] : ['sapiens'];
         return [];
       };
-      host.innerHTML = `<div class="v34-paleo-grid v34-mis-wide"><div class="v34-paleo-cell head">Bioma / MIS</div>${M19_MIS.map(c=>`<div class="v34-paleo-cell head">${c}</div>`).join('')}${M19_BIOMES.map(b=>`<div class="v34-paleo-cell head">${b}</div>${M19_MIS.map(c=>{const taxa=cellFor(b,c);return `<div class="v34-paleo-cell">${taxa.length?taxa.map(id=>`<button type="button" data-open-species="${id}">${escapeHtmlText(DB_INDEX[id]?.nombre||id)}</button>`).join('')+`<button type="button" data-m19-cell="${escapeHtmlAttr(b+'|'+c)}">clima</button>`:'<span style="color:var(--text-hint)">—</span>'}</div>`}).join('')}`).join('')}</div><div class="v34-paleo-detail" id="m19PaleoDetail">Matriz bioma × MIS 1-22. Pulse una celda con registro para ver clima CENOGRID simplificado y yacimientos asociados.</div>`;
+      host.innerHTML = `<div class="v34-paleo-grid v34-mis-wide"><div class="v34-paleo-cell head">Bioma / MIS</div>${M19_MIS.map(c=>`<div class="v34-paleo-cell head">${c}</div>`).join('')}${M19_BIOMES.map(b=>`<div class="v34-paleo-cell head">${b}</div>${M19_MIS.map(c=>{const taxa=cellFor(b,c);return `<div class="v34-paleo-cell">${taxa.length?taxa.map(id=>`<button type="button" data-open-species="${id}">${escapeHtmlText(DB_INDEX[id]?.nombre||id)}${id==='luzon'?' (edad mínima)':''}</button>`).join('')+`<button type="button" data-m19-cell="${escapeHtmlAttr(b+'|'+c)}">clima</button>`:'<span style="color:var(--text-hint)">—</span>'}</div>`}).join('')}`).join('')}</div><div class="v34-paleo-detail" id="m19PaleoDetail">Matriz bioma × MIS 1-22. Pulse una celda con registro para ver clima CENOGRID simplificado y yacimientos asociados.</div>`;
   }
   if (typeof renderPaleoecologiaView === 'function') {
     renderPaleoecologiaView = renderM19PaleoecologiaView;

@@ -146,6 +146,7 @@ FUENTES_CRONOLOGIA = {
     "granger2023": {"cita": "Granger, D. E., Stratford, D., Bruxelles, L., Heaton, J. L., Pickering, T. R., Kuman, K., y Clarke, R. J. (2023). Monkey fossils do not negate cosmogenic dating at Sterkfontein. PNAS.", "doi": "10.1073/pnas.2300314120"},
     "grun1996": {"cita": "Grün, R., Brink, J. S., Spooner, N. A., et al. (1996). Direct dating of Florisbad hominid. Nature, 382, 500-501.", "doi": "10.1038/382500a0"},
     "grun2020": {"cita": "Grün, R., et al. (2020). Dating the skull from Broken Hill, Zambia, and its position in human evolution. Nature, 580, 372-375.", "doi": "10.1038/s41586-020-2165-4"},
+    "grun2023": {"cita": "Grün, R., y Stringer, C. (2023). Direct dating of human fossils and the ever-changing story of human evolution. Quaternary Science Reviews, 322, 108379.", "doi": "10.1016/j.quascirev.2023.108379"},
     "haile_selassie2001": {"cita": "Haile-Selassie, Y. (2001). Late Miocene hominids from the Middle Awash, Ethiopia. Nature, 412, 178-181.", "doi": "10.1038/35084063"},
     "haile_selassie2015": {"cita": "Haile-Selassie, Y., et al. (2015). New species from Ethiopia further expands Middle Pliocene hominin diversity. Nature, 521, 483-488.", "doi": "10.1038/nature14448"},
     "haile_selassie2019": {"cita": "Haile-Selassie, Y., et al. (2019). A 3.8-million-year-old hominin cranium from Woranso-Mille, Ethiopia. Nature, 573, 214-219.", "doi": "10.1038/s41586-019-1513-8"},
@@ -381,7 +382,14 @@ CORRECCIONES_CRONOLOGIA: dict = {
     "flores": {
         "method": "Estratigrafía revisada de Liang Bua; IRSL y TL de sedimentos, 40Ar/39Ar de tefras y 234U/230Th por ablación láser en huesos de H. floresiensis y en espeleotemas. Restos esqueléticos ~100-60 ka; los artefactos (~190-50 ka) se mantienen aparte; no duración del taxón",
         "_fuente": "Sutikna et al. (2016)"},
-    "luzon": {"source_ids": ["mijares2010", "detroit2019"], "_fuente": "Mijares et al. (2010)"},
+    # 23-12-2026 · Decisión de la titular: la edad mínima pasa de 66,7 a 134 ka (docs/validacion/resultados/2026-12-23_edad_luzonensis.md).
+    "luzon": {
+        "display": "Homo luzonensis (cueva de Callao): edad mínima por series de uranio de 134 ± 14 ka (2σ)",
+        "estimate_ka": 134,
+        "uncertainty": {"value_ka": 14, "definition": "± 14 ka a 2σ (Grün y Stringer, 2023)"},
+        "method": "Series de uranio directas en el fósil CCH9, media de los análisis por ablación láser. Los autores consideran probable que todos los restos tengan edades similares y atribuyen las más jóvenes (66,7 ± 1 ka en CCH1; unos 50 ka en CCH6-a) a uranio incorporado después. Es una edad mínima: no fija ni el comienzo ni el final de la especie",
+        "source_ids": ["grun2023", "mijares2010", "detroit2019"],
+        "_fuente": "Grün y Stringer (2023)"},
 }
 # 11-12-2026 · Decisión de la titular: ninguna entrada del recorrido queda como «cronología no determinada» mientras el
 # recorrido le da un intervalo (el alumnado veía dos respuestas según la puerta). Cada una pasa a un intervalo del
@@ -673,11 +681,11 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                              'Indonesia) y su publicación provocó',
                              'fue hallado en 2003 en la cueva Liang Bua (isla de Flores, Indonesia) y su publicación '
                              'en 2004 provocó')]},
- 'luzon': {'descripcion': [('fue descubierta en 2019 por Detroit et al. a partir de',
+ 'sapiens': {'descripcion': [('al menos otras cuatro especies simultáneas hace 100.000 años (neandertales, denisovanos, floresiensis, luzonensis)', 'al menos otras tres formas simultáneas hace 100.000 años (neandertales, denisovanos y floresiensis) y quizá luzonensis, de la que solo se conoce una edad mínima')]},
+ 'luzon': {'descripcion': [('hace más de 67.000 años', 'hace al menos unos 134.000 años'), ('fue descubierta en 2019 por Detroit et al. a partir de',
                             'fue descrita por Détroit et al. en 2019 a partir de'),
                            ('datados en ~67 ka.',
-                            'datados en ~67 ka como mínimo; una revisión de 2023 eleva esa edad mínima a ~134 ka '
-                            '(Grün y Stringer, 2023).'),
+                            'con una edad mínima de ~134 ka (Grün y Stringer, 2023), el doble de los ~67 ka que se daban antes.'),
                            ('pero los premolares muestran una morfología multiradicular única no vista en ningún '
                             'otro Homo conocido',
                             'y los premolares superiores tienen dos o tres raíces, algo raro en H. sapiens y '

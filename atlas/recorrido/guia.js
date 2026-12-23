@@ -69,7 +69,7 @@
       ],
       abierta: {
         enunciado: 'Explique con sus palabras por qué la línea del tiempo contradice la imagen de una escalera evolutiva. Apóyese en un ejemplo del corpus.',
-        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano, <em>H. floresiensis</em> y <em>H. luzonensis</em>; el fósil de Penghu 1, cuyo intervalo es amplio, se atribuye también a los denisovanos. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
+        modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano y <em>H. floresiensis</em>, y quizá con <em>H. luzonensis</em>, de la que solo se conoce una edad mínima (unos 134 ka); el fósil de Penghu 1, cuyo intervalo es amplio, se atribuye también a los denisovanos. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
       },
       idea: 'La evolución humana se parece más a un arbusto que a una escalera: en casi cualquier momento convivieron varias formas, y muchas ramas se extinguieron sin dejar descendientes conocidos.'
     },
