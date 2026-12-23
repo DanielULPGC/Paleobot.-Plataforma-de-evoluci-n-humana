@@ -906,10 +906,12 @@
         // 23-12-2026 · Con una edad mínima solo es posible, no seguro: el fósil puede ser más antiguo (Datador).
         var m = soloMinima(a) ? a : (soloMinima(b) ? b : null);
         if ((a.id === 'omo_i' && b.id === 'sapiens') || (b.id === 'omo_i' && a.id === 'sapiens')) frase = 'Omo I es un fósil de Homo sapiens, no otra especie.';
-        else if (m) frase = 'Pudieron coincidir: la edad mínima de ' + m.n + ' (' + hace(ini) + ') cae dentro del intervalo de la otra especie.';
+        else if (m) frase = 'Pudieron coincidir: la edad mínima de ' + m.n + ' (' + hace(ini).replace('hace ', 'unos ') + ') cae dentro del intervalo de la otra entrada.';
         else frase = 'Coincidieron en el tiempo, aproximadamente ' + hace(ini) + '.';
       }
       // Una edad mínima tampoco permite negar la coincidencia: no fija ni el comienzo ni el final.
+      // Omo I es un fósil: con 233 ± 22 ka como mínimo, es anterior a toda entrada que empiece después de 211 ka.
+      else if ((a.id === 'omo_i' && !soloMinima(b) && b.desde < 0.211) || (b.id === 'omo_i' && !soloMinima(a) && a.desde < 0.211)) frase = 'El fósil Omo I es anterior: tiene al menos unos 233 000 años, y las fechas de la otra entrada son más recientes.';
       else if ((soloMinima(a) || soloMinima(b)) && fin - ini >= 0.5) frase = 'No consta que coincidieran: entre las fechas conocidas de una y otra median unos ' + num(fin - ini, 2) + ' millones de años.';
       else if (soloMinima(a) || soloMinima(b)) frase = 'Con las fechas actuales no puede saberse si coincidieron: de ' + [a, b].filter(soloMinima).map(function (t) { return t.n; }).join(' y de ') + ' solo se conoce una edad mínima.';
       else if (ini === fin) frase = 'Sus intervalos se tocan ' + hace(ini) + ': con las fechas actuales no puede afirmarse que convivieran.';

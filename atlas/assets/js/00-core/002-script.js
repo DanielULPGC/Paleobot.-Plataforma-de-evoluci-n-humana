@@ -4732,7 +4732,7 @@ const RESEARCH_GAPS = {
   },
   luzon: {
     missing: ['El registro es tan fragmentario que todavía ignoramos casi toda su anatomía craneal y corporal.'],
-    dating: ['La edad general del depósito está bien orientada, pero hacen falta más niveles comparables en la isla.'],
+    dating: ['Solo hay una edad mínima (unos 134 ka); faltan dataciones que acoten el comienzo y el final de la especie.'],
     biomolecular: ['No hay ADN recuperado ni proteómica diagnóstica suficiente.'],
     fieldwork: ['La excavación activa en Luzón es clave para saber si se trata de un linaje local amplio o de una muestra mínima.']
   },
