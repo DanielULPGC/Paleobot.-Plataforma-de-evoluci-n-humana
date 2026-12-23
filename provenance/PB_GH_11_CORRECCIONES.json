@@ -4251,6 +4251,32 @@
       "evidence": "docs/validacion/resultados/2026-12-22_verificacion_orrorin-denisovanos-bahrelghazali.md; Guy et al., 2008, J. Hum. Evol., 55(1), 37-47",
       "impact": "Solo cambian esos cuatro datos.",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "7f8d605020ca7f5b17bbc0e06d8a85ec50f15e62790041cedbb386ee56688170",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzc/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "18d94f8882654f61a84d8a5654c041ad94148ec90f3223a7768397f6d5dffef0",
+      "change": "Corrige en las fichas errores de especímenes, hallazgos, autores y rasgos; añade sus fuentes a las referencias y corrige la tabla de hallazgos",
+      "reason": "La auditoría de las 50 fichas encontró datos que la bibliografía contradice",
+      "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
+      "impact": "Texto de fichas, tabla de hallazgos e itinerario; no cambian identificadores, navegación ni cronología tipada",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "a09dfb2288f9e1e2c32fa0f1508f0c8282bef1e6b76f46b67ca3ee6bcef20825",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzc/ligera/index.html.snapshot",
+      "corrected_sha256": "a5799b6a46cfce508f9a6893e9f500ccbb80e7bde690723d3c88b2ccaf001624",
+      "change": "Aplica las mismas correcciones al construir la entrada ligera",
+      "reason": "Mantener la entrada ligera de acuerdo con el Atlas sin editar catalog.json",
+      "evidence": "docs/validacion/resultados/2026-12-23_auditoria_fichas.md",
+      "impact": "Texto y referencias de las fichas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

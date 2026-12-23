@@ -501,6 +501,8 @@ CORRECCIONES_UBICACION = {
     # H. erectus: sus fósiles más antiguos son africanos (Drimolen, ~2,0 Ma; Martin et al., 2026, Annals of Human Biology,
     # https://doi.org/10.1080/03014460.2026.2725046); el atlas dice «África y Eurasia».
     "erectus": ("Asia", "África y Eurasia"),
+    # Dryopithecus es un género europeo (localidad tipo: Saint-Gaudens); la mención a África no tenía fuente (auditoría de 23-12-2026).
+    "dryopithecus": ("África y Europa", "Europa"),
 }
 
 
@@ -511,6 +513,296 @@ RELACION_DATACION = {"direct": "directa", "indirect": "indirecta", "mixed": "mix
 
 # 06-12-2026 · Correcciones de texto mostradas sin modificar catalog.json (catálogo original preservado). Cada una con su
 # fuente; se comprueba en la construcción que el texto original sigue presente, para no aplicar una corrección a ciegas.
+# 23-12-2026 · Auditoría de las 50 fichas (docs/validacion/resultados/2026-12-23_auditoria_fichas.md): correcciones por campo.
+# Se aplican después de CORRECCIONES_DESCRIPCION y CORRECCIONES_TECNICAS; catalog.json no se modifica.
+CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo, con posibles vínculos africanos.', 'europeo.')]},
+ 'orrorin': {'descripcion': [('aunque la interpretación sigue siendo discutida en la literatura especializada '
+                              '(Richmond &amp; Jungers, 2008)',
+                              'y Richmond y Jungers (2008) concluyen que era bípedo, con un fémur parecido al de los '
+                              'australopitecos')],
+             'debate': [('Richmond & Jungers (2008, Science, DOI 10.1126/science.1158207) cuestionaron que el ángulo '
+                         'femoral distingue con claridad a Orrorin de cuadrúpedos con postura vertical.',
+                         'Richmond y Jungers (2008, Science, DOI 10.1126/science.1154197) lo apoyan: el fémur se '
+                         'parece sobre todo al de Australopithecus y Paranthropus, sin una relación más estrecha con '
+                         'Homo.')],
+             'anatomia_postcraneal': [(' Parte de diente del pie con morfología compatible con postura vertical.',
+                                       '')]},
+ 'ramidus': {'descripcion': [('los análisis isotópicos del entorno confirman que vivió en bosque denso, no en sabana',
+                              'su entorno se discute: White et al. (2009) lo describen como arbolado, mientras que '
+                              'Cerling et al. (2010) lo interpretan como sabana arbolada o arbustiva')],
+             'paleoecologia': [('Bosque tropical húmedo con cobertura del dosel >70%, según análisis isotópico de la '
+                                'fauna asociada del Middle Awash.',
+                                'Entorno discutido: arbolado, de arboleda a manchas de bosque, según White et al. '
+                                '(2009); sabana arbolada o arbustiva, con un 25 % o menos de cubierta leñosa, según '
+                                'Cerling et al. (2010).')]},
+ 'anamensis': {'descripcion': [('así como de Maka y Kanapoi (Etiopía)',
+                                'así como de Asa Issie, Aramis y Woranso-Mille (Etiopía)'),
+                               ('La tibia proximal KNM-KP 29281', 'La tibia proximal KNM-KP 29285')]},
+ 'deyiremeda': {'descripcion': [('fue descubierta en 2015 por Haile-Selassie et al. en Woranso-Mille (Etiopía) y '
+                                 'publicada en Nature.',
+                                 'se halló en 2011 en Woranso-Mille (Etiopía) y la describieron Haile-Selassie et '
+                                 'al. (2015) en Nature.')],
+                'anatomia_postcraneal': [('No recuperada.',
+                                          'Pie parcial de Burtele (BRT-VP-2/73), atribuido a la especie en 2025: '
+                                          'conserva rasgos de agarre (Haile-Selassie et al., 2025).')]},
+ 'kenyanthropus': {'descripcion': [('fue descubierto en 2001 por Justus Erus en el lago Turkana occidental y '
+                                    'descrito por Meave Leakey et al.',
+                                    'fue hallado en 1999 por Justus Erus en el lago Turkana occidental y descrito en '
+                                    '2001 por Meave Leakey et al.')]},
+ 'garhi': {'descripcion': [('fue descubierto en 1999 en Bouri (cuenca del Middle Awash, Etiopía) y publicado por '
+                            'Asfaw et al. en Science.',
+                            'fue hallado en 1997 en Bouri (cuenca del Middle Awash, Etiopía) y descrito por Asfaw et '
+                            'al. (1999) en Science.')],
+           'descripcion_tecnica': [('Fémur largo y grácil para un australopiteco.', 'Cresta sagital.')],
+           'anatomia_craneal': [('Sin cresta sagital marcada.', 'Cresta sagital en el holotipo.')],
+           'anatomia_postcraneal': [('Fémur con longitud mayor a la esperada para un australopiteco. Húmero con '
+                                     'longitud similar.',
+                                     'No hay poscráneo atribuido con seguridad: el esqueleto parcial hallado en la '
+                                     'misma zona, de fémur largo, no se asignó a ninguna especie (de Heinzelin et '
+                                     'al., 1999).')],
+           'debate': [('aunque el fémur largo sugiere un postcráneo más derivado',
+                       'y el fémur largo hallado en Bouri no se ha asignado a la especie')]},
+ 'sediba': {'descripcion': [('descubierta por Lee Berger et al. en 2010 en Malapa (Cradle of Humankind, Sudáfrica)',
+                             'hallada en 2008 en Malapa (Cradle of Humankind, Sudáfrica) y descrita por Lee Berger '
+                             'et al. en 2010'),
+                            ('El análisis del contenido del tracto digestivo reveló consumo de corteza, hojas y '
+                             'fruta',
+                             'El análisis del sarro dental, los isótopos y el desgaste de los dientes reveló consumo '
+                             'de corteza, hojas y fruta (Henry et al., 2012)')]},
+ 'boisei': {'anatomia_postcraneal': [('Cuerpo robusto. Escápula con morfología diferente a la de australopitecos.',
+                                      'Brazo y mano conocidos por KNM-ER 47000 (Richmond et al., 2020) y KNM-ER '
+                                      '101000 (Mongle et al., 2025): brazo fuerte, compatible con cierta trepa, y '
+                                      'mano capaz de usar herramientas.')]},
+ 'robustus': {'anatomia_postcraneal': [('Mano con pulgar corto y dedos largos para agarre de potencia.',
+                                        'Los huesos de la mano de Swartkrans se interpretaron como aptos para el '
+                                        'agarre de precisión (Susman, 1988).')]},
+ 'rudolfensis': {'descripcion': [('publicaron tres nuevos cráneos de Koobi Fora que confirman',
+                                  'publicaron tres fósiles nuevos de Koobi Fora (una cara y dos mandíbulas) que '
+                                  'confirman')],
+                 'debate': [('Los nuevos cráneos de 2012', 'Los fósiles publicados en 2012')]},
+ 'ergaster': {'descripcion': [('de un cuerpo indistinguible del humano actual en proporciones de extremidades y '
+                               'estatura',
+                               'de proporciones de las extremidades próximas a las actuales'),
+                              ('revela una estatura adulta estimada de ~1.8 m, piernas largas adaptadas a la marcha '
+                               'y carrera de resistencia, y una caja torácica cilíndrica.',
+                               'tiene piernas largas adaptadas a la marcha. Su estatura adulta se discute (~1,85 m '
+                               'en la estimación clásica, ~1,63 m según Graves et al., 2010) y su tórax era más '
+                               'ancho y profundo que el nuestro (Bastir et al., 2020).')],
+              'descripcion_tecnica': [('Cuerpo moderno en proporciones.', 'Piernas largas.'),
+                                      ('Caja torácica cilíndrica.', 'Tórax ancho y profundo (Bastir et al., 2020).'),
+                                      ('~1.8 m adulto estimado', 'estatura adulta discutida, de ~1,63 a ~1,85 m')],
+              'anatomia_postcraneal': [('Piernas largas, cuerpo cilíndrico, estatura moderna.',
+                                        'Piernas largas; tórax ancho y profundo, distinto del de H. sapiens (Bastir '
+                                        'et al., 2020).')]},
+ 'erectus': {'descripcion': [('El uso del fuego es probable desde ~1 Ma en Zhoukoudian (China) y quizás antes en '
+                              'Wonderwerk Cave (Sudáfrica).',
+                              'El uso del fuego está documentado hace ~1 Ma en Wonderwerk Cave (Sudáfrica; Berna et '
+                              'al., 2012); Zhoukoudian (China) es más reciente, de ~0,77 Ma en sus niveles '
+                              'inferiores (Shen et al., 2009).')]},
+ 'antecessor': {'descripcion': [('El registro incluye 96 especímenes de al menos 11 individuos con marcas de '
+                                 'canibalismo extenso, las más antiguas documentadas en el género Homo.',
+                                 'El nivel TD6 ha dado unos 170 restos humanos (Campaña et al., 2016) de al menos 11 '
+                                 'individuos, con marcas de corte que se interpretan como canibalismo.')]},
+ 'cepranensis': {'descripcion': [('Clarke (2000) y Mallegni et al. (2003) propusieron el nombre H. cepranensis como '
+                                  'especie independiente.',
+                                  'Clarke (2000) la reconstruyó como H. erectus, y Mallegni et al. (2003) '
+                                  'propusieron la especie H. cepranensis.'),
+                                 ('pero análisis posteriores de biocronología faunística la rebajan a ~450 ka',
+                                  'pero estudios posteriores la rebajan a ~430-385 ka o a 353 ± 4 ka (Nomade et al., '
+                                  '2011)')],
+                 'debate': [('El principal problema es la incertidumbre cronológica: si la calvaria data de ~900 ka, '
+                             'es compatible con antecessor o un H. erectus europeo primitivo; si data de ~450 ka, '
+                             'encaja con heidelbergensis. Sin resolución temporal, la posición filogenética no puede '
+                             'determinarse con certeza.',
+                             'La cronología se ha revisado: la calvaria se sitúa hoy en ~430-385 ka o en 353 ± 4 ka '
+                             '(Nomade et al., 2011), lo que la acerca a H. heidelbergensis; las propuestas antiguas '
+                             'de ~900 ka la vinculaban con antecessor o con un H. erectus europeo primitivo. Su '
+                             'validez como especie propia sigue discutida.')]},
+ 'heidelbergensis': {'descripcion': [('—28 individuos casi completos, los homíninos fósiles más numerosos en un '
+                                      'único yacimiento del mundo—',
+                                      '—29 individuos identificados por sus dientes (Pablos y Arsuaga, 2024)—'),
+                                     ('(Alemania, ~300 ka) demuestran',
+                                      '(Alemania; ~300 ka, o ~200 ka según Hutson et al., 2025) indican')],
+                     'descripcion_tecnica': [('Estatura superior a H. sapiens moderno en muchos individuos.',
+                                              'Estatura media de ~1,64 m en la Sima de los Huesos (Carretero et al., '
+                                              '2012).')],
+                     'anatomia_postcraneal': [('Estatura >1.8 m en algunos individuos.',
+                                               'Estatura media de ~1,64 m en la Sima de los Huesos (Carretero et '
+                                               'al., 2012).')]},
+ 'rhodesiensis': {'descripcion': [('no se mantiene aquí la afirmación no contrastada de que sean las más antiguas '
+                                   'del linaje humano',
+                                   'no son las más antiguas del linaje humano, porque las hay en Paranthropus '
+                                   'robustus y en Homo temprano (Towle et al., 2021)')],
+                  'descripcion_tecnica': [(', sin atribuirles aquí un récord cronológico no contrastado',
+                                           '; no son las más antiguas conocidas (Towle et al., 2021)')]},
+ 'helmei': {'descripcion': [('La industria lítica de Fauresmith asociada al yacimiento es un MSA temprano '
+                             'caracterizado por bifaces más delgados que los achelenses, precursor de las industrias '
+                             'simbólicas del LSA.',
+                             'El yacimiento conserva un conjunto lítico del MSA temprano, fechado en 279 ± 47 ka '
+                             '(Kuman et al., 1999).')]},
+ 'juluensis': {'debate': [('Debe enseñarse como propuesta activa, no como consenso cerrado.',
+                           'En 2026, el análisis de proteínas de dos fósiles de Xujiayao los vinculó al linaje '
+                           'denisovano (Xing et al., 2026). Debe enseñarse como propuesta activa, no como consenso '
+                           'cerrado.')]},
+ 'naledi': {'descripcion': [('descubierta en 2015 por Lee Berger et al. en la Cámara de Dinaledi (Rising Star Cave, '
+                             'Sudáfrica),',
+                             'hallada en 2013 en la Cámara de Dinaledi (Rising Star Cave, Sudáfrica) y descrita por '
+                             'Lee Berger et al. en 2015,')]},
+ 'idaltu': {'descripcion': [('a partir de tres cráneos adultos de Herto',
+                             'a partir de tres cráneos, dos de adultos y uno infantil, de Herto'),
+                            ('El cráneo adulto BOU-VP-16/1 muestra marcas de descarnado y pulido post-mórtem en el '
+                             'occipital, interpretadas como manipulación ritual del cadáver,',
+                             'Los cráneos muestran marcas de descarnado, y el infantil (BOU-VP-16/5) tiene además '
+                             'pulido el borde del hueso donde falta el occipital, lo que se ha interpretado como '
+                             'manipulación ritual del cadáver,')],
+            'descripcion_tecnica': [('Marcas de descarnado y pulido post-mórtem en el occipital de BOU-VP-16/1.',
+                                     'Marcas de descarnado en los cráneos y pulido post mortem en el infantil '
+                                     '(BOU-VP-16/5).')]},
+ 'neander': {'descripcion': [('fue la primera especie fósil de homínino reconocida científicamente (1856, antes de '
+                              "'El Origen de las Especies').",
+                              'fue nombrada por King en 1864 a partir del esqueleto hallado en 1856 en el valle de '
+                              'Neander.'),
+                             ('hace ~50–65 ka', 'sobre todo hace ~50-43 ka (Iasi et al., 2024)')]},
+ 'flores': {'descripcion': [('fue descubierto en 2004 por Morwood et al. en la cueva Liang Bua (isla de Flores, '
+                             'Indonesia) y su publicación provocó',
+                             'fue hallado en 2003 en la cueva Liang Bua (isla de Flores, Indonesia) y su publicación '
+                             'en 2004 provocó')]},
+ 'luzon': {'descripcion': [('fue descubierta en 2019 por Detroit et al. a partir de',
+                            'fue descrita por Détroit et al. en 2019 a partir de'),
+                           ('datados en ~67 ka.',
+                            'datados en ~67 ka como mínimo; una revisión de 2023 eleva esa edad mínima a ~134 ka '
+                            '(Grün y Stringer, 2023).'),
+                           ('pero los premolares muestran una morfología multiradicular única no vista en ningún '
+                            'otro Homo conocido',
+                            'y los premolares superiores tienen dos o tres raíces, algo raro en H. sapiens y '
+                            'conocido en homininos más antiguos')],
+           'descripcion_tecnica': [('(únicos en el género Homo)', '(raros en H. sapiens)'),
+                                   ('solo dientes y falanges de tres individuos',
+                                    'dientes, falanges, un metatarsiano y un fémur de al menos tres individuos')]}}
+# Fuentes de esas correcciones: se añaden al final de las referencias del catálogo.
+REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
+              'y': 2010,
+              't': 'Comment on the paleoenvironment of Ardipithecus ramidus',
+              'j': 'Science',
+              'd': '10.1126/science.1185274'}],
+ 'anamensis': [{'a': 'White et al.',
+                'y': 2006,
+                't': 'Asa Issie, Aramis and the origin of Australopithecus',
+                'j': 'Nature',
+                'd': '10.1038/nature04629'}],
+ 'deyiremeda': [{'a': 'Haile-Selassie et al.',
+                 'y': 2025,
+                 't': 'New finds shed light on diet and locomotion in Australopithecus deyiremeda',
+                 'j': 'Nature',
+                 'd': '10.1038/s41586-025-09714-4'}],
+ 'sediba': [{'a': 'Henry et al.',
+             'y': 2012,
+             't': 'The diet of Australopithecus sediba',
+             'j': 'Nature',
+             'd': '10.1038/nature11185'}],
+ 'boisei': [{'a': 'Richmond et al.',
+             'y': 2020,
+             't': 'The upper limb of Paranthropus boisei from Ileret, Kenya',
+             'j': 'Journal of Human Evolution',
+             'd': '10.1016/j.jhevol.2020.102727'}],
+ 'robustus': [{'a': 'Susman',
+               'y': 1988,
+               't': 'Hand of Paranthropus robustus from Member 1, Swartkrans: fossil evidence for tool behavior',
+               'j': 'Science',
+               'd': '10.1126/science.3129783'}],
+ 'ergaster': [{'a': 'Graves et al.',
+               'y': 2010,
+               't': 'Just how strapping was KNM-WT 15000?',
+               'j': 'Journal of Human Evolution',
+               'd': '10.1016/j.jhevol.2010.06.007'},
+              {'a': 'Bastir et al.',
+               'y': 2020,
+               't': 'Rib cage anatomy in Homo erectus suggests a recent evolutionary origin of modern human body '
+                    'shape',
+               'j': 'Nature Ecology & Evolution',
+               'd': '10.1038/s41559-020-1240-4'}],
+ 'erectus': [{'a': 'Berna et al.',
+              'y': 2012,
+              't': 'Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern '
+                   'Cape province, South Africa',
+              'j': 'PNAS',
+              'd': '10.1073/pnas.1117620109'},
+             {'a': 'Shen et al.',
+              'y': 2009,
+              't': 'Age of Zhoukoudian Homo erectus determined with 26Al/10Be burial dating',
+              'j': 'Nature',
+              'd': '10.1038/nature07741'}],
+ 'antecessor': [{'a': 'Campaña et al.',
+                 'y': 2016,
+                 't': 'New interpretation of the Gran Dolina-TD6 bearing Homo antecessor deposits through '
+                      'sedimentological analysis',
+                 'j': 'Scientific Reports',
+                 'd': '10.1038/srep34799'}],
+ 'cepranensis': [{'a': 'Clarke',
+                  'y': 2000,
+                  't': 'A corrected reconstruction and interpretation of the Homo erectus calvaria from Ceprano, '
+                       'Italy',
+                  'j': 'Journal of Human Evolution',
+                  'd': '10.1006/jhev.2000.0426'}],
+ 'heidelbergensis': [{'a': 'Carretero et al.',
+                      'y': 2012,
+                      't': 'Stature estimation from complete long bones in the Middle Pleistocene humans from the '
+                           'Sima de los Huesos, Sierra de Atapuerca (Spain)',
+                      'j': 'Journal of Human Evolution',
+                      'd': '10.1016/j.jhevol.2011.11.004'},
+                     {'a': 'Pablos y Arsuaga',
+                      'y': 2024,
+                      't': 'Tarsals from the Sima de los Huesos Middle Pleistocene site (Atapuerca, Burgos, Spain)',
+                      'j': 'The Anatomical Record',
+                      'd': '10.1002/ar.25425'},
+                     {'a': 'Hutson et al.',
+                      'y': 2025,
+                      't': 'Revised age for Schöningen hunting spears indicates intensification of Neanderthal '
+                           'cooperative behavior around 200,000 years ago',
+                      'j': 'Science Advances',
+                      'd': '10.1126/sciadv.adv0752'}],
+ 'rhodesiensis': [{'a': 'Towle et al.',
+                   'y': 2021,
+                   't': 'Dental caries in South African fossil hominins',
+                   'j': 'South African Journal of Science',
+                   'd': '10.17159/sajs.2021/8705'}],
+ 'helmei': [{'a': 'Kuman et al.',
+             'y': 1999,
+             't': 'Palaeoenvironments and Cultural Sequence of the Florisbad Middle Stone Age Hominid Site, South '
+                  'Africa',
+             'j': 'Journal of Archaeological Science',
+             'd': '10.1006/jasc.1999.0439'}],
+ 'juluensis': [{'a': 'Bae y Wu',
+                'y': 2024,
+                't': 'Making sense of eastern Asian Late Quaternary hominin variability',
+                'j': 'Nature Communications',
+                'd': '10.1038/s41467-024-53918-7'},
+               {'a': 'Xing et al.',
+                'y': 2026,
+                't': 'The proteome of Middle Pleistocene Xujiayao and common Denisovan morphology',
+                'j': 'Nature',
+                'd': '10.1038/s41586-026-11132-z'}],
+ 'gautengensis': [{'a': 'Hughes y Tobias',
+                   'y': 1977,
+                   't': 'A fossil skull probably of the genus Homo from Sterkfontein, Transvaal',
+                   'j': 'Nature',
+                   'd': '10.1038/265310a0'}],
+ 'neander': [{'a': 'Iasi et al.',
+              'y': 2024,
+              't': 'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans',
+              'j': 'Science',
+              'd': '10.1126/science.adq3010'}],
+ 'denisova': [{'a': 'Douka et al.',
+               'y': 2019,
+               't': 'Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave',
+               'j': 'Nature',
+               'd': '10.1038/s41586-018-0870-z'}],
+ 'luzon': [{'a': 'Grün y Stringer',
+            'y': 2023,
+            't': 'Direct dating of human fossils and the ever-changing story of human evolution',
+            'j': 'Quaternary Science Reviews',
+            'd': '10.1016/j.quascirev.2023.108379'}]}
+
 # Igual que CORRECCIONES_DESCRIPCION, para el campo «Características» (experto.descripcion_tecnica).
 CORRECCIONES_TECNICAS = {
     # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).
@@ -709,8 +1001,17 @@ def prosa(value: object) -> str:
     return text
 
 
+def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
+    """Aplica las correcciones de un campo; se detiene si el texto original ya no aparece una sola vez."""
+    for antes, despues in tabla.get(campo, []):
+        if texto.count(antes) != 1:
+            raise SystemExit(f"Corrección de {clave}.{campo}: el texto original no aparece una sola vez")
+        texto = texto.replace(antes, despues)
+    return texto
+
+
 def bibliography(species: dict) -> str:
-    refs = species.get("experto", {}).get("referencias") or []
+    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), [])
     if not refs:
         return "<p>No hay referencias detalladas en esta ficha del catálogo.</p>"
     lines = []
@@ -805,12 +1106,17 @@ def build() -> None:
                 if antes not in texto_descripcion:
                     raise SystemExit(f"Corrección de {sp['id']}: el texto original ya no está en catalog.json")
                 texto_descripcion = texto_descripcion.replace(antes, despues, 1)
+        auditoria = CORRECCIONES_AUDITORIA_2026_12_23.get(key, {})
+        texto_descripcion = corregir(key, "descripcion", texto_descripcion, auditoria)
         description = prosa(texto_descripcion)
         detail = dict(sp.get("experto") or {})
         for antes, despues in CORRECCIONES_TECNICAS.get(key, []):
             if antes not in (detail.get("descripcion_tecnica") or ""):
                 raise SystemExit(f"Corrección técnica de {key}: el texto original ya no está en catalog.json")
             detail["descripcion_tecnica"] = detail["descripcion_tecnica"].replace(antes, despues, 1)
+        for campo in auditoria:
+            if campo != "descripcion":
+                detail[campo] = corregir(key, campo, detail.get(campo) or "", auditoria)
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
             for field, label in (("descripcion_tecnica", "Características"), ("anatomia_craneal", "Anatomía craneal"), ("anatomia_postcraneal", "Anatomía poscraneal"), ("paleoecologia", "Paleoecología"), ("debate", "Debate"))
