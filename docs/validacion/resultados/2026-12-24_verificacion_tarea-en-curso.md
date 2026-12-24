@@ -14,7 +14,7 @@ Rescata tres partes de la PR n.º 62, que no podía fusionarse porque chocaba co
 | A2 | Observación | «Haría falta hallarlas en el mismo yacimiento» sugería que esa prueba no existe para ninguna pareja | Redacción matizada, sin citar un caso concreto |
 | A3 | Dudoso | *H. rhodesiensis* y *H. bodoensis* comparten fósiles: no procede preguntar si coincidieron | Pareja excluida |
 | A4, A5, A7 | Observación | Matiz de «debatida», ideas repetidas y entradilla larga | Corregido |
-| B3 | **Erróneo** | En las sesiones 2, 3 y 4, el tercer paso no llevaba enlace y «Paso siguiente» sacaba de la sección | Enlaces añadidos |
+| B3 | **Erróneo** | En las sesiones 2, 3 y 4, el tercer paso no llevaba enlace y «Paso siguiente» sacaba de la sección | Cada uno de esos pasos tiene declarada su sección; su texto no cambia |
 | B4 | **Erróneo** | «Atrás» no devolvía la tarea al paso anterior | El paso viaja en el historial |
 | B5 | **Erróneo** | En «Proyectar», «Ir al cierre» no llevaba a ningún sitio | El cierre se ve; solo se ocultan las respuestas |
 | B6, B7 | Observación | La tarea no terminaba; rótulo de notas sin actualizar | Corregido |

@@ -331,7 +331,7 @@
       pasos: [
         'En ' + enlace('metodos', 'Métodos') + ', lea las tres tarjetas y anote qué aporta y qué limita cada método.',
         'En ' + enlace('especies', 'Especies') + ', busque una ficha marcada como «Debatida» y explique con sus palabras por qué se discute.',
-        'En ' + enlace('especies', 'cualquier ficha') + ', separe lo que es un dato (lugar, fechas) de lo que es una interpretación.'
+        'En cualquier ficha, separe lo que es un dato (lugar, fechas) de lo que es una interpretación.'
       ],
       trabajo: 'Explique con un ejemplo la diferencia entre un dato y una interpretación en el estudio de los orígenes humanos.',
       mas: [['../atlas/recorrido/metodos.html', 'Métodos del recorrido']] },
@@ -339,7 +339,7 @@
       pasos: [
         'En ' + enlace('tiempo', 'Tiempo') + ', observe el periodo entre hace 2,5 y 1,5 millones de años. ¿Cuántas especies africanas se superponen?',
         'En ' + enlace('comparar', 'Comparar') + ', elija <i>Paranthropus boisei</i> y <i>Homo erectus</i>. ¿Coincidieron en el tiempo?',
-        enlace('comparar', 'Compare') + ' después <i>Homo sapiens</i> y <i>Homo naledi</i>. ¿Qué dice el resultado sobre la idea de una «escalera» evolutiva?'
+        'Compare después <i>Homo sapiens</i> y <i>Homo naledi</i>. ¿Qué dice el resultado sobre la idea de una «escalera» evolutiva?'
       ],
       trabajo: 'Argumente por qué se habla de un árbol, y no de una escalera, para explicar la evolución humana.',
       mas: [['../atlas/recorrido/parentesco.html', 'Parentesco del recorrido']] },
@@ -347,7 +347,7 @@
       pasos: [
         'En ' + enlace('clima', 'Clima') + ', lea las tres ideas y resuma cada una en una frase.',
         'En ' + enlace('mapa', 'Mapa') + ', observe en qué partes de África se concentran las regiones de hallazgos.',
-        'Relacione la tercera idea («El ambiente condiciona lo que se conserva») con el ' + enlace('mapa', 'mapa') + ': ¿por qué hay muchos hallazgos en unas zonas y pocos en otras?'
+        'Relacione la tercera idea («El ambiente condiciona lo que se conserva») con el mapa: ¿por qué hay muchos hallazgos en unas zonas y pocos en otras?'
       ],
       trabajo: 'Comente cómo el clima y el paisaje condicionan tanto la evolución humana como lo que hoy podemos encontrar. Puede relacionarlo con la materia de Geografía africana.',
       mas: [['../atlas/recorrido/clima.html', 'Clima del recorrido']] },
@@ -475,8 +475,9 @@
     fijarTarea(e.state.tarea.n, e.state.tarea.i); desdePaso = false;
     pintarTarea(id);
   });
-  // Primera sección enlazada en un paso; si no enlaza ninguna, el paso se hace en Inicio.
-  function destinoPaso(html) { var m = /href="#([a-z]+(?:\/[\w-]+)?)"/.exec(html); return m ? m[1] : null; }
+  // Sección donde se hace un paso: la primera que enlaza o, en tres pasos sin enlace, la que pide su consigna. Si no, Inicio.
+  var SIN_ENLACE = { '2-2': 'especies', '3-2': 'comparar', '4-2': 'mapa' };
+  function destinoPaso(s, i) { var html = s.pasos[i], m = /href="#([a-z]+(?:\/[\w-]+)?)"/.exec(html); return m ? m[1] : (SIN_ENLACE[s.n + '-' + i] || null); }
   function pintarTarea(id) {
     var caja = document.getElementById('tarea-en-curso');
     var s = tarea && SESIONES.filter(function (x) { return x.n === tarea.n; })[0];
@@ -494,7 +495,7 @@
     var acciones = el('div', { clase: 'tarea-acciones' });
     acciones.appendChild(el('a', { clase: 'boton', href: '#inicio/' + s.n + '/' + i, texto: '← Volver a la sesión' }));
     if (i + 1 < s.pasos.length) {
-      var sig = el('a', { clase: 'boton', href: '#' + (destinoPaso(s.pasos[i + 1]) || ('inicio/' + s.n + '/' + (i + 1))), texto: 'Paso siguiente →' });
+      var sig = el('a', { clase: 'boton', href: '#' + (destinoPaso(s, i + 1) || ('inicio/' + s.n + '/' + (i + 1))), texto: 'Paso siguiente →' });
       sig.addEventListener('click', function (e) {
         fijarTarea(s.n, i + 1);
         // Si el paso siguiente se hace en esta misma sección, no se cambia de pantalla: se actualiza la tarea.
