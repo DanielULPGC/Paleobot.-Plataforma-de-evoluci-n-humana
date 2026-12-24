@@ -4446,6 +4446,19 @@
       "evidence": "LICENSE_STATUS.md",
       "impact": "Solo el pie; contenido y datos sin cambios",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "dd61561c2c004cd0a62bd94625d90aeeedff5f99f803fdae4ccde70f4e6c3d4b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzg/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "1a13728cd143a0bd522f1b9f4678f5b3c74727875eccd5de52543cd0e41d224b",
+      "change": "Diagrama a escala temporal, sin desplazamiento en el teléfono, con las relaciones hipotéticas entre grupos",
+      "reason": "Una línea unía A. sediba (2 Ma) con entradas más antiguas y las filas no respetaban el tiempo",
+      "evidence": "docs/validacion/resultados/2026-12-24_verificacion_graficos.md",
+      "impact": "Diagrama, leyenda, aviso y alternativa textual; datos sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

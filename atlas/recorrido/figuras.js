@@ -508,11 +508,11 @@
       var tit = function (y, s) { return '<text x="160" y="' + y + '" text-anchor="middle" class="f-rot f-neg f-acento">' + s + '</text>'; };
       var raya = function (y) { return '<line x1="6" y1="' + y + '" x2="314" y2="' + y + '" class="f-sep"/>'; };
       return '<text x="80" y="18" text-anchor="middle" class="f-rot f-neg">Chimpancé</text><text x="240" y="18" text-anchor="middle" class="f-rot f-neg">Humano actual</text>' +
-        rot(80, 36, 'simio, cuadrúpedo') + rot(240, 36, 'bípedo') +
-        tit(54, '1 · Cráneo') + craneoA + craneoB + rot(80, 162, 'cara saliente,') + rot(80, 178, 'agujero atrás') + rot(240, 162, 'agujero adelantado,') + rot(240, 178, 'debajo') + raya(188) +
+        rot(80, 35, 'simio actual,') + rot(80, 50, 'cuadrúpedo') + rot(240, 36, 'bípedo') +
+        tit(66, '1 · Cráneo') + craneoA + craneoB + rot(80, 162, 'cara saliente,') + rot(80, 178, 'agujero atrás') + rot(240, 162, 'agujero adelantado,') + rot(240, 178, 'debajo') + raya(188) +
         tit(206, '2 · Pelvis') + pelvisA + pelvisB + rot(80, 296, 'alta y plana') + rot(240, 296, 'baja y ancha: cuenco') + raya(306) +
         tit(324, '3 · Piernas') + piernasA + piernasB + rot(80, 466, 'rodillas bajo') + rot(80, 482, 'las caderas') + rot(240, 466, 'rodillas') + rot(240, 482, 'más juntas') + raya(490) +
-        tit(507, '4 · Pie y huella') + pieA + pieB + rot(80, 592, 'pie: dedo gordo') + rot(80, 608, 'separado') + rot(240, 592, 'huella: dedo') + rot(240, 608, 'alineado, arco') +
+        tit(508, '4 · Pie') + tit(525, 'y huella') + pieA + pieB + rot(80, 592, 'pie: dedo gordo') + rot(80, 608, 'separado') + rot(240, 592, 'huella: dedo') + rot(240, 608, 'alineado, arco') +
         '<text x="6" y="632" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>';
     }
     return '' +
@@ -806,7 +806,7 @@
         T(138, 60, 'sedimentos posteriores', S) + '<text x="138" y="96" class="f-peq"><tspan class="f-neg">Toba B</tspan> · 1,5 Ma</text>' + T(138, 113, 'edad mínima', S) +
         T(138, 146, 'Nivel del fósil:') + T(138, 164, 'entre 1,5 y 1,8 Ma', 'f-peq f-acento f-neg') +
         '<text x="138" y="215" class="f-peq"><tspan class="f-neg">Toba A</tspan> · 1,8 Ma</text>' + T(138, 232, 'edad máxima', S) + T(138, 270, 'sedimentos anteriores', S) +
-        '<path d="M284 94 q10 0 10 10 v42 q0 10 10 10 q-10 0 -10 10 v42 q0 10 -10 10" class="f-llave"/>' +
+        '<path d="M272 94 q10 0 10 10 v42 q0 10 10 10 q-10 0 -10 10 v42 q0 10 -10 10" class="f-llave"/>' +
         lineas(6, 318, ['Esquema ilustrativo, valores hipotéticos', 'Ma: millones de años'], S);
     }],
     'fig-reloj': [330, function () {
@@ -819,15 +819,15 @@
       return o + '<line x1="4" y1="262" x2="316" y2="262" class="f-eje"/>' + lineas(160, 302, ['periodos de semidesintegración', 'transcurridos'], S, M) +
         '<rect x="12" y="6" width="14" height="14" class="f-padre"/>' + T(32, 18, 'isótopo original que queda (%)') + '<rect x="12" y="28" width="14" height="14" class="f-hijo f-borde"/>' + T(32, 40, 'isótopo resultante');
     }],
-    'fig-tafonomia': [506, function (id) {
+    'fig-tafonomia': [520, function (id) {
       var o = '';
       [['Muerte', 'el organismo muere'], ['Descomposición', 'se pierden los tejidos blandos;', 'los carroñeros pueden dispersar huesos'], ['Transporte', 'el agua o la gravedad desplazan los restos'], ['Enterramiento', 'el sedimento cubre los restos'], ['Fosilización', 'los minerales alteran o sustituyen el hueso'], ['Hallazgo', 'la erosión los expone;', 'se excavan y se registran']].forEach(function (p, i) {
-        var y = 4 + i * 78, a = p[2] ? 62 : 54;
+        var y = 4 + i * 80, a = p[2] ? 66 : 54;
         o += '<rect x="2" y="' + y + '" width="316" height="' + a + '" rx="10" class="f-caja"/><circle cx="20" cy="' + (y + 17) + '" r="11" class="f-num"/>' + T(20, y + 22, i + 1, 'f-peq f-sobre f-neg', M) +
           T(38, y + 22, p[0], 'f-rot f-neg') + T(12, y + 42, p[1], S) + (p[2] ? T(12, y + 57, p[2], S) : '') +
-          (i < 5 ? '<line x1="160" y1="' + (y + a + 1) + '" x2="160" y2="' + (y + 74) + '" class="f-eje" marker-end="url(#' + id + '-fl)"/>' : '');
+          (i < 5 ? '<line x1="160" y1="' + (y + a + 1) + '" x2="160" y2="' + (y + 76) + '" class="f-eje" marker-end="url(#' + id + '-fl)"/>' : '');
       });
-      return o + lineas(160, 480, ['En cada etapa puede perderse,', 'moverse o alterarse información'], 'f-peq f-acento f-neg', M);
+      return o + lineas(160, 496, ['En cada etapa puede perderse,', 'moverse o alterarse información'], 'f-peq f-acento f-neg', M);
     }],
     'fig-equifinalidad': [262, function () {
       var h = function (x) { return huesoLargo(x, 92, 124, 0, 1.8) + '<path transform="translate(' + x + ' 92)" d="M-20 -8 l8 16 M-11 -8 l8 16 M-2 -8 l8 16 M7 -8 l8 16" class="f-estria"/>'; };
@@ -881,7 +881,7 @@
         d += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 - e * Math.sin(i / 240 * 28 * Math.PI)).toFixed(1); a += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 - e).toFixed(1); b += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + (110 + e).toFixed(1);
       }
       return '<path d="' + a + '" class="f-envolvente"/><path d="' + b + '" class="f-envolvente"/><path d="' + d + '" class="f-curva"/>' + T(4, 20, 'insolación', S) +
-        T(160, 46, 'envolvente estrecha: poca variación', S, M) + T(160, 184, 'envolvente ancha: mucha variación', 'f-peq f-acento f-neg', M) + lineas(4, 220, ['El eje horizontal es el tiempo.', 'Esquema sin escala.'], S);
+        T(160, 46, 'envolvente estrecha: poca variación', S, M) + lineas(84, 180, ['envolvente ancha:', 'mucha variación'], 'f-peq f-acento f-neg', M) + lineas(4, 226, ['El eje horizontal es el tiempo.', 'Esquema sin escala.'], S);
     }],
     'fig-conservacion': [262, function (id) {
       return T(4, 20, 'Ladera', 'f-rot f-neg') + lineas(4, 40, ['la erosión arrastra', 'los restos: rara vez', 'se conservan'], S) + T(172, 20, 'Orilla de un lago', 'f-rot f-neg') + lineas(172, 40, ['el sedimento los', 'cubre: se conservan', 'mejor'], S) +
@@ -948,7 +948,7 @@
   }
 
   // Ancho del teléfono: se cambia de dibujo al girarlo o al ensanchar la ventana.
-  var ESTRECHA = window.matchMedia ? window.matchMedia('(max-width: 560px)') : null;
+  var ESTRECHA = window.matchMedia ? window.matchMedia('(max-width: 700px)') : null;
   function dibujo(def) { return ESTRECHA && ESTRECHA.matches ? dibujoMovil(def, def.id + '-svg') : def.svg(def.id + '-svg'); }
   function redibujar() {
     (FIGURAS[pagina] || []).forEach(function (def) {

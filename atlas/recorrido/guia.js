@@ -102,7 +102,7 @@
           ]
         },
         {
-          enunciado: 'Si dos entradas aparecen juntas en el diagrama, ¿qué puede afirmarse?',
+          enunciado: 'Si dos entradas aparecen bajo el mismo título de grupo en el diagrama, ¿qué puede afirmarse?',
           opciones: [
             ['Que una de las dos es, probablemente, antepasada de la otra.', false,
               'Cercanía no es descendencia. El propio esquema advierte que es una simplificación pedagógica y no una filogenia resuelta.'],

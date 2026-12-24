@@ -17,7 +17,7 @@
 .pb-figura dd{margin:0;min-width:0}
 .pb-figura dd a{word-break:break-all}
 .pb-figura-nota{font-style:italic;color:var(--tinta-3)}
-@media (max-width:560px){
+@media (max-width:700px){
   .pb-figura-lienzo{padding:var(--e-4) var(--e-1) var(--e-2)}
   :not(.pb-figuras-suelta)>.pb-figura{margin-inline:calc(-1*var(--e-4))} /* aprovecha el relleno de la tarjeta */
   .pb-figura dl{grid-template-columns:1fr;gap:var(--e-1)}
@@ -32,7 +32,7 @@
 .pb-figura .f-rot{font-size:15px}
 .pb-figura .f-peq{font-size:12.5px}
 .pb-figura .f-gran{font-size:26px}
-.pb-figura .movil .f-peq{font-size:13.5px}
+.pb-figura .movil .f-peq{font-size:13.7px}
 .pb-figura .f-neg{font-weight:700}
 .pb-figura svg .f-suave{fill:var(--tinta-3)}
 .pb-figura svg .f-acento{fill:var(--acento)}

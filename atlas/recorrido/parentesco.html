@@ -65,7 +65,9 @@ a{color:var(--acento)}
 .leyenda span{display:inline-flex;align-items:center;gap:var(--e-2);font-size:var(--t-s);color:var(--tinta-suave)}
 .leyenda i{width:16px;height:16px;border-radius:4px;display:inline-block}
 .leyenda .disc{width:24px;height:0;border-top:2px dashed var(--tinta-suave);border-radius:0}
-.leyenda .deb{width:16px;height:16px;border:2px dashed var(--acento);border-radius:50%}
+.leyenda .min{width:auto;height:auto;font-style:normal;line-height:1}
+.leyenda .zc{background:color-mix(in srgb,var(--tinta-3) 26%,var(--superficie))}
+.leyenda .deb{width:16px;height:16px;border:2px dashed var(--tinta);border-radius:50%}
 
 .lienzo{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
 /* 24-12-2026: el diagrama se dibuja al ancho disponible (escala 1:1), sin desplazamiento horizontal en el teléfono. */
@@ -75,7 +77,7 @@ a{color:var(--acento)}
 .grupo{font-size:14px;font-weight:700;fill:var(--tinta)}
 .rejilla{stroke:var(--borde);stroke-width:1}
 .quiebre{stroke:var(--tinta-3);stroke-dasharray:2 3}
-.comprimido{fill:var(--hundido)}
+.comprimido{fill:color-mix(in srgb,var(--tinta-3) 26%,var(--superficie))}
 .hip{stroke:var(--tinta);stroke-width:2;stroke-dasharray:6 5;fill:none}
 .duda{font-size:15px;font-weight:700;fill:var(--tinta)}
 .nodo{cursor:pointer}
@@ -89,6 +91,8 @@ a{color:var(--acento)}
 .nodo:focus{outline:none}
 .nodo:focus-visible .zona{stroke:var(--foco);stroke-width:2.5}
 .nodo[aria-pressed="true"] .etq{font-weight:700}
+.nodo[aria-pressed="true"]:not(:focus-visible) .zona{stroke:var(--tinta);stroke-width:1.5}
+.volver-fila{font:inherit;font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);background:none;color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
 
 .detalle{max-width:1150px;margin:var(--e-6) auto 0;padding:0 var(--margen)}
 .detalle .panel{background:var(--superficie);border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:var(--radio);padding:var(--e-5) var(--e-6);min-height:120px}
@@ -136,7 +140,7 @@ a{color:var(--acento)}
 
 <div class="aviso" role="region" aria-label="Advertencia epistémica">
   <div class="caja">
-    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las posiciones especialmente controvertidas. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
+    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las posiciones especialmente controvertidas. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
   </div>
 </div>
 
@@ -152,7 +156,7 @@ a{color:var(--acento)}
   <div class="panel" id="panel">
     <h2>Seleccione una entrada</h2>
     <p class="meta">Explore el diagrama</p>
-    <p>Pulse cualquier nodo (o navegue con el tabulador y pulse Intro) para ver el clado, el rango temporal y la fuente de cada taxón.</p>
+    <p>Pulse cualquier entrada (o navegue con el tabulador y pulse Intro) para ver el clado, el rango temporal y la fuente de cada taxón.</p>
   </div>
 </section>
 
@@ -161,6 +165,7 @@ a{color:var(--acento)}
   <p>Alternativa textual del diagrama. Distingue lo razonablemente sostenido de lo que permanece en debate.</p>
   <ul>
     <li><strong>Coexistencia.</strong> Varias especies vivieron a la vez; la evolución humana es ramificada, no lineal. Es el punto mejor sostenido y el que ordena el atlas.</li>
+    <li><strong>Relaciones hipotéticas del diagrama.</strong> Las líneas discontinuas son tres: de las formas basales a <em>Australopithecus</em>, de <em>Australopithecus</em> a <em>Paranthropus</em> y de <em>Australopithecus</em> a <em>Homo</em>. <em>Kenyanthropus</em> no lleva línea porque su posición se discute.</li>
     <li><strong>Hominoideos miocenos y formas basales.</strong> Los grandes simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos. Sahelanthropus, Orrorin y Ardipithecus se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida.</li>
     <li><strong>Grado australopiteco.</strong> Australopithecus se considera próximo al origen de los linajes posteriores, aunque cuál de sus especies conduce a Homo no está resuelto.</li>
     <li><strong>Paranthropus.</strong> Los australopitecos robustos forman un grupo convencional, pero su monofilia, es decir, si descienden de un antepasado común exclusivo, está debatida.</li>
@@ -175,6 +180,7 @@ a{color:var(--acento)}
 </footer>
 
 <script src="datos.js"></script>
+<script src="../../assets/cronologia-tipada.js"></script>
 <script>
 (() => {
   'use strict';
@@ -206,13 +212,33 @@ a{color:var(--acento)}
     const deb = t.debatido ? '<p class="fuente"><span class="pb-etiqueta">Debatida</span>Posición filogenética especialmente controvertida.</p>' : '';
     panel.innerHTML = `<h2><em>${t.n}</em></h2><p class="meta">${D.clados[t.c].nombre} \u00b7 ${rango(t)}</p><p>${t.nota}</p>${deb}<p class="fuente">Fuente: ${citar(t)}</p><p><a href="ficha.html?id=${t.id}">Ver ficha completa</a></p>`;
     elegida = t.id;
-    document.querySelectorAll('.nodo').forEach(g => g.setAttribute('aria-pressed', String(g.dataset.id === t.id)));
+    document.querySelectorAll('.nodo').forEach(g => { g.setAttribute('aria-pressed', String(g.dataset.id === t.id)); if (g.dataset.id !== t.id) g.classList.remove('destacado'); });
+  }
+
+  // El detalle queda bajo un diagrama largo: se lleva la vista hasta él y se ofrece volver a la fila.
+  function abrir(t) {
+    mostrar(t);
+    const suave = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'volver-fila'; b.textContent = 'Volver al diagrama';
+    b.addEventListener('click', () => {
+      const g = document.querySelector('.nodo[data-id="' + t.id + '"]');
+      if (g) { g.scrollIntoView({ block: 'center', behavior: suave }); g.focus({ preventScroll: true }); }
+    });
+    panel.appendChild(b);
+    panel.scrollIntoView({ block: 'center', behavior: suave });
   }
 
   const porClado = {};
   D.taxones.forEach(t => { (porClado[t.c] = porClado[t.c] || []).push(t); });
   Object.keys(porClado).forEach(ck => porClado[ck].sort((a, b) => b.desde - a.desde));
 
+  // Mismo criterio que la línea del tiempo: la cronología revisada dice qué fechas son edades mínimas. En Harbin (longi)
+  // el extremo antiguo de la barra no es la edad mínima, así que no lleva flecha.
+  const esMinima = t => {
+    const c = window.PBCronologia && window.PBCronologia.registro(t.id);
+    return t.desde === t.hasta || (!!c && c.clase === 'minimum_age' && t.id !== 'longi');
+  };
   let elegida = null;
   const txt = (x, y, s, a) => { const e = el('text', Object.assign({ x: x, y: y }, a || {})); e.textContent = s; return e; };
 
@@ -236,7 +262,7 @@ a{color:var(--acento)}
       const y = g0 + i * CARRIL + (movil ? 30 : 18), d = Math.max.apply(null, a.map(t => t.desde)), h = Math.min.apply(null, a.map(t => t.hasta));
       lin[ck] = { y: y, d: d, h: h };
       const nombre = D.clados[ck].nombre;
-      res.appendChild(txt(M, movil ? y - 12 : y + 5, movil || nombre.length < 30 ? nombre : 'Hominoideos y formas basales', { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic' }));
+      res.appendChild(txt(M, movil ? y - 12 : y + 5, (movil && W >= 312) || nombre.length < 30 ? nombre : 'Hominoideos y formas basales', { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic' }));
       res.appendChild(el('rect', { x: X(d), y: y - 6, width: Math.max(6, X(h) - X(d)), height: 12, rx: 3, fill: D.clados[ck].color }));
     });
     // Enlaces hipotéticos entre grupos: el punto de partida dentro del grupo es orientativo y siempre anterior a la llegada.
@@ -256,36 +282,36 @@ a{color:var(--acento)}
     const eje2 = y + 14; y = eje2 + EJE - 12;
     ORDEN.forEach(ck => {
       const a = porClado[ck]; if (!a) return;
-      const cab = txt(M, y + 26, D.clados[ck].nombre, { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic', 'aria-hidden': 'true' });
+      const cab = txt(M, y + 26, W < 312 && ck === 'basales' ? 'Hominoideos y formas basales' : D.clados[ck].nombre, { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic', 'aria-hidden': 'true' });
       nodos.appendChild(cab); nodos.appendChild(el('line', { x1: M, y1: y + 33, x2: W - M, y2: y + 33, stroke: D.clados[ck].color, 'stroke-width': 1.5 }));
       y += CAB;
       a.forEach(t => {
         const g = el('g', { class: 'nodo' + (t.debatido ? ' deb' : ''), tabindex: '0', role: 'button', 'aria-pressed': String(elegida === t.id), 'aria-label': `${t.n}. ${D.clados[ck].nombre}. Rango aproximado ${rango(t)}.` });
         g.dataset.id = t.id;
-        const cy = y + (movil ? 14 : FILA / 2), by = movil ? y + 26 : y + FILA / 2 - 6, xd = X(t.desde), an = Math.max(4, X(t.hasta) - xd);
+        const cy = y + (movil ? 14 : FILA / 2), by = movil ? y + 26 : y + FILA / 2 - 6, xd = X(t.desde), an = Math.max(2, X(t.hasta) - xd);
         g.appendChild(el('rect', { class: 'zona', x: 2, y: y, width: W - 4, height: FILA, rx: 4 }));
         g.appendChild(el('circle', { class: 'disco', cx: M + 7, cy: cy, r: 6, fill: D.clados[ck].color }));
-        g.appendChild(txt(M + 20, cy + 5, t.n, { class: 'etq' }));
+        g.appendChild(txt(M + 20, cy + 5, W < 312 ? t.n.replace(/^(Homo|[A-Z]\w{8,}) (?=[a-z])/, m => m[0] + '. ') : t.n, { class: 'etq' }));
         g.appendChild(txt(W - M, cy + 5, rango(t).replace(/ (Ma|ka) a (.+ \1)$/, ' a $2'), { class: 'rango', 'text-anchor': 'end' }));
         // Edad mínima (una sola fecha): la flecha hacia lo antiguo recuerda que puede ser mayor.
         const bx = Math.min(xd, X1 - an);
-        if (t.desde === t.hasta) g.appendChild(el('path', { d: `M${bx - 2},${by} l-7,6 l7,6 z`, fill: D.clados[ck].color }));
-        g.appendChild(el('rect', { class: 'tramo', x: bx, y: by, width: an, height: 12, rx: 2, fill: D.clados[ck].color }));
-        g.addEventListener('click', () => mostrar(t));
-        g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(t); } });
+        if (esMinima(t)) g.appendChild(el('path', { d: `M${bx - 2},${by} l-7,6 l7,6 z`, fill: D.clados[ck].color }));
+        g.appendChild(el('rect', { class: 'tramo', x: bx, y: by, width: an, height: 12, rx: an < 6 ? 0 : 2, fill: D.clados[ck].color }));
+        g.addEventListener('click', () => abrir(t));
+        g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(t); } });
         nodos.appendChild(g); y += FILA;
       });
     });
     const H = y + 16;
 
     // Rejilla, tramo comprimido y rótulos del eje (se repiten sobre cada parte)
-    const marcas = movil ? [20, 8, 6, 4, 2, 0] : [20, 15, 10, 8, 7, 6, 5, 4, 3, 2, 1, 0];
+    const marcas = movil ? [20, 8, 6, 4, 2, 0] : W < 1000 ? [20, 8, 7, 6, 5, 4, 3, 2, 1, 0] : [20, 15, 10, 8, 7, 6, 5, 4, 3, 2, 1, 0];
     [[24, finResumen], [eje2, H - 6]].forEach(z => {
       const ye = z[0] + 32;
       fondo.appendChild(el('rect', { class: 'comprimido', x: X0, y: ye + 6, width: XQ - X0, height: z[1] - ye - 6 }));
       marcas.forEach(ma => {
         fondo.appendChild(el('line', { class: 'rejilla' + (ma === QUIEBRE ? ' quiebre' : ''), x1: X(ma), y1: ye + 6, x2: X(ma), y2: z[1] }));
-        fondo.appendChild(txt(X(ma), ye, ma === 0 ? 'hoy' : ma + (ma === marcas[marcas.length - 2] && !movil ? ' Ma' : ''), { class: 'eje-l', 'text-anchor': ma === 0 && movil ? 'end' : 'middle' }));
+        fondo.appendChild(txt(X(ma), ye, ma === 0 ? 'hoy' : ma + (ma === marcas[marcas.length - 2] ? ' Ma' : ''), { class: 'eje-l', 'text-anchor': ma === 0 && movil ? 'end' : 'middle' }));
       });
     });
     svg.classList.toggle('estrecho', W < 340);
@@ -310,9 +336,11 @@ a{color:var(--acento)}
   });
 
   const ley = document.getElementById('leyenda');
-  Object.values(D.clados).forEach(cl => { const s = document.createElement('span'); s.innerHTML = `<i style="background:${cl.color}"></i>${cl.nombre}`; ley.appendChild(s); });
+  ORDEN.map(ck => D.clados[ck]).forEach(cl => { const s = document.createElement('span'); s.innerHTML = `<i style="background:${cl.color}"></i>${cl.nombre}`; ley.appendChild(s); });
   const s1 = document.createElement('span'); s1.innerHTML = `<i class="disc"></i>Relación hipotética entre grupos`; ley.appendChild(s1);
   const s2 = document.createElement('span'); s2.innerHTML = `<i class="deb"></i>Posición especialmente debatida`; ley.appendChild(s2);
+  const s3 = document.createElement('span'); s3.innerHTML = `<i class="min">◂</i>Edad mínima: puede ser más antiguo`; ley.appendChild(s3);
+  const s4 = document.createElement('span'); s4.innerHTML = `<i class="zc"></i>Más de 8 Ma: escala comprimida`; ley.appendChild(s4);
   // Resaltado por identidad: parentesco.html?taxon=<id>
   (function () {
     const rd = matchMedia('(prefers-reduced-motion: reduce)').matches;
