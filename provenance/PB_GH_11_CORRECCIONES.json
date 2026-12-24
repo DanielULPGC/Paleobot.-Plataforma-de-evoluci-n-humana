@@ -4459,6 +4459,32 @@
       "evidence": "docs/validacion/resultados/2026-12-24_verificacion_graficos.md",
       "impact": "Diagrama, leyenda, aviso y alternativa textual; datos sin cambios",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "837168252eacf5dccdb845ae81efd78b386a5fdb3c829d29f3fa5cdeea39d5b7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzi/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "c1c49539f4876f48ff701dd787eb471eea8f56b7617c39c1f67f8abadc18622e",
+      "change": "Mapa con costas actuales de Natural Earth y versión numerada para el teléfono",
+      "reason": "El mapa no tenía costas y en el teléfono había que desplazarlo",
+      "evidence": "docs/validacion/resultados/2026-12-24_verificacion_mapa-territorio.md",
+      "impact": "Mapa, nota, clave y lista de regiones; datos sin cambios",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/atlas.html",
+      "import_sha256": "32726e975421953f0f409c4eab556862906c16701920211b6514d9077f1e4c4e",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/atlas.html.snapshot",
+      "previous_sha256": "a48a472dc73af4922e4e4c3bf4da8227bf705759933768b4c4d23d791532b24b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzi/atlas/recorrido/atlas.html.snapshot",
+      "corrected_sha256": "22bf256459586556358c02257ed4f7983fc0c241e558198513e5410ab38c1428",
+      "change": "«Dónde se han hallado los fósiles» en la presentación de Territorio",
+      "reason": "La frase anterior confundía hallazgo y distribución",
+      "evidence": "docs/validacion/resultados/2026-12-24_verificacion_mapa-territorio.md",
+      "impact": "Una frase del índice",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

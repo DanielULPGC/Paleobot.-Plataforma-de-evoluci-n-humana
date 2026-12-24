@@ -407,11 +407,11 @@
       avisar('La leyenda queda resaltada: busque el trazo discontinuo y el círculo discontinuo.');
     } else if (a.tipo === 'regiones') {
       a.ids.forEach(function (id) {
-        var g = document.querySelector('.region[data-rid="' + id + '"]');
-        if (g) g.classList.add('pb-resalta');
+        // En el mapa y, en el teléfono, también en la lista de regiones.
+        document.querySelectorAll('.region[data-rid="' + id + '"], .lista-regiones button[data-rid="' + id + '"]').forEach(function (g) { g.classList.add('pb-resalta'); });
       });
       llevarA('#lienzo');
-      avisar('Las tres regiones quedan resaltadas en el mapa. Púlselas una a una.');
+      avisar('Quedan resaltadas Afar, el Rift oriental (Turkana y Olduvai) y la Cuna de la Humanidad. Púlselas una a una.');
     }
   }
 
