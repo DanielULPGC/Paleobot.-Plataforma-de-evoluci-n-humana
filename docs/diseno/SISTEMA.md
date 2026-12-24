@@ -226,7 +226,7 @@ foco #ffd166 (11,61:1 / 9,57:1). Todas las parejas medidas cumplen (tabla comple
 - Recorrido: anillo #ffd166 en enlaces, botones, `summary`, campos y elementos con `tabindex`. En los nodos SVG de
   parentesco y territorio, el mismo color en el contorno del propio nodo, en píxeles de pantalla
   (`vector-effect: non-scaling-stroke` o halo con `drop-shadow`, que conserva el trazo discontinuo de «debatida»),
-  distinto del blanco de «elegido»; los rótulos de los demás nodos se atenúan mientras uno tiene el foco.
+  distinto del blanco de «elegido» (en parentesco, desde el 24-12-2026, foco y elección rodean la fila entera); los rótulos de los demás nodos se atenúan mientras uno tiene el foco.
 
 ### Foco y desplazamiento en el atlas (PB-GH-11)
 

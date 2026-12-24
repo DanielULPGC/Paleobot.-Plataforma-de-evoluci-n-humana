@@ -1,0 +1,105 @@
+/* Atlas de paleoantropología · Figuras didácticas y glosario contextual del recorrido.
+   16-12-2026 · Capa añadida (figuras.js, glosario-contextual.js). Solo variables de
+   assets/paleobot-base.css, para seguir el tema claro, el oscuro y el de proyección.
+   Licencia CC BY-NC 4.0 · FCEDU · ULPGC. */
+
+.pb-figura{margin:var(--e-5) 0 var(--e-4);border:1px solid var(--borde);border-radius:var(--r-contenedor);background:var(--papel);overflow:hidden}
+.pb-figura-lienzo{overflow-x:auto;padding:var(--e-4) var(--e-4) var(--e-2);background:var(--superficie)}
+.pb-figura-lienzo svg{display:block;width:100%;min-width:420px;max-width:640px;height:auto;margin:0 auto}
+.pb-figura-lienzo:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:-3px}
+.pb-figura-desliza{display:none;margin:0;padding:var(--e-1) var(--e-4) var(--e-2);background:var(--superficie);font-size:var(--t-xs);color:var(--tinta-3);text-align:center}
+.pb-figura figcaption{padding:var(--e-4) var(--e-5) var(--e-5);border-top:1px solid var(--borde);font-size:var(--t-s);color:var(--tinta-2)}
+.pb-figura-titulo{font-family:var(--f-titulo);font-weight:700;color:var(--tinta);font-size:var(--t-m);line-height:1.35;margin-bottom:var(--e-3)}
+.pb-figura-num{color:var(--acento)}
+.pb-figura-k{font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--acento);margin-bottom:var(--e-1)}
+.pb-figura-leer>p{margin-bottom:var(--e-3)}
+.pb-figura dl{display:grid;grid-template-columns:max-content 1fr;gap:var(--e-2) var(--e-4);margin:0}
+.pb-figura dt{font-weight:700;color:var(--tinta)}
+.pb-figura dd{margin:0;min-width:0}
+.pb-figura dd a{word-break:break-all}
+.pb-figura-nota{font-style:italic;color:var(--tinta-3)}
+@media (max-width:560px){
+  .pb-figura-desliza{display:block}
+  .pb-figura dl{grid-template-columns:1fr;gap:var(--e-1)}
+  .pb-figura dd{margin-bottom:var(--e-2)}
+  .pb-figura figcaption{padding:var(--e-4)}
+}
+
+/* Elementos del dibujo. Atención: el recorrido redefine solo parte de las variables (integracion.css);
+   las de tierra (--arena, --tierra, --ocre, --siena, --terracota, --mar) siguen en sus valores claros.
+   Por eso ningún texto se pinta sobre ellas: los rellenos con texto usan mezclas de --acento o --tinta-3. */
+.pb-figura svg text{font-family:var(--f-lectura);fill:var(--tinta)}
+.pb-figura .f-rot{font-size:15px}
+.pb-figura .f-peq{font-size:12.5px}
+.pb-figura .f-gran{font-size:26px}
+.pb-figura .f-neg{font-weight:700}
+.pb-figura svg .f-suave{fill:var(--tinta-3)}
+.pb-figura svg .f-acento{fill:var(--acento)}
+.pb-figura svg .f-sobre{fill:var(--sobre-acento)}
+.pb-figura .f-eje{stroke:var(--tinta-3);stroke-width:2;fill:none}
+.pb-figura .f-flecha{fill:var(--tinta-3)}
+.pb-figura .f-flecha-ac{fill:var(--acento)}
+.pb-figura .f-contorno{fill:none;stroke:var(--tinta-3);stroke-width:1.5}
+.pb-figura .f-borde{stroke:var(--tinta-3);stroke-width:1}
+.pb-figura .f-sed1{fill:var(--arena)}
+.pb-figura .f-sed2{fill:var(--tierra)}
+.pb-figura .f-sed3{fill:var(--hundido)}
+.pb-figura .f-toba{fill:var(--arcilla-suave)}
+.pb-figura .f-punto{fill:var(--terracota)}
+.pb-figura .f-hueso{fill:var(--superficie);stroke:var(--siena);stroke-width:2}
+.pb-figura .f-estria{stroke:var(--terracota);stroke-width:2;stroke-linecap:round;fill:none}
+.pb-figura .f-llave{fill:none;stroke:var(--acento);stroke-width:2.5}
+.pb-figura .f-padre{fill:var(--acento)}
+.pb-figura .f-hijo{fill:var(--arena);stroke:var(--tinta-3);stroke-width:1}
+.pb-figura .f-caja{fill:var(--papel);stroke:var(--borde-control);stroke-width:1.5}
+.pb-figura .f-num{fill:var(--acento)}
+.pb-figura .f-meta{fill:var(--acento)}
+.pb-figura .f-rama{fill:none;stroke:var(--tinta-2);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.pb-figura .f-flujo{fill:none;stroke:var(--acento);stroke-width:3;stroke-dasharray:7 6}
+
+/* Clima */
+.pb-figura .f-curva{fill:none;stroke:var(--tinta-2);stroke-width:2.5;stroke-linejoin:round}
+.pb-figura .f-envolvente{fill:none;stroke:var(--tinta-3);stroke-width:1.5;stroke-dasharray:5 5}
+.pb-figura .f-sombra{fill:color-mix(in srgb,var(--acento) 16%,transparent)}
+.pb-figura .f-marca,.pb-figura .f-marca-fuera{fill:var(--terracota)}
+.pb-figura .f-abierto{fill:color-mix(in srgb,var(--acento) 12%,var(--superficie))}
+.pb-figura .f-arbolado{fill:color-mix(in srgb,var(--acento) 38%,var(--superficie))}
+.pb-figura .f-suelo{fill:color-mix(in srgb,var(--tinta-3) 28%,var(--superficie))}
+.pb-figura .f-lodo{fill:color-mix(in srgb,var(--tinta-3) 48%,var(--superficie))}
+.pb-figura .f-bosque{fill:var(--acento)}
+.pb-figura .f-agua{fill:var(--mar)}
+
+/* Territorio */
+.pb-figuras-suelta{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
+.pb-figura .f-g1{fill:color-mix(in srgb,var(--tinta-3) 40%,var(--superficie))}
+.pb-figura .f-g2{fill:color-mix(in srgb,var(--acento) 45%,var(--superficie))}
+.pb-figura .f-g3{fill:var(--acento)}
+.pb-figura .f-capa-toba{fill:color-mix(in srgb,var(--tinta) 55%,var(--superficie))}
+.pb-figura .f-falla{fill:none;stroke:var(--tinta);stroke-width:2.5;stroke-dasharray:8 5}
+.pb-figura .f-volcan{fill:color-mix(in srgb,var(--tinta-3) 55%,var(--superficie));stroke:var(--tinta-3)}
+.pb-figura .f-papel{fill:var(--superficie)}
+
+/* Parentesco */
+.pb-figura .f-nodo{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2.5}
+.pb-figura .f-fin{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2}
+.pb-figura .f-sep{stroke:var(--borde);stroke-width:1}
+.pb-figura .f-agujero{fill:var(--papel);stroke:var(--tinta);stroke-width:2}
+.pb-figura .f-silueta{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2}
+.pb-figura .f-agujero-claro{fill:var(--papel);stroke:var(--tinta-3);stroke-width:1.5}
+.pb-figura .f-columna{stroke:var(--acento);stroke-width:4;stroke-linecap:round;fill:none;stroke-dasharray:3 8}
+
+/* Cronología */
+.pb-figura .f-borde{stroke:var(--tinta-3);stroke-width:1}
+.pb-figura .f-corte-halo{stroke:var(--superficie);stroke-width:6}
+.pb-figura .f-corte{stroke:var(--acento);stroke-width:2.5;stroke-dasharray:6 4}
+
+/* Glosario contextual */
+.pb-termino{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;
+  text-decoration:underline dotted var(--acento);text-decoration-thickness:2px;text-underline-offset:3px;border-radius:2px}
+.pb-termino:hover,.pb-termino[aria-expanded="true"]{color:var(--acento)}
+.pb-termino:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
+.pb-def{display:block;margin:var(--e-2) 0;padding:var(--e-3) var(--e-4);background:var(--acento-suave);border-left:3px solid var(--acento);
+  border-radius:var(--r-control);font-size:var(--t-s);color:var(--tinta);font-style:normal}
+.pb-def[hidden]{display:none}
+.pb-def-fuente{display:block;margin-top:var(--e-1);font-size:var(--t-xs);color:var(--tinta-3)}
+@media print{.pb-def[hidden]{display:none}.pb-figura{break-inside:avoid}}

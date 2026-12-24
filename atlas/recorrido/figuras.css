@@ -5,9 +5,8 @@
 
 .pb-figura{margin:var(--e-5) 0 var(--e-4);border:1px solid var(--borde);border-radius:var(--r-contenedor);background:var(--papel);overflow:hidden}
 .pb-figura-lienzo{overflow-x:auto;padding:var(--e-4) var(--e-4) var(--e-2);background:var(--superficie)}
-.pb-figura-lienzo svg{display:block;width:100%;min-width:420px;max-width:640px;height:auto;margin:0 auto}
-.pb-figura-lienzo:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:-3px}
-.pb-figura-desliza{display:none;margin:0;padding:var(--e-1) var(--e-4) var(--e-2);background:var(--superficie);font-size:var(--t-xs);color:var(--tinta-3);text-align:center}
+.pb-figura-lienzo svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.pb-figura-lienzo svg.movil{max-width:420px}
 .pb-figura figcaption{padding:var(--e-4) var(--e-5) var(--e-5);border-top:1px solid var(--borde);font-size:var(--t-s);color:var(--tinta-2)}
 .pb-figura-titulo{font-family:var(--f-titulo);font-weight:700;color:var(--tinta);font-size:var(--t-m);line-height:1.35;margin-bottom:var(--e-3)}
 .pb-figura-num{color:var(--acento)}
@@ -18,8 +17,9 @@
 .pb-figura dd{margin:0;min-width:0}
 .pb-figura dd a{word-break:break-all}
 .pb-figura-nota{font-style:italic;color:var(--tinta-3)}
-@media (max-width:560px){
-  .pb-figura-desliza{display:block}
+@media (max-width:700px){
+  .pb-figura-lienzo{padding:var(--e-4) var(--e-1) var(--e-2)}
+  :not(.pb-figuras-suelta)>.pb-figura{margin-inline:calc(-1*var(--e-4))} /* aprovecha el relleno de la tarjeta */
   .pb-figura dl{grid-template-columns:1fr;gap:var(--e-1)}
   .pb-figura dd{margin-bottom:var(--e-2)}
   .pb-figura figcaption{padding:var(--e-4)}
@@ -32,6 +32,7 @@
 .pb-figura .f-rot{font-size:15px}
 .pb-figura .f-peq{font-size:12.5px}
 .pb-figura .f-gran{font-size:26px}
+.pb-figura .movil .f-peq{font-size:13.7px}
 .pb-figura .f-neg{font-weight:700}
 .pb-figura svg .f-suave{fill:var(--tinta-3)}
 .pb-figura svg .f-acento{fill:var(--acento)}
@@ -46,7 +47,7 @@
 .pb-figura .f-sed3{fill:var(--hundido)}
 .pb-figura .f-toba{fill:var(--arcilla-suave)}
 .pb-figura .f-punto{fill:var(--terracota)}
-.pb-figura .f-hueso{fill:var(--superficie);stroke:var(--siena);stroke-width:2}
+.pb-figura .f-hueso{fill:#f3ecdc;stroke:var(--siena);stroke-width:2}
 .pb-figura .f-estria{stroke:var(--terracota);stroke-width:2;stroke-linecap:round;fill:none}
 .pb-figura .f-llave{fill:none;stroke:var(--acento);stroke-width:2.5}
 .pb-figura .f-padre{fill:var(--acento)}
@@ -68,6 +69,8 @@
 .pb-figura .f-lodo{fill:color-mix(in srgb,var(--tinta-3) 48%,var(--superficie))}
 .pb-figura .f-bosque{fill:var(--acento)}
 .pb-figura .f-agua{fill:var(--mar)}
+
+@media screen{.pb-recorrido .pb-figura .f-marca,.pb-recorrido .pb-figura .f-marca-fuera{fill:#e69a7c}} /* terracota claro: el recorrido es oscuro en pantalla */
 
 /* Territorio */
 .pb-figuras-suelta{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
