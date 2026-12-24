@@ -72,11 +72,17 @@ a{color:var(--acento)}
 .rec-lbl{font-size:13px;fill:var(--tinta)}
 .region .punto.generica{fill:var(--superficie);stroke:var(--acento);stroke-width:2.5;stroke-dasharray:4 3}
 .rnum{font-size:13px;font-weight:700;fill:var(--sobre-acento);pointer-events:none}
-.region .rnum.generica{fill:var(--tinta);stroke:none}
+.rnum.generica{fill:var(--tinta);stroke:none}
 .region .rlbl{paint-order:stroke;stroke:var(--superficie);stroke-width:3px;stroke-linejoin:round}
 .clave-mapa{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-4);margin-top:var(--e-3);font-size:var(--t-s);color:var(--tinta-suave)}
 .clave-mapa span{display:inline-flex;align-items:center;gap:var(--e-2)}
 .clave-mapa i{width:16px;height:16px;border-radius:50%;background:var(--acento);flex:none}
+.clave-mapa[hidden],.clave-mapa [hidden],.lista-regiones[hidden]{display:none}
+.clave-mapa .m-reg{border:2px solid var(--acento)}
+.rguia.movil{stroke:var(--fondo);stroke-dasharray:none;stroke-width:2}
+.ancla.movil{stroke:var(--fondo);stroke-width:1.5}
+.lista-regiones button.pb-resalta{outline:3px solid var(--acento);outline-offset:1px}
+#panel h2:focus:not(:focus-visible){outline:none}
 .clave-mapa .m-gen{background:none;border:2px dashed var(--acento)}
 .lista-regiones h3{font-size:var(--t-m);margin:var(--e-4) 0 var(--e-2)}
 .lista-regiones ul{list-style:none;display:grid;gap:var(--e-1)}
@@ -87,11 +93,11 @@ a{color:var(--acento)}
 .volver-mapa{font:inherit;font-weight:600;min-height:44px;margin-top:var(--e-3);padding:var(--e-2) var(--e-4);background:none;color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
 .region.elegida .punto{stroke:#fff;stroke-width:3;stroke-dasharray:none}
 .region.elegida .aro{opacity:.6}
-@media (min-width:920px){.volver-mapa{display:none}}
+@media (min-width:978px){.volver-mapa{display:none}}
 #panel{scroll-margin-top:84px}
 .grat{stroke:rgba(243,239,231,.12);stroke-width:1}
 .grat-lbl{font-size:13px;fill:rgba(200,210,206,.7)}
-.cont-lbl{font-size:15px;fill:rgba(243,239,231,.35);font-style:italic;font-weight:600}
+.cont-lbl{font-size:15px;fill:var(--tinta-2);font-style:italic;font-weight:600}
 .region{cursor:pointer}
 .region .punto{stroke:#0d2028;stroke-width:2;fill:var(--acento)}
 .region .aro{fill:none;stroke:var(--acento);stroke-width:2;opacity:0}
@@ -154,7 +160,7 @@ th{color:var(--acento);font-weight:600}
 
 <div class="aviso" role="region" aria-label="Nota sobre las posiciones">
   <div class="caja">
-    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud y las costas actuales (Natural Earth, dominio público), sin fronteras políticas. Las costas cambiaron con el nivel del mar: en los periodos fríos quedaron al descubierto tierras que hoy están bajo el agua. Cada taxón se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica en el detalle. En el Rift oriental, donde las regiones están muy juntas, algunos marcadores se han apartado un poco para que se vean y se puedan pulsar: una línea discontinua los une a su punto real.
+    <strong>Nota sobre las posiciones.</strong> Son aproximadas y de escala regional, no coordenadas de yacimiento. El fondo es un esquema geográfico (proyección equirectangular) con retícula de latitud y longitud y las costas actuales (Natural Earth, dominio público), sin fronteras políticas. Son costas simplificadas: no se dibujan los lagos ni las islas pequeñas, como las Canarias. Tampoco fueron siempre así: en los periodos fríos quedaron al descubierto tierras que hoy están bajo el agua, y en el Mioceno la distribución de tierras y mares era distinta. Cada taxón se sitúa en su región principal; su distribución más amplia, cuando la hay, se indica al pulsar la región. En el Rift oriental, donde las regiones están muy juntas, algunos marcadores se han apartado un poco para que se vean y se puedan pulsar: una línea discontinua los une a su punto real.
   </div>
 </div>
 
@@ -162,7 +168,8 @@ th{color:var(--acento);font-weight:600}
 <main id="lienzo" class="lienzo" aria-label="Esquema geográfico de las regiones del corpus paleoantropológico">
   <p class="pb-alternativa">Los mismos datos, en texto: <a href="#tabla">tabla de regiones</a>.</p>
   <svg id="svg" viewBox="0 0 1000 660" role="group" aria-label="Mapa de las regiones del corpus" aria-describedby="tabla"></svg>
-  <p class="clave-mapa"><span><i class="m-reg"></i>Región con fósiles</span><span><i class="m-gen"></i>Posición genérica: un continente, no un yacimiento</span></p>
+  <p class="clave-mapa"><span><i class="m-reg"></i>Región aproximada</span><span><i class="m-gen"></i>Continente entero: hay fósiles, pero el punto no señala una región</span><span class="solo-ancho">A mayor tamaño, más entradas</span></p>
+  <p id="sin-costas" class="clave-mapa" hidden>No se han podido cargar las costas: el fondo solo muestra la retícula.</p>
   <div id="lista-regiones" class="lista-regiones" hidden></div>
 </main>
 
@@ -170,7 +177,7 @@ th{color:var(--acento);font-weight:600}
   <div class="panel" id="panel">
     <h2>Seleccione una región</h2>
     <p class="meta">Explore el mapa</p>
-    <p>Pulse cualquier marcador (o navegue con el tabulador y pulse Intro) para ver qué taxones se documentan en esa región.</p>
+    <p>Pulse un marcador del mapa o, si aparece, un botón de la lista (también con el tabulador e Intro) para ver qué taxones se documentan en esa región.</p>
   </div>
 </section>
 
@@ -217,7 +224,7 @@ th{color:var(--acento);font-weight:600}
   function mostrar(rid, destacarId) {
     const r = D.regiones[rid], arr = porRegion[rid] || [];
     const items = arr.map(t => `<li${t.id === destacarId ? ' class="destacar"' : ''}><a href="ficha.html?id=${t.id}"><em>${t.n}</em></a> · ${D.clados[t.c].nombre} · ${rango(t)}${t.geoNota ? `<br><span class="nota">${t.geoNota}</span>` : ''}</li>`).join('');
-    panel.innerHTML = `<h2>${r.nombre}</h2><p class="meta">Latitud ${r.lat}°, longitud ${r.lon}° (aproximado)</p><ul>${items}</ul>`;
+    panel.innerHTML = `<h2>${r.nombre}</h2><p class="meta">Latitud ${r.lat}°, longitud ${r.lon}° (aproximado)</p>${rid === 'turkana' ? '<p class="nota">Punto intermedio entre Turkana, al norte, y Olduvai, al sur.</p>' : ''}<ul>${items}</ul>`;
     elegida = rid; marcar(rid);
   }
   const marcar = rid => document.querySelectorAll('.region, .lista-regiones button').forEach(g => { g.classList.toggle('elegida', g.dataset.rid === rid); if (!g.getAttribute('aria-hidden')) g.setAttribute('aria-pressed', String(g.dataset.rid === rid)); });
@@ -232,7 +239,7 @@ th{color:var(--acento);font-weight:600}
   // Fondo: tierra recortada al marco y retícula. «m» = marco { x, y, w, h, lon0, lon1, lat0, lat1 }
   function fondo(m, pasoLon, pasoLat) {
     const X = lon => m.x + (lon - m.lon0) / (m.lon1 - m.lon0) * m.w, Y = lat => m.y + (m.lat1 - lat) / (m.lat1 - m.lat0) * m.h;
-    const g = el('g', { 'aria-hidden': 'true' }), idc = 'marco-' + Math.round(m.y);
+    const g = el('g', { 'aria-hidden': 'true' }), idc = 'marco-' + (m.id || 0);
     const cp = el('clipPath', { id: idc }); cp.appendChild(el('rect', { x: m.x, y: m.y, width: m.w, height: m.h })); g.appendChild(cp);
     g.appendChild(el('rect', { class: 'agua', x: m.x, y: m.y, width: m.w, height: m.h }));
     let d = '';
@@ -285,7 +292,7 @@ th{color:var(--acento);font-weight:600}
       colocados.push({ x, y, r: radio });
       const desplazado = x !== x0 || y !== y0;
       const g = el('g', { class: 'region', tabindex: '0', role: 'button', 'aria-pressed': 'false',
-        'aria-label': `${r.nombre}. ${n} ${n === 1 ? 'taxón' : 'taxones'}.${GENERICAS[rid] ? ' Posición genérica.' : ''}` });
+        'aria-label': `${r.nombre}. ${n} ${n === 1 ? 'taxón' : 'taxones'}.${GENERICAS[rid] ? ' Continente entero.' : ''}` });
       g.dataset.rid = rid;
       if (desplazado) {
         g.appendChild(el('line', { class: 'rguia', x1: x0, y1: y0, x2: x, y2: y, 'aria-hidden': 'true' }));
@@ -358,13 +365,15 @@ th{color:var(--acento);font-weight:600}
     const PANELES = [
       { titulo: 'África, Europa y el Cáucaso', lon0: -19, lon1: 53, lat0: -36, lat1: 58, si: r => r.lon < 60 && !enDet(r), recuadro: DET },
       Object.assign({ titulo: 'Detalle: África oriental', si: enDet, paso: 5 }, DET),
-      { titulo: 'Asia central y oriental, y Sudeste asiático', lon0: 76, lon1: 131, lat0: -12, lat1: 56, si: r => r.lon >= 60 }
+      { titulo: 'Asia y Sudeste asiático', lon0: 76, lon1: 131, lat0: -12, lat1: 56, si: r => r.lon >= 60 }
     ];
-    let y = 0, num = 0;
+    const cols = W >= 600 ? 2 : 1, AN = W / cols;
+    let y = 0, num = 0, alto = 0;
     lista.textContent = '';
-    PANELES.forEach(p => {
-      const t = el('text', { class: 'tit-mapa', x: 6, y: y + 22, 'aria-hidden': 'true' }); t.textContent = p.titulo; svg.appendChild(t);
-      const m = Object.assign({ x: 32, y: y + 34, w: W - 40 }, p); m.h = m.w * (p.lat1 - p.lat0) / (p.lon1 - p.lon0);
+    PANELES.forEach((p, ip) => {
+      const ox = (ip % cols) * AN;
+      const t = el('text', { class: 'tit-mapa', x: ox + 6, y: y + 22, 'aria-hidden': 'true' }); t.textContent = p.titulo; svg.appendChild(t);
+      const m = Object.assign({ x: ox + 32, y: y + 34, w: AN - 40, id: ip }, p); m.h = m.w * (p.lat1 - p.lat0) / (p.lon1 - p.lon0);
       const pr = fondo(m, p.paso || 20, p.paso || 20), R = 12, puestos = [], ids = porTamano().filter(k => p.si(D.regiones[k])), numero = {};
       ids.slice().sort((a, b) => D.regiones[b].lat - D.regiones[a].lat).forEach(k => { numero[k] = ++num; });
       const cap = el('g', {}); svg.appendChild(cap);
@@ -387,51 +396,67 @@ th{color:var(--acento);font-weight:600}
         puestos.push({ x: bx, y: by }); o.mx = bx; o.my = by;
       });
       real.forEach(o => {
-        if (Math.hypot(o.mx - o.x, o.my - o.y) < 1) return;
-        cap.appendChild(el('line', { class: 'rguia', x1: o.x, y1: o.y, x2: o.mx, y2: o.my })); cap.appendChild(el('circle', { class: 'ancla', cx: o.x, cy: o.y, r: 2.5 }));
-      });
-      real.forEach(o => {
         // El mapa se pulsa con el dedo; con teclado o lector de pantalla se usan los botones de la lista, que dicen lo mismo.
         const g = el('g', { class: 'region', 'aria-hidden': 'true' }); g.dataset.rid = o.k;
         g.appendChild(el('circle', { class: 'aro', cx: o.mx, cy: o.my, r: R + 4 }));
         g.appendChild(el('circle', { class: 'punto' + (GENERICAS[o.k] ? ' generica' : ''), cx: o.mx, cy: o.my, r: R }));
-        const n = el('text', { class: 'rnum' + (GENERICAS[o.k] ? ' generica' : ''), x: o.mx, y: o.my + 4.5, 'text-anchor': 'middle' }); n.textContent = numero[o.k]; g.appendChild(n);
+        const n = el('text', { class: 'rnum' + (GENERICAS[o.k] ? ' generica' : ''), x: o.mx, y: o.my + 4.5, 'text-anchor': 'middle' }); n.textContent = numero[o.k]; o.n = n;
         g.addEventListener('click', () => abrir(o.k));
         cap.appendChild(g);
       });
+      // Punto real de los apartados, por encima de los demás marcadores para que siempre se vea.
+      real.forEach(o => {
+        const d = Math.hypot(o.mx - o.x, o.my - o.y); if (d <= R) return; // el marcador aún toca su punto
+        const bx = o.mx - (o.mx - o.x) / d * Math.min(R, d), by = o.my - (o.my - o.y) / d * Math.min(R, d);
+        cap.appendChild(el('line', { class: 'rguia movil', x1: o.x, y1: o.y, x2: bx, y2: by }));
+        cap.appendChild(el('circle', { class: 'ancla movil', cx: o.x, cy: o.y, r: 3 }));
+      });
+      real.forEach(o => cap.appendChild(o.n)); // los números, siempre por encima
       ids.sort((a, b) => numero[a] - numero[b]).forEach(k => {
         const n = porRegion[k].length, li = document.createElement('li'), b = document.createElement('button');
         b.type = 'button'; b.dataset.rid = k; b.setAttribute('aria-pressed', 'false');
-        b.innerHTML = `<span class="n">${numero[k]}</span><span>${D.regiones[k].nombre}${GENERICAS[k] ? ' · posición genérica' : ''}</span><span class="c">${n} ${n === 1 ? 'entrada' : 'entradas'}</span>`;
+        b.innerHTML = `<span class="n">${numero[k]}</span><span>${D.regiones[k].nombre}${GENERICAS[k] ? ' · continente entero' : ''}</span><span class="c">${n} ${n === 1 ? 'entrada' : 'entradas'}</span>`;
         b.addEventListener('click', () => abrir(k)); li.appendChild(b); ul.appendChild(li);
       });
-      y = m.y + m.h + 30;
+      alto = Math.max(alto, m.y + m.h + 30);
+      if (ip % cols === cols - 1 || ip === PANELES.length - 1) y = alto;
     });
     svg.setAttribute('viewBox', `0 0 ${W} ${Math.ceil(y)}`);
   }
 
   // En el teléfono el detalle queda bajo el mapa y la lista: se lleva la vista hasta él y se ofrece volver.
-  function abrir(rid) {
-    mostrar(rid);
+  function abrir(rid, taxon) {
+    mostrar(rid, taxon);
     const suave = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'volver-mapa'; b.textContent = 'Volver a la lista de regiones';
     b.addEventListener('click', () => { const q = lista.querySelector('button[data-rid="' + rid + '"]'); if (q) { q.scrollIntoView({ block: 'center', behavior: suave }); q.focus({ preventScroll: true }); } });
     panel.appendChild(b);
     panel.scrollIntoView({ block: 'start', behavior: suave });
+    const h = panel.querySelector('h2'); h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true });
   }
 
   const caja = document.getElementById('lienzo');
   let anchoMapa = 0, elegida = null;
   function dibujar() {
     const cs = getComputedStyle(caja), w = Math.floor(caja.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
-    const modo = w < 860 ? w : 1; // el mapa ancho se escala solo; el del teléfono se dibuja a su medida
+    const modo = w < 930 ? w : 1; // el mapa ancho se escala solo; el del teléfono se dibuja a su medida
     if (modo === anchoMapa) return;
     anchoMapa = modo;
+    // Se conservan los resaltes de la guía («Muéstremelo») y el foco al cambiar de ancho.
+    const resalte = Array.from(document.querySelectorAll('.region.pb-resalta')).map(g => g.dataset.rid);
+    const act = document.activeElement, foco = act && act.closest && act.closest('.region, .lista-regiones button') ? act.closest('.region, .lista-regiones button').dataset.rid : null;
     svg.textContent = '';
+    document.querySelector('.solo-ancho').hidden = modo !== 1;
+    // En el teléfono el mapa es una imagen que remite a la lista; en el ordenador, un grupo de botones.
+    svg.setAttribute('role', modo === 1 ? 'group' : 'img');
+    svg.setAttribute('aria-label', modo === 1 ? 'Mapa de las regiones del corpus' : 'Mapa de las regiones del corpus, numeradas como en la lista que sigue');
     lista.hidden = modo === 1;
     if (modo === 1) mapaAncho(); else mapaMovil(w);
     if (elegida) marcar(elegida);
+    resalte.forEach(k => document.querySelectorAll('[data-rid="' + k + '"]').forEach(g => g.classList.add('pb-resalta')));
+    if (foco) { const f = document.querySelector((modo === 1 ? '.region' : '.lista-regiones button') + '[data-rid="' + foco + '"]'); if (f) f.focus({ preventScroll: true }); }
+    if (!window.PB_COSTAS) document.getElementById('sin-costas').hidden = false;
   }
 
   dibujar();
@@ -455,9 +480,10 @@ th{color:var(--acento);font-weight:600}
     if (!pid) return;
     const t = D.taxones.find(x => x.id === pid);
     if (!t) return;
+    if (anchoMapa !== 1) { abrir(t.region, pid); return; }
     mostrar(t.region, pid);
     const g = document.querySelector('.region[data-rid="' + t.region + '"]');
-    if (g) { g.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); g.classList.add('destacado'); const f = anchoMapa === 1 ? g : lista.querySelector('button[data-rid="' + t.region + '"]'); if (f) f.focus({ preventScroll: true }); }
+    if (g) { g.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); g.classList.add('destacado'); g.focus({ preventScroll: true }); }
   })();
 
 })();
