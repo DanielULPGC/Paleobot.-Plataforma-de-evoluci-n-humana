@@ -21,7 +21,7 @@
 | A8, A9 | Observación | Punto de salida de las líneas, huecos de los grupos y *Kenyanthropus* sin explicar; relaciones ausentes del texto alternativo | Añadidos al aviso y a la alternativa textual |
 | A12-A14 | Observación | Elección poco visible; el detalle quedaba lejos; «nodo» | Borde, salto al detalle con botón de vuelta y «entrada» |
 | B3, B4 | Observación | «simio» sin «actual»; llave y cajas ajustadas | Corregido |
-| C2 | Dudoso | «Juntas» era ambiguo en la pregunta 4 | Enunciado precisado; pendiente de la conformidad de la titular |
+| C2 | Dudoso | «Juntas» era ambiguo en la pregunta 4 | Enunciado precisado; conformidad de la titular el 24-12-2026 |
 | D3-D5 | Observación | Letra pequeña de 561 a 700 px, nombres a 320 px y documentación del foco | Corte en 700 px, género abreviado y `SISTEMA.md` actualizado |
 
 ## Límites
