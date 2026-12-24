@@ -48,6 +48,12 @@
 .pb-figura .f-toba{fill:var(--arcilla-suave)}
 .pb-figura .f-punto{fill:var(--terracota)}
 .pb-figura .f-hueso{fill:#f3ecdc;stroke:var(--siena);stroke-width:2}
+.pb-figura .f-cavidad{fill:#5b3a24;stroke:var(--siena);stroke-width:1.5}
+.pb-figura .f-relieve{fill:none;stroke:var(--siena);stroke-width:1.3;stroke-linecap:round}
+.pb-figura .f-perone-borde{fill:none;stroke:var(--siena);stroke-width:5.5;stroke-linecap:round}
+.pb-figura .f-perone{fill:none;stroke:#cdb892;stroke-width:3;stroke-linecap:round}
+.pb-figura .f-dedo-borde{fill:none;stroke:var(--siena);stroke-linecap:round}
+.pb-figura .f-dedo{fill:none;stroke:#f3ecdc;stroke-linecap:round}
 .pb-figura .f-estria{stroke:var(--terracota);stroke-width:2;stroke-linecap:round;fill:none}
 .pb-figura .f-llave{fill:none;stroke:var(--acento);stroke-width:2.5}
 .pb-figura .f-padre{fill:var(--acento)}
