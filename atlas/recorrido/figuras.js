@@ -462,70 +462,73 @@
     function fila(y, titulo) { return '<text x="14" y="' + y + '" class="f-rot f-neg">' + titulo + '</text>'; }
     function sep(y) { return '<line x1="14" y1="' + y + '" x2="506" y2="' + y + '" class="f-sep"/>'; }
     function rot(x, y, t) { return '<text x="' + x + '" y="' + y + '" text-anchor="middle" class="f-peq f-suave">' + t + '</text>'; }
-    // 1 · Cráneos en vista lateral, cara a la izquierda; la línea marca la dirección de la columna.
-    var cy = m ? 104 : 90;
-    var craneoA = '<path d="M ' + (xA - 66) + ' ' + (cy + 14) + ' C ' + (xA - 64) + ' ' + (cy + 4) + ' ' + (xA - 56) + ' ' + (cy - 2) + ' ' + (xA - 50) + ' ' + (cy - 4) + ' C ' + (xA - 46) + ' ' + (cy - 14) + ' ' + (xA - 38) + ' ' + (cy - 16) + ' ' + (xA - 32) + ' ' + (cy - 14) + ' C ' + (xA - 10) + ' ' + (cy - 30) + ' ' + (xA + 30) + ' ' + (cy - 30) + ' ' + (xA + 46) + ' ' + (cy - 6) + ' C ' + (xA + 52) + ' ' + (cy + 4) + ' ' + (xA + 48) + ' ' + (cy + 16) + ' ' + (xA + 38) + ' ' + (cy + 18) + ' L ' + (xA - 6) + ' ' + (cy + 20) + ' C ' + (xA - 10) + ' ' + (cy + 30) + ' ' + (xA - 14) + ' ' + (cy + 34) + ' ' + (xA - 22) + ' ' + (cy + 34) + ' L ' + (xA - 56) + ' ' + (cy + 30) + ' C ' + (xA - 64) + ' ' + (cy + 28) + ' ' + (xA - 68) + ' ' + (cy + 22) + ' ' + (xA - 66) + ' ' + (cy + 14) + ' Z" class="f-silueta"/>' +
-      '<circle cx="' + (xA - 38) + '" cy="' + (cy - 2) + '" r="6" class="f-agujero-claro"/>' +
-      '<ellipse cx="' + (xA + 26) + '" cy="' + (cy + 19) + '" rx="7" ry="3" class="f-agujero"/>' +
-      '<path d="M' + (xA + 26) + ' ' + (cy + 22) + ' L' + (xA + 52) + ' ' + (cy + 40) + '" class="f-columna"/>';
-    var craneoB = '<path d="M ' + (xB - 34) + ' ' + (cy + 2) + ' C ' + (xB - 40) + ' ' + (cy - 20) + ' ' + (xB - 30) + ' ' + (cy - 44) + ' ' + (xB - 4) + ' ' + (cy - 48) + ' C ' + (xB + 28) + ' ' + (cy - 50) + ' ' + (xB + 50) + ' ' + (cy - 28) + ' ' + (xB + 48) + ' ' + (cy - 4) + ' C ' + (xB + 48) + ' ' + (cy + 8) + ' ' + (xB + 40) + ' ' + (cy + 16) + ' ' + (xB + 28) + ' ' + (cy + 18) + ' L ' + (xB + 4) + ' ' + (cy + 20) + ' C ' + (xB + 0) + ' ' + (cy + 28) + ' ' + (xB - 6) + ' ' + (cy + 36) + ' ' + (xB - 18) + ' ' + (cy + 38) + ' C ' + (xB - 28) + ' ' + (cy + 38) + ' ' + (xB - 34) + ' ' + (cy + 34) + ' ' + (xB - 34) + ' ' + (cy + 28) + ' C ' + (xB - 38) + ' ' + (cy + 22) + ' ' + (xB - 40) + ' ' + (cy + 14) + ' ' + (xB - 36) + ' ' + (cy + 8) + ' C ' + (xB - 38) + ' ' + (cy + 6) + ' ' + (xB - 36) + ' ' + (cy + 4) + ' ' + (xB - 34) + ' ' + (cy + 2) + ' Z" class="f-silueta"/>' +
-      '<circle cx="' + (xB - 24) + '" cy="' + (cy + 2) + '" r="6" class="f-agujero-claro"/>' +
-      '<ellipse cx="' + (xB + 12) + '" cy="' + (cy + 20) + '" rx="7" ry="3" class="f-agujero"/>' +
-      '<path d="M' + (xB + 12) + ' ' + (cy + 23) + ' L' + (xB + 12) + ' ' + (cy + 40) + '" class="f-columna"/>';
-    // 2 · Pelvis en vista frontal.
-    var py = m ? 236 : 186;
-    // Palas ilíacas del chimpancé: altas, planas y en el plano frontal, por eso se ven anchas de frente.
-    var pelvisA = '<path d="M' + (xA - 40) + ' ' + (py - 28) + ' L' + (xA - 30) + ' ' + (py + 30) + ' L' + (xA - 9) + ' ' + (py + 30) + ' L' + (xA - 9) + ' ' + (py - 28) + ' Z" class="f-silueta"/>' +
-      '<path d="M' + (xA + 40) + ' ' + (py - 28) + ' L' + (xA + 30) + ' ' + (py + 30) + ' L' + (xA + 9) + ' ' + (py + 30) + ' L' + (xA + 9) + ' ' + (py - 28) + ' Z" class="f-silueta"/>' +
-      '<rect x="' + (xA - 6) + '" y="' + (py - 14) + '" width="12" height="34" rx="5" class="f-silueta"/>' +
-      '<ellipse cx="' + xA + '" cy="' + (py + 38) + '" rx="16" ry="6" class="f-silueta"/>';
-    var pelvisB = '<path d="M' + (xB - 60) + ' ' + (py - 12) + ' C' + (xB - 62) + ' ' + (py + 10) + ' ' + (xB - 40) + ' ' + (py + 28) + ' ' + (xB - 18) + ' ' + (py + 30) +
-      ' L' + (xB - 14) + ' ' + (py + 18) + ' C' + (xB - 30) + ' ' + (py + 12) + ' ' + (xB - 40) + ' ' + (py) + ' ' + (xB - 40) + ' ' + (py - 18) + ' C' + (xB - 48) + ' ' + (py - 22) + ' ' + (xB - 56) + ' ' + (py - 20) + ' ' + (xB - 60) + ' ' + (py - 12) + ' Z" class="f-silueta"/>' +
-      '<path d="M' + (xB + 60) + ' ' + (py - 12) + ' C' + (xB + 62) + ' ' + (py + 10) + ' ' + (xB + 40) + ' ' + (py + 28) + ' ' + (xB + 18) + ' ' + (py + 30) +
-      ' L' + (xB + 14) + ' ' + (py + 18) + ' C' + (xB + 30) + ' ' + (py + 12) + ' ' + (xB + 40) + ' ' + (py) + ' ' + (xB + 40) + ' ' + (py - 18) + ' C' + (xB + 48) + ' ' + (py - 22) + ' ' + (xB + 56) + ' ' + (py - 20) + ' ' + (xB + 60) + ' ' + (py - 12) + ' Z" class="f-silueta"/>' +
-      '<path d="M' + (xB - 10) + ' ' + (py - 10) + ' L' + (xB + 10) + ' ' + (py - 10) + ' L' + (xB + 6) + ' ' + (py + 16) + ' L' + (xB - 6) + ' ' + (py + 16) + ' Z" class="f-silueta"/>' +
-      '<ellipse cx="' + xB + '" cy="' + (py + 32) + '" rx="22" ry="7" class="f-silueta"/>';
-    // 3 · Piernas en vista frontal: fémur y tibia.
-    var hy = m ? 334 : 270, ky = m ? 390 : 326, ay = m ? 444 : 380;
-    var piernasA = huesoLargo(xA - 22, (hy + ky) / 2, ky - hy, 90, 0.9, 'f-silueta') + huesoLargo(xA + 22, (hy + ky) / 2, ky - hy, 90, 0.9, 'f-silueta') +
-      huesoLargo(xA - 22, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') + huesoLargo(xA + 22, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') +
-      '<line x1="' + (xA - 44) + '" y1="' + ky + '" x2="' + (xA + 44) + '" y2="' + ky + '" class="f-envolvente"/>';
-    // Inclinación algo exagerada (unos 14°; en el ser humano actual, 8°-11°) para que se vea a este tamaño.
-    var aB = Math.atan2(14, ky - hy) * 180 / Math.PI;
-    var piernasB = huesoLargo(xB - 19, (hy + ky) / 2, Math.hypot(14, ky - hy), 90 - aB, 0.9, 'f-silueta') + huesoLargo(xB + 19, (hy + ky) / 2, Math.hypot(14, ky - hy), 90 + aB, 0.9, 'f-silueta') +
-      huesoLargo(xB - 12, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') + huesoLargo(xB + 12, (ky + ay) / 2, ay - ky, 90, 0.8, 'f-silueta') +
-      '<line x1="' + (xB - 40) + '" y1="' + ky + '" x2="' + (xB + 40) + '" y2="' + ky + '" class="f-envolvente"/>';
-    // 4 · Pie derecho visto desde arriba (dedo gordo a la izquierda) y huella del humano.
-    var fy = m ? 536 : 448;
-    var pieA = '<path d="M' + (xA - 4) + ' ' + (fy + 34) + ' C' + (xA - 22) + ' ' + (fy + 32) + ' ' + (xA - 20) + ' ' + (fy + 6) + ' ' + (xA - 14) + ' ' + (fy - 2) +
-      ' C' + (xA - 26) + ' ' + (fy - 6) + ' ' + (xA - 44) + ' ' + (fy - 14) + ' ' + (xA - 46) + ' ' + (fy - 20) + ' C' + (xA - 44) + ' ' + (fy - 26) + ' ' + (xA - 30) + ' ' + (fy - 18) + ' ' + (xA - 12) + ' ' + (fy - 12) +
-      ' C' + (xA - 10) + ' ' + (fy - 30) + ' ' + (xA + 20) + ' ' + (fy - 32) + ' ' + (xA + 22) + ' ' + (fy - 14) + ' C' + (xA + 22) + ' ' + (fy + 6) + ' ' + (xA + 16) + ' ' + (fy + 34) + ' ' + (xA - 4) + ' ' + (fy + 34) + ' Z" class="f-silueta"/>';
-    var pieB = '<path d="M' + (xB - 2) + ' ' + (fy + 36) + ' C' + (xB - 18) + ' ' + (fy + 36) + ' ' + (xB - 16) + ' ' + (fy + 16) + ' ' + (xB - 8) + ' ' + (fy + 6) +
-      ' C' + (xB - 2) + ' ' + (fy - 2) + ' ' + (xB - 20) + ' ' + (fy - 10) + ' ' + (xB - 18) + ' ' + (fy - 22) + ' C' + (xB - 16) + ' ' + (fy - 34) + ' ' + (xB + 18) + ' ' + (fy - 34) + ' ' + (xB + 20) + ' ' + (fy - 18) +
-      ' C' + (xB + 22) + ' ' + (fy + 2) + ' ' + (xB + 16) + ' ' + (fy + 36) + ' ' + (xB - 2) + ' ' + (fy + 36) + ' Z" class="f-silueta"/>' +
-      '<ellipse cx="' + (xB - 13) + '" cy="' + (fy - 30) + '" rx="6" ry="7" class="f-silueta"/>';
+    /* 24-12-2026 · Huesos redibujados (petición de la titular). Dibujo propio, no calcado de ninguna imagen: esquema de los
+       rasgos que describen las fuentes del pie, con el origen de cada pieza en su centro. */
+    var g = function (x, y, s, giro) { return '<g transform="translate(' + x + ' ' + y + ')' + (giro ? ' rotate(' + giro + ')' : '') + '">' + s + '</g>'; };
+    var h = function (d) { return '<path d="' + d + '" class="f-hueso" vector-effect="non-scaling-stroke"/>'; };
+    var hueco = function (x, y, a, b, r) { return '<ellipse cx="' + x + '" cy="' + y + '" rx="' + a + '" ry="' + b + '"' + (r ? ' transform="rotate(' + r + ' ' + x + ' ' + y + ')"' : '') + ' class="f-cavidad"/>'; };
+    var raya2 = function (d) { return '<path d="' + d + '" class="f-relieve"/>'; };
+    // 1 · Cráneos en vista lateral, cara a la izquierda; la línea de puntos marca la dirección de la columna.
+    var cy = m ? 118 : 98;
+    var craneoA = g(xA, cy,
+      h('M14 10 C16 22 14 36 8 44 C-10 48 -36 50 -52 46 C-60 44 -63 36 -60 30 L-14 31 C-10 24 -8 16 -4 8 C2 14 8 14 14 10 Z') +
+      h('M-62 27 C-61 16 -54 7 -46 1 C-41 -3 -38 -7 -37 -12 C-39 -20 -33 -25 -25 -25 C-19 -25 -14 -23 -9 -24 C2 -36 30 -38 44 -24 C54 -13 54 0 46 8 L24 18 L6 16 C-4 18 -10 22 -14 29 Z') +
+      hueco(-25, -10, 8, 8) + hueco(-45, 9, 3, 6, 40) + raya2('M-30 6 C-18 0 0 2 16 6 M-30 10 C-18 7 0 8 14 10') + raya2('M-58 27 V32 M-46 27 V32 M-40 28 V32 M-33 28 V32 M-26 28 V32 M-19 28 V32') +
+      h('M-54 27 L-51 38 L-48 27 Z') + '<ellipse cx="35" cy="13" rx="8" ry="3.4" transform="rotate(-24 35 13)" class="f-agujero"/><path d="M38 20 L62 52" class="f-columna"/>');
+    var craneoB = g(xB, cy,
+      h('M6 12 C6 22 4 32 0 38 C-10 44 -28 47 -40 47 C-48 47 -48 41 -44 36 C-43 33 -42 32 -41 30 L-14 30 C-10 24 -8 16 -6 10 C-2 14 2 14 6 12 Z') +
+      h('M-41 28 C-43 24 -42 20 -40 17 L-46 9 C-42 5 -39 1 -38 -4 C-42 -10 -42 -24 -36 -34 C-26 -50 0 -56 22 -50 C46 -43 57 -24 53 -6 C50 6 40 14 28 18 L0 20 C-8 20 -12 24 -14 28 Z') +
+      hueco(-28, 0, 8, 8) + hueco(-39, 12, 2.6, 4.6, 25) + raya2('M-30 12 C-20 7 -8 7 4 10 M-28 16 C-18 12 -8 12 2 14') + raya2('M-36 28 V32 M-31 28 V32 M-26 28 V32 M-21 28 V32') +
+      '<ellipse cx="12" cy="20" rx="8" ry="3" class="f-agujero"/><path d="M12 27 V58" class="f-columna"/>');
+    // 2 · Pelvis en vista frontal: media pelvis y su reflejo, con el sacro en el centro.
+    var py = m ? 276 : 228;
+    var pelvis = function (x, media, agujero, sacro, extra) {
+      var lado = h(media) + agujero;
+      return g(x, py, lado + '<g transform="scale(-1 1)">' + lado + '</g>' + h(sacro) + extra);
+    };
+    var pelvisA = pelvis(xA, 'M-8 -20 L-12 -38 C-20 -46 -38 -46 -44 -36 C-42 -18 -32 -4 -27 8 C-33 11 -33 20 -27 23 C-29 32 -34 38 -32 46 C-26 51 -19 47 -16 40 C-11 37 -6 38 -1 38 L-1 25 C-7 21 -12 14 -11 4 C-10 -4 -9 -12 -8 -20 Z',
+      hueco(-15, 31, 5, 5.5), 'M-9 -26 C-4 -29 4 -29 9 -26 C9 -8 5 8 0 14 C-5 8 -9 -8 -9 -26 Z', raya2('M-5 -14 H5 M-4 -5 H4 M-3 3 H3'));
+    var pelvisB = pelvis(xB, 'M-14 -14 C-20 -31 -44 -40 -61 -26 C-65 -15 -56 -5 -47 1 C-43 4 -42 7 -45 11 C-46 20 -40 24 -35 26 C-36 34 -32 43 -25 42 C-20 40 -17 34 -12 31 C-8 29 -4 30 -1 30 L-1 17 C-12 15 -23 10 -26 2 C-23 -4 -17 -8 -14 -14 Z',
+      hueco(-24, 28, 5.5, 6), 'M-18 -16 C-8 -23 8 -23 18 -16 C15 -2 7 9 0 14 C-7 9 -15 -2 -18 -16 Z', raya2('M-11 -9 H11 M-8 -1 H8 M-5 6 H5'));
+    // 3 · Piernas en vista frontal: fémur con cabeza y cóndilos, tibia y peroné.
+    var hy = m ? 392 : 321, ky = hy + 55, ay = ky + 55;
+    var femur = '<circle cx="11" cy="-7" r="5.5" class="f-hueso"/>' + h('M-7 0 C-8 -7 -1 -8 2 -3 L8 -9 L12 -3 L5 5 C3 18 3 30 4 41 C9 43 10 52 5 54 C2 55 1 52 -1 52 C-3 55 -9 55 -9 50 C-9 45 -5 43 -4 40 C-3 28 -4 14 -7 0 Z');
+    var tibia = '<path d="M-10 6 C-9 22 -9 38 -9 53" class="f-perone"/>' + h('M-8 2 C-3 0 5 0 9 2 C9 8 4 10 3 17 C2 30 2 42 3 48 L6 55 L-5 55 C-4 46 -3 30 -3 17 C-4 10 -9 8 -8 2 Z');
+    // «inc»: inclinación del fémur hacia dentro. En el humano se exagera (unos 14°; en realidad, 8°-11°) para que se vea a este tamaño.
+    var piernas = function (x, cadera, rodilla, inc) {
+      var lado = g(-cadera, hy, femur, -inc) + g(-rodilla, ky, tibia);
+      return '<g transform="translate(' + x + ' 0)">' + lado + '<g transform="scale(-1 1)">' + lado + '</g><line x1="-46" y1="' + ky + '" x2="46" y2="' + ky + '" class="f-envolvente"/></g>';
+    };
+    var piernasA = piernas(xA, 25, 25, 0), piernasB = piernas(xB, 26, 12.7, 14);
+    // 4 · Pie derecho del chimpancé visto desde arriba (dedo gordo a la izquierda) y huella humana.
+    var fy = m ? 618 : 505;
+    var dedo = function (x1, y1, x2, y2, w) { var c = 'M' + x1 + ' ' + y1 + ' L' + x2 + ' ' + y2; return '<path d="' + c + '" class="f-dedo-borde" stroke-width="' + (w + 4) + '"/><path d="' + c + '" class="f-dedo" stroke-width="' + w + '"/>'; };
+    var pieA = g(xA, fy, dedo(-5, -16, -7, -35, 6) + dedo(2, -18, 2, -39, 6) + dedo(9, -16, 11, -36, 5.5) + dedo(15, -12, 18, -29, 5) +
+      h('M3 45 C-7 45 -10 36 -8 26 C-7 18 -11 13 -18 9 C-27 5 -36 0 -34 -7 C-31 -14 -20 -8 -10 -3 C-12 -10 -12 -18 -7 -21 C2 -25 15 -22 18 -13 C20 0 15 14 14 26 C14 36 12 45 3 45 Z') + raya2('M-31 -6 C-29 -7 -27 -6 -26 -4'));
+    var pieB = g(xB, fy, h('M3 41 C-9 41 -12 31 -9 20 C-6 11 0 5 -1 -3 C-3 -9 -17 -9 -18 -20 C-17 -29 6 -32 17 -25 C25 -19 20 -4 18 9 C17 23 15 41 3 41 Z') +
+      [[-12, -37, 6.5, 8], [0, -39, 4.4, 5.6], [9, -37, 3.9, 5], [16.5, -33, 3.4, 4.4], [22.5, -27, 3, 3.8]].map(function (d) { return '<ellipse cx="' + d[0] + '" cy="' + d[1] + '" rx="' + d[2] + '" ry="' + d[3] + '" class="f-hueso"/>'; }).join(''));
     if (m) {
       var tit = function (y, s) { return '<text x="160" y="' + y + '" text-anchor="middle" class="f-rot f-neg f-acento">' + s + '</text>'; };
       var raya = function (y) { return '<line x1="6" y1="' + y + '" x2="314" y2="' + y + '" class="f-sep"/>'; };
       return '<text x="80" y="18" text-anchor="middle" class="f-rot f-neg">Chimpancé</text><text x="240" y="18" text-anchor="middle" class="f-rot f-neg">Humano actual</text>' +
         rot(80, 35, 'simio actual,') + rot(80, 50, 'cuadrúpedo') + rot(240, 36, 'bípedo') +
-        tit(66, '1 · Cráneo') + craneoA + craneoB + rot(80, 162, 'cara saliente,') + rot(80, 178, 'agujero atrás') + rot(240, 162, 'agujero adelantado,') + rot(240, 178, 'debajo') + raya(188) +
-        tit(206, '2 · Pelvis') + pelvisA + pelvisB + rot(80, 296, 'alta y plana') + rot(240, 296, 'baja y ancha: cuenco') + raya(306) +
-        tit(324, '3 · Piernas') + piernasA + piernasB + rot(80, 466, 'rodillas bajo') + rot(80, 482, 'las caderas') + rot(240, 466, 'rodillas') + rot(240, 482, 'más juntas') + raya(490) +
-        tit(508, '4 · Pie') + tit(525, 'y huella') + pieA + pieB + rot(80, 592, 'pie: dedo gordo') + rot(80, 608, 'separado') + rot(240, 592, 'huella: dedo') + rot(240, 608, 'alineado, arco') +
-        '<text x="6" y="632" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>';
+        tit(66, '1 · Cráneo') + craneoA + craneoB + rot(80, 192, 'cara saliente,') + rot(80, 208, 'agujero atrás') + rot(240, 192, 'agujero adelantado,') + rot(240, 208, 'debajo') + raya(217) +
+        tit(234, '2 · Pelvis') + pelvisA + pelvisB + rot(80, 345, 'alta y plana') + rot(240, 345, 'baja y ancha: cuenco') + raya(355) +
+        tit(372, '3 · Piernas') + piernasA + piernasB + rot(80, 522, 'rodillas bajo') + rot(80, 538, 'las caderas') + rot(240, 522, 'rodillas') + rot(240, 538, 'más juntas') + raya(547) +
+        tit(565, '4 · Pie') + tit(582, 'y huella') + pieA + pieB + rot(80, 678, 'pie: dedo gordo') + rot(80, 694, 'separado') + rot(240, 678, 'huella: dedo') + rot(240, 694, 'alineado, arco') +
+        '<text x="6" y="718" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>';
     }
     return '' +
-      '<svg viewBox="0 0 520 536" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<svg viewBox="0 0 520 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
       '<title id="' + id + '-t">Cuatro rasgos del esqueleto que distinguen al ser humano, bípedo, del chimpancé, un simio actual</title>' +
       '<desc id="' + id + '-d">Comparación esquemática en cuatro filas, chimpancé (simio actual) a la izquierda y humano actual a la derecha. 1, cráneo en vista lateral, con la cara a la izquierda: en el chimpancé, la cara se proyecta hacia delante y el foramen magnum queda más atrás y la columna sale hacia atrás; en el humano, la bóveda es alta y redondeada, la cara es plana, el foramen magnum está adelantado, bajo el cráneo, y la columna baja en vertical. 2, pelvis en vista frontal: alta y plana en el chimpancé; baja y ancha, en forma de cuenco, en el humano. 3, piernas en vista frontal: en el chimpancé, los fémures bajan casi verticales y las rodillas quedan separadas; en el humano, los fémures se inclinan hacia dentro y las rodillas quedan más juntas, bajo el centro del cuerpo (la línea discontinua marca la horizontal de las rodillas). 4, pie: el del chimpancé, visto desde arriba; el del humano, como huella: en el chimpancé, el dedo gordo se separa del resto como un pulgar; en el humano, el dedo gordo está alineado y el borde interno de la huella se curva hacia dentro, porque el arco no toca el suelo.</desc>' +
       '<text x="' + xA + '" y="20" text-anchor="middle" class="f-rot f-neg">Chimpancé</text>' + rot(xA, 36, 'simio actual, cuadrúpedo') +
       '<text x="' + xB + '" y="20" text-anchor="middle" class="f-rot f-neg">Humano actual</text>' + rot(xB, 36, 'bípedo') +
-      fila(90, '1 · Cráneo') + craneoA + craneoB + rot(xA, 140, 'cara saliente, agujero atrás') + rot(xB, 140, 'agujero adelantado, debajo') + sep(150) +
-      fila(194, '2 · Pelvis') + pelvisA + pelvisB + rot(xA, 244, 'alta y plana') + rot(xB, 244, 'baja y ancha, en cuenco') + sep(254) +
-      fila(330, '3 · Piernas') + piernasA + piernasB + rot(xA, 398, 'rodillas bajo las caderas') + rot(xB, 398, 'rodillas más juntas') + sep(414) +
-      fila(452, '4 · Pie y huella') + pieA + pieB + rot(xA, 504, 'pie: dedo gordo separado') + rot(xB, 504, 'huella: dedo alineado, arco') +
-      '<text x="14" y="528" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>' +
+      fila(102, '1 · Cráneo') + craneoA + craneoB + rot(xA, 169, 'cara saliente, agujero atrás') + rot(xB, 169, 'agujero adelantado, debajo') + sep(178) +
+      fila(230, '2 · Pelvis') + pelvisA + pelvisB + rot(xA, 294, 'alta y plana') + rot(xB, 294, 'baja y ancha, en cuenco') + sep(302) +
+      fila(375, '3 · Piernas') + piernasA + piernasB + rot(xA, 448, 'rodillas bajo las caderas') + rot(xB, 448, 'rodillas más juntas') + sep(455) +
+      fila(508, '4 · Pie y huella') + pieA + pieB + rot(xA, 562, 'pie: dedo gordo separado') + rot(xB, 562, 'huella: dedo alineado, arco') +
+      '<text x="14" y="590" class="f-peq f-suave">Esquema simplificado, sin proporciones reales</text>' +
       '</svg>';
   }
 
@@ -915,7 +918,7 @@
         '<rect x="168" y="167" width="24" height="8" class="f-marca" transform="rotate(-58 180 171)"/>' + [['A', 24], ['B', 96], ['C', 168], ['D', 236]].map(function (p) { return T(p[1], 68, p[0], 'f-rot f-neg', M); }).join('') +
         lineas(212, 138, ['antepasado', 'de C y D']) + lineas(196, 184, ['rasgo derivado', 'compartido'], 'f-peq f-acento f-neg') + lineas(144, 252, ['nodo: antepasado', 'común de todos']) + lineas(4, 306, ['Girar las ramas sobre un nodo', 'no cambia el parentesco.'], S);
     }],
-    'fig-bipedismo': [640, function (id) { return svgBipedismo(id, true); }],
+    'fig-bipedismo': [728, function (id) { return svgBipedismo(id, true); }],
     'fig-corte': [0, function (id) { var s = svgCorte(id, true); return s.slice(s.indexOf('</desc>') + 7, s.lastIndexOf('</svg>')); }],
     'fig-leer-barra': [286, function (id) {
       return '<line x1="8" y1="110" x2="62" y2="110" class="f-envolvente"/><line x1="258" y1="110" x2="312" y2="110" class="f-envolvente"/><rect x="62" y="92" width="196" height="36" rx="5" class="f-g2 f-borde"/><rect x="62" y="122" width="196" height="6" class="f-g3"/>' +
