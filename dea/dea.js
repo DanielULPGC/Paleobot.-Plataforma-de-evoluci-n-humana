@@ -39,7 +39,7 @@
   function hace(ma) {
     if (ma === 0) return 'hoy';
     if (ma < 1) return 'hace ' + num(Math.round(ma * 1000) * 1000, 0) + ' años';
-    return 'hace ' + num(ma, 2) + ' millones de años';
+    return 'hace ' + num(ma, 2) + (num(ma, 2) === '1' ? ' millón de años' : ' millones de años');
   }
   // Edad mínima sin intervalo (Omo I, H. luzonensis), según la cronología revisada común.
   function soloMinima(t) {
@@ -102,6 +102,7 @@
     var bp = document.getElementById('boton-proyectar');
     bp.removeAttribute('aria-pressed');
     bp.textContent = ajustes.proyeccion ? 'Salir de la proyección' : 'Proyectar';
+    document.dispatchEvent(new CustomEvent('dea:proyeccion'));
   }
   function alternarProyeccion(activar) {
     ajustes.proyeccion = activar;
@@ -243,6 +244,7 @@
     else nav.appendChild(el('span'));
     if (i < SECCIONES.length - 1) nav.appendChild(el('a', { href: '#' + SECCIONES[i + 1], clase: 'siguiente' }, [nombreSeccion(SECCIONES[i + 1]) + ' →']));
   }
+  var desdePaso = false;
   function mostrar(id, enfocar) {
     if (SECCIONES.indexOf(id) === -1) id = 'inicio';
     document.querySelectorAll('.seccion').forEach(function (s) { s.hidden = s.dataset.seccion !== id; });
@@ -256,7 +258,11 @@
     pintarTarea(id);
     var titulo = document.getElementById(id).querySelector('h1');
     document.title = (id === 'inicio' ? 'África, cuna de la humanidad' : titulo.textContent) + ' · DEA';
-    if (enfocar) { titulo.setAttribute('tabindex', '-1'); titulo.focus(); window.scrollTo(0, 0); }
+    // Quien llega desde un paso empieza por la tarea (también con lector de pantalla); el resto, por el título.
+    var caja = document.getElementById('tarea-en-curso');
+    if (enfocar && desdePaso && !caja.hidden) { caja.focus({ preventScroll: true }); window.scrollTo(0, 0); }
+    else if (enfocar) { titulo.setAttribute('tabindex', '-1'); titulo.focus(); window.scrollTo(0, 0); }
+    desdePaso = false;
   }
   function leerHash() {
     var h = decodeURIComponent(location.hash.replace('#', ''));
@@ -298,7 +304,9 @@
     var modelo = el('div', { clase: 'abierta-modelo', tabindex: '-1' });
     modelo.innerHTML = '<strong>Respuesta modelo.</strong> ' + datos[1];
     modelo.hidden = true;
-    function habilitar() { boton.disabled = area.value.trim().length < 30; }
+    // En proyección la respuesta personal no se ve: se comenta en voz alta y el modelo queda disponible.
+    function habilitar() { boton.disabled = !ajustes.proyeccion && area.value.trim().length < 30; }
+    document.addEventListener('dea:proyeccion', habilitar);
     area.addEventListener('input', function () { notas[clave] = area.value; impresa.textContent = area.value; guardarNotas(); habilitar(); });
     boton.addEventListener('click', function () {
       modelo.hidden = !modelo.hidden;
@@ -323,7 +331,7 @@
       pasos: [
         'En ' + enlace('metodos', 'Métodos') + ', lea las tres tarjetas y anote qué aporta y qué limita cada método.',
         'En ' + enlace('especies', 'Especies') + ', busque una ficha marcada como «Debatida» y explique con sus palabras por qué se discute.',
-        'En cualquier ficha, separe lo que es un dato (lugar, fechas) de lo que es una interpretación.'
+        'En ' + enlace('especies', 'cualquier ficha') + ', separe lo que es un dato (lugar, fechas) de lo que es una interpretación.'
       ],
       trabajo: 'Explique con un ejemplo la diferencia entre un dato y una interpretación en el estudio de los orígenes humanos.',
       mas: [['../atlas/recorrido/metodos.html', 'Métodos del recorrido']] },
@@ -331,7 +339,7 @@
       pasos: [
         'En ' + enlace('tiempo', 'Tiempo') + ', observe el periodo entre hace 2,5 y 1,5 millones de años. ¿Cuántas especies africanas se superponen?',
         'En ' + enlace('comparar', 'Comparar') + ', elija <i>Paranthropus boisei</i> y <i>Homo erectus</i>. ¿Coincidieron en el tiempo?',
-        'Compare después <i>Homo sapiens</i> y <i>Homo naledi</i>. ¿Qué dice el resultado sobre la idea de una «escalera» evolutiva?'
+        enlace('comparar', 'Compare') + ' después <i>Homo sapiens</i> y <i>Homo naledi</i>. ¿Qué dice el resultado sobre la idea de una «escalera» evolutiva?'
       ],
       trabajo: 'Argumente por qué se habla de un árbol, y no de una escalera, para explicar la evolución humana.',
       mas: [['../atlas/recorrido/parentesco.html', 'Parentesco del recorrido']] },
@@ -339,7 +347,7 @@
       pasos: [
         'En ' + enlace('clima', 'Clima') + ', lea las tres ideas y resuma cada una en una frase.',
         'En ' + enlace('mapa', 'Mapa') + ', observe en qué partes de África se concentran las regiones de hallazgos.',
-        'Relacione la tercera idea («El ambiente condiciona lo que se conserva») con el mapa: ¿por qué hay muchos hallazgos en unas zonas y pocos en otras?'
+        'Relacione la tercera idea («El ambiente condiciona lo que se conserva») con el ' + enlace('mapa', 'mapa') + ': ¿por qué hay muchos hallazgos en unas zonas y pocos en otras?'
       ],
       trabajo: 'Comente cómo el clima y el paisaje condicionan tanto la evolución humana como lo que hoy podemos encontrar. Puede relacionarlo con la materia de Geografía africana.',
       mas: [['../atlas/recorrido/clima.html', 'Clima del recorrido']] },
@@ -438,6 +446,11 @@
       var imp = t.parentNode.querySelector('.nota-impresa'); if (imp) imp.textContent = origen.value;
     });
     if (/-antes$/.test(clave)) pintarEco(clave.split('-')[0]);
+    rotularNotas();
+  }
+  function rotularNotas() {
+    var a = document.getElementById('tarea-nota');
+    if (a) a.parentNode.querySelector('summary').textContent = a.value.trim() ? 'Ver mis notas de este paso' : 'Anotar en este paso';
   }
   function pintarEco(n) {
     var eco = document.getElementById('eco-antes-' + n);
@@ -449,9 +462,19 @@
   // La tarea acompaña solo durante la visita (sessionStorage); las notas se guardan como siempre, en el dispositivo.
   var tarea = (function () { try { return JSON.parse(sessionStorage.getItem('dea-tarea') || 'null'); } catch (e) { return null; } })();
   function fijarTarea(n, i) {
-    tarea = n ? { n: n, i: i } : null;
+    tarea = n ? { n: n, i: i } : null; desdePaso = !!n;
     try { if (tarea) sessionStorage.setItem('dea-tarea', JSON.stringify(tarea)); else sessionStorage.removeItem('dea-tarea'); } catch (e) { /* sin almacenamiento */ }
   }
+  // El paso viaja en el historial: con «Atrás», la tarea vuelve a ser la de esa pantalla.
+  function anotarHistorial(nueva) {
+    try { history[nueva ? 'pushState' : 'replaceState']({ tarea: tarea }, ''); } catch (e) { /* historial no disponible */ }
+  }
+  window.addEventListener('popstate', function (e) {
+    if (!e.state || !e.state.tarea) return;
+    var id = document.querySelector('.seccion:not([hidden])').dataset.seccion;
+    fijarTarea(e.state.tarea.n, e.state.tarea.i); desdePaso = false;
+    pintarTarea(id);
+  });
   // Primera sección enlazada en un paso; si no enlaza ninguna, el paso se hace en Inicio.
   function destinoPaso(html) { var m = /href="#([a-z]+(?:\/[\w-]+)?)"/.exec(html); return m ? m[1] : null; }
   function pintarTarea(id) {
@@ -460,29 +483,35 @@
     caja.textContent = '';
     if (!s || !s.pasos[tarea.i] || id === 'inicio') { caja.hidden = true; return; }
     var i = tarea.i, clave = s.n + '-' + i;
-    caja.appendChild(el('p', { clase: 'tarea-rotulo', id: 'tarea-rotulo', texto: 'Tarea en curso · Sesión ' + s.n + ', paso ' + (i + 1) + ' de ' + s.pasos.length }));
+    caja.appendChild(el('h2', { clase: 'tarea-rotulo', id: 'tarea-rotulo', texto: 'Tarea en curso · Sesión ' + s.n + ', paso ' + (i + 1) + ' de ' + s.pasos.length }));
     // La consigna, sin enlaces: ya se está en la sección, y el paso completo queda a un toque en «Volver a la sesión».
     caja.appendChild(el('p', { clase: 'tarea-consigna', texto: textoPlano(s.pasos[i]) }));
     var area = el('textarea', { id: 'tarea-nota', rows: '3', 'data-clave': clave, 'aria-label': 'Mis notas del paso ' + (i + 1) + ' de la sesión ' + s.n });
     area.value = notas[clave] || '';
     area.addEventListener('input', function () { anotar(clave, area); });
-    caja.appendChild(el('details', { clase: 'tarea-notas' }, [el('summary', { texto: area.value.trim() ? 'Ver mis notas de este paso' : 'Anotar en este paso' }), area]));
+    caja.appendChild(el('details', { clase: 'tarea-notas' }, [el('summary'), area]));
+    rotularNotas();
     var acciones = el('div', { clase: 'tarea-acciones' });
     acciones.appendChild(el('a', { clase: 'boton', href: '#inicio/' + s.n + '/' + i, texto: '← Volver a la sesión' }));
     if (i + 1 < s.pasos.length) {
       var sig = el('a', { clase: 'boton', href: '#' + (destinoPaso(s.pasos[i + 1]) || ('inicio/' + s.n + '/' + (i + 1))), texto: 'Paso siguiente →' });
       sig.addEventListener('click', function (e) {
         fijarTarea(s.n, i + 1);
-        // Si el paso siguiente se hace en esta misma sección, la dirección no cambia: se actualiza aquí.
-        if (sig.getAttribute('href') === location.hash) { e.preventDefault(); pintarTarea(id); caja.focus(); caja.scrollIntoView({ block: 'start' }); }
+        // Si el paso siguiente se hace en esta misma sección, no se cambia de pantalla: se actualiza la tarea.
+        if (sig.getAttribute('href').slice(1).split('/')[0] === id) { e.preventDefault(); desdePaso = false; anotarHistorial(true); pintarTarea(id); caja.focus(); caja.scrollIntoView({ block: 'start' }); }
       });
       acciones.appendChild(sig);
-    } else acciones.appendChild(el('a', { clase: 'boton', href: '#inicio/' + s.n + '/cierre', texto: 'Ir al cierre de la sesión →' }));
+    } else {
+      var alCierre = el('a', { clase: 'boton', href: '#inicio/' + s.n + '/cierre', texto: 'Ir al cierre de la sesión →' });
+      alCierre.addEventListener('click', function () { fijarTarea(null); }); // la tarea termina aquí
+      acciones.appendChild(alCierre);
+    }
     var ocultar = el('button', { type: 'button', texto: 'Ocultar', 'aria-label': 'Ocultar la tarea en curso' });
     ocultar.addEventListener('click', function () { fijarTarea(null); pintarTarea(id); var h = document.getElementById(id).querySelector('h1'); h.setAttribute('tabindex', '-1'); h.focus(); });
     acciones.appendChild(ocultar);
     caja.appendChild(acciones);
     caja.hidden = false;
+    anotarHistorial(false);
   }
 
   function pintarSesiones() {
@@ -515,7 +544,7 @@
       if (ABIERTAS[s.n]) art.appendChild(preguntaAbierta(s.n));
       var cierre = el('div', { clase: 'fase-sesion cierre', id: 'cierre-' + s.n, tabindex: '-1', role: 'group', 'aria-labelledby': 'rotulo-cierre-' + s.n });
       cierre.appendChild(el('p', { clase: 'rotulo-fase', id: 'rotulo-cierre-' + s.n, texto: 'Cierre: compare su respuesta inicial' }));
-      cierre.appendChild(el('p', { id: 'intro-eco-' + s.n }));
+      cierre.appendChild(el('p', { clase: 'eco-intro', id: 'intro-eco-' + s.n }));
       cierre.appendChild(el('blockquote', { clase: 'eco-antes', id: 'eco-antes-' + s.n }));
       cierre.appendChild(campoNota(s.n + '-cierre', 'Qué mantengo, qué corrijo y qué duda me queda', 'Qué mantengo, qué corrijo y qué duda me queda en la sesión ' + s.n, 3));
       art.appendChild(cierre);
@@ -536,7 +565,7 @@
       var id = 'hecha-' + s.n;
       var caja = el('input', { type: 'checkbox', id: id });
       caja.checked = !!ajustes.hechas[s.n];
-      caja.addEventListener('change', function () { ajustes.hechas[s.n] = caja.checked; estado.hidden = !caja.checked; almacen.guardar(ajustes); pintarProgreso(); });
+      caja.addEventListener('change', function () { ajustes.hechas[s.n] = caja.checked; if (caja.checked && tarea && tarea.n === s.n) fijarTarea(null); estado.hidden = !caja.checked; almacen.guardar(ajustes); pintarProgreso(); });
       pie.appendChild(mas);
       pie.appendChild(el('label', { for: id }, [caja, ' Sesión hecha']));
       art.appendChild(pie);
@@ -599,6 +628,7 @@
       document.querySelectorAll('.nota textarea, .abierta textarea, .tarea-notas textarea').forEach(function (t) { t.value = ''; });
       document.querySelectorAll('.abierta').forEach(function (c) { var b = c.querySelector('button'), m = c.querySelector('.abierta-modelo'); m.hidden = true; b.disabled = true; b.textContent = 'Ver respuesta modelo'; });
       SESIONES.forEach(function (s) { pintarEco(s.n); });
+      rotularNotas();
       document.querySelectorAll('.nota-impresa').forEach(function (d) { d.textContent = ''; });
       avisarNotas('Notas borradas de este dispositivo.');
     });
@@ -1097,6 +1127,8 @@
     }
     return null;
   }
+  // H. rhodesiensis y H. bodoensis son nombres en disputa para parte de los mismos fósiles: no tiene sentido preguntar si coincidieron.
+  function mismosFosiles(a, b) { return /^(rhodesiensis|bodoensis)$/.test(a.id) && /^(rhodesiensis|bodoensis)$/.test(b.id); }
   function cursiva(n) { return el('i', { texto: n }); }
   var OBJETIVOS = { situar: 'Objetivo 1 · Situar', saber: 'Objetivo 2 · Cómo se sabe', interpretar: 'Objetivo 3 · Interpretar' };
   var GENERADORES = [
@@ -1115,7 +1147,7 @@
         explica: [cursiva(t.n), ' se documenta en ' + region(t) + '.' + (t.geoNota ? ' ' + t.geoNota : '')], ficha: t.id };
     },
     function () { // ¿coincidieron?
-      var par = parDistinto(function (a, b) { var s = Math.min(a.desde, b.desde) - Math.max(a.hasta, b.hasta); return s >= 0.2 || s <= -0.3; });
+      var par = parDistinto(function (a, b) { var s = Math.min(a.desde, b.desde) - Math.max(a.hasta, b.hasta); return !mismosFosiles(a, b) && (s >= 0.2 || s <= -0.3); });
       if (!par) return null;
       var solape = Math.min(par[0].desde, par[1].desde) - Math.max(par[0].hasta, par[1].hasta) > 0;
       return { objetivo: 'situar', texto: ['¿Coincidieron en el tiempo ', cursiva(par[0].n), ' y ', cursiva(par[1].n), '?'], opciones: [{ nodo: 'Sí', bien: solape }, { nodo: 'No', bien: !solape }],
@@ -1128,11 +1160,11 @@
     },
     /* Preguntas de interpretación: no piden recordar un dato, sino distinguir qué se puede afirmar con él y qué no. */
     function () { // coincidencia en el tiempo: qué se sostiene
-      var par = parDistinto(function (a, b) { return Math.min(a.desde, b.desde) - Math.max(a.hasta, b.hasta) >= 0.3; });
+      var par = parDistinto(function (a, b) { return Math.min(a.desde, b.desde) - Math.max(a.hasta, b.hasta) >= 0.3 && !mismosFosiles(a, b); });
       if (!par) return null;
       var malas = barajar([
-        ['Que convivieron en el mismo lugar', 'Las fechas, por sí solas, no dicen dónde vivió cada especie: haría falta hallarlas en el mismo yacimiento y nivel.'],
-        ['Que llegaron a encontrarse', 'Un encuentro no se deduce de dos intervalos: exigiría restos o huellas del mismo lugar y momento, o evidencia genética.'],
+        ['Que convivieron en el mismo lugar', 'Estas fechas, por sí solas, no dicen dónde vivió cada especie. Para algunas parejas puede haber otras pruebas, como fósiles o huellas del mismo lugar y de la misma época.'],
+        ['Que llegaron a encontrarse', 'Un encuentro no se deduce de dos intervalos: hacen falta otras pruebas, como huellas de las dos especies en un mismo suelo o señales genéticas de mezcla.'],
         ['Que una descendía de la otra', 'Las fechas no bastan para establecer el parentesco: hay que comparar rasgos anatómicos o, si se conservan, ADN o proteínas antiguas.']
       ]).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. Según este recurso, ', cursiva(par[0].n), ' y ', cursiva(par[1].n), ' coincidieron en el tiempo. ¿Qué afirmación se sostiene con esa evidencia?'],
@@ -1150,7 +1182,7 @@
       ]).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. ', cursiva(vieja.n), ' aparece antes que ', cursiva(otra.n), ' en el registro fósil. ¿Qué afirmación se sostiene con esa evidencia?'],
         opciones: barajar([{ nodo: 'Que sus fósiles conocidos son más antiguos', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
-        explica: ['El orden de aparición en el registro no establece ascendencia: dos especies pueden ser ramas contemporáneas o parientes lejanas. Y ser más reciente no equivale a ser más «avanzada»: la evolución no tiene dirección ni meta.'], ficha: vieja.id };
+        explica: ['El orden de aparición en el registro no establece ascendencia: dos especies pueden ser ramas contemporáneas o parientes lejanas. Y ser más reciente no equivale a ser más «avanzada»: la evolución no tiene dirección ni meta.'], ficha: vieja.id, breve: true };
     },
     function () { // último registro no es fecha de extinción
       var cand = africanos.filter(function (t) { return t.hasta > 0.05 && t.desde !== t.hasta && !/sapiens/.test(t.n); }); // sin nuestra especie: no se ha extinguido
@@ -1163,7 +1195,7 @@
       ]).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. ¿Qué puede concluirse?'],
         opciones: barajar([{ nodo: 'Que no se conocen fósiles suyos más recientes', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
-        explica: ['El último fósil conocido es un límite, no una fecha de extinción: la ausencia de registro no es registro de ausencia. Las causas de una extinción exigen evidencia adicional.'], ficha: t.id };
+        explica: ['El último fósil conocido es un límite, no una fecha de extinción: la ausencia de registro no es registro de ausencia. Las causas de una extinción exigen evidencia adicional.'], ficha: t.id, breve: true };
     },
     function () { // qué significa «debatida»
       var cand = africanos.filter(function (t) { return t.debatido; });
@@ -1172,7 +1204,7 @@
       var malas = barajar([
         ['Que se ha demostrado que no existió', '«Debatida» no es «refutada»: la discusión sigue abierta.'],
         ['Que sus fósiles se consideran falsos', 'El debate trata de cómo interpretar los fósiles, no de su autenticidad.'],
-        ['Que carece de interés científico', 'Al contrario: los especialistas la estudian y discuten su lugar en el árbol.']
+        ['Que carece de interés científico', 'Al contrario: los especialistas la estudian y discuten su validez o su lugar en el árbol.']
       ]).slice(0, 2);
       return { objetivo: 'interpretar', texto: ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. ¿Qué significa?'],
         opciones: barajar([{ nodo: 'Que su validez o su lugar se discuten', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
@@ -1235,7 +1267,7 @@
         if (!elegida.bien) { veredicto.appendChild(document.createTextNode('La respuesta es: ')); veredicto.appendChild(typeof correcta.nodo === 'string' ? document.createTextNode(correcta.nodo) : correcta.nodo.cloneNode(true)); veredicto.appendChild(document.createTextNode('.')); }
         salida.appendChild(veredicto);
         if (elegida.por) salida.appendChild(el('p', null, [el('strong', { texto: 'Sobre su respuesta: ' }), elegida.por]));
-        salida.appendChild(el('p', null, q.explica.concat([' ', el('a', { href: '#especies/' + q.ficha, texto: 'Ver la ficha' }), '.'])));
+        salida.appendChild(el('p', null, (elegida.por && q.breve ? [] : q.explica.concat([' '])).concat([ el('a', { href: '#especies/' + q.ficha, texto: 'Ver la ficha' }), '.'])));
         marcadorRepaso();
         if (repaso.respondidas === repaso.total) resultadoRepaso();
       });

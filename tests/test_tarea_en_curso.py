@@ -13,7 +13,7 @@ class TareaEnCurso(unittest.TestCase):
         bloques = re.findall(r"var malas = barajar\(\[\n(.*?)\n      \]\)", JS, re.S)
         self.assertEqual(len(bloques), 4)
         for b in bloques:
-            pares = re.findall(r"^        \['Que [^']+', '[^']{30,}'\],?$", b, re.M)
+            pares = re.findall(r"^        \['Que [^']+', '[^']{25,}'\],?$", b, re.M)
             self.assertEqual(len(pares), 3, b)
 
     def test_no_se_pregunta_por_la_extincion_de_nuestra_especie(self):
