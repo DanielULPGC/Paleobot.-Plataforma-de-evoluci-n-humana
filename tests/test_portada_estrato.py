@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "atlas/recorrido/portada-estrato.html").read_text(encoding="utf-8")
 JS = (ROOT / "atlas/recorrido/estrato/estrato.js").read_text(encoding="utf-8")
 CSS = (ROOT / "atlas/recorrido/estrato/estrato.css").read_text(encoding="utf-8")
+FOSIL_JS = (ROOT / "atlas/recorrido/estrato/fosil.js").read_text(encoding="utf-8")
+FOSIL_CSS = (ROOT / "atlas/recorrido/estrato/fosil.css").read_text(encoding="utf-8")
 
 
 class PortadaEstrato(unittest.TestCase):
@@ -29,7 +31,7 @@ class PortadaEstrato(unittest.TestCase):
         entradas = len(re.findall(r"\{ id:'[^']+', n:'", datos))
         ligera = (ROOT / "ligera/index.html").read_text(encoding="utf-8")
         fichas = int(re.search(r'id="search-status"[^>]*>(\d+) fichas', ligera).group(1))
-        self.assertIn(f"<dd>{entradas} en el catálogo</dd>", HTML)
+        self.assertIn(f"Las {entradas} entradas del atlas", HTML)
         self.assertIn(f"sin animaciones, {fichas} de {entradas} entradas.", HTML)
 
     def test_menu_de_tres_entradas(self):
@@ -50,14 +52,19 @@ class PortadaEstrato(unittest.TestCase):
         self.assertIn("sobre === tocada", JS)
 
     def test_orientacion_del_recorrido_tras_su_titulo(self):
-        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Recomendado para una primera visita</span>')
+        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Si no cursa el Diploma</span>')
         # Toda etiqueta de tarjeta va justo detrás de un título.
         self.assertEqual(len(re.findall(r'</h3>\s*<span class="tarjeta-guia">', HTML)), HTML.count('class="tarjeta-guia"'))
 
     def test_carga_la_cronologia_tipada_antes_de_la_corona(self):
-        i = HTML.index('src="../../assets/cronologia-tipada.js"')
-        self.assertLess(HTML.index('src="datos.js"'), i)
-        self.assertLess(i, HTML.index('src="estrato/estrato.js"'))
+        # Desde el 25-12-2026 los carga fosil.js, en orden y solo al acercarse a la corona.
+        orden = ["inner-green-assets/three.min.js", "datos.js", "../../assets/cronologia-tipada.js", "estrato/estrato.js"]
+        guiones = re.search(r"GUIONES = \[([^\]]+)\]", FOSIL_JS).group(1)
+        self.assertEqual(re.findall(r"'([^']+)'", guiones), orden)
+        self.assertIn("g.async = false", FOSIL_JS)
+        for ruta in orden:
+            self.assertTrue((ROOT / "atlas/recorrido" / ruta).is_file(), ruta)
+            self.assertNotIn(f'src="{ruta}"', HTML)
         self.assertIn("PBCronologia", JS)
         for clase in ("minimum_age", "alternative_intervals"):
             self.assertIn(clase, JS)
@@ -85,6 +92,19 @@ class PortadaEstrato(unittest.TestCase):
         self.assertIn("¿Por qué la escala es logarítmica?", HTML)
         self.assertEqual(HTML.count('class="pieza-lee"'), HTML.count('class="pieza"'))
         self.assertRegex(CSS, r"\.pieza img \{[^}]*object-fit: contain")
+
+
+    def test_apertura_con_fosil(self):
+        # Decisión de la titular (25-12-2026): portada con fósil, que enseña a separar observación, inferencia y debate.
+        self.assertEqual(re.findall(r'<li id="clave-\d"><h2>([^<]+)</h2>', HTML), ["Se observa", "Se infiere", "Se debate"])
+        self.assertIn("no fósil original", HTML)
+        for img in re.findall(r'src="(estrato/piezas/[^"]+)"', HTML):
+            self.assertTrue((ROOT / "atlas/recorrido" / img).is_file(), img)
+        self.assertEqual(HTML.count("fondo recortado"), HTML.count('src="estrato/piezas/'))
+        # Sin JavaScript las tres claves se leen seguidas: solo se ocultan cuando el guion activa las pestañas.
+        self.assertIn(".lectura.activa .claves > li { grid-area: 1 / 1; visibility: hidden; }", FOSIL_CSS)
+        for clave in ("ArrowRight", "ArrowLeft", "aria-selected", "tabpanel"):
+            self.assertIn(clave, FOSIL_JS)
 
 
 if __name__ == "__main__":

@@ -262,6 +262,7 @@
   }
   function detener() { girando = false; pintarBoton(); }
   if (botonPausa) {
+    botonPausa.hidden = false; // sin escena no hay giro que detener
     pintarBoton();
     botonPausa.addEventListener('click', function () { girando = !girando; pintarBoton(); pedir(); });
   }
