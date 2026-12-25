@@ -278,7 +278,7 @@
       doi: '10.1038/s41586-025-08681-0'
     },
     alemseged2026: {
-      cita: 'Alemseged, Z., Spoor, F., Reed, D., Barr, W. A., Geraads, D., Bobe, R., y Wynn, J. G. (2026). First Afar Paranthropus fossil expands the distribution of a versatile genus. Nature.',
+      cita: 'Alemseged, Z., Spoor, F., Reed, D., Barr, W. A., Geraads, D., Bobe, R., y Wynn, J. G. (2026). Afar fossil shows broad distribution and versatility of Paranthropus. Nature, 650, 381-388.',
       doi: '10.1038/s41586-025-09826-x'
     },
     mongle2025: {
@@ -328,6 +328,46 @@
     chen2019: {
       cita: 'Chen, F., et al. (2019). A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau. Nature, 569, 409-412.',
       doi: '10.1038/s41586-019-1139-x'
+    },
+    macchiarelli2020: {
+      cita: 'Macchiarelli, R., Bergeret-Medina, A., Marchi, D., y Wood, B. (2020). Nature and relationships of Sahelanthropus tchadensis. Journal of Human Evolution, 149, 102898.',
+      doi: '10.1016/j.jhevol.2020.102898'
+    },
+    daver2022: {
+      cita: 'Daver, G., et al. (2022). Postcranial evidence of late Miocene hominin bipedalism in Chad. Nature, 609, 94-100.',
+      doi: '10.1038/s41586-022-04901-z'
+    },
+    cazenave2025: {
+      cita: 'Cazenave, M., et al. (2025). Postcranial evidence does not support habitual bipedalism in Sahelanthropus tchadensis: A reply to Daver et al. (2022). Journal of Human Evolution, 198, 103557.',
+      doi: '10.1016/j.jhevol.2024.103557'
+    },
+    williams2026: {
+      cita: 'Williams, S. A., et al. (2026). Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis. Science Advances, 12(1), eadv0130.',
+      doi: '10.1126/sciadv.adv0130'
+    },
+    haileSelassie2025: {
+      cita: 'Haile-Selassie, Y., et al. (2025). New finds shed light on diet and locomotion in Australopithecus deyiremeda. Nature, 648, 640-648.',
+      doi: '10.1038/s41586-025-09714-4'
+    },
+    ludecke2025: {
+      cita: 'Lüdecke, T., et al. (2025). Australopithecus at Sterkfontein did not consume substantial mammalian meat. Science, 387(6731), 309-314.',
+      doi: '10.1126/science.adq7315'
+    },
+    mussi2023: {
+      cita: 'Mussi, M., et al. (2023). Early Homo erectus lived at high altitudes and produced both Oldowan and Acheulean tools. Science, 382(6671), 713-718.',
+      doi: '10.1126/science.add9115'
+    },
+    suwa2025: {
+      cita: 'Suwa, G., et al. (2025). A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: Implications for Acheulean and Homo erectus chronology. Journal of Human Evolution, 207, 103748.',
+      doi: '10.1016/j.jhevol.2025.103748'
+    },
+    madupe2026: {
+      cita: 'Madupe, P. P., et al. (2026). Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers. Cell, 189(14), 4415-4424.',
+      doi: '10.1016/j.cell.2026.05.044'
+    },
+    hublin2026: {
+      cita: 'Hublin, J.-J., et al. (2026). Early hominins from Morocco basal to the Homo sapiens lineage. Nature, 649, 902-908.',
+      doi: '10.1038/s41586-025-09914-y'
     }
   };
 
@@ -368,8 +408,8 @@
       nota:'Hominoideo del Mioceno final de Grecia y Bulgaria. Su propuesta como posible hominino es muy discutida y no constituye un consenso.',
       fuentes:['bohme2017','fuss2017'] },
     { id:'sahelanthropus', n:'Sahelanthropus tchadensis', c:'basales', desde:7.2, hasta:6.8, debatido:true,
-      nota:'Uno de los taxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate.',
-      fuentes:['brunet2002'] },
+      nota:'Uno de los taxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate. Su bipedia también se discute: dos estudios la defienden (Daver et al., 2022; Williams et al., 2026) y otros dos no la ven demostrada (Macchiarelli et al., 2020; Cazenave et al., 2025).',
+      fuentes:['brunet2002','daver2022','macchiarelli2020','cazenave2025','williams2026'] },
     { id:'orrorin', n:'Orrorin tugenensis', c:'basales', desde:6.1, hasta:5.7,
       nota:'Restos del Mioceno superior de Kenia, con indicios de bipedismo temprano.',
       fuentes:['woodBoyle2016'] },
@@ -383,8 +423,8 @@
       nota:'Especie de Lucy. Bipedismo consolidado con capacidades arbóreas.',
       fuentes:['woodBoyle2016'] },
     { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.4, hasta:2.0, debatido:true,
-      nota:'Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología.',
-      fuentes:['woodBoyle2016','macho2026','granger2022','frost2022','madupe2025sajs'] },
+      nota:'Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos.',
+      fuentes:['woodBoyle2016','macho2026','granger2022','frost2022','madupe2025sajs','ludecke2025'] },
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
       nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
       fuentes:['woodBoyle2016','mongle2025'] },
@@ -395,14 +435,14 @@
       nota:'Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
       fuentes:['woodBoyle2016','spoor2007','spoor2015'] },
     { id:'erectus', n:'Homo erectus', c:'homo', desde:2.0, hasta:0.1,
-      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma.',
-      fuentes:['woodBoyle2016','martin2026'] },
+      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma. La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).',
+      fuentes:['woodBoyle2016','martin2026','mussi2023','suwa2025'] },
     { id:'heidelbergensis', n:'Homo heidelbergensis', c:'homo', desde:0.7, hasta:0.2,
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
     { id:'naledi', n:'Homo naledi', c:'homo', desde:0.335, hasta:0.236, debatido:true,
-      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.',
-      fuentes:['dirks2017','martinonTorres2023'] },
+      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón.',
+      fuentes:['dirks2017','martinonTorres2023','madupe2026'] },
     { id:'neanderthalensis', n:'Homo neanderthalensis', c:'homo', desde:0.43, hasta:0.04,
       nota:'Neandertales. El intervalo va de la Sima de los Huesos (unos 430 ka), que documenta el linaje neandertal temprano, a las últimas fechas directas de huesos neandertales (unos 40 ka). El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',
       fuentes:['green2010','arsuaga2014','deviese2021'] },
@@ -410,8 +450,8 @@
       nota:'Forma de talla reducida de la isla de Flores. Su cronología fue revisada a 100-60 ka para los restos esqueléticos. Un estudio tafonómico de 2026 atribuye a los dragones de Komodo el acceso primario a los grandes herbívoros del yacimiento, lo que matiza las conductas avanzadas que antes se le suponían.',
       fuentes:['sutikna2016','veatch2026'] },
     { id:'sapiens', n:'Homo sapiens', c:'homo', desde:0.315, hasta:0.0,
-      nota:'Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano.',
-      fuentes:['hublin2017','richter2017'] },
+      nota:'Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano. Los fósiles de la cantera Thomas (Casablanca), de unos 773 ka, se sitúan cerca de la separación entre su linaje y el de neandertales y denisovanos.',
+      fuentes:['hublin2017','richter2017','hublin2026'] },
     { id:'kadabba', n:'Ardipithecus kadabba', c:'basales', desde:5.8, hasta:5.2,
       nota:'Del Mioceno final del Afar etíope; conocido sobre todo por dientes y fragmentos poscraneales. A veces se considera subespecie de Ar. ramidus.',
       fuentes:['woodBoyle2016'] },
@@ -455,8 +495,8 @@
       nota:'Mandíbula fósil recuperada en el canal de Penghu, Taiwán. La paleoproteómica la relaciona con el linaje denisovano; Homo sp. indica que no se asigna aquí a una especie formal.',
       fuentes:['chang2015','tsutaya2025'] },
     { id:'deyiremeda', n:'Australopithecus deyiremeda', c:'austra', desde:3.5, hasta:3.3, debatido:true,
-      nota:'Descrito en 2015 a partir de restos mandibulares del Afar; sugiere la coexistencia de varias especies de australopitecos. Su validez es debatida.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Descrito en 2015 a partir de restos mandibulares del Afar; sugiere la coexistencia de varias especies de australopitecos. Su validez es debatida. En 2025 se le atribuyó el pie de Burtele, con el dedo gordo oponible, y se le reconoció una dieta dominada por recursos C3.',
+      fuentes:['woodBoyle2016','haileSelassie2025'] },
     { id:'prometheus', n:'Australopithecus prometheus', c:'austra', desde:3.83, hasta:3.51, debatido:true,
       nota:'Nombre aplicado al esqueleto de Little Foot (StW 573, Sterkfontein). La barra es su edad cosmogénica, 3,67 ± 0,16 Ma; otra lectura de los mismos datos la deja en 2,8 Ma como máximo. Martin et al. (2025) rechazan atribuirlo a A. prometheus.',
       fuentes:['woodBoyle2016','granger2015','kramers_dirks2017','martin2025'] },

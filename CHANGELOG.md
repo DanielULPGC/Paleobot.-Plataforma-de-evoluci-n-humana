@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## Novedades y correcciones en seis fichas · 25/12/2026
+
+Decisión de la titular: «corregimos y mejoramos». Detalle y fuentes en `docs/validacion/resultados/2026-12-25_novedades_fichas.md`.
+- ***Sahelanthropus*:** la bipedia se presenta como debate, con los cuatro trabajos que la defienden o la rechazan.
+- ***Au. deyiremeda*:** pie de Burtele y dieta dominada por recursos C3.
+- ***Au. africanus*:** dieta basada en plantas según los isótopos; se retiran la médula ósea y las «herramientas de hueso».
+- ***H. erectus*:** edad discutida de Garba IV y cráneo DAN5.
+- ***H. naledi*:** réplica sobre el enterramiento y proteínas del esmalte.
+- ***H. sapiens*:** cantera Thomas, cuello de botella discutido, cronología de Bizmoune y Blombos, y DOI de Apidima corregido.
+- **Referencias:** se cotejan 232 DOI y 19 citas sin DOI; se retiran ocho que no se localizan, se corrigen tres DOI y dos títulos, y la sección «Debates» pasa a citar trabajos comprobados.
+- Sin cambios de fechas, identificadores ni imágenes. `catalog.json` se conserva intacto. Estados previos en `docs/historial/PB_GH_11zzzk/`.
+
 ## Autoría del recurso · 06/12/2026
 
 Decisión de la titular: «Añadimos autoría, Daniel Becerra Romero», solo junto a los créditos del recurso con la ULPGC y la Facultad de Ciencias de la Educación.

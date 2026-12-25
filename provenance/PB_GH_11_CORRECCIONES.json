@@ -4485,6 +4485,58 @@
       "evidence": "docs/validacion/resultados/2026-12-24_verificacion_mapa-territorio.md",
       "impact": "Una frase del índice",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "6f06a7a5b13b9541bcaecb76c127ad772ee166d56a243afd9faa9b809fb72a1b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzk/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "ab9089d4ac049bc7703cf1d9ee7d775d3a0db54afd63ea73450d4dd87e6043a7",
+      "change": "Novedades y correcciones en seis fichas y en el debate del bipedismo",
+      "reason": "Decisión de la titular («corregimos y mejoramos»): incorporar publicaciones recientes y corregir datos",
+      "evidence": "docs/validacion/resultados/2026-12-25_novedades_fichas.md",
+      "impact": "Textos y referencias; sin cambios de fechas, identificadores ni imágenes",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "f997b3bd7f082ff10953b514228d34a423b34e27c5fbda8eb2b43f341c3be35a",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzk/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "162306389e016b8be51228ca7b257fdfb40ebf9c0058ed03896aa24a3e251da8",
+      "change": "Notas y fuentes de seis taxones; H. erectus se iguala a datos.js",
+      "reason": "Decisión de la titular («corregimos y mejoramos»): incorporar publicaciones recientes y corregir datos",
+      "evidence": "docs/validacion/resultados/2026-12-25_novedades_fichas.md",
+      "impact": "Textos y referencias; sin cambios de fechas, identificadores ni imágenes",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "2ea1996edc6cbb0eaf7850165a3b67b0b78a896e44c7c98b71f380eaf82589bb",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzk/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "fcbbd75a9954af19c7b801b3a52eea988ca3086f72c05e1c41b0e76d686c73c8",
+      "change": "Diez fuentes nuevas y notas de seis taxones",
+      "reason": "Decisión de la titular («corregimos y mejoramos»): incorporar publicaciones recientes y corregir datos",
+      "evidence": "docs/validacion/resultados/2026-12-25_novedades_fichas.md",
+      "impact": "Textos y referencias; sin cambios de fechas, identificadores ni imágenes",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "cece55a18cc2f2eaa28f26cef9811646de9f02791b3d1ced276911b41ccdddc5",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzk/ligera/index.html.snapshot",
+      "corrected_sha256": "2cfc920749271a164144957e963b0def8170a516f8ecb6b4714cfe8b8848b2ed",
+      "change": "Regenera la entrada ligera",
+      "reason": "Decisión de la titular («corregimos y mejoramos»): incorporar publicaciones recientes y corregir datos",
+      "evidence": "docs/validacion/resultados/2026-12-25_novedades_fichas.md",
+      "impact": "Textos y referencias; sin cambios de fechas, identificadores ni imágenes",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

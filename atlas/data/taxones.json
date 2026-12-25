@@ -211,9 +211,13 @@
       "fechaActualizacion": "2026-07-08",
       "fuentePrincipal": "brunet2002",
       "fuentes": [
-        "brunet2002"
+        "brunet2002",
+        "daver2022",
+        "macchiarelli2020",
+        "cazenave2025",
+        "williams2026"
       ],
-      "notasIncertidumbre": "Uno de los taxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate.",
+      "notasIncertidumbre": "Uno de los taxones más antiguos atribuidos a la línea humana. Su condición de hominino es objeto de debate. Su bipedia también se discute: dos estudios la defienden (Daver et al., 2022; Williams et al., 2026) y otros dos no la ven demostrada (Macchiarelli et al., 2020; Cazenave et al., 2025).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -326,9 +330,10 @@
         "macho2026",
         "granger2022",
         "frost2022",
-        "madupe2025sajs"
+        "madupe2025sajs",
+        "ludecke2025"
       ],
-      "notasIncertidumbre": "Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología.",
+      "notasIncertidumbre": "Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -416,9 +421,12 @@
       "fechaActualizacion": "2026-07-08",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "martin2026",
+        "mussi2023",
+        "suwa2025"
       ],
-      "notasIncertidumbre": "Amplia distribución y larga persistencia; primera salida sostenida de África.",
+      "notasIncertidumbre": "Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma. La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -461,9 +469,10 @@
       "fuentePrincipal": "dirks2017",
       "fuentes": [
         "dirks2017",
-        "martinonTorres2023"
+        "martinonTorres2023",
+        "madupe2026"
       ],
-      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares.",
+      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -531,9 +540,10 @@
       "fuentePrincipal": "hublin2017",
       "fuentes": [
         "hublin2017",
-        "richter2017"
+        "richter2017",
+        "hublin2026"
       ],
-      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano.",
+      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano. Los fósiles de la cantera Thomas (Casablanca), de unos 773 ka, se sitúan cerca de la separación entre su linaje y el de neandertales y denisovanos.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -867,9 +877,10 @@
       "fechaActualizacion": "2026-07-08",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "haileSelassie2025"
       ],
-      "notasIncertidumbre": "Descrito en 2015 a partir de restos mandibulares del Afar; sugiere la coexistencia de varias especies de australopitecos. Su validez es debatida.",
+      "notasIncertidumbre": "Descrito en 2015 a partir de restos mandibulares del Afar; sugiere la coexistencia de varias especies de australopitecos. Su validez es debatida. En 2025 se le atribuyó el pie de Burtele, con el dedo gordo oponible, y se le reconoció una dieta dominada por recursos C3.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
