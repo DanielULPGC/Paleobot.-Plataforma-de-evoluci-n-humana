@@ -55,7 +55,7 @@
    Sistema de diseño (acento único: oro cálido). Sin negro puro.
    ─────────────────────────────────────────────────────────────────────── */
 :root{
-  --fondo:var(--papel);--fondo-alt:var(--superficie);--letterbox:#071319;      /* casi negro cálido, no #000 */
+  --fondo:var(--papel);--fondo-alt:var(--superficie);--letterbox:#1b231b;      /* verde muy oscuro, de la familia de la portada */
   --tinta-suave:var(--tinta-2);--acento-tenue:rgba(216,169,58,.16);
   --radio:var(--r-contenedor);
   --fuente-titulo:var(--f-titulo);
@@ -113,7 +113,7 @@ body{
 /* Viñeta y grano sutiles */
 .vineta{
   position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse at 50% 42%, transparent 52%, rgba(4,10,14,.55) 100%);
+  background:radial-gradient(ellipse at 50% 42%, transparent 52%, rgba(10,14,10,.55) 100%);
   z-index:5;
 }
 .grano{position:absolute;inset:0;pointer-events:none;opacity:.05;z-index:6;mix-blend-mode:overlay}
@@ -128,7 +128,7 @@ body{
   display:flex;align-items:flex-end;justify-content:center;
   padding:0 9% 10%;
   pointer-events:none;
-  background:linear-gradient(0deg, rgba(7,19,25,.92) 0%, rgba(7,19,25,.5) 55%, transparent 100%);
+  background:linear-gradient(0deg, rgba(24,31,24,.92) 0%, rgba(24,31,24,.5) 55%, transparent 100%);
 }
 .subtitulos p{
   font-size:clamp(1.05rem, 2.4vw, 1.85rem);
@@ -158,7 +158,7 @@ body.sin-subtitulos .subtitulos{display:none}
 /* ── Poster (antes de reproducir) y Pausa (al terminar) ── */
 .overlay{
   position:absolute;inset:0;z-index:12;
-  background:linear-gradient(180deg, rgba(7,19,25,.72), rgba(7,19,25,.9));
+  background:linear-gradient(180deg, rgba(24,31,24,.72), rgba(24,31,24,.9));
   display:flex;flex-direction:column;align-items:center;justify-content:center;
   text-align:center;padding:6% 8%;
   transition:opacity .6s ease;
@@ -215,7 +215,7 @@ body.sin-subtitulos .subtitulos{display:none}
   position:absolute;left:0;right:0;bottom:0;z-index:10;
   display:flex;align-items:center;gap:.9rem;
   padding:.8rem 1.2rem;
-  background:linear-gradient(0deg, rgba(7,19,25,.85), transparent);
+  background:linear-gradient(0deg, rgba(24,31,24,.85), transparent);
   opacity:0;transition:opacity .3s ease;
 }
 .cine:hover .controles, .cine.mostrar-controles .controles{opacity:1}
@@ -345,7 +345,7 @@ body.sin-subtitulos .subtitulos{display:none}
   cursor:pointer;
   transition:background .2s,border-color .2s,color .2s;
 }
-.volver-video:hover{background:rgba(7,19,25,.85);border-color:var(--acento);color:var(--acento)}
+.volver-video:hover{background:rgba(24,31,24,.85);border-color:var(--acento);color:var(--acento)}
 .volver-video:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
 .volver-video svg{width:18px;height:18px;fill:none}
 @media (max-width:640px){.volver-video span{display:none}
@@ -383,7 +383,7 @@ body.sin-subtitulos .subtitulos{display:none}
 }
 .pie{color:var(--tinta-suave)}
 /* El pie de licencia se ocultaba siempre (.overlay.oculto ~ .pie casa con la pausa oculta): visible en póster y pausa */
-.cine.con-tarjeta .pie{opacity:1;bottom:0;padding:.5rem 1rem .75rem;background:rgba(7,19,25,.96)}
+.cine.con-tarjeta .pie{opacity:1;bottom:0;padding:.5rem 1rem .75rem;background:rgba(24,31,24,.96)}
 .pie a{color:var(--acento)}
 .nota-voz{color:var(--tinta-suave)}
 .volver-video{top:12px;left:12px;min-height:44px;min-width:44px;justify-content:center}
@@ -667,9 +667,9 @@ html{height:auto}
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
         Repetir
       </button>
-      <a class="btn" id="btnVolverAtlas" href="atlas.html" style="background:transparent;color:var(--tinta);border:1px solid rgba(243,239,231,.3)">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Volver al atlas
+      <a class="btn" id="btnVolverAtlas" href="index.html" style="background:transparent;color:var(--tinta);border:1px solid rgba(243,239,231,.3)">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Seguir con el recorrido
       </a>
     </div>
   </div>
@@ -1001,7 +1001,7 @@ html{height:auto}
       }
     } catch (_) {}
     if (previo && history.length > 1) { history.back(); }
-    else { location.href = 'atlas.html'; }
+    else { location.href = 'index.html'; }
     if (ev) ev.preventDefault();
   };
   volver.addEventListener('click', irAtras);

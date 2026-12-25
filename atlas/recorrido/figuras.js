@@ -962,6 +962,7 @@
     });
   }
 
+  var ANCHA = !window.matchMedia || window.matchMedia('(min-width: 48rem)').matches;
   function figura(def, n) {
     var fig = document.createElement('figure');
     fig.className = 'pb-figura';
@@ -973,14 +974,15 @@
       '<div class="pb-figura-lienzo" data-figura="' + def.id + '">' + dibujo(def) + '</div>' +
       '<figcaption>' +
       '<p class="pb-figura-titulo"><span class="pb-figura-num">Figura ' + n + '.</span> ' + def.titulo + '</p>' +
-      '<div class="pb-figura-leer">' +
-      '<p class="pb-figura-k">Cómo leer esta figura</p>' +
+      // 25-12-2026 (fase C): en el teléfono, plegado, para no separar tanto una figura de la siguiente.
+      '<details class="pb-figura-leer pb-plegable"' + (ANCHA ? ' open' : '') + '>' +
+      '<summary class="pb-figura-k">Cómo leer esta figura</summary>' +
       '<p>' + def.lectura + '</p>' +
       '<dl>' +
       '<dt>Qué muestra</dt><dd>' + def.muestra + '</dd>' +
       '<dt>Qué no muestra</dt><dd>' + def.noMuestra + '</dd>' +
       '<dt>Fuente</dt><dd>' + (refs.length ? refs.join('<br>') : esc(def.nota)) + (refs.length && def.nota ? '<br><span class="pb-figura-nota">' + esc(def.nota) + '</span>' : '') + '</dd>' +
-      '</dl></div>' +
+      '</dl></details>' +
       '</figcaption>';
     return fig;
   }

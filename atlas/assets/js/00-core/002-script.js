@@ -2759,11 +2759,11 @@ const DB = [
     experto: { 
         descripcion_tecnica: "Holotipo TM 266-01-060-1. Caja craneal simiesca.", 
         debate: "¿Hominino basal o ancestro de gorilas? También se discute su bipedia, con los mismos huesos: Daver et al. (2022) y Williams et al. (2026) la defienden; Macchiarelli et al. (2020) y Cazenave et al. (2025) no ven pruebas de una bipedia habitual.", 
-        anatomia_craneal: "Torus supraorbitario masivo y continuo.", 
+        anatomia_craneal: "Torus supraorbitario (reborde óseo sobre las órbitas) muy grueso y continuo (Brunet et al., 2004; Guy et al., 2005).", 
         anatomia_postcraneal: "Un fémur sin sus extremos articulares y dos cúbitos. El fémur se parece en su forma general al de los chimpancés, pero conserva rasgos que Williams et al. (2026) interpretan como adaptaciones a la bipedia; Cazenave et al. (2025) ya habían rechazado que el fémur demostrara una bipedia habitual. Los cúbitos indican una notable actividad arborícola (Daver et al., 2022).", 
         paleoecologia: "Bosque galería y sabana.", 
         cultura: "Ausente.",
-        referencias: [{a:"Brunet et al.", y:2002, t:"A new hominid from the Upper Miocene of Chad, Central Africa", j:"Nature", d:"10.1038/nature00879"}, {a:"Daver et al.", y:2022, t:"Postcranial evidence of late Miocene hominin bipedalism in Chad", j:"Nature", d:"10.1038/s41586-022-04901-z"}, {a:"Wolpoff", y:2002, t:"Sahelanthropus or Sahelpithecus?", j:"Nature", d:"10.1038/419581a"}, {a:"Vignaud et al.", y:2002, t:"Geology and palaeontology of the Upper Miocene Toros-Menalla hominid locality, Chad", j:"Nature", d:"10.1038/nature00880"}, {a:"Macchiarelli et al.", y:2020, t:"Nature and relationships of Sahelanthropus tchadensis", j:"J Hum Evol", d:"10.1016/j.jhevol.2020.102898"}, {a:"Cazenave et al.", y:2025, t:"Postcranial evidence does not support habitual bipedalism in Sahelanthropus tchadensis: A reply to Daver et al. (2022)", j:"J Hum Evol", d:"10.1016/j.jhevol.2024.103557"}, {a:"Williams et al.", y:2026, t:"Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis", j:"Sci Adv", d:"10.1126/sciadv.adv0130"}] 
+        referencias: [{a:"Brunet et al.", y:2002, t:"A new hominid from the Upper Miocene of Chad, Central Africa", j:"Nature", d:"10.1038/nature00879"}, {a:"Daver et al.", y:2022, t:"Postcranial evidence of late Miocene hominin bipedalism in Chad", j:"Nature", d:"10.1038/s41586-022-04901-z"}, {a:"Wolpoff", y:2002, t:"Sahelanthropus or Sahelpithecus?", j:"Nature", d:"10.1038/419581a"}, {a:"Vignaud et al.", y:2002, t:"Geology and palaeontology of the Upper Miocene Toros-Menalla hominid locality, Chad", j:"Nature", d:"10.1038/nature00880"}, {a:"Brunet et al.", y:2004, t:"«Toumaï», Miocène supérieur du Tchad, le nouveau doyen du rameau humain", j:"C. R. Palevol", d:"10.1016/j.crpv.2004.04.004"}, {a:"Guy et al.", y:2005, t:"Morphological affinities of the Sahelanthropus tchadensis (Late Miocene hominid from Chad) cranium", j:"PNAS", d:"10.1073/pnas.0509564102"}, {a:"Macchiarelli et al.", y:2020, t:"Nature and relationships of Sahelanthropus tchadensis", j:"J Hum Evol", d:"10.1016/j.jhevol.2020.102898"}, {a:"Cazenave et al.", y:2025, t:"Postcranial evidence does not support habitual bipedalism in Sahelanthropus tchadensis: A reply to Daver et al. (2022)", j:"J Hum Evol", d:"10.1016/j.jhevol.2024.103557"}, {a:"Williams et al.", y:2026, t:"Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis", j:"Sci Adv", d:"10.1126/sciadv.adv0130"}] 
     }, val_time: 7.0 },
     
   { id: "orrorin", clado: "basal", nombre: "Orrorin tugenensis", anos: "6.0 Ma", ubicacion: "Kenia", holo: "BAR 1000'00", datacion: "K-Ar", cc: null, dieta: "C3", herramientas: "Ninguna", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Orrorin_tugenensis.jpg/800px-Orrorin_tugenensis.jpg", mapa: MAPS.kenia, 
@@ -9071,11 +9071,46 @@ const VIEW_HERO_META = {
   recursos: { kicker: 'Banco de aula', badge: 'Recursos listos para usar', question: 'Elija primero el producto que quiere conseguir: debate, ficha, mapa, comparación, lectura crítica o actividad de evaluación.', steps: ['Seleccione una categoría.', 'Abra el recurso interno o la fuente primaria.', 'Asocie cada recurso a una tarea concreta.'], pills: ['Plantillas', 'Fuentes', 'Actividades', 'Evaluación'] },
   itinerarios: { kicker: 'Secuencia docente', badge: 'Aula y exposición', question: 'La clave aquí es usar el atlas como recorrido guiado, no solo como base de consulta libre.', steps: ['Elija una ruta.', 'Siga regiones o taxones propuestos.', 'Cierre con un producto evaluable.'], pills: ['Guías de clase', 'Objetivos', 'Evaluación'] },
   dispersal: { kicker: 'Simulación', badge: 'Aprendizaje visual', question: 'Sirve para transformar la dispersión en proceso observable y no en una lista de flechas aprendida de memoria.', steps: ['Active un linaje.', 'Pause en momentos clave.', 'Compare rutas y coexistencias.'], pills: ['Animación', 'Migraciones', 'Explicación oral'] },
-  constructor:   { kicker: 'Aprender construyendo',  badge: 'Práctica guiada',        question: 'Esta vista funciona mejor si el usuario entiende antes que un árbol es una hipótesis justificable, no un dibujo libre.',                                                                              steps: ['Seleccione pocos taxones al inicio.', 'Conecte ramas con criterio.', 'Compare su resultado con hipótesis publicadas.'],                                                            pills: ['Trabajo activo', 'Hipótesis', 'Cladística aplicada'] },
+  constructor:   { kicker: 'Aprender construyendo',  badge: 'Práctica guiada',        question: 'Esta vista funciona mejor si se entiende antes que un árbol es una hipótesis justificable, no un dibujo libre.',                                                                              steps: ['Seleccione pocos taxones al inicio.', 'Conecte ramas con criterio.', 'Compare su resultado con hipótesis publicadas.'],                                                            pills: ['Trabajo activo', 'Hipótesis', 'Cladística aplicada'] },
   /* ── Vistas de la familia investigar — añadidas v33 ───────── */
   estratigrafia: { kicker: 'Registro fósil en capas', badge: 'Método estratigráfico',   question: 'Un perfil estratigráfico no es un dibujo de capas: es un argumento temporal. Léalo como si cada estrato fuera una oración en una historia que puede tener páginas arrancadas.',                   steps: ['Elija un yacimiento y observe el perfil completo.', 'Active el Modo inferencia y razone el orden antes de revelar edades.', 'Relacione la litología y la fauna con el método de datación aplicado.'], pills: ['Yacimientos clave', 'Modo inferencia', 'Datación integrada', 'Pensamiento temporal'] },
   tafonomia:     { kicker: 'Epistemología del fósil', badge: 'Sesgo y preservación',    question: 'El registro fósil no es una fotografía del pasado: es lo que sobrevivió a un filtro tafonómico. Manipule las variables y pregúntese qué inferencias serían válidas con ese registro.',                steps: ['Ajuste las condiciones de preservación.', 'Observe qué elementos esqueléticos sobreviven.', 'Formule qué conclusiones serían válidas y cuáles no con ese registro.'],                  pills: ['Sesgo de muestreo', 'Supervivencia esquelética', 'Metacognición científica'] },
   introgresion:  { kicker: 'Genómica de la mezcla',  badge: 'Flujo génico documentado', question: 'La introgresión arcaica no es una anomalía: es parte de la historia evolutiva de Homo sapiens. Cada flecha del diagrama representa un hallazgo con DOI publicado, no una especulación.',         steps: ['Pulse cada evento para leer su evidencia.', 'Distinga certeza (porcentaje documentado) de incertidumbre (PROVISIONAL).', 'Relacione el rasgo adaptativo con el contexto ecológico del receptor.'], pills: ['ADN antiguo', 'Rasgos adaptativos', 'Evidencia documentada', 'Flujo génico'] }
+};
+
+/* 25-12-2026 · «Pregunta guía» encabezaba frases que no eran preguntas. Cada vista tiene ahora la suya; la frase anterior
+   (VIEW_HERO_META.question) se conserva debajo, como orientación. */
+const VIEW_PREGUNTAS = {
+  timeline: '¿Qué especies vivieron al mismo tiempo y cuáles no llegaron a coincidir?',
+  map: '¿Dónde se han hallado los fósiles y qué zonas siguen casi vacías?',
+  continentes: '¿Empieza la historia a la vez en todos los continentes?',
+  africa: '¿Qué regiones africanas concentran los hallazgos y por qué puede ser así?',
+  asia: '¿Cuántas poblaciones humanas distintas se documentan en Asia?',
+  europe: '¿Quiénes vivieron en Europa antes de la llegada de Homo sapiens?',
+  america: '¿Qué pruebas harían falta para aceptar una llegada más temprana?',
+  yacimientos: '¿Qué puede contar un yacimiento que no cuente un fósil aislado?',
+  tree: '¿Qué relaciones de parentesco cuentan con más apoyo?',
+  phylo: '¿En qué puntos del árbol hay desacuerdo y con qué argumentos?',
+  biogeo: '¿Qué linajes persistieron en una región cuando ya habían desaparecido de otras?',
+  contexto: '¿Qué estaba ocurriendo en el ambiente cuando apareció cada especie?',
+  clima: '¿Coinciden los cambios del clima con los cambios en el registro fósil? ¿Basta esa coincidencia?',
+  coexistencias: '¿Cuántas especies pudieron convivir en un mismo momento?',
+  revisiones: '¿Por qué cambian los nombres y las clasificaciones?',
+  genomica: '¿Qué muestra el ADN antiguo que los huesos no pueden mostrar?',
+  paleoproteomica: '¿Qué pueden decir las proteínas cuando ya no queda ADN?',
+  primatologia: '¿Qué puede enseñar, y qué no, un chimpancé actual sobre nuestros antepasados?',
+  datacion: '¿Qué método sirve para fechar este hallazgo y cuál no?',
+  debates: '¿Qué pruebas tiene cada parte y qué dato cambiaría su opinión?',
+  holotipos: '¿En qué ejemplar se basa cada nombre de especie?',
+  aula: '¿Qué actividad encaja mejor con su objetivo de aprendizaje?',
+  recursos: '¿Qué quiere que elabore su alumnado?',
+  itinerarios: '¿Qué pregunta quiere responder con su recorrido?',
+  dispersal: '¿Hubo una sola salida de África o varias?',
+  constructor: '¿Qué rasgos justifican unir dos especies en la misma rama?',
+  estratigrafia: '¿Qué capa es más antigua y cómo se sabe?',
+  tafonomia: '¿Qué falta en el registro y por qué se perdió?',
+  introgresion: '¿Con quién se mezcló Homo sapiens y cómo se sabe?',
+  paleoecologia: '¿En qué ambientes vivió cada especie?',
 };
 
 const VIEW_CONTEXT_NEXT = {
@@ -9240,8 +9275,9 @@ function ensureViewHero(viewId) {
       </div>
       <div class="view-hero-side">
         <div class="view-hero-card">
-          <strong>Pregunta guía</strong>
-          <p>${escapeHtmlText(heroMeta.question || meta.goal)}</p>
+          <strong>${VIEW_PREGUNTAS[viewId] ? 'Pregunta guía' : 'Para orientarse'}</strong>
+          ${VIEW_PREGUNTAS[viewId] ? `<p>${escapeHtmlText(VIEW_PREGUNTAS[viewId])}</p>` : ''}
+          <p class="view-hero-orienta">${escapeHtmlText(heroMeta.question || meta.goal)}</p>
         </div>
         <div class="view-hero-card">
           <strong>Cómo leer esta vista</strong>

@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## Fase C y auditoría de diseño · 25/12/2026
+
+Decisión de la titular: «Pasamos luego a C. Y auditamos en busca de mejoras de diseño y funcionalidad». Detalle en `docs/validacion/resultados/2026-12-25_auditoria-diseno-fase-c.md`.
+- **Recorrido:** un solo índice con los cinco bloques, su pregunta y su duración; `atlas.html` redirige. Recuerda los bloques visitados, solo en el navegador.
+- **Atlas:** se abre con una cabecera breve y los bloques, sin portada propia. Preguntas guía reales en 30 vistas.
+- **Teléfono:** tablas y explicaciones largas plegadas; nombres de los bloques en lugar de números; tarjetas de «Debates» completas.
+- **Estilo:** el recorrido y la introducción toman los tonos, la letra y los botones de la portada.
+- ***Sahelanthropus*:** el reborde óseo se describe con su fuente (Brunet et al., 2004; Guy et al., 2005).
+
 ## Portada con fósil · 25/12/2026
 
 Decisión de la titular: «Vamos con B […] que sea elegante y didáctica al tiempo» y, tras ver la maqueta, «adelante».

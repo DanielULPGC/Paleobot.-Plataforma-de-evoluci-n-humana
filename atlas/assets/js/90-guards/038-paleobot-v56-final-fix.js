@@ -246,7 +246,9 @@
       'display:flex;align-items:center;gap:12px;white-space:nowrap;',
       'animation:fadeIn 0.3s ease-out;'
     ].join('');
-    const viewName = lastView.charAt(0).toUpperCase() + lastView.slice(1).replace(/-/g,' ');
+    // 25-12-2026: el nombre visible de la vista (el mismo del índice), no su identificador interno («Tree», «Map»).
+    const enIndice = document.querySelector('#pb-landing-index-grid [data-hub-view="' + lastView + '"]');
+    const viewName = (enIndice && (enIndice.firstElementChild || enIndice).textContent.trim()) || lastView.charAt(0).toUpperCase() + lastView.slice(1).replace(/-/g,' ');
     banner.innerHTML = `
       <span>Última sesión: vista <strong>${escapeHtmlText(viewName)}</strong></span>
       <button type="button" data-session-restore data-last-view="${escapeHtmlText(lastView)}"
