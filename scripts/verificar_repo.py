@@ -250,7 +250,8 @@ def verify(include_syntax=True):
     check('Copias de imágenes íntegras, registradas y con licencia',copias.returncode==0,copias.stdout.strip().splitlines()[-1] if copias.stdout.strip() else copias.stderr.strip()[:200])
     gen_img=subprocess.run([node,str(ROOT/'scripts/generar_imagenes_dea.cjs'),'--check'],capture_output=True,text=True,timeout=30) if node else None
     check('Imágenes y créditos de la entrada DEA sincronizados con el manifiesto',bool(gen_img) and gen_img.returncode==0,(gen_img.stdout or gen_img.stderr).strip() if gen_img else 'sin Node')
-    check('Portada enlaza la entrada DEA sin perder enlaces',all(h in portada for h in ('href="../../dea/"','href="parentesco.html"','href="territorio.html"','href="ficha.html"','href="atlas.html"','href="index.html"')))
+    # 25-12-2026 (petición de la titular): el primer icono del menú vuelve a la portada vigente; antes abría index.html, el mismo destino que «Entrar» (atlas.html redirige allí).
+    check('Portada enlaza la entrada DEA sin perder enlaces',all(h in portada for h in ('href="../../dea/"','href="parentesco.html"','href="territorio.html"','href="ficha.html"','href="atlas.html"','href="portada-estrato.html"')))
     ligera_html=(ROOT/'ligera/index.html').read_text(encoding='utf-8')
     check('Referencia no localizada marcada y conservada','10.1002/ajpa.24122</a> <em>(Aviso: el DOI citado pertenece a otro artículo' in ligera_html)
     # PB-GH-09: los DOI que fallan se marcan con el registro comprobado; la tabla, la consulta ligera y el atlas dicen lo mismo.
@@ -352,7 +353,7 @@ def verify(include_syntax=True):
     sin_credito=[f[:60] for f in figuras if '<img' in f and not ('Ficha de la imagen' in f and re.search(r'creativecommons\.org/|[Dd]ominio público',f))]
     check('Consulta ligera con imágenes locales registradas, sin Wikimedia como origen y con crédito y licencia',len(srcs_lig)==len(good)==47 and not malas and not sin_credito and 'upload.wikimedia.org' not in ' '.join(srcs_lig),', '.join(malas[:3]+sin_credito[:2]))
     acceso_dea=re.search(r'<a class="dock-item"[^>]*href="\.\./\.\./dea/"[^>]*aria-label="Diploma de Estudios Africanos">.*?<span>DEA</span>',portada,re.S)
-    check('Portada conserva el acceso «DEA» con su rótulo visible en pantallas estrechas',bool(acceso_dea) and '.dock-item span:not(.glyph){ display:block; }' in portada and 'data-rotulo="Recorrido"' in portada)
+    check('Portada conserva el acceso «DEA» con su rótulo visible en pantallas estrechas',bool(acceso_dea) and '.dock-item span:not(.glyph){ display:block; }' in portada and 'data-rotulo="Inicio"' in portada)
     # «No se elimina nada»: datos y archivos generados intactos respecto a 693055f y textos de las seis sesiones presentes.
     pb10=load('provenance/PB_GH_10_CORRECCIONES.json') if (ROOT/'provenance/PB_GH_10_CORRECCIONES.json').is_file() else {}
     protegido=pb10.get('contenido_protegido',{})
@@ -413,6 +414,7 @@ def verify(include_syntax=True):
     ocultan=sorted({(ctx+' | ' if ctx else '')+sel for ctx,sel,cuerpo in reglas_css(dea_css) if re.search(r'(?<![-\w])(?:display\s*:\s*none|visibility\s*:\s*hidden)',cuerpo)})
     OCULTACIONES_DEA={
       '.boton-ajustes',
+      '@media (max-width: 23rem) | .a-portada-largo','@media print | .a-portada',  # 25-12-2026: enlace a la portada
       '.boton-secciones, .panel-secciones',
       '.detalle:empty',
       '.eje-tiempo span.sin-sitio',

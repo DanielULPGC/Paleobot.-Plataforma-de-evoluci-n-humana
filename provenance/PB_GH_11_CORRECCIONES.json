@@ -4823,6 +4823,58 @@
       "evidence": "docs/validacion/resultados/2026-12-25_mapa-africa.md",
       "impact": "Solo pantallas táctiles",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "fd28f1518eed0f64630a14611e29c56a11c5ec10a0d3e2f74bd070985f0136d3",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzn/atlas/index.html.snapshot",
+      "corrected_sha256": "6059531a17aa5b6c763e148013c830c05c1e162cc46c5fbb585d0bf70f322b75",
+      "change": "Enlace «Inicio» a la portada de PaleoBot",
+      "reason": "Desde el atlas y el curso no se podía volver a la portada",
+      "evidence": "docs/validacion/resultados/2026-12-25_volver-inicio.md",
+      "impact": "Barras y cabeceras de navegación; sin cambios de contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "e379b9662acba51c3146cbff23b63f3cc06d0246cad97386313bd9a5e51b4627",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzn/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "166b73c0c316a87916555abe34275485fb17152c6a94134084ab625c16c5a5fd",
+      "change": "Enlace «Inicio» a la portada de PaleoBot",
+      "reason": "Desde el atlas y el curso no se podía volver a la portada",
+      "evidence": "docs/validacion/resultados/2026-12-25_volver-inicio.md",
+      "impact": "Barras y cabeceras de navegación; sin cambios de contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "0ef07b0656e207f922c3dc8c96a670332b8096211bb26f6d74e36c7430a0f494",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzn/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "0c93051ce52985a94249ecfc5c2ad87a783b5fa6f4c64578296f2f25c3603574",
+      "change": "Enlace «Inicio» a la portada de PaleoBot",
+      "reason": "Desde el atlas y el curso no se podía volver a la portada",
+      "evidence": "docs/validacion/resultados/2026-12-25_volver-inicio.md",
+      "impact": "Barras y cabeceras de navegación; sin cambios de contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/portada-sylva.html",
+      "import_sha256": "42c5ae43684b847c0ab59fae8acc29348358f067b821c32db89068ee86031ead",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/portada-sylva.html.snapshot",
+      "previous_sha256": "fa568e344e7fa8b3c37110a6e83839d8e131045ca861e94a33a86a3eaa44c5ca",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzn/atlas/recorrido/portada-sylva.html.snapshot",
+      "corrected_sha256": "e886c546a2f59098370f4576d0fb231c8f9ae645458fef33abed8cdc20ffbf2d",
+      "change": "Enlace «Inicio» a la portada de PaleoBot",
+      "reason": "Desde el atlas y el curso no se podía volver a la portada",
+      "evidence": "docs/validacion/resultados/2026-12-25_volver-inicio.md",
+      "impact": "Barras y cabeceras de navegación; sin cambios de contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

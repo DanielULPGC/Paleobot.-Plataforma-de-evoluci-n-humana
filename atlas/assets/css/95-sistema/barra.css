@@ -72,6 +72,35 @@
   pointer-events: none;
 }
 
+/* 1.1 bis · «Inicio»: regreso a la portada. Salvo en pantallas muy anchas, ocupa el lugar de la insignia. */
+:root:root body #pbV50Blocks .pb-barra-inicio {
+  box-sizing: border-box;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-1);
+  min-height: var(--control);
+  min-width: var(--control);
+  padding: 0 var(--e-3) 0 var(--e-2);
+  border: var(--linea) solid var(--pizarra-borde-control);
+  border-radius: var(--r-pildora);
+  color: var(--sobre-pizarra);
+  font-family: var(--f-titulo);
+  font-size: var(--t-s);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+}
+:root:root body #pbV50Blocks .pb-barra-inicio svg { width: 1.25em; height: 1.25em; flex: none; }
+:root:root body #pbV50Blocks .pb-barra-inicio:hover { border-color: var(--sobre-pizarra-2); background: var(--pizarra-3); }
+@media (max-width: 89.99rem) {
+  :root:root body #pbV50Blocks .pb-barra-franja > #pb-v55-badge { display: none !important; }
+}
+@media (max-width: 22rem), (min-width: 48rem) and (max-width: 56rem) {
+  :root:root body #pbV50Blocks .pb-barra-inicio { padding: 0; justify-content: center; }
+  :root:root body #pbV50Blocks .pb-barra-inicio > span { display: none; }
+}
+
 /* 1.2 · Botón «Vistas» con la ubicación actual */
 :root:root body #pbV50Blocks .pb-barra-vistas {
   box-sizing: border-box;

@@ -73,3 +73,13 @@
 .africa-region-marker circle.africa-toque { fill: transparent; stroke: none !important; } /* zona de pulsación */
 #view-africa .africa-panel-card { scroll-margin-top: 8rem; }
 #view-africa .africa-panel-head h3:focus { outline: none; }
+
+/* Regreso a la portada desde la primera pantalla del atlas (25-12-2026). */
+:root:root:root body #pb-hub .pb-landing-inicio {
+  display: inline-flex; align-items: center; gap: .35rem; width: max-content; min-height: 2.75rem; margin: 0 0 1rem; padding: 0 .9rem 0 .7rem;
+  border: 1px solid #d5dbd2; border-radius: 999px; color: #f2f3ef; font-family: var(--f-titulo); font-size: 1rem; font-weight: 600; text-decoration: none;
+}
+:root:root:root body #pb-hub .pb-landing-inicio svg { width: 1.25em; height: 1.25em; flex: none; }
+:root:root:root body #pb-hub .pb-landing-inicio:hover { background: #3d4d3c; }
+:root:root:root body #pb-hub .pb-landing-inicio:focus-visible { outline: 3px solid #f2f3ef; outline-offset: 2px; }
+@media print { :root:root:root body #pb-hub .pb-landing-inicio { display: none; } }

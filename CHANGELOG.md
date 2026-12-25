@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## Botón «Inicio» · 25/12/2026
+
+Petición de la titular: «Antes habría que añadir un botón de volver a inicio».
+- Enlace «Inicio» a la portada en las 31 vistas del atlas, su primera pantalla, los bloques del recorrido, el curso del DEA y la portada 3D anterior. Detalle en `docs/validacion/resultados/2026-12-25_volver-inicio.md`.
+
 ## Mapa de África con costa real · 25/12/2026
 
 - La vista «África» dibuja el contorno de Natural Earth, con la misma escala en los dos ejes, el ecuador en su sitio y el nombre de cada región. Se completa el Cuerno de África también en el mapa del curso.
