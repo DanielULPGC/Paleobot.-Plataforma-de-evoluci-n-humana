@@ -4972,7 +4972,7 @@ const AFRICA_REGIONS = [
     tag: 'hominoideos tempranos',
     color: '#6b7f2a',
     center: [-0.7, 34.6],
-    range: '23-8 Ma',
+    range: '22,5-6 Ma',
     taxa: ['proconsul', 'morotopithecus', 'nakalipithecus', 'chororapithecus', 'orrorin'],
     sites: ['Koru / Rusinga', 'Moroto II', 'Nakali', 'Formación Chorora', 'Tugen Hills'],
     sourceKeys: ['Kenya', 'Late Miocene', 'great ape', 'Nakali', 'Orrorin'],
@@ -4989,7 +4989,7 @@ const AFRICA_REGIONS = [
     tag: 'África fuera del Rift',
     color: '#c07800',
     center: [16.2, 17.6],
-    range: '7.2-3.5 Ma',
+    range: '7,2-3,5 Ma',
     taxa: ['sahel', 'bahrelghazali'],
     sites: ['Toros-Menalla', 'Koro Toro'],
     sourceKeys: ['Chad', 'Djurab', 'Upper Miocene'],
@@ -5006,7 +5006,7 @@ const AFRICA_REGIONS = [
     tag: 'secuencia larga',
     color: '#0e7f65',
     center: [10.7, 40.4],
-    range: '5.8 Ma-160 ka',
+    range: '5,8 Ma-160 ka',
     taxa: ['kadabba', 'ramidus', 'deyiremeda', 'afarensis', 'garhi', 'bodoensis', 'omo_i', 'idaltu'],
     sites: ['Middle Awash', 'Aramis', 'Hadar / Dikika', 'Woranso-Mille', 'Bouri', 'Bodo D\'ar', 'Omo Kibish', 'Herto'],
     sourceKeys: ['Afar', 'Middle Awash', 'Hadar', 'Dikika', 'Omo', 'Herto'],
@@ -5023,7 +5023,7 @@ const AFRICA_REGIONS = [
     tag: 'primer Homo',
     color: '#1a4fa0',
     center: [3.5, 36.1],
-    range: '4.2-1.3 Ma',
+    range: '4,2-1,3 Ma',
     taxa: ['anamensis', 'kenyanthropus', 'aethiopicus', 'rudolfensis', 'ergaster'],
     sites: ['Kanapoi', 'Allia Bay', 'Lomekwi', 'Koobi Fora', 'Nariokotome'],
     sourceKeys: ['Turkana', 'Kanapoi', 'Allia Bay', 'Kenya'],
@@ -5040,7 +5040,7 @@ const AFRICA_REGIONS = [
     tag: 'huellas e industria',
     color: '#aa1f1f',
     center: [-2.9, 35.3],
-    range: '3.7-1.2 Ma',
+    range: '3,7-1,2 Ma',
     taxa: ['afarensis', 'boisei', 'habilis'],
     sites: ['Laetoli', 'Olduvai Gorge', 'Peninj'],
     sourceKeys: ['Olduvai', 'Zinjanthropus', 'Tanzania'],
@@ -5057,7 +5057,7 @@ const AFRICA_REGIONS = [
     tag: 'registro kárstico',
     color: '#8a5a00',
     center: [-25.9, 27.8],
-    range: '3.7 Ma-236 ka',
+    range: '3,7 Ma-236 ka',
     taxa: ['africanus', 'prometheus', 'sediba', 'robustus', 'naledi'],
     sites: ['Sterkfontein', 'Drimolen', 'Malapa', 'Kromdraai', 'Swartkrans', 'Rising Star'],
     sourceKeys: ['South Africa', 'Sudáfrica', 'Dinaledi', 'Rising Star', 'Drimolen', 'Sterkfontein', 'sediba', 'Australopithecus africanus', 'Homo naledi'],
@@ -5502,13 +5502,22 @@ function getAfricaTaxa() {
   return DB.filter(sp => mappedAfricaIds.has(sp.id) && matchesActiveFilters(sp));
 }
 
+/* 25-12-2026 · Mapa con contorno real (Natural Earth, 95-sistema/africa-contorno.js) y la misma escala en los dos ejes:
+   10 unidades por grado, con origen en 20° O y 38° N. */
 function africaProject(lat, lng) {
-  const minLng = -20, maxLng = 52, minLat = -36, maxLat = 38;
-  return {
-    x: 30 + ((lng - minLng) / (maxLng - minLng)) * 720,
-    y: 28 + ((maxLat - lat) / (maxLat - minLat)) * 548
-  };
+  return { x: (lng + 20) * 10, y: (38 - lat) * 10 };
 }
+/* Nombre corto y sitio del número: desplazado del punto real (dx, dy) donde las regiones están muy juntas. */
+const AFRICA_ROTULOS = {
+  great_lakes_miocene: { n: 'Grandes Lagos', dx: -96, dy: 6, izq: true },
+  djurab_chad: { n: 'Chad', dx: 0, dy: 0 },
+  afar_awash: { n: 'Afar-Omo', dx: 66, dy: -52 },
+  turkana_rift: { n: 'Turkana', dx: 132, dy: 4 },
+  tanzania_olduvai: { n: 'Olduvai', dx: 112, dy: 36 },
+  south_cradle: { n: 'Sudáfrica', dx: 0, dy: 0 },
+  central_southern_middle: { n: 'África austral', dx: 0, dy: 0, izq: true },
+  maghreb_irhoud: { n: 'Magreb', dx: 0, dy: 0 }
+};
 
 function selectAfricaRegion(regionId) {
   africaActiveRegionId = regionId;
@@ -5516,15 +5525,18 @@ function selectAfricaRegion(regionId) {
 }
 
 function renderAfricaMap(regions, activeId) {
+  const contorno = window.PB_AFRICA_CONTORNO || { africa: '', contexto: '' };
   const markers = regions.map(region => {
     const pt = africaProject(region.center[0], region.center[1]);
     const count = region.taxa.filter(id => DB_INDEX[id] && matchesActiveFilters(DB_INDEX[id])).length;
     const active = region.id === activeId ? 'active' : '';
-    return `<g class="africa-region-marker ${active}" tabindex="0" role="button" aria-label="${escapeHtmlAttr(region.label)}" data-africa-region="${region.id}">
-      <circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="${active ? 16 : 12}" fill="${region.color}"></circle>
-      <circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="${active ? 29 : 22}" fill="${region.color}" opacity="0.16"></circle>
-      <text x="${(pt.x + 18).toFixed(1)}" y="${(pt.y - 8).toFixed(1)}">${count}</text>
-      <text x="${(pt.x + 18).toFixed(1)}" y="${(pt.y + 8).toFixed(1)}">${escapeHtmlAttr(region.tag)}</text>
+    const rot = AFRICA_ROTULOS[region.id] || { n: region.label, dx: 0, dy: 0 };
+    const bx = pt.x + rot.dx, by = pt.y + rot.dy;
+    return `<g class="africa-region-marker ${active}" tabindex="0" role="button" aria-pressed="${region.id === activeId}" aria-label="${escapeHtmlAttr(`${region.label}: ${count} ${count === 1 ? 'taxón visible' : 'taxones visibles'}`)}" data-africa-region="${region.id}">
+      ${rot.dx || rot.dy ? `<path class="africa-guia" d="M${pt.x.toFixed(0)} ${pt.y.toFixed(0)}L${bx.toFixed(0)} ${by.toFixed(0)}"></path><circle class="africa-punto" cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="8" fill="${region.color}"></circle>` : ''}
+      <circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${active ? 24 : 20}" fill="${region.color}"></circle>
+      <text class="africa-rotulo" x="${(bx + (rot.izq ? -30 : 30)).toFixed(0)}" y="${(by + 11).toFixed(0)}" text-anchor="${rot.izq ? 'end' : 'start'}">${escapeHtmlAttr(rot.n)}</text>
+      <g class="africa-cuenta"><text x="${bx.toFixed(1)}" y="${(by + 9).toFixed(1)}" text-anchor="middle">${count}</text></g>
     </g>`;
   }).join('');
 
@@ -5537,32 +5549,24 @@ function renderAfricaMap(regions, activeId) {
   return `<div class="africa-map-card">
     <div class="africa-map-head">
       <div>
-        <h3>Mapa regional interpretativo</h3>
-        <p>Marcadores por foco fosilífero. El número indica taxones visibles con el filtro actual.</p>
+        <h3>Regiones con fósiles en África</h3>
+        <p>Elija una región para ver sus yacimientos. El número indica los taxones visibles con el filtro actual.</p>
       </div>
     </div>
     <div class="africa-map-wrap">
-      <svg class="africa-map-svg" viewBox="0 0 800 620" role="group" aria-label="Mapa esquemático de África con regiones paleoantropológicas">
-        <defs>
-          <linearGradient id="africaTerrain" x1="0" x2="1" y1="0" y2="1">
-            <stop offset="0%" stop-color="#f7e7c8"></stop>
-            <stop offset="48%" stop-color="#d8b56f"></stop>
-            <stop offset="100%" stop-color="#8f7041"></stop>
-          </linearGradient>
-          <pattern id="africaRelief" width="18" height="18" patternUnits="userSpaceOnUse">
-            <path d="M0 14 C5 8 11 20 18 7" fill="none" stroke="rgba(94,70,38,0.18)" stroke-width="1"></path>
-          </pattern>
-        </defs>
-        <rect x="0" y="0" width="800" height="620" fill="#edf4f2"></rect>
-        <path d="M382 42 C474 44 556 92 604 171 C662 267 675 354 621 447 C573 530 485 586 398 575 C334 567 312 506 280 460 C250 416 190 388 181 325 C170 249 225 203 259 151 C292 101 304 55 382 42 Z" fill="url(#africaTerrain)" stroke="#7c5b32" stroke-width="2"></path>
-        <path d="M382 42 C474 44 556 92 604 171 C662 267 675 354 621 447 C573 530 485 586 398 575 C334 567 312 506 280 460 C250 416 190 388 181 325 C170 249 225 203 259 151 C292 101 304 55 382 42 Z" fill="url(#africaRelief)" opacity="0.7"></path>
-        <path d="M158 286 L662 286" stroke="rgba(26,43,58,0.20)" stroke-dasharray="6 8"></path>
-        <text x="670" y="291" fill="#546373" font-size="12" font-weight="800">Ecuador</text>
-        <path d="M548 168 C536 214 552 248 531 292 C505 347 514 401 482 459" fill="none" stroke="#643d20" stroke-width="7" opacity="0.28"></path>
-        <path d="M548 168 C536 214 552 248 531 292 C505 347 514 401 482 459" fill="none" stroke="#643d20" stroke-width="2" stroke-dasharray="8 7"></path>
-        <text x="566" y="223" fill="#643d20" font-size="13" font-weight="900">Rift</text>
-        <path d="M270 101 C336 92 405 106 471 137" fill="none" stroke="#caa35c" stroke-width="16" opacity="0.18"></path>
-        <text x="256" y="88" fill="#8a5a00" font-size="13" font-weight="900">Sahara: pulsos húmedos/secos</text>
+      <svg class="africa-map-svg" viewBox="0 0 880 750" role="group" aria-label="Mapa de África con ocho regiones paleoantropológicas">
+        <defs><clipPath id="africaTierra"><path transform="scale(10)" d="${contorno.africa}"></path></clipPath></defs>
+        <rect class="africa-mar" width="880" height="750"></rect>
+        <path class="africa-vecinas" transform="scale(10)" d="${contorno.contexto}"></path>
+        <path class="africa-costa" transform="scale(10)" d="${contorno.africa}"></path>
+        <path class="africa-tierra" transform="scale(10)" d="${contorno.africa}"></path>
+        <rect class="africa-sahara" x="0" y="80" width="880" height="130" clip-path="url(#africaTierra)"></rect>
+        <path class="africa-ecuador" d="M0 380H880"></path>
+        <text class="africa-nota" x="14" y="370">Ecuador</text>
+        <text class="africa-nota" x="250" y="150">Sahara</text>
+        <path class="africa-rift" d="M620 262L598 290L580 312L566 342L560 385L557 410L562 445M510 363L497 384L491 400L494 430L500 463L522 484L545 505L550 530"></path>
+        <text class="africa-nota" x="482" y="500" text-anchor="end">Rift</text>
+        <g class="africa-escala"><path d="M30 700V712H120V700"></path><text class="africa-nota" x="30" y="690">1000 km</text></g>
         ${markers}
       </svg>
     </div>
@@ -5784,7 +5788,7 @@ function renderAfricaRegionDetail(region, visibleAfricaTaxa) {
         <p>${escapeHtmlAttr(region.tag)} · ${escapeHtmlAttr(region.range)}</p>
         ${renderAfricaConsensusBadge(region.consensus)}
       </div>
-      <span style="background:${region.color}">${visibleRegionTaxa.length || regionTaxa.length}</span>
+      <span class="africa-total" style="background:${region.color}">${visibleRegionTaxa.length || regionTaxa.length} ${(visibleRegionTaxa.length || regionTaxa.length) === 1 ? 'taxón' : 'taxones'}</span>
     </div>
     <div class="africa-detail-grid">
       <div class="africa-detail-box full">

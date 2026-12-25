@@ -4758,6 +4758,32 @@
       "evidence": "docs/validacion/resultados/2026-12-25_auditoria-diseno-fase-c.md",
       "impact": "Solo cambia ese texto",
       "return": "Restaurar el snapshot o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "c15a3bad5f6d6820d16872fa756e1b7a76fdcf36cd033e1b4843fd5fa57da7f8",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzm/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "745f710fd5e8b10465e571b486523a9ac2947c2ad52bf36b31fb8d6e89b0160a",
+      "change": "Mapa regional de África con contorno real",
+      "reason": "La silueta era irreconocible; escala y ecuador incorrectos",
+      "evidence": "docs/validacion/resultados/2026-12-25_mapa-africa.md",
+      "impact": "Vista África: mapa, rótulos e intervalo de los Grandes Lagos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "e590d0ffa4d0b4f7769ce03955bf104c7e3dcedaeb7be1d5c36b4bd42c81da53",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzm/atlas/index.html.snapshot",
+      "corrected_sha256": "7ce675fa1ecbb8ab25ea30212a2ce54e410ee9b599b17da0e90c10f9810b1aa6",
+      "change": "Mapa regional de África con contorno real",
+      "reason": "La silueta era irreconocible; escala y ecuador incorrectos",
+      "evidence": "docs/validacion/resultados/2026-12-25_mapa-africa.md",
+      "impact": "Vista África: mapa, rótulos e intervalo de los Grandes Lagos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
