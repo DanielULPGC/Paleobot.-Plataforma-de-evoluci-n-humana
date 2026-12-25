@@ -472,7 +472,7 @@
         "martinonTorres2023",
         "madupe2026"
       ],
-      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón.",
+      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón: puede que todos fueran mujeres o que los varones carecieran del marcador.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -543,7 +543,7 @@
         "richter2017",
         "hublin2026"
       ],
-      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano. Los fósiles de la cantera Thomas (Casablanca), de unos 773 ka, se sitúan cerca de la separación entre su linaje y el de neandertales y denisovanos.",
+      "notasIncertidumbre": "Nuestra especie. Los fósiles más antiguos conocidos, los de Jebel Irhoud (Marruecos), se sitúan hacia 315 ka, lo que apunta a un origen panafricano. Los fósiles de la cantera Thomas (Casablanca), de unos 773 ka, son muy anteriores a nuestra especie y se sitúan cerca de la separación entre su linaje y el de neandertales y denisovanos.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

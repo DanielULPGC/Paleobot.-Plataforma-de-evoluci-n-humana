@@ -844,9 +844,9 @@ CORRECCIONES_2026_12_25 = {'sahel': {'debate': [('¿Hominino basal o ancestro de
            'anatomia_postcraneal': [('Fémur sugiere bipedismo.',
                                      'Un fémur sin sus extremos articulares y dos cúbitos. El fémur se parece en su '
                                      'forma general al de los chimpancés, pero conserva rasgos que Williams et al. '
-                                     '(2026) interpretan como adaptaciones a la bipedia; otros autores no lo '
-                                     'aceptan. Los cúbitos indican una notable actividad arborícola (Daver et al., '
-                                     '2022).')]},
+                                     '(2026) interpretan como adaptaciones a la bipedia; Cazenave et al. (2025) ya '
+                                     'habían rechazado que el fémur demostrara una bipedia habitual. Los cúbitos '
+                                     'indican una notable actividad arborícola (Daver et al., 2022).')]},
  'deyiremeda': {'paleoecologia': [('corredor del Rift etíope.',
                                    'corredor del Rift etíope. Los isótopos del esmalte de ocho dientes de Burtele '
                                    'indican una dieta dominada por recursos C3 (Haile-Selassie et al., 2025).')]},
@@ -858,26 +858,32 @@ CORRECCIONES_2026_12_25 = {'sahel': {'debate': [('¿Hominino basal o ancestro de
  'erectus': {'debate': [('plantea solapamiento con H. sapiens.',
                          'plantea solapamiento con H. sapiens. También se discute la edad de sus primeros fósiles '
                          'etíopes: la mandíbula de Garba IV (Melka Kunture) se fechó en unos 2 Ma (Mussi et al., '
-                         '2023), pero Suwa et al. (2025) la sitúan en torno a 1,6 Ma. El cráneo DAN5 de Gona '
-                         '(Etiopía, 1,6-1,5 Ma), con solo 598 cc, combina rasgos de los primeros Homo y de H. '
-                         'erectus (Baab et al., 2025).')]},
+                         '2023), pero Suwa et al. (2025) la sitúan en torno a 1,6 Ma. El cráneo DAN5 de Gona (Etiopía, '
+                         '1,6-1,5 Ma), con solo 598 cc, combina rasgos de los primeros Homo y de H. erectus (Baab et '
+                         'al., 2025).')]},
  'naledi': {'debate': [('Otros autores han pedido cautela',
-                        'Martinón-Torres et al. (2024) sostienen que no hay pruebas científicas de enterramiento ni '
-                        'de arte rupestre. Otros autores han pedido cautela'),
+                        'Martinón-Torres et al. (2024) sostienen que no hay pruebas científicas de enterramiento ni de '
+                        'arte rupestre. Otros autores han pedido cautela'),
                        ('enterramiento, grabados e intencionalidad simbólica.',
                         'enterramiento, grabados e intencionalidad simbólica. En 2026, el análisis de las proteínas '
                         'del esmalte de al menos 20 individuos no identificó con seguridad ningún varón (Madupe et '
-                        'al., 2026).')]},
- 'sapiens': {'debate': [('',
-                         'Los fósiles de la cantera Thomas (Casablanca, ~773 ka) se sitúan cerca de la separación '
-                         'entre el linaje africano y el de neandertales y denisovanos (Hublin et al., 2026). El '
-                         'cuello de botella propuesto entre 930 y 813 ka (Hu et al., 2023) no es un hecho '
-                         'establecido: Deng et al. (2025) y Cousins y Durvasula (2025) lo cuestionan, y sus autores '
-                         'lo defienden (Zhou et al., 2026).')]}}
+                        'al., 2026). Puede deberse a que todos fueran mujeres o a que los varones carecieran del '
+                        'marcador; no está resuelto.')]},
+ 'sapiens': {'debate': [('hipótesis activa pendiente de validación.',
+                         'en 2025, sin embargo, las proteínas del cráneo lo vincularon a los denisovanos (Fu et al., '
+                         '2025).'),
+                        ('',
+                         'Los fósiles de la cantera Thomas (Casablanca, ~773 ka) son muy anteriores a nuestra especie '
+                         'y se sitúan cerca de la separación entre el linaje africano y el de neandertales y '
+                         'denisovanos (Hublin et al., 2026). El cuello de botella propuesto entre 930 y 813 ka (Hu et '
+                         'al., 2023) no es un hecho establecido: Deng et al. (2025) y Cousins y Durvasula (2025) lo '
+                         'cuestionan, y parte de sus autores lo defiende (Zhou et al., 2026).')]}}
 
-# 25-12-2026 · Referencias sin DOI que no aparecen en Crossref ni en Europe PMC con los datos citados: no se muestran (criterio
-# de la titular, 11-12-2026: lo que no tiene verificación se elimina). catalog.json se conserva intacto.
-REFERENCIAS_RETIRADAS = {"Maboko Island and the evolution of Proconsulidae", "European hominoids"}
+# 25-12-2026 · Referencias del catálogo que no se muestran. Ward et al. (1999) no aparece en Crossref ni en Europe PMC con los
+# datos citados (criterio de la titular, 11-12-2026: lo que no tiene verificación se elimina). Begun figuraba con año y
+# publicación erróneos y se sustituye por la cita correcta en REFERENCIAS_ANADIDAS_2026_12_25. catalog.json no se modifica.
+REFERENCIAS_RETIRADAS = {("Maboko Island and the evolution of Proconsulidae", 1999), ("European hominoids", 2001)}
+TITULOS_CORREGIDOS = {"10.1038/nature00880": "Geology and palaeontology of the Upper Miocene Toros-Menalla hominid locality, Chad"}
 
 REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Macchiarelli et al.',
             'y': 2020,
@@ -907,8 +913,8 @@ REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Macchiarelli et al.',
               'd': '10.1126/science.add9115'},
              {'a': 'Suwa et al.',
               'y': 2025,
-              't': 'A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: '
-                   'Implications for Acheulean and Homo erectus chronology',
+              't': 'A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: Implications '
+                   'for Acheulean and Homo erectus chronology',
               'j': 'J Hum Evol',
               'd': '10.1016/j.jhevol.2025.103748'},
              {'a': 'Baab et al.',
@@ -952,7 +958,17 @@ REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Macchiarelli et al.',
               't': 'Severe bottleneck of ancient Homo populations: insights from computational modeling and relevant '
                    'fossil evidence',
               'j': 'Mol Biol Evol',
-              'd': '10.1093/molbev/msag157'}]}
+              'd': '10.1093/molbev/msag157'},
+             {'a': 'Fu et al.',
+              'y': 2025,
+              't': 'The proteome of the late Middle Pleistocene Harbin individual',
+              'j': 'Science',
+              'd': '10.1126/science.adu9677'}],
+ 'dryopithecus': [{'a': 'Begun',
+                   'y': 2002,
+                   't': 'European hominoids',
+                   'j': 'En W. C. Hartwig (ed.), The Primate Fossil Record, Cambridge University Press, pp. 339-368',
+                   'd': ''}]}
 
 
 CORRECCIONES_TECNICAS = {
@@ -1166,14 +1182,14 @@ def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
 
 def bibliography(species: dict) -> str:
     refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), [])
-    refs = [r for r in refs if not (isinstance(r, dict) and r.get("t") in REFERENCIAS_RETIRADAS)]
+    refs = [r for r in refs if not (isinstance(r, dict) and (r.get("t"), r.get("y")) in REFERENCIAS_RETIRADAS)]
     if not refs:
         return "<p>No hay referencias detalladas en esta ficha del catálogo.</p>"
     lines = []
     for ref in refs:
         if not isinstance(ref, dict):
             continue
-        desc = ". ".join(filter(None, [str(ref.get("a") or ""), str(ref.get("y") or ""), str(ref.get("t") or ""), str(ref.get("j") or "")]))
+        desc = ". ".join(filter(None, [str(ref.get("a") or ""), str(ref.get("y") or ""), TITULOS_CORREGIDOS.get(str(ref.get("d") or ""), str(ref.get("t") or "")), str(ref.get("j") or "")]))
         doi = str(ref.get("d") or "").strip()
         link = (
             f' <a href="https://doi.org/{e(doi)}" target="_blank" rel="noopener noreferrer">DOI: {e(doi)}</a>'

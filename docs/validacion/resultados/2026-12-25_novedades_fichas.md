@@ -22,14 +22,19 @@ El catálogo original de la consulta ligera (`src/entrada_ligera/catalog.json`) 
 
 Se cotejaron con Crossref los 232 DOI de las fichas y listas del atlas y las 19 referencias sin DOI.
 
-- **Retiradas por no localizarse en Crossref ni en Europe PMC:** Acuña et al. (2023), Slon et al. (2024), Chen et al. (2024), Haile-Selassie et al. (2023), Lovejoy y McCollum (2021) y Stringer (2022), de la sección «Debates»; Ward et al. (1999) y Begun (2001), de las fichas de *Proconsul* y *Dryopithecus*. Begun (2001) puede ser un capítulo de libro mal citado; no se ha podido comprobar.
+- **Retiradas por no localizarse en Crossref ni en Europe PMC:** Acuña et al. (2023), Slon et al. (2024), Chen et al. (2024), Haile-Selassie et al. (2023), Lovejoy y McCollum (2021) y Stringer (2022), de la sección «Debates», y Ward et al. (1999), de la ficha de *Proconsul*. No localizarlas no demuestra que no existan.
+- **Begun, «European hominoids» (*Dryopithecus*):** figuraba con año y publicación erróneos. Es un capítulo de *The Primate Fossil Record* (2002, pp. 339-368) y se cita como tal.
 - **Sustitutas comprobadas en «Debates»:** Delson y Stringer (2022), 10.1002/evan.21950; Tsutaya et al. (2025), 10.1126/science.ads3888; Fu et al. (2025), 10.1126/science.adu9677; Cazenave et al. (2025), 10.1016/j.jhevol.2024.103557; Williams et al. (2026), 10.1126/sciadv.adv0130; Drummond-Clarke et al. (2022), 10.1126/sciadv.add9752.
 - **DOI inexistentes corregidos en el atlas:** Kivell y Schmitt (2009), 10.1073/pnas.0901280106; Rendu et al. (2014), 10.1073/pnas.1316780110; Richmond y Jungers (2008), 10.1126/science.1154197. La consulta ligera mantiene el DOI original con su aviso.
 - **Títulos corregidos:** Alemseged et al. (2026) y Vignaud et al. (2002).
-- **Debate sobre los denisovanos:** se actualiza con la identificación del cráneo de Harbin, que la ficha ya recogía.
+- **Debate sobre los denisovanos:** se actualiza con la identificación del cráneo de Harbin, que la ficha ya recogía. Se corrigen también las incertidumbres y el panel paleogenómico de *H. longi*, que aún negaban los datos biomoleculares publicados en 2025.
 
 ## Límites
 
 - Los DOI se comprobaron en Crossref el 25-12-2026.
 - De Williams, Haile-Selassie, Baab, Madupe, Hublin y Sehasseh se consultaron pasajes del texto completo. De los demás, el resumen; de Cazenave (2025) y Martinón-Torres (2024), solo el registro y el título, porque no tienen resumen.
 - No cambia ninguna fecha, identificador ni imagen.
+
+## Verificación independiente
+
+El Datador revisó los cambios ([informe](2026-12-25_verificacion_novedades-fichas.md)). Detectó que Begun (2002) sí existe y que varios textos sobre Harbin estaban desfasados; ambos puntos se corrigieron, junto con las seis mejoras de redacción que propuso. Esas correcciones posteriores se cotejaron con las fuentes, pero no pasaron por una segunda verificación independiente.

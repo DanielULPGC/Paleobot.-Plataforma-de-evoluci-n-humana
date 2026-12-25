@@ -9,7 +9,7 @@ Decisión de la titular: «corregimos y mejoramos». Detalle y fuentes en `docs/
 - ***H. erectus*:** edad discutida de Garba IV y cráneo DAN5.
 - ***H. naledi*:** réplica sobre el enterramiento y proteínas del esmalte.
 - ***H. sapiens*:** cantera Thomas, cuello de botella discutido, cronología de Bizmoune y Blombos, y DOI de Apidima corregido.
-- **Referencias:** se cotejan 232 DOI y 19 citas sin DOI; se retiran ocho que no se localizan, se corrigen tres DOI y dos títulos, y la sección «Debates» pasa a citar trabajos comprobados.
+- **Referencias:** se cotejan 232 DOI y 19 citas sin DOI; se retiran siete que no se localizan, se corrige una cita de capítulo, tres DOI y dos títulos, y la sección «Debates» pasa a citar trabajos comprobados.
 - Sin cambios de fechas, identificadores ni imágenes. `catalog.json` se conserva intacto. Estados previos en `docs/historial/PB_GH_11zzzk/`.
 
 ## Autoría del recurso · 06/12/2026
