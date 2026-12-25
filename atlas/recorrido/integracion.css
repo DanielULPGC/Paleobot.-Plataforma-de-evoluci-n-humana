@@ -416,3 +416,4 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-plegable[open] > summary { margin-bottom: var(--e-3); }
 .tabla-sec .pb-plegable > summary { padding: .5rem 1rem; border: 1px solid var(--borde-control); border-radius: 12px; }
 @media print { .pb-plegable > summary::before { display: none; } }
+@media (max-width: 22.4rem) { .pb-pasos { padding-inline: .5rem; } .pb-paso-enlace { font-size: .875rem; padding-inline: .15rem; } }

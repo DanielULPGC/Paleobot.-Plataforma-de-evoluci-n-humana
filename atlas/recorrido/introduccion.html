@@ -997,7 +997,7 @@ html{height:auto}
     try {
       if (document.referrer) {
         const p = new URL(document.referrer, location.href).pathname;
-        previo = p.endsWith('atlas.html') || p.endsWith('index.html');
+        previo = p.endsWith('atlas.html') || p.endsWith('index.html') || p.endsWith('portada-estrato.html');
       }
     } catch (_) {}
     if (previo && history.length > 1) { history.back(); }

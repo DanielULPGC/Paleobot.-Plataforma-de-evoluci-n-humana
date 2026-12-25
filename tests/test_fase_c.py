@@ -19,7 +19,7 @@ class FaseC(unittest.TestCase):
         guia = leer("atlas/recorrido/guia.js")
         for pregunta in re.findall(r'<p class="parada-pregunta">(¿[^<]+)</p>', INDICE):
             self.assertIn(pregunta, guia)
-        for tiempo in re.findall(r'<p class="parada-tiempo">([\d-]+ minutos)', INDICE):
+        for tiempo in re.findall(r'<p class="parada-tiempo">[^<]*?([\d-]+ minutos)', INDICE):
             self.assertIn(f"tiempo: '{tiempo}'", guia)
 
     def test_la_direccion_antigua_redirige_y_nadie_la_enlaza(self):
@@ -29,6 +29,12 @@ class FaseC(unittest.TestCase):
                 continue
             self.assertNotIn('href="atlas.html', p.read_text(encoding="utf-8"), p.name)
         self.assertNotIn("atlas.html", INTEG)
+
+    def test_el_indice_no_entra_en_bucle_y_no_promete_lo_retirado(self):
+        # Hallazgos del Datador (25-12-2026): «Volver» del índice va siempre a la portada, sin history.back().
+        self.assertIn("if(volver&&page==='index.html'){", INTEG)
+        self.assertIn('href="portada-estrato.html" id="volver"', INDICE)
+        self.assertNotIn("situación de aprendizaje", INDICE)
 
     def test_sin_notas_internas_de_desarrollo_a_la_vista(self):
         for p in REC.glob("*.html"):

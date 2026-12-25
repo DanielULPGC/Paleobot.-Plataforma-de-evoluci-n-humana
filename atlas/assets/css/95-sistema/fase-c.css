@@ -33,7 +33,7 @@
 :root:root:root body #pb-hub #pb-hub-tools-grid button { background: #f6f1e6 !important; color: #1b241c !important; border-color: #d8d0bd !important; min-height: 56px; }
 :root:root:root body #pb-hub #pb-hub-tools-grid button * { color: #1b241c !important; }
 :root:root:root body #pb-hub #pb-hub-tools-grid button:hover { background: #ebe3d1 !important; }
-:root:root:root body .pt-hint { color: #4f5b4d !important; }
+:root:root:root body .pt-hint.pt-hint { color: rgba(255, 255, 255, .85) !important; } /* rótulo sobre fondo oscuro */
 /* Auditoría de las 31 vistas (25-12-2026) */
 :root:root:root body .view-hero.pb-cv .pb-cv-pregunta p.view-hero-orienta { display: block !important; font-style: normal !important; font-size: var(--t-s) !important; color: var(--tinta-2) !important; margin-top: .4rem !important; }
 :root:root:root body #main-content .debate-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)) !important; } /* en el teléfono, la tarjeta se cortaba por la derecha */
@@ -42,3 +42,6 @@
 :root:root:root body .pb-dap-prereq-icon { color: #344233 !important; }
 :root:root:root body #sessionRestoreBanner, :root:root:root body #sessionRestoreBanner :is(span, strong), :root:root:root body #pb-hub #sessionRestoreBanner strong { color: #ffffff !important; }
 :root:root:root body #sessionRestoreBanner { background: #263026 !important; }
+:root:root:root body #main-content .pb-pregunta-suelta { margin: 0 0 .75rem !important; font-style: italic; }
+:root:root:root body #main-content .pb-pregunta-suelta strong { color: var(--ocre) !important; font-style: normal; }
+:root:root:root body #pb-hub .pb-landing-index-link { min-height: 44px !important; }

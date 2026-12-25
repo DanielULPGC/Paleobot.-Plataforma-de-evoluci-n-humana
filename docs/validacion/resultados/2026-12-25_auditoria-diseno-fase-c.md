@@ -15,7 +15,7 @@ Decisión de la titular: «Pasamos luego a C. Y auditamos en busca de mejoras de
 | El panel de un bloque del atlas tenía el título casi negro sobre azul oscuro | Panel claro |
 | Las tarjetas de «Debates» se cortaban por la derecha en el teléfono | Se ajustan al ancho |
 | En «Paleoecología», los nombres de especie no se leían (contraste 1,8:1) | Texto claro |
-| «Pregunta guía» encabezaba frases que no eran preguntas | 30 preguntas nuevas; la frase anterior queda como orientación |
+| «Pregunta guía» encabezaba frases que no eran preguntas | 31 preguntas nuevas, una por vista; la frase anterior queda como orientación |
 | El aviso de la última sesión decía «Tree» o «Map» | Usa el nombre visible de la vista |
 | Textos internos a la vista («v34», «bloque de datos del script») | Retirados |
 | Colores, letra y botones distintos de los de la portada | Estilo común en el recorrido y la introducción |
@@ -31,6 +31,21 @@ El índice recuerda los bloques visitados y propone por dónde seguir. El dato s
 3. El atlas descarga unos 5 MB en más de 200 archivos.
 4. «Diagnóstico» aparece en la barra del atlas, aunque es una herramienta de mantenimiento.
 5. Los textos usan términos poco claros para principiantes («corpus», «taxón», «epistémica»).
+
+## Verificación independiente
+
+El Datador (modelo de IA; solo el diff, las fuentes y pruebas propias en Chromium) dio la primera versión por **no apta**, con dos hallazgos bloqueantes. Todos los hallazgos se atendieron:
+
+| Gravedad | Hallazgo | Resolución |
+|---|---|---|
+| Bloqueante | «Volver» entraba en bucle entre un bloque y el índice | El índice lleva siempre a la portada; probado en cuatro recorridos |
+| Bloqueante | El índice anunciaba una situación de aprendizaje retirada el 26-11-2026 | Texto corregido |
+| Mejora | El atlas anunciaba 52 entradas y contiene 50 taxones | Corregido |
+| Mejora | Dos vistas sin pregunta y cinco preguntas que no encajaban con lo que muestra la vista | Añadidas y reescritas |
+| Mejora | Tiempos incompletos en Cronología; una ficha suelta contaba como bloque visitado | Corregido |
+| Menor | Objetivos y temas perdidos, artículos, textos sin JavaScript, saltos internos, tira a 320 px, tamaño táctil, impresión de fuentes y otras siete preguntas | Corregido |
+
+Confirmó el reborde óseo de *Sahelanthropus* con ambas fuentes, 17 preguntas sin cambios, los enlaces locales y la accesibilidad básica del recorrido. Las correcciones posteriores se probaron en el navegador, pero no pasaron por una segunda verificación independiente.
 
 ## Límites
 

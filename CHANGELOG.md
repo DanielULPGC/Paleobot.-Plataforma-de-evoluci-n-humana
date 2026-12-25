@@ -4,7 +4,7 @@
 
 Decisión de la titular: «Pasamos luego a C. Y auditamos en busca de mejoras de diseño y funcionalidad». Detalle en `docs/validacion/resultados/2026-12-25_auditoria-diseno-fase-c.md`.
 - **Recorrido:** un solo índice con los cinco bloques, su pregunta y su duración; `atlas.html` redirige. Recuerda los bloques visitados, solo en el navegador.
-- **Atlas:** se abre con una cabecera breve y los bloques, sin portada propia. Preguntas guía reales en 30 vistas.
+- **Atlas:** se abre con una cabecera breve y los bloques, sin portada propia. Una pregunta guía real en cada una de las 31 vistas.
 - **Teléfono:** tablas y explicaciones largas plegadas; nombres de los bloques en lugar de números; tarjetas de «Debates» completas.
 - **Estilo:** el recorrido y la introducción toman los tonos, la letra y los botones de la portada.
 - ***Sahelanthropus*:** el reborde óseo se describe con su fuente (Brunet et al., 2004; Guy et al., 2005).
