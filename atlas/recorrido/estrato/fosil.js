@@ -16,7 +16,7 @@
       var b = document.createElement('button');
       b.type = 'button'; b.id = 'pestana-' + (i + 1); b.textContent = li.querySelector('h2').textContent;
       b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', li.id);
-      li.setAttribute('role', 'tabpanel'); li.setAttribute('aria-labelledby', b.id);
+      li.setAttribute('role', 'tabpanel'); li.tabIndex = 0; li.setAttribute('aria-labelledby', b.id);
       b.addEventListener('click', function () { ver(i); });
       barra.appendChild(b);
       return b;

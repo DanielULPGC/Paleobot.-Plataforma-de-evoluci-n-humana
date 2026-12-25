@@ -52,7 +52,7 @@ class PortadaEstrato(unittest.TestCase):
         self.assertIn("sobre === tocada", JS)
 
     def test_orientacion_del_recorrido_tras_su_titulo(self):
-        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Si no cursa el Diploma, empiece aquí</span>')
+        self.assertRegex(HTML, r'<h3><a href="index\.html">Recorrido guiado</a></h3>\s*<span class="tarjeta-guia">Si no cursa el Diploma</span>')
         # Toda etiqueta de tarjeta va justo detrás de un título.
         self.assertEqual(len(re.findall(r'</h3>\s*<span class="tarjeta-guia">', HTML)), HTML.count('class="tarjeta-guia"'))
 

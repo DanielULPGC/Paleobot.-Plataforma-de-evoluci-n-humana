@@ -96,4 +96,11 @@
 @media (min-width: 44rem) { .fosil .piezas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 @media (prefers-reduced-motion: reduce) { .lectura-trazos g { transition: none; } }
-@media print { .apertura, .tiempo { background: #fff; color: #000; } .selector { display: none; } .lectura.activa .claves > li { grid-area: auto; visibility: visible; } }
+.fosil .pausa[hidden] { display: none; }
+@media print {
+  .fosil .apertura, .fosil .caminos, .fosil .tiempo { background: #fff; }
+  .fosil * { color: #000 !important; text-shadow: none !important; }
+  .fosil .selector, .fosil .tiempo-corona, .fosil .leyenda, .fosil .lectura-trazos { display: none; }
+  .fosil .lectura.activa .claves > li { grid-area: auto; visibility: visible; margin-bottom: .75rem; }
+  .fosil .lectura.activa .claves h2 { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+}
