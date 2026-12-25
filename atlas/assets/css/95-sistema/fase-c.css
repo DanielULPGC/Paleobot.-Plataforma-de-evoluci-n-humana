@@ -45,3 +45,31 @@
 :root:root:root body #main-content .pb-pregunta-suelta { margin: 0 0 .75rem !important; font-style: italic; }
 :root:root:root body #main-content .pb-pregunta-suelta strong { color: var(--ocre) !important; font-style: normal; }
 :root:root:root body #pb-hub .pb-landing-index-link { min-height: 44px !important; }
+/* Mapa regional de África con contorno real (25-12-2026) */
+.africa-map-svg .africa-mar { fill: #dfe8e6; }
+.africa-map-svg .africa-vecinas { fill: #eceae0; stroke: #c9c6b8; stroke-width: .08; }
+.africa-map-svg .africa-costa { fill: none; stroke: #8a7650; stroke-width: .5; stroke-linejoin: round; } /* solo asoma por fuera: la costa */
+.africa-map-svg .africa-tierra { fill: #f3e6c8; stroke: #f3e6c8; stroke-width: .2; stroke-linejoin: round; } /* tapa las fronteras actuales */
+.africa-map-svg .africa-sahara { fill: #d9a441; opacity: .3; }
+.africa-map-svg .africa-ecuador { fill: none; stroke: #5b6b66; stroke-width: 1.5; stroke-dasharray: 6 8; }
+.africa-map-svg .africa-rift { fill: none; stroke: #7a3f1c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 10; }
+.africa-map-svg .africa-escala path { fill: none; stroke: #3b4a45; stroke-width: 2.5; }
+:root:root:root body .africa-map-svg .africa-nota.africa-nota.africa-nota { display: block; font-family: var(--f-cuerpo, Lexend, sans-serif) !important; font-size: 22px !important; font-weight: 400 !important; font-style: italic; fill: #4a4636 !important; }
+/* el punto marca el lugar; el número se aparta si hay otra región muy cerca */
+.africa-region-marker .africa-guia { fill: none; stroke: #1b241c; stroke-width: 2; }
+:root:root:root body .africa-region-marker .africa-rotulo { font-family: var(--f-titulo, Lexend, sans-serif) !important; font-size: 28px !important; font-weight: 500 !important; fill: #1b241c !important; stroke: #fffdf6; stroke-width: 6px; paint-order: stroke; }
+:root:root:root body .africa-region-marker .africa-cuenta text { font-family: var(--f-titulo, Lexend, sans-serif) !important; font-size: 25px !important; font-weight: 600 !important; fill: #ffffff !important; stroke: none !important; }
+.africa-region-marker.active .africa-rotulo { text-decoration: underline; text-underline-offset: 5px; }
+.africa-region-marker:focus-visible { outline: none; }
+.africa-region-marker:focus-visible circle { stroke: #1b241c; stroke-width: 6; }
+@media (max-width: 47.99rem) {
+  :root:root:root body #view-africa .africa-map-wrap { padding: 0 !important; }
+  :root:root:root body .africa-region-marker .africa-rotulo { font-size: 36px !important; }
+  :root:root:root body .africa-region-marker .africa-cuenta text { font-size: 38px !important; }
+  :root:root:root body .africa-map-svg .africa-nota.africa-nota.africa-nota { font-size: 34px !important; }
+  .africa-region-marker circle:not(.africa-punto, .africa-toque) { r: 28px; }
+}
+:root:root:root body #view-africa .africa-panel-head .africa-total { display: inline-block; margin-top: .5rem; padding: .25rem .8rem; border-radius: 999px; color: #ffffff !important; font-size: .9375rem !important; font-weight: 600; }
+.africa-region-marker circle.africa-toque { fill: transparent; stroke: none !important; } /* zona de pulsación */
+#view-africa .africa-panel-card { scroll-margin-top: 8rem; }
+#view-africa .africa-panel-head h3:focus { outline: none; }

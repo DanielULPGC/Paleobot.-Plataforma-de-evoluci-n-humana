@@ -1253,8 +1253,12 @@ function runFloatingPanelControl(trigger) {
   return false;
 }
 
+/* 25-12-2026 · Con el dedo, los controles actúan al soltar (clic) y no al apoyar (pointerdown): si el desplazamiento
+   empezaba sobre una especie, la página no se movía y se abría la ficha. Con ratón y lápiz no cambia nada. */
+function esInicioDeToque(e) { return e.type === 'pointerdown' && e.pointerType === 'touch'; }
 let _globalActionPointerAt = 0;
 function handleGlobalActionControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-action]');
   if (!trigger) return;
   // El menu flotante tiene un unico propietario final. Si el nucleo abre
@@ -1275,6 +1279,7 @@ window.addEventListener('click', handleGlobalActionControls, true);
 
 let _speciesOpenPointerAt = 0;
 function handleSpeciesOpenControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-open-species]');
   if (!trigger) return;
   e.preventDefault();
@@ -1297,6 +1302,7 @@ window.addEventListener('click', handleSpeciesOpenControls, true);
 
 let _detailPanelPointerAt = 0;
 function handleDetailPanelControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-panel-nav],[data-panel-close],[data-tab],[data-detail-action]');
   if (!trigger) return;
   e.preventDefault();
@@ -1317,6 +1323,7 @@ window.addEventListener('click', handleDetailPanelControls, true);
 
 let _datingPointerAt = 0;
 function handleDatingControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-dating-method]');
   if (!trigger) return;
   e.preventDefault();
@@ -1331,6 +1338,7 @@ window.addEventListener('click', handleDatingControls, true);
 
 let _dispersalPointerAt = 0;
 function handleDispersalControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-dispersal-play],[data-dispersal-route],[data-v34-dispersal-speed]');
   if (!trigger) return;
   e.preventDefault();
@@ -1353,6 +1361,7 @@ function isFinalFloatingControl(trigger) {
   ));
 }
 function handleCanonicalPointerControl(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.(INTERACTIVE_BUTTON_CONTRACTS.join(','));
   if (!trigger) return;
   if (isFinalFloatingControl(trigger)) return;
@@ -1385,6 +1394,7 @@ window.addEventListener('click', function(e) {
 
 let _advancedFiltersPointerAt = 0;
 function handleAdvancedFiltersToggle(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-pb-v50-filter-toggle]');
   if (!trigger) return;
   e.preventDefault();
@@ -1402,6 +1412,7 @@ window.addEventListener('click', handleAdvancedFiltersToggle, true);
 
 let _globalFilterPointerAt = 0;
 function handleGlobalFilterControls(e) {
+  if (esInicioDeToque(e)) return;
   const trigger = e.target.closest?.('[data-clade-filter],[data-time-preset]');
   if (!trigger) return;
   e.preventDefault();
@@ -4970,11 +4981,11 @@ const AFRICA_REGIONS = [
     id: 'great_lakes_miocene',
     label: 'Grandes Lagos y Mioceno oriental',
     tag: 'hominoideos tempranos',
-    color: '#6b7f2a',
+    color: '#667a27',
     center: [-0.7, 34.6],
-    range: '23-8 Ma',
-    taxa: ['proconsul', 'morotopithecus', 'nakalipithecus', 'chororapithecus', 'orrorin'],
-    sites: ['Koru / Rusinga', 'Moroto II', 'Nakali', 'Formación Chorora', 'Tugen Hills'],
+    range: '≈22,5-6 Ma',
+    taxa: ['proconsul', 'morotopithecus', 'nakalipithecus', 'orrorin'],
+    sites: ['Koru / Rusinga', 'Moroto II', 'Nakali', 'Tugen Hills'],
     sourceKeys: ['Kenya', 'Late Miocene', 'great ape', 'Nakali', 'Orrorin'],
     methods: ['K-Ar', '40Ar/39Ar', 'bioestratigrafía', 'magnetoestratigrafía'],
     summary: 'Región clave para el origen de los hominoideos africanos, la ortogradía y los primeros indicios de locomoción bípeda en el Mioceno final.',
@@ -4987,9 +4998,9 @@ const AFRICA_REGIONS = [
     id: 'djurab_chad',
     label: 'Djurab y Chad central',
     tag: 'África fuera del Rift',
-    color: '#c07800',
+    color: '#a36200',
     center: [16.2, 17.6],
-    range: '7.2-3.5 Ma',
+    range: '7,2-3,6 Ma',
     taxa: ['sahel', 'bahrelghazali'],
     sites: ['Toros-Menalla', 'Koro Toro'],
     sourceKeys: ['Chad', 'Djurab', 'Upper Miocene'],
@@ -5002,14 +5013,14 @@ const AFRICA_REGIONS = [
   },
   {
     id: 'afar_awash',
-    label: 'Afar, Middle Awash y bajo Omo',
+    label: 'Afar y Middle Awash',
     tag: 'secuencia larga',
     color: '#0e7f65',
     center: [10.7, 40.4],
-    range: '5.8 Ma-160 ka',
-    taxa: ['kadabba', 'ramidus', 'deyiremeda', 'afarensis', 'garhi', 'bodoensis', 'omo_i', 'idaltu'],
-    sites: ['Middle Awash', 'Aramis', 'Hadar / Dikika', 'Woranso-Mille', 'Bouri', 'Bodo D\'ar', 'Omo Kibish', 'Herto'],
-    sourceKeys: ['Afar', 'Middle Awash', 'Hadar', 'Dikika', 'Omo', 'Herto'],
+    range: '≈8 Ma-160 ka',
+    taxa: ['chororapithecus', 'kadabba', 'ramidus', 'deyiremeda', 'afarensis', 'garhi', 'bodoensis', 'idaltu'],
+    sites: ['Formación Chorora', 'Middle Awash', 'Aramis', 'Hadar / Dikika', 'Woranso-Mille', 'Bouri', 'Bodo D\'ar', 'Herto'],
+    sourceKeys: ['Afar', 'Middle Awash', 'Hadar', 'Dikika', 'Herto'],
     methods: ['40Ar/39Ar', 'tefrocronología', 'bioestratigrafía', 'estratigrafía volcánica'],
     summary: 'Uno de los archivos más continuos de la evolución humana: bipedismo temprano, diversidad pliocena y sapiens arcaicos.',
     environment: 'Rift activo, ríos, lagos someros, paleosuelos y cenizas volcánicas que permiten correlaciones finas.',
@@ -5019,14 +5030,14 @@ const AFRICA_REGIONS = [
   },
   {
     id: 'turkana_rift',
-    label: 'Turkana y Rift oriental keniano',
-    tag: 'primer Homo',
+    label: 'Turkana, bajo Omo y Rift keniano',
+    tag: 'diversidad de Homo',
     color: '#1a4fa0',
     center: [3.5, 36.1],
-    range: '4.2-1.3 Ma',
-    taxa: ['anamensis', 'kenyanthropus', 'aethiopicus', 'rudolfensis', 'ergaster'],
-    sites: ['Kanapoi', 'Allia Bay', 'Lomekwi', 'Koobi Fora', 'Nariokotome'],
-    sourceKeys: ['Turkana', 'Kanapoi', 'Allia Bay', 'Kenya'],
+    range: '4,2 Ma-233 ka',
+    taxa: ['anamensis', 'kenyanthropus', 'aethiopicus', 'rudolfensis', 'ergaster', 'omo_i'],
+    sites: ['Kanapoi', 'Allia Bay', 'Lomekwi', 'Koobi Fora', 'Nariokotome', 'Omo Kibish'],
+    sourceKeys: ['Turkana', 'Kanapoi', 'Allia Bay', 'Omo', 'Kenya'],
     methods: ['K-Ar', '40Ar/39Ar', 'magnetoestratigrafía', 'tefrocronología'],
     summary: 'Zona central para bipedismo obligado, primeros conjuntos líticos, diversidad temprana de Homo y cuerpos de proporciones modernas.',
     environment: 'Cuencas lacustres y fluviales del paleolago Turkana, con alternancia de ambientes ribereños y espacios más abiertos.',
@@ -5040,7 +5051,7 @@ const AFRICA_REGIONS = [
     tag: 'huellas e industria',
     color: '#aa1f1f',
     center: [-2.9, 35.3],
-    range: '3.7-1.2 Ma',
+    range: '3,7-1,2 Ma',
     taxa: ['afarensis', 'boisei', 'habilis'],
     sites: ['Laetoli', 'Olduvai Gorge', 'Peninj'],
     sourceKeys: ['Olduvai', 'Zinjanthropus', 'Tanzania'],
@@ -5057,11 +5068,11 @@ const AFRICA_REGIONS = [
     tag: 'registro kárstico',
     color: '#8a5a00',
     center: [-25.9, 27.8],
-    range: '3.7 Ma-236 ka',
+    range: '3,7 Ma-236 ka',
     taxa: ['africanus', 'prometheus', 'sediba', 'robustus', 'naledi'],
     sites: ['Sterkfontein', 'Drimolen', 'Malapa', 'Kromdraai', 'Swartkrans', 'Rising Star'],
     sourceKeys: ['South Africa', 'Sudáfrica', 'Dinaledi', 'Rising Star', 'Drimolen', 'Sterkfontein', 'sediba', 'Australopithecus africanus', 'Homo naledi'],
-    methods: ['U-Pb', 'cosmogenic burial dating', 'ESR', 'OSL', 'tafonomía de cuevas'],
+    methods: ['U-Pb', 'enterramiento con nucleidos cosmogénicos', 'ESR', 'OSL', 'tafonomía de cuevas'],
     summary: 'Registro de cuevas excepcional para anatomía postcraneal, tafonomía, australopitecos sudafricanos, robustos y Homo naledi.',
     environment: 'Paisajes kársticos con entradas de cueva, brechas cementadas, acumulaciones por carnívoros y rellenos complejos.',
     mapNote: 'Aquí la geología manda: fechar cuevas requiere entender rellenos, colapsos y procesos de acumulación.',
@@ -5070,12 +5081,12 @@ const AFRICA_REGIONS = [
   },
   {
     id: 'central_southern_middle',
-    label: 'África central y austral del Pleistoceno medio',
+    label: 'África central y austral',
     tag: 'transición sapiens',
     color: '#4a5a6e',
     center: [-18.0, 25.0],
-    range: '700-180 ka',
-    taxa: ['rhodesiensis', 'bodoensis', 'helmei', 'sapiens'],
+    range: '476-70 ka',
+    taxa: ['rhodesiensis', 'helmei', 'sapiens'],
     sites: ['Kabwe / Broken Hill', 'Florisbad', 'Kalambo Falls', 'Klasies River Mouth', 'Blombos'],
     sourceKeys: ['Kabwe', 'Broken Hill', 'Florisbad', 'Kalambo', 'Blombos', 'Zambia', 'human origins in Africa'],
     methods: ['U-Series', 'ESR', 'OSL', '14C en tramos recientes'],
@@ -5502,33 +5513,61 @@ function getAfricaTaxa() {
   return DB.filter(sp => mappedAfricaIds.has(sp.id) && matchesActiveFilters(sp));
 }
 
+/* 25-12-2026 · Mapa con contorno real (Natural Earth, 95-sistema/africa-contorno.js) y la misma escala en los dos ejes:
+   10 unidades por grado, con origen en 20° O y 38° N. */
 function africaProject(lat, lng) {
-  const minLng = -20, maxLng = 52, minLat = -36, maxLat = 38;
-  return {
-    x: 30 + ((lng - minLng) / (maxLng - minLng)) * 720,
-    y: 28 + ((maxLat - lat) / (maxLat - minLat)) * 548
-  };
+  return { x: (lng + 20) * 10, y: (38 - lat) * 10 };
 }
+/* Nombre corto y sitio del número: desplazado del punto real (dx, dy) donde las regiones están muy juntas. */
+const AFRICA_ROTULOS = {
+  great_lakes_miocene: { n: 'Grandes Lagos', dx: -96, dy: 6, izq: true },
+  djurab_chad: { n: 'Chad', dx: 0, dy: 0 },
+  afar_awash: { n: 'Afar', dx: 66, dy: -52 },
+  turkana_rift: { n: 'Turkana', dx: 122, dy: 4 },
+  tanzania_olduvai: { n: 'Olduvai', dx: 112, dy: 36 },
+  south_cradle: { n: 'Sudáfrica', dx: 0, dy: 0 },
+  central_southern_middle: { n: 'África austral', dx: 0, dy: 0, izq: true },
+  maghreb_irhoud: { n: 'Magreb', dx: 0, dy: 0 }
+};
 
 function selectAfricaRegion(regionId) {
+  const previo = document.activeElement;
+  const enLista = Boolean(previo?.closest?.('.africa-region-list'));
+  const enMapa = Boolean(previo?.closest?.('.africa-map-svg'));
   africaActiveRegionId = regionId;
   renderAfricaView();
+  // 25-12-2026 · Al redibujar se perdía el foco y, en el teléfono, el detalle quedaba lejos: parecía que no ocurría nada.
+  // Tras un respiro: 95-sistema/mapa.js recoloca el panel al redibujarse y eso también quitaría el foco.
+  setTimeout(function () {
+    const titulo = document.querySelector('#africaDashboard .africa-panel-head h3');
+    if (window.matchMedia('(max-width: 61.99rem)').matches && titulo) {
+      titulo.tabIndex = -1;
+      titulo.focus({ preventScroll: true });
+      titulo.closest('.africa-panel-card').scrollIntoView({ block: 'start' });
+    } else if (enLista || enMapa) {
+      document.querySelector(`${enLista ? '.africa-region-card' : '.africa-region-marker'}[data-africa-region="${CSS.escape(regionId)}"]`)?.focus({ preventScroll: true });
+    }
+  }, 0);
 }
 
 function renderAfricaMap(regions, activeId) {
+  const contorno = window.PB_AFRICA_CONTORNO || { africa: '', contexto: '' };
   const markers = regions.map(region => {
     const pt = africaProject(region.center[0], region.center[1]);
     const count = region.taxa.filter(id => DB_INDEX[id] && matchesActiveFilters(DB_INDEX[id])).length;
     const active = region.id === activeId ? 'active' : '';
-    return `<g class="africa-region-marker ${active}" tabindex="0" role="button" aria-label="${escapeHtmlAttr(region.label)}" data-africa-region="${region.id}">
-      <circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="${active ? 16 : 12}" fill="${region.color}"></circle>
-      <circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="${active ? 29 : 22}" fill="${region.color}" opacity="0.16"></circle>
-      <text x="${(pt.x + 18).toFixed(1)}" y="${(pt.y - 8).toFixed(1)}">${count}</text>
-      <text x="${(pt.x + 18).toFixed(1)}" y="${(pt.y + 8).toFixed(1)}">${escapeHtmlAttr(region.tag)}</text>
+    const rot = AFRICA_ROTULOS[region.id] || { n: region.label, dx: 0, dy: 0 };
+    const bx = pt.x + rot.dx, by = pt.y + rot.dy;
+    return `<g class="africa-region-marker ${active}" tabindex="0" role="button" aria-pressed="${region.id === activeId}" aria-label="${escapeHtmlAttr(`${rot.n}. ${region.label}: ${count} ${count === 1 ? 'taxón visible' : 'taxones visibles'}`)}" data-africa-region="${region.id}">
+      ${rot.dx || rot.dy ? `<path class="africa-guia" d="M${pt.x.toFixed(0)} ${pt.y.toFixed(0)}L${bx.toFixed(0)} ${by.toFixed(0)}"></path><circle class="africa-punto" cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="8" fill="${region.color}"></circle>` : ''}
+      <circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${active ? 24 : 20}" fill="${region.color}"></circle>
+      <text class="africa-rotulo" x="${(bx + (rot.izq ? -36 : 36)).toFixed(0)}" y="${(by + 11).toFixed(0)}" text-anchor="${rot.izq ? 'end' : 'start'}">${escapeHtmlAttr(rot.n)}</text>
+      <circle class="africa-toque" cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="38"></circle>
+      <g class="africa-cuenta"><text x="${bx.toFixed(1)}" y="${by.toFixed(1)}" dy=".36em" text-anchor="middle">${count}</text></g>
     </g>`;
   }).join('');
 
-  const legend = regions.map(region => `<button type="button" class="africa-region-card ${region.id === activeId ? 'active' : ''}" style="--region-color:${region.color}" data-africa-region="${region.id}">
+  const legend = regions.map(region => `<button type="button" class="africa-region-card ${region.id === activeId ? 'active' : ''}" style="--region-color:${region.color}" aria-pressed="${region.id === activeId}" data-africa-region="${region.id}">
     <div class="africa-region-title"><strong>${escapeHtmlAttr(region.label)}</strong><span>${escapeHtmlAttr(region.range)}</span></div>
     <p>${escapeHtmlAttr(region.summary)}</p>
     <small>${escapeHtmlAttr(region.sites.slice(0, 3).join(' · '))}</small>
@@ -5537,32 +5576,24 @@ function renderAfricaMap(regions, activeId) {
   return `<div class="africa-map-card">
     <div class="africa-map-head">
       <div>
-        <h3>Mapa regional interpretativo</h3>
-        <p>Marcadores por foco fosilífero. El número indica taxones visibles con el filtro actual.</p>
+        <h3>Regiones con fósiles en África</h3>
+        <p>Elija una región para ver sus yacimientos. El número indica los taxones visibles con el filtro actual.</p>
       </div>
     </div>
     <div class="africa-map-wrap">
-      <svg class="africa-map-svg" viewBox="0 0 800 620" role="group" aria-label="Mapa esquemático de África con regiones paleoantropológicas">
-        <defs>
-          <linearGradient id="africaTerrain" x1="0" x2="1" y1="0" y2="1">
-            <stop offset="0%" stop-color="#f7e7c8"></stop>
-            <stop offset="48%" stop-color="#d8b56f"></stop>
-            <stop offset="100%" stop-color="#8f7041"></stop>
-          </linearGradient>
-          <pattern id="africaRelief" width="18" height="18" patternUnits="userSpaceOnUse">
-            <path d="M0 14 C5 8 11 20 18 7" fill="none" stroke="rgba(94,70,38,0.18)" stroke-width="1"></path>
-          </pattern>
-        </defs>
-        <rect x="0" y="0" width="800" height="620" fill="#edf4f2"></rect>
-        <path d="M382 42 C474 44 556 92 604 171 C662 267 675 354 621 447 C573 530 485 586 398 575 C334 567 312 506 280 460 C250 416 190 388 181 325 C170 249 225 203 259 151 C292 101 304 55 382 42 Z" fill="url(#africaTerrain)" stroke="#7c5b32" stroke-width="2"></path>
-        <path d="M382 42 C474 44 556 92 604 171 C662 267 675 354 621 447 C573 530 485 586 398 575 C334 567 312 506 280 460 C250 416 190 388 181 325 C170 249 225 203 259 151 C292 101 304 55 382 42 Z" fill="url(#africaRelief)" opacity="0.7"></path>
-        <path d="M158 286 L662 286" stroke="rgba(26,43,58,0.20)" stroke-dasharray="6 8"></path>
-        <text x="670" y="291" fill="#546373" font-size="12" font-weight="800">Ecuador</text>
-        <path d="M548 168 C536 214 552 248 531 292 C505 347 514 401 482 459" fill="none" stroke="#643d20" stroke-width="7" opacity="0.28"></path>
-        <path d="M548 168 C536 214 552 248 531 292 C505 347 514 401 482 459" fill="none" stroke="#643d20" stroke-width="2" stroke-dasharray="8 7"></path>
-        <text x="566" y="223" fill="#643d20" font-size="13" font-weight="900">Rift</text>
-        <path d="M270 101 C336 92 405 106 471 137" fill="none" stroke="#caa35c" stroke-width="16" opacity="0.18"></path>
-        <text x="256" y="88" fill="#8a5a00" font-size="13" font-weight="900">Sahara: pulsos húmedos/secos</text>
+      <svg class="africa-map-svg" viewBox="0 0 880 750" role="group" aria-label="Mapa de África con ocho regiones paleoantropológicas">
+        <defs><clipPath id="africaTierra"><path transform="scale(10)" d="${contorno.africa}"></path></clipPath></defs>
+        <rect class="africa-mar" width="880" height="750"></rect>
+        <path class="africa-vecinas" transform="scale(10)" d="${contorno.contexto}"></path>
+        <path class="africa-costa" transform="scale(10)" d="${contorno.africa}"></path>
+        <path class="africa-tierra" transform="scale(10)" d="${contorno.africa}"></path>
+        <rect class="africa-sahara" x="0" y="80" width="880" height="130" clip-path="url(#africaTierra)"></rect>
+        <path class="africa-ecuador" d="M0 380H880"></path>
+        <text class="africa-nota" x="14" y="370">Ecuador</text>
+        <text class="africa-nota" x="250" y="150">Sahara</text>
+        <path class="africa-rift" d="M620 262L598 290L580 312L566 342L560 385L557 410L562 445M510 363L497 384L491 400L494 430L500 463L522 484L545 505L550 530"></path>
+        <text class="africa-nota" x="482" y="500" text-anchor="end">Rift</text>
+        <g class="africa-escala"><path d="M30 700V712H120V700"></path><text class="africa-nota" x="30" y="690">1000 km (ecuador)</text></g>
         ${markers}
       </svg>
     </div>
@@ -5784,7 +5815,7 @@ function renderAfricaRegionDetail(region, visibleAfricaTaxa) {
         <p>${escapeHtmlAttr(region.tag)} · ${escapeHtmlAttr(region.range)}</p>
         ${renderAfricaConsensusBadge(region.consensus)}
       </div>
-      <span style="background:${region.color}">${visibleRegionTaxa.length || regionTaxa.length}</span>
+      <span class="africa-total" style="background:${region.color}">${visibleRegionTaxa.length || regionTaxa.length} ${(visibleRegionTaxa.length || regionTaxa.length) === 1 ? 'taxón' : 'taxones'}</span>
     </div>
     <div class="africa-detail-grid">
       <div class="africa-detail-box full">

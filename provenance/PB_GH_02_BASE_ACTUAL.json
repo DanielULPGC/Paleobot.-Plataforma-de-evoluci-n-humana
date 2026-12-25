@@ -815,7 +815,8 @@
       "git_blob_sha1": "7ad999c6e49a92401003eb59d44eca072e23d9af",
       "sha256": "77e57b449ff8d7c77cddb3157042c46657cad2ec05a126af8fbf72a2994b92d1",
       "retained_paths": [
-        "atlas/assets/js/20-navigation/028-paleobot-v55-functional-router.js"
+        "atlas/assets/js/20-navigation/028-paleobot-v55-functional-router.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/20-navigation/028-paleobot-v55-functional-router.js.snapshot"
       ]
     },
     {

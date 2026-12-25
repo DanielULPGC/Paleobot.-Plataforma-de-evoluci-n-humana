@@ -217,6 +217,7 @@
 
   /* ── pointerdown: activate view AND hide landing BEFORE click routers ── */
   window.addEventListener('pointerdown', function(e) {
+    if (e.pointerType === 'touch') return; /* con el dedo actúa el clic: apoyar para desplazarse no cambia de vista */
     if (!e.target || !e.target.closest) return;
     var trigger = e.target.closest('[data-view]');
     if (!trigger) return;
