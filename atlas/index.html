@@ -126,16 +126,6 @@
 <!-- Skip-link de accesibilidad (FIX C-3b — WCAG 2.1 §2.4.1 Bypass Blocks) -->
 <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
 
-<!-- FIX UX-ELDERLY (Claude 2026-06): barra visible "ir al atlas" para ratu00f3n/tu00e1ctil.
-     El .skip-link estu00e1ndar solo aparece con foco de teclado; esta barra da a
-     todo el alumnado un acceso directo de un clic al atlas, saltando la portada
-     introductoria. Reversible: borra este bloque para quitarla. -->
-<a href="#main-content" id="pb-skip-intro-bar"
-   style="display:flex;align-items:center;justify-content:center;gap:12px;width:100%;box-sizing:border-box;padding:16px 24px;background:#102332;color:#fff;text-decoration:none;font-family:'Source Sans 3',system-ui,sans-serif;font-size:1.08rem;font-weight:700;border-bottom:3px solid #d8a93a;line-height:1.3;text-align:center;cursor:pointer;">
-  <span style="display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#d8a93a;color:#102332;font-size:1.15rem;flex:0 0 auto;" aria-hidden="true">↓</span>
-  <span>Ir directamente al atlas interactivo</span>
-</a>
-<script src="assets/js/95-sistema/en-linea-salto-atlas.js?v=pbgh11"></script>
 
 <!-- ════════════════════════════════════════════════════════════════
      HUB DE ENTRADA POR BLOQUES (Claude 2026-06)
@@ -149,90 +139,25 @@
   <div class="pb-landing-shell" style="max-width:1180px;margin:0 auto;">
 
     <section class="pb-landing-hero" aria-labelledby="pb-landing-title">
-      <picture class="pb-landing-hero-media" aria-hidden="true">
-        <img
-          src="assets/media/landing/hero.jpg"
-          srcset="assets/media/landing/hero-800.jpg 800w, assets/media/landing/hero.jpg 1600w"
-          sizes="100vw"
-          alt=""
-          loading="eager"
-          decoding="async"
-          referrerpolicy="no-referrer"
-        >
-      </picture>
       <div class="pb-landing-hero-content">
-        <span class="pb-landing-kicker">Atlas científico y didáctico · Evolución humana</span>
-        <h1 id="pb-landing-title">PaleoBot</h1>
-        <p class="pb-landing-subtitle">Explore el registro fósil sin perderse en él.</p>
-        <p class="pb-landing-lead">Cincuenta y dos entradas, treinta y una vistas de trabajo y cinco rutas para comprender <strong>quiénes vivieron, dónde, cuándo y cómo lo sabemos</strong>.</p>
+        <h1 id="pb-landing-title">Atlas interactivo</h1>
+        <p class="pb-landing-lead">50 taxones del registro fósil en 31 vistas para consultar y comparar.</p>
         <div class="pb-landing-hero-actions" aria-label="Accesos principales">
-          <a class="pb-landing-cta primary" href="#pb-hub-blocks">Explorar por bloques</a>
-          <a class="pb-landing-cta" href="#pb-landing-index">Ver índice completo</a>
-          <a class="pb-landing-cta" href="recorrido/index.html" data-pb-integrated-route="recorrido/index.html">Recorrido esencial</a>
+          <a class="pb-landing-cta primary" href="#main-content" id="pb-skip-intro-bar">Abrir la cronología</a>
+          <a class="pb-landing-cta" href="#pb-landing-index">Ver todas las vistas</a>
+          <a class="pb-landing-cta" href="recorrido/index.html" data-pb-integrated-route="recorrido/index.html">Recorrido guiado</a>
         </div>
-        <dl class="pb-landing-facts" aria-label="Alcance del atlas">
-          <div><dt>52</dt><dd>entradas</dd></div>
-          <div><dt>31</dt><dd>vistas</dd></div>
-          <div><dt>5</dt><dd>rutas</dd></div>
-          <div><dt>DOI</dt><dd>trazables</dd></div>
-        </dl>
       </div>
-      <p class="pb-landing-credit">Molde craneal de <em>Australopithecus afarensis</em> · Naturmuseum Senckenberg · Daderot, CC0.</p>
       <p class="pb-landing-autoria">Autoría: Daniel Becerra Romero · Facultad de Ciencias de la Educación, ULPGC</p>
     </section>
 
-    <section class="pb-pathways" aria-labelledby="pb-pathways-title">
-      <div class="pb-pathways-head">
-        <div>
-          <span>Dos escalas de lectura</span>
-          <h2 id="pb-pathways-title">Elija la profundidad del recorrido</h2>
-        </div>
-      </div>
-      <div class="pb-pathways-grid">
-        <a class="pb-pathway essential" href="recorrido/index.html" data-pb-integrated-route="recorrido/index.html">
-          <span class="pb-pathway-icon" aria-hidden="true">01</span>
-          <span><strong>Recorrido esencial</strong><small>Cincuenta y dos entradas, cinco preguntas y alternativas textuales.</small></span>
-          <span class="pb-pathway-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="pb-pathway full" href="#pb-hub-blocks">
-          <span class="pb-pathway-icon" aria-hidden="true">02</span>
-          <span><strong>Laboratorio completo</strong><small>Cincuenta taxones, evidencia visual y herramientas de análisis.</small></span>
-          <span class="pb-pathway-arrow" aria-hidden="true">↓</span>
-        </a>
-      </div>
-    </section>
+    <script src="assets/js/95-sistema/en-linea-salto-atlas.js?v=pbgh11"></script>
     <script src="assets/js/95-sistema/en-linea-rutas-integradas.js?v=pbgh11"></script>
-
-    <!-- Objetivos del recurso -->
-    <section class="pb-learning-outcomes" aria-labelledby="pb-learning-outcomes-title" style="margin:38px auto 8px;max-width:1000px;">
-      <p id="pb-learning-outcomes-title" style="text-align:center;font-family:'JetBrains Mono',monospace;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#7e8f88;margin:0 0 18px;">Al recorrer este atlas podrá</p>
-      <div class="pb-learning-outcomes-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;">
-        <div class="pb-learning-outcome" style="display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid #21384a;border-radius:14px;padding:18px 20px;">
-          <span style="flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:rgba(19,163,127,.16);color:#3ed3aa;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <span style="font-size:1.02rem;line-height:1.45;color:#cdd9d2;"><strong style="color:#f3efe7;font-weight:600;">Situar</strong> en el tiempo y el espacio a las especies humanas.</span>
-        </div>
-        <div class="pb-learning-outcome" style="display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid #21384a;border-radius:14px;padding:18px 20px;">
-          <span style="flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:rgba(199,144,48,.16);color:#e0b15c;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 3h8"/></svg></span>
-          <span style="font-size:1.02rem;line-height:1.45;color:#cdd9d2;"><strong style="color:#f3efe7;font-weight:600;">Comprender</strong> cómo se obtiene el conocimiento: datación, ADN antiguo y paleoproteómica.</span>
-        </div>
-        <div class="pb-learning-outcome" style="display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid #21384a;border-radius:14px;padding:18px 20px;">
-          <span style="flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:rgba(79,134,214,.16);color:#7fb0f0;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span>
-          <span style="font-size:1.02rem;line-height:1.45;color:#cdd9d2;"><strong style="color:#f3efe7;font-weight:600;">Interpretar</strong> la evidencia con criterio, conociendo los debates aún abiertos.</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Orientación: cómo usarlo -->
-    <div class="pb-landing-steps" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:26px auto 6px;max-width:920px;color:#9fb0a8;font-size:.98rem;">
-      <span style="display:inline-flex;align-items:center;gap:8px;"><span style="color:#d8a93a;font-weight:700;">1.</span> Elija un bloque para empezar</span>
-      <span style="display:inline-flex;align-items:center;gap:8px;"><span style="color:#d8a93a;font-weight:700;">2.</span> Cada bloque reúne sus propias herramientas</span>
-      <span style="display:inline-flex;align-items:center;gap:8px;"><span style="color:#d8a93a;font-weight:700;">3.</span> Avance a su ritmo y vuelva cuando quiera</span>
-    </div>
 
     <!-- Separador hacia los bloques -->
     <div class="pb-blocks-heading" style="display:flex;align-items:center;gap:18px;margin:40px auto 28px;max-width:760px;">
       <span style="flex:1;height:1px;background:linear-gradient(90deg,transparent,#2a4357);"></span>
-      <h2 style="font-family:Georgia,serif;font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin:0;color:#f3efe7;text-align:center;white-space:nowrap;">Elija por dónde empezar</h2>
+      <h2 style="font-family:Georgia,serif;font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin:0;color:#f3efe7;text-align:center;white-space:nowrap;">Elija un bloque</h2>
       <span style="flex:1;height:1px;background:linear-gradient(90deg,#2a4357,transparent);"></span>
     </div>
 
@@ -315,6 +240,28 @@
       <div id="pb-hub-tools-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;"></div>
     </div>
 
+    <section class="pb-landing-index" id="pb-landing-index" aria-labelledby="pb-landing-index-title">
+      <div class="pb-landing-index-head">
+        <h2 id="pb-landing-index-title">Todas las vistas</h2>
+        <p>Acceso directo a cada herramienta, agrupadas por bloque.</p>
+      </div>
+      <div class="pb-landing-index-grid" id="pb-landing-index-grid"></div>
+      <details class="pb-landing-sources">
+        <summary>Procedencia y licencias de las imágenes de portada</summary>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Australopithecus_afarensis_skull_-_Naturmuseum_Senckenberg_-_DSC02102.JPG" target="_blank" rel="noopener noreferrer"><em>Australopithecus afarensis</em></a>, Daderot, CC0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Fossil_hominids.jpg" target="_blank" rel="noopener noreferrer">Exposición de cráneos homininos</a>, Sklmsta, CC0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg" target="_blank" rel="noopener noreferrer">Garganta de Olduvai</a>, Noel Feans, CC BY 2.0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Sediment-core-description_hg.jpg" target="_blank" rel="noopener noreferrer">Descripción de un testigo sedimentario</a>, Hannes Grobe/AWI, CC BY 3.0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Excavation_of_the_layer_with_fossils_of_Nesher_Ramla_Homo.jpg" target="_blank" rel="noopener noreferrer">Excavación de Nesher Ramla</a>, Yossi Zaidner, CC BY-SA 4.0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Students_explore_hominid_evolution.jpg" target="_blank" rel="noopener noreferrer">Estudiantes comparando réplicas</a>, Carolyn Wilczynski, CC BY 4.0.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Sapiens_neanderthal_comparison_en_blackbackground.png" target="_blank" rel="noopener noreferrer">Cráneos de <em>Homo sapiens</em> y de neandertal</a>, Cleveland Museum of Natural History; fotografía de hairymuseummatt, con el fondo negro añadido por DrMikeBaxter, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Olduvai_stone_chopping_tool_at_British_Museum.jpg" target="_blank" rel="noopener noreferrer">Canto tallado de basalto de Olduvai (Tanzania)</a>, de hace unos 1,8 millones de años según el museo, British Museum (1934,1214.1); fotografía de BabelStone, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Gibraltar_Skull_(1)a.jpg" target="_blank" rel="noopener noreferrer">Cráneo neandertal Gibraltar 1</a>, Natural History Museum, Londres; fotografía de Jononmac46, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</li>
+        </ul>
+      </details>
+    </section>
+
     <section class="pb-evidence-lab" aria-labelledby="pb-evidence-lab-title">
       <div class="pb-evidence-lab-head">
         <span>Laboratorio de observación</span>
@@ -359,29 +306,6 @@
           </div>
         </article>
       </div>
-    </section>
-
-    <section class="pb-landing-index" id="pb-landing-index" aria-labelledby="pb-landing-index-title">
-      <div class="pb-landing-index-head">
-        <span>Mapa de contenidos</span>
-        <h2 id="pb-landing-index-title">Índice completo del atlas</h2>
-        <p>Acceda directamente a cualquier herramienta. Cada destino conserva su bloque y activa una única vista de trabajo.</p>
-      </div>
-      <div class="pb-landing-index-grid" id="pb-landing-index-grid"></div>
-      <details class="pb-landing-sources">
-        <summary>Procedencia y licencias de las imágenes de portada</summary>
-        <ul>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Australopithecus_afarensis_skull_-_Naturmuseum_Senckenberg_-_DSC02102.JPG" target="_blank" rel="noopener noreferrer"><em>Australopithecus afarensis</em></a>, Daderot, CC0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Fossil_hominids.jpg" target="_blank" rel="noopener noreferrer">Exposición de cráneos homininos</a>, Sklmsta, CC0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg" target="_blank" rel="noopener noreferrer">Garganta de Olduvai</a>, Noel Feans, CC BY 2.0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Sediment-core-description_hg.jpg" target="_blank" rel="noopener noreferrer">Descripción de un testigo sedimentario</a>, Hannes Grobe/AWI, CC BY 3.0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Excavation_of_the_layer_with_fossils_of_Nesher_Ramla_Homo.jpg" target="_blank" rel="noopener noreferrer">Excavación de Nesher Ramla</a>, Yossi Zaidner, CC BY-SA 4.0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Students_explore_hominid_evolution.jpg" target="_blank" rel="noopener noreferrer">Estudiantes comparando réplicas</a>, Carolyn Wilczynski, CC BY 4.0.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Sapiens_neanderthal_comparison_en_blackbackground.png" target="_blank" rel="noopener noreferrer">Cráneos de <em>Homo sapiens</em> y de neandertal</a>, Cleveland Museum of Natural History; fotografía de hairymuseummatt, con el fondo negro añadido por DrMikeBaxter, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Olduvai_stone_chopping_tool_at_British_Museum.jpg" target="_blank" rel="noopener noreferrer">Canto tallado de basalto de Olduvai (Tanzania)</a>, de hace unos 1,8 millones de años según el museo, British Museum (1934,1214.1); fotografía de BabelStone, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</li>
-          <li><a href="https://commons.wikimedia.org/wiki/File:Gibraltar_Skull_(1)a.jpg" target="_blank" rel="noopener noreferrer">Cráneo neandertal Gibraltar 1</a>, Natural History Museum, Londres; fotografía de Jononmac46, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.</li>
-        </ul>
-      </details>
     </section>
 
     <div style="text-align:center;margin-top:32px;">
@@ -1664,7 +1588,7 @@
       <div class="debate-header">
         <div>
           <h2>Modo debate activo</h2>
-          <p>Controversias abiertas agrupadas con tesis enfrentadas, argumentos nucleares y bibliografía reciente para seminarios de argumentación científica. La actualización es manual mediante el bloque de datos del script.</p>
+          <p>Controversias abiertas agrupadas con tesis enfrentadas, argumentos nucleares y bibliografía reciente para seminarios de argumentación científica.</p>
         </div>
       </div>
       <div id="debateGrid" class="debate-grid"></div>
@@ -1745,6 +1669,7 @@
       <div class="genomics-header" style="border-bottom:3px solid #d8a93a;padding-bottom:18px;margin-bottom:8px;">
         <div>
           <h2 style="font-family:Georgia,'Times New Roman',serif;color:#102332;margin:0 0 8px;">Paleoproteómica: proteínas antiguas más allá del ADN</h2>
+          <p class="pb-pregunta-suelta"><strong>Pregunta guía:</strong> ¿Qué pueden decir las proteínas cuando ya no queda ADN?</p>
           <p style="font-size:1.05rem;line-height:1.6;color:#3c4a44;max-width:60em;margin:0;">Cuando el ADN antiguo ya se ha degradado, las <strong>proteínas</strong> conservadas en el esmalte y el hueso permiten todavía situar un fósil en el árbol humano. Es la técnica que en 2025 puso cara a los denisovanos. Aquí se explica qué puede —y qué no puede— decirnos.</p>
         </div>
       </div>
@@ -2953,6 +2878,8 @@
 <script id="pb-sin-no-uni" src="assets/js/95-sistema/sin-capa-no-universitaria.js?v=pbgh11" defer></script>
 <!-- Paleta «Azul profundo y arena» (26-11-2026): devuelve a los tokens la portada del atlas; antes del último enlace. -->
 <link id="pb-paleta-css" rel="stylesheet" href="assets/css/95-sistema/paleta.css?v=pbgh11">
+<!-- Fase C (25-12-2026): entrada directa, sin portada propia, con el estilo de la portada general. -->
+<link id="pb-fase-c-css" rel="stylesheet" href="assets/css/95-sistema/fase-c.css?v=pbgh11">
 <!-- PB-GH-11 (T5) · ÚLTIMO enlace de la página: vuelve visible <body> cuando ya han llegado todas las hojas (ver carga.css). -->
 <link id="pb-carga-fin-css" rel="stylesheet" href="assets/css/95-sistema/carga-fin.css?v=pbgh11">
 </body>

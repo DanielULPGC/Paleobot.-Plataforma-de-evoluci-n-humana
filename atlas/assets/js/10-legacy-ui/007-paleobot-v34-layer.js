@@ -155,7 +155,7 @@
       presControls.insertAdjacentHTML('afterbegin','<button type="button" class="v34-pres-export" data-pres-export>Exportar ficha</button>');
     }
     if (typeof VIEW_META !== 'undefined') VIEW_META.paleoecologia = { family:'interpretar', title:'Paleoecología', audience:'Útil para STEM, CCL y análisis ambiental', goal:'Pregunta principal: qué biomas ocuparon los taxones en cada período MIS', description:'Cruza biomas, periodos isotópicos marinos, yacimientos y taxones para leer paleoambiente como matriz de evidencias.' };
-    if (typeof VIEW_HERO_META !== 'undefined') VIEW_HERO_META.paleoecologia = { kicker:'Síntesis ecológica', badge:'v34', question:'Lea cada celda como una hipótesis paleoambiental: bioma, período, taxón y yacimiento deben sostenerse juntos.', steps:['Elija un bioma.', 'Compare periodos MIS.', 'Abra taxones y justifique el paleoambiente.'], pills:['Bioma × MIS','Paleoambiente','STEM + CCL'] };
+    if (typeof VIEW_HERO_META !== 'undefined') VIEW_HERO_META.paleoecologia = { kicker:'Síntesis ecológica', badge:'Ambiente y evidencia', question:'Lea cada celda como una hipótesis paleoambiental: bioma, período, taxón y yacimiento deben sostenerse juntos.', steps:['Elija un bioma.', 'Compare periodos MIS.', 'Abra taxones y justifique el paleoambiente.'], pills:['Bioma × MIS','Paleoambiente','STEM + CCL'] };
     if (typeof COMPLEXITY_MODES !== 'undefined') Object.values(COMPLEXITY_MODES).forEach(mode => { if (Array.isArray(mode.views) && !mode.views.includes('paleoecologia')) mode.views.splice(Math.max(0, mode.views.indexOf('clima') + 1), 0, 'paleoecologia'); });
   }
 

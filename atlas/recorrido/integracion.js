@@ -22,7 +22,7 @@
      (en el bloque 01, sus vistas: línea del tiempo, parentesco y fichas), «Índice» y «Atlas
      completo» en el mismo lugar de la barra, y «Anterior / Siguiente» al final. Los enlaces antiguos de la barra
      siguen en el documento, ocultos (integracion.css); ningún texto de contenido cambia. */
-  // Los cinco bloques del índice (atlas.html); Parentesco y Fichas son vistas del bloque 01, como en el índice.
+  // Los cinco bloques del índice (index.html); Parentesco y Fichas son vistas del bloque 01, como en el índice.
   const PASOS=[
     {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
     {f:'territorio.html',t:'Territorio'},
@@ -43,18 +43,24 @@
       return r.origin===location.origin&&r.href!==location.href;
     }catch(e){return false;}
   }
+  // Si se ha saltado a un ancla de la propia página, history.back() solo desharía ese salto: se va a la página de origen.
+  let saltoInterno=false;
+  window.addEventListener('hashchange',()=>{saltoInterno=true;});
   function prepararVolver(a,destino){
     a.innerHTML=flecha+'<span>Volver</span>';
     a.setAttribute('href',destino);
     a.setAttribute('aria-label','Volver a la página anterior');
     a.classList.add('pb-volver');
-    a.addEventListener('click',ev=>{if(!ev.defaultPrevented&&vieneDelSitio()){ev.preventDefault();ev.stopImmediatePropagation();history.back();}},true);
+    a.addEventListener('click',ev=>{if(!ev.defaultPrevented&&vieneDelSitio()){ev.preventDefault();ev.stopImmediatePropagation();if(saltoInterno)location.href=document.referrer;else history.back();}},true);
   }
 
   const barra=document.querySelector('.barra');
   if(barra){
     const volver=barra.querySelector('.volver');
-    if(volver)prepararVolver(volver,page==='atlas.html'?'index.html':'atlas.html');
+    if(volver&&page==='index.html'){
+      // El índice lleva siempre a la portada: con history.back() podía formarse un bucle bloque → índice → bloque.
+      volver.innerHTML=flecha+'<span>Portada</span>';volver.classList.add('pb-volver');
+    }else if(volver)prepararVolver(volver,'index.html');
     // Rótulo central: bloque actual.
     const marca=barra.querySelector('.marca');
     if(marca&&n>=0){
@@ -66,8 +72,7 @@
     barra.classList.add('pb-barra-comun');
     const dcha=crear('nav','pb-barra-dcha');
     dcha.setAttribute('aria-label','Accesos del recorrido');
-    if(page==='atlas.html')dcha.appendChild(enlace('introduccion.html','pb-barra-enlace','Introducción'));
-    else dcha.appendChild(enlace('atlas.html','pb-barra-enlace','Índice'));
+    if(page!=='index.html')dcha.appendChild(enlace('index.html','pb-barra-enlace','Índice'));
     const ac=enlace(hrefAtlas,'pb-barra-enlace pb-barra-atlas','Atlas completo');
     ac.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
     dcha.appendChild(ac);
@@ -77,14 +82,14 @@
     medirBarra();
     if(window.ResizeObserver)new ResizeObserver(medirBarra).observe(barra);
     // Tira de bloques bajo la barra y, en el bloque 01, sus tres vistas.
-    if(n>=0||page==='atlas.html'){
+    if(n>=0){
       const tira=crear('nav','pb-pasos');
       tira.setAttribute('aria-label','Bloques del recorrido');
       const ol=crear('ol');
       PASOS.forEach((p,i)=>{
         const li=crear('li');
         const a=enlace(p.f,'pb-paso-enlace');
-        a.appendChild(crear('span','pb-paso-num',String(i+1).padStart(2,'0')));
+        const num=crear('span','pb-paso-num',String(i+1));num.setAttribute('aria-hidden','true');a.appendChild(num);
         a.appendChild(crear('span','pb-paso-txt',p.t));
         if(i===n){a.setAttribute('aria-current',p.f===page?'page':'step');li.className='es-actual';}
         else if(n>=0&&i<n)li.className='es-hecho';
@@ -110,12 +115,49 @@
      barra común y la tira de bloques existan antes del primer pintado: insertarlas después desplazaba la página
      (CLS 0,199 en escritorio). Lo que depende del resto del documento espera a que termine de leerse. */
   document.body.classList.add('pb-recorrido-esencial');
+  /* 25-12-2026 (fase C) · Bloques visitados: solo en este navegador, para que el índice proponga por dónde seguir.
+     No se envía nada; si el almacenamiento no está disponible, el índice funciona igual. */
+  const CLAVE='pb-recorrido-visitados';
+  function visitados(){try{const v=JSON.parse(localStorage.getItem(CLAVE)||'[]');return Array.isArray(v)?v:[];}catch(e){return [];}}
+  function anotarVisita(){
+    if(n<0||PASOS[n].f!==page)return; // abrir una ficha suelta no cuenta como haber visto la cronología
+    try{const v=visitados();if(!v.includes(PASOS[n].f)){v.push(PASOS[n].f);localStorage.setItem(CLAVE,JSON.stringify(v));}}catch(e){/* sin almacenamiento */}
+  }
+  function pintarIndice(){
+    const v=visitados();
+    if(page!=='index.html'||!v.length)return;
+    document.querySelectorAll('.parada[data-pagina]').forEach(li=>{
+      if(!v.includes(li.dataset.pagina))return;
+      li.classList.add('visitada');
+      const r=li.querySelector('.parada-visto');if(r)r.hidden=false;
+    });
+    // «Aula» es para el profesorado: no se propone como siguiente parada.
+    const sig=PASOS.slice(0,4).find(p=>!v.includes(p.f));
+    const b=document.getElementById('ruta-empezar');
+    const ART={'territorio.html':'el territorio','clima.html':'el clima','metodos.html':'los métodos'};
+    if(b&&sig&&ART[sig.f]){b.href=sig.f;b.textContent='Continuar por '+ART[sig.f];}
+    else if(b&&!sig)b.textContent='Repasar desde la cronología';
+  }
+  /* Contenido plegado (<details class="pb-plegable">): se abre si un enlace apunta a él o al imprimir. */
+  function abrirDestino(){
+    const id=decodeURIComponent(location.hash.slice(1));
+    const e=id&&document.getElementById(id);
+    if(!e)return;
+    const d=e.closest('details.pb-plegable')||e.querySelector('details.pb-plegable');
+    if(d&&!d.open){d.open=true;e.scrollIntoView();}
+  }
+  window.addEventListener('hashchange',abrirDestino);
+  document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)abrirDestino();});
+  window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>{d.open=true;}));
   function alTerminar(){
+    anotarVisita();
+    pintarIndice();
+    abrirDestino();
     // Pie de página: anterior y siguiente (por bloques; las vistas del bloque 01 enlazan con su vista principal).
     if(barra&&n>=0){
       const pag=crear('nav','pb-pager');
       pag.setAttribute('aria-label','Bloque anterior y siguiente');
-      const indice={f:'atlas.html',t:'Índice del recorrido'};
+      const indice={f:'index.html',t:'Índice del recorrido'};
       const esVista=PASOS[n].f!==page;
       const ant=esVista?{f:PASOS[n].f,t:PASOS[n].t}:(n>0?PASOS[n-1]:indice);
       const sig=n<PASOS.length-1?PASOS[n+1]:indice;
@@ -130,14 +172,6 @@
       const pie=document.querySelector('footer.pie');
       if(pie)pie.parentNode.insertBefore(pag,pie);else document.body.appendChild(pag);
     }
-    // Portada del recorrido (sin barra): botón «Volver» al atlas, o a la página anterior del sitio.
-    if(page==='index.html'&&!barra){
-      const v=enlace('../index.html','volver pb-volver-flotante');
-      prepararVolver(v,'../index.html');
-      v.setAttribute('aria-label','Volver a la página anterior o al atlas');
-      document.body.insertBefore(v,document.body.firstChild);
-    }
-
     // «Atlas completo» flotante solo donde no hay barra (portada e introducción).
     if(!barra){
       const nav=document.createElement('nav');

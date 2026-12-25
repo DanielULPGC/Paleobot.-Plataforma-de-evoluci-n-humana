@@ -837,7 +837,9 @@ REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
 # Igual que CORRECCIONES_DESCRIPCION, para el campo «Características» (experto.descripcion_tecnica).
 # 25-12-2026 · Novedades 2020-2026 y datos corregidos en seis fichas (docs/validacion/resultados/2026-12-25_novedades_fichas.md).
 # Se aplican después de la auditoría del 23-12-2026; un texto original vacío añade la frase al final del campo.
-CORRECCIONES_2026_12_25 = {'sahel': {'debate': [('¿Hominino basal o ancestro de gorilas?',
+CORRECCIONES_2026_12_25 = {'sahel': {'anatomia_craneal': [('Torus supraorbitario masivo y continuo.',
+                       'Torus supraorbitario (reborde óseo sobre las órbitas) muy grueso y continuo (Brunet et al., 2004; Guy et al., 2005).')],
+           'debate': [('¿Hominino basal o ancestro de gorilas?',
                        '¿Hominino basal o ancestro de gorilas? También se discute su bipedia, con los mismos huesos: '
                        'Daver et al. (2022) y Williams et al. (2026) la defienden; Macchiarelli et al. (2020) y '
                        'Cazenave et al. (2025) no ven pruebas de una bipedia habitual.')],
@@ -885,7 +887,17 @@ CORRECCIONES_2026_12_25 = {'sahel': {'debate': [('¿Hominino basal o ancestro de
 REFERENCIAS_RETIRADAS = {("Maboko Island and the evolution of Proconsulidae", 1999), ("European hominoids", 2001)}
 TITULOS_CORREGIDOS = {"10.1038/nature00880": "Geology and palaeontology of the Upper Miocene Toros-Menalla hominid locality, Chad"}
 
-REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Macchiarelli et al.',
+REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Brunet et al.',
+            'y': 2004,
+            't': '«Toumaï», Miocène supérieur du Tchad, le nouveau doyen du rameau humain',
+            'j': 'C. R. Palevol',
+            'd': '10.1016/j.crpv.2004.04.004'},
+           {'a': 'Guy et al.',
+            'y': 2005,
+            't': 'Morphological affinities of the Sahelanthropus tchadensis (Late Miocene hominid from Chad) cranium',
+            'j': 'PNAS',
+            'd': '10.1073/pnas.0509564102'},
+           {'a': 'Macchiarelli et al.',
             'y': 2020,
             't': 'Nature and relationships of Sahelanthropus tchadensis',
             'j': 'J Hum Evol',

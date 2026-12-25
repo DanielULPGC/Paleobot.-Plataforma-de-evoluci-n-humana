@@ -1,0 +1,47 @@
+/* PaleoBot · índice del recorrido guiado (fase C, 25-12-2026): una ruta con cinco paradas, cada una con su pregunta. */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--tinta);font-family:var(--f-lectura)}
+.salto{position:absolute;left:-999px;top:0;background:var(--tinta);color:var(--papel);padding:var(--e-3) var(--e-4);z-index:50;font-weight:600}
+.salto:focus{left:0}
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:var(--e-4);padding:var(--e-3) var(--margen);border-bottom:1px solid var(--borde)}
+.volver{display:inline-flex;align-items:center;gap:var(--e-2);color:var(--tinta);text-decoration:none;font-weight:600;padding:var(--e-2) var(--e-4);border:1px solid var(--borde-control)}
+.volver:hover{border-color:var(--tinta)}
+.ruta{max-width:72rem;margin-inline:auto;padding:var(--e-7) var(--margen) var(--e-6);display:grid;gap:var(--e-7)}
+.ruta-cabecera{min-width:0}
+.ruta-cabecera h1{font-size:clamp(2.25rem,1.5rem + 2.6vw,3.5rem);line-height:1.08}
+.ruta-lema{font-family:var(--f-display);font-style:italic;font-size:var(--t-l);color:var(--acento);margin:var(--e-3) 0 var(--e-4)}
+.ruta-cabecera>p{max-width:32rem;color:var(--tinta-2)}
+.ruta-cabecera>.ruta-lema{color:var(--acento)}
+.ruta-acciones{display:flex;flex-wrap:wrap;gap:var(--e-3);margin-top:var(--e-5)}
+.ruta-boton{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.65rem 1.5rem;border-radius:999px;border:1px solid var(--borde-control);color:var(--tinta);font-weight:500;font-size:1rem;text-decoration:none}
+.ruta-boton:hover{border-color:var(--tinta)}
+.ruta-boton.principal{background:var(--claro);border-color:var(--claro);color:var(--sobre-claro)}
+.ruta-boton.principal:hover{background:#fff}
+.paradas{list-style:none;min-width:0}
+.parada{position:relative;padding:0 0 var(--e-6) 4.25rem;scroll-margin-top:9rem}
+.parada::before{content:"";position:absolute;left:1.375rem;top:2.75rem;bottom:0;width:2px;background:var(--borde-control);opacity:.55}
+.parada:last-child{padding-bottom:0}
+.parada:last-child::before{display:none}
+.parada-num{position:absolute;left:0;top:0;width:2.875rem;height:2.875rem;border-radius:50%;display:grid;place-items:center;border:2px solid var(--borde-control);background:var(--papel);font-size:1.125rem;font-weight:500}
+.parada.visitada .parada-num{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento)}
+.parada h2{font-size:1.65rem;padding-top:.35rem}
+.parada h2 a{color:var(--tinta);text-decoration:none}
+.parada h2 a::after{content:"";position:absolute;inset:0 0 var(--e-4) 0;border-radius:12px}
+.parada h2 a:focus-visible{outline:none}
+.parada h2 a:focus-visible::after{outline:3px solid var(--foco);outline-offset:4px}
+.parada:hover h2 a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.parada-pregunta{font-family:var(--f-display);font-size:1.3rem;line-height:1.35;margin:.35rem 0 .45rem;max-width:34rem}
+.parada-tiempo{font-size:var(--t-xs);color:var(--tinta-2)}
+.parada-vistas{position:relative;z-index:1;list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.parada-vistas a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--borde-control);border-radius:999px;color:var(--tinta);text-decoration:none;font-size:var(--t-xs)}
+.parada-vistas a:hover{border-color:var(--tinta)}
+.parada-aula .parada-pregunta{font-family:var(--f-lectura);font-size:var(--t-m);color:var(--tinta-2)}
+.pie{border-top:1px solid var(--borde);padding:var(--e-5) var(--margen);text-align:center;color:var(--tinta-2);line-height:1.6}
+.pie a{color:var(--tinta)}
+@media(max-width:30rem){.ruta{padding-top:var(--e-6)}.ruta-boton{width:100%}.parada{padding-left:3.75rem}}
+@media(min-width:60rem){
+  .ruta{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:5rem;padding-top:5rem;padding-bottom:4rem;align-items:start}
+  .ruta-cabecera{position:sticky;top:calc(var(--pb-alto-barra,4rem) + 7.5rem)}
+}
+@media print{.ruta{display:block}.ruta-acciones,.parada-vistas{display:none}}

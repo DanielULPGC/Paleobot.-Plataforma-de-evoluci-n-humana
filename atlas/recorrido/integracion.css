@@ -361,3 +361,59 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 /* 10-12-2026 · Tipografía de lectura más grande (petición de la titular). Los pies de imagen y las fuentes son texto que
    se lee, no rótulos: pasan de --t-xs (15 px) a --t-s (17 px). */
 :root.pb-recorrido figcaption, :root.pb-recorrido .fuentes, :root.pb-recorrido .pie { font-size: var(--t-s); }
+
+/* =====================================================================================================
+   Fase C (25-12-2026) · Decisión de la titular: «Pasamos luego a C». El recorrido y la introducción toman los tonos,
+   la letra de titular (Lexend fina) y los botones en píldora de la portada (portada-estrato.html).
+   ===================================================================================================== */
+@media screen {
+  :root.pb-recorrido {
+    --papel: #263026;        /* fondo de la apertura de la portada */
+    --superficie: #2f3b2f;
+    --hundido: #364436;
+    --tinta: #f4f5f1;
+    --tinta-2: #d3dacf;
+    --tinta-3: #bac4b6;
+    --acento: #b4d0a6;
+    --acento-fuerte: #cfe3c5;
+    --sobre-acento: #1b231b;
+    --acento-suave: #34442f;
+    --borde: #465646;
+    --borde-control: #93a18f;
+    --claro: #f2f3ef;        /* botón principal, como en la portada */
+    --sobre-claro: #23261f;
+  }
+}
+.pb-recorrido :is(h1, h2, h3) { font-family: var(--f-titulo); letter-spacing: -.01em; }
+.pb-recorrido h1 { font-weight: 300; }
+.pb-recorrido h2 { font-weight: 400; }
+.pb-recorrido h3 { font-weight: 500; }
+.pb-recorrido :is(h1, h2, h3) i, .pb-recorrido h1.especie { font-family: var(--f-display); }
+.pb-recorrido .barra .marca { font-family: var(--f-titulo); font-weight: 400; }
+.pb-recorrido :is(.btn, .acc) { border-radius: 999px; }
+@media screen {
+  .pb-recorrido .btn-primario, .barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas { background: var(--claro); border-color: var(--claro); color: var(--sobre-claro); }
+  .pb-recorrido .btn-primario:hover, .barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas:hover { background: #fff; border-color: #fff; color: var(--sobre-claro); filter: none; }
+}
+/* Tira de bloques en el teléfono: nombres en lugar de números sueltos. */
+@media (max-width: 47.99rem) {
+  .pb-pasos { padding-block: 0; }
+  .pb-pasos ol { justify-content: space-between; gap: 0; }
+  .pb-pasos ol > li, .pb-pasos ol > li.es-actual { flex: 0 0 auto; min-width: 0; }
+  .pb-pasos .pb-paso-num { display: none; }
+  .pb-pasos .pb-paso-txt { display: inline; }
+  .pb-paso-enlace { min-height: 2.875rem; padding: .25rem .3rem; border-radius: 0; font-size: .9375rem; border-bottom-color: transparent; }
+  .pb-pasos li.es-hecho .pb-paso-enlace { border-bottom-color: transparent; }
+  .pb-pasos li.es-actual .pb-paso-enlace { font-weight: 600; border-bottom-color: var(--acento); }
+  .pb-subvistas { margin-block: .6rem; flex-wrap: nowrap; }
+  .pb-subvista { min-height: 2.75rem; padding: 0 .7rem; font-size: .9375rem; white-space: nowrap; }
+}
+/* Contenido plegado */
+.pb-plegable > summary { cursor: pointer; min-height: var(--control); display: flex; align-items: center; gap: .6rem; font-weight: 600; color: var(--tinta); list-style: none; }
+.pb-plegable > summary::-webkit-details-marker { display: none; }
+.pb-plegable > summary::before { content: ""; flex: none; width: .55rem; height: .55rem; border-right: 2px solid var(--acento); border-bottom: 2px solid var(--acento); transform: rotate(-45deg); }
+.pb-plegable[open] > summary::before { transform: rotate(45deg); }
+.pb-plegable[open] > summary { margin-bottom: var(--e-3); }
+.tabla-sec .pb-plegable > summary { padding: .5rem 1rem; border: 1px solid var(--borde-control); border-radius: 12px; }
+@media print { .pb-plegable > summary::before { display: none; } }
+@media (max-width: 22.4rem) { .pb-pasos { padding-inline: .5rem; } .pb-paso-enlace { font-size: .875rem; padding-inline: .15rem; } }

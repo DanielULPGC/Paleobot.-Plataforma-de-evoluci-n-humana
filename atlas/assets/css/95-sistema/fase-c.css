@@ -1,0 +1,47 @@
+/* PaleoBot · Fase C (25-12-2026): el atlas se abre sin portada propia. Cabecera breve, bloques, vistas y laboratorio.
+   Se carga después de paleta.css; la triple raíz iguala la fuerza de esa hoja. */
+:root:root:root body #pb-hub { padding-top: 0 !important; }
+:root:root:root body #pb-hub .pb-landing-hero { min-height: 0 !important; height: auto !important; max-height: none !important; display: block !important; background: #263026 !important;
+  padding: clamp(1.75rem, 1rem + 3vw, 3.25rem) max(16px, calc((100vw - 1180px) / 2)) !important; margin-bottom: 0 !important; }
+:root:root:root body #pb-hub .pb-landing-hero::after { display: none !important; }
+:root:root:root body #pb-hub .pb-landing-hero-content { position: static !important; max-width: none !important; width: auto !important; padding: 0 !important; margin: 0 !important; }
+:root:root:root body #pb-hub .pb-landing-hero h1 { margin: 0 0 .6rem !important; }
+:root:root:root body #pb-hub .pb-landing-lead { margin: 0 0 1.4rem !important; max-width: 38rem !important; font-size: 1.1875rem !important; }
+:root:root:root body #pb-hub .pb-landing-autoria { position: static !important; margin: 1.4rem 0 0 !important; padding: 0 !important; font-size: .9375rem !important; font-weight: 400 !important; color: #d3dacf !important; }
+:root:root:root body #pb-hub .pb-blocks-heading { margin: 2.5rem auto 1.25rem !important; max-width: 1180px !important; width: calc(100% - 32px) !important; }
+:root:root:root body #pb-hub .pb-blocks-heading > span { display: none !important; }
+:root:root:root body #pb-hub .pb-blocks-heading h2 { text-align: left !important; }
+:root:root:root body #pb-hub .pb-landing-index-grid :is(a, button) { flex-wrap: wrap; row-gap: .15rem; height: auto; }
+@media (max-width: 47.99rem) {
+  :root:root:root body #pb-hub .pb-landing-hero-actions { display: grid !important; gap: .6rem !important; }
+  /* Tarjeta de bloque compacta: miniatura a la izquierda; los cinco bloques caben en poco más de una pantalla. */
+  :root:root:root body #pb-hub #pb-hub-blocks { gap: .75rem !important; }
+  :root:root:root body #pb-hub .pb-hub-card { display: grid !important; grid-template-columns: 6.25rem minmax(0, 1fr); column-gap: 1rem; padding: 0 1rem 0 0 !important; overflow: hidden; align-content: center; min-height: 8rem; }
+  :root:root:root body #pb-hub .pb-hub-card-media { grid-column: 1; grid-row: 1 / span 4; margin: 0 !important; height: 100% !important; width: 100% !important; aspect-ratio: auto !important; }
+  :root:root:root body #pb-hub .pb-hub-card-media img { width: 100% !important; height: 100% !important; object-fit: cover; }
+  :root:root:root body #pb-hub .pb-hub-card-media figcaption { display: none !important; }
+  :root:root:root body #pb-hub .pb-hub-card > :not(figure) { grid-column: 2; padding-inline: 0 !important; margin-inline: 0 !important; }
+  :root:root:root body #pb-hub .pb-hub-card > div { display: none !important; }
+  :root:root:root body #pb-hub .pb-hub-card > strong { margin: .9rem 0 .2rem !important; }
+  :root:root:root body #pb-hub .pb-hub-card > span { margin-bottom: .9rem !important; }
+}
+/* Panel de herramientas de un bloque: conservaba el azul de una versión anterior y el título no se leía. */
+:root:root:root body #pb-hub #pb-hub-tools { background: #ffffff !important; border: 1px solid #d8d0bd !important; border-radius: 18px !important; padding: 1.25rem !important; box-shadow: none !important; }
+:root:root:root body #pb-hub #pb-hub-tools-title { color: #1b241c !important; }
+:root:root:root body #pb-hub #pb-hub-tools-sub { color: #344233 !important; }
+:root:root:root body #pb-hub #pb-hub-back { background: #263026 !important; color: #ffffff !important; border-radius: 999px !important; min-height: 44px; }
+:root:root:root body #pb-hub #pb-hub-tools-grid button { background: #f6f1e6 !important; color: #1b241c !important; border-color: #d8d0bd !important; min-height: 56px; }
+:root:root:root body #pb-hub #pb-hub-tools-grid button * { color: #1b241c !important; }
+:root:root:root body #pb-hub #pb-hub-tools-grid button:hover { background: #ebe3d1 !important; }
+:root:root:root body .pt-hint.pt-hint { color: rgba(255, 255, 255, .85) !important; } /* rótulo sobre fondo oscuro */
+/* Auditoría de las 31 vistas (25-12-2026) */
+:root:root:root body .view-hero.pb-cv .pb-cv-pregunta p.view-hero-orienta { display: block !important; font-style: normal !important; font-size: var(--t-s) !important; color: var(--tinta-2) !important; margin-top: .4rem !important; }
+:root:root:root body #main-content .debate-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)) !important; } /* en el teléfono, la tarjeta se cortaba por la derecha */
+:root:root:root body #main-content .debate-card { min-width: 0; overflow-wrap: anywhere; }
+:root:root:root body #main-content .v34-paleo-cell, :root:root:root body #main-content .v34-paleo-cell :is(span, button) { color: #eae6da !important; }
+:root:root:root body .pb-dap-prereq-icon { color: #344233 !important; }
+:root:root:root body #sessionRestoreBanner, :root:root:root body #sessionRestoreBanner :is(span, strong), :root:root:root body #pb-hub #sessionRestoreBanner strong { color: #ffffff !important; }
+:root:root:root body #sessionRestoreBanner { background: #263026 !important; }
+:root:root:root body #main-content .pb-pregunta-suelta { margin: 0 0 .75rem !important; font-style: italic; }
+:root:root:root body #main-content .pb-pregunta-suelta strong { color: var(--ocre) !important; font-style: normal; }
+:root:root:root body #pb-hub .pb-landing-index-link { min-height: 44px !important; }

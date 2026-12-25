@@ -240,7 +240,7 @@ def verify(include_syntax=True):
     sin_contador=[ROOT/'dea/index.html',ROOT/'ligera/index.html',ROOT/'index.html',ROOT/'atlas/recorrido/medir-rendimiento.html']
     check('Contador de visitas acotado: recorrido y atlas sí; DEA, consulta ligera y portal no',
           bool(contador_js) and 'goatcounter.com/count?p=' in contador_js and 'doNotTrack' in contador_js and 'cookie' not in contador_js.split('*/',1)[-1].lower()
-          and len(con_contador)==13 and not [p for p in sin_contador if re.search(r'contador\.js|goatcounter',p.read_text(encoding='utf-8'))],
+          and len(con_contador)==12 and not [p for p in sin_contador if re.search(r'contador\.js|goatcounter',p.read_text(encoding='utf-8'))],
           f'{len(con_contador)} páginas con contador')
     check('Entrada DEA con CSP estricta y sin conexiones de red',"script-src 'self'" in dea_html and "connect-src 'none'" in dea_html and not re.search(r'fetch\(|XMLHttpRequest|sendBeacon|WebSocket',dea_js))
     gen=subprocess.run([node,str(ROOT/'scripts/generar_glosario_dea.cjs'),'--check'],capture_output=True,text=True,timeout=30) if node else None
