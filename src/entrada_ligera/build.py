@@ -835,6 +835,142 @@ REFERENCIAS_ANADIDAS_2026_12_23 = {'ramidus': [{'a': 'Cerling et al.',
             'd': '10.1016/j.quascirev.2023.108379'}]}
 
 # Igual que CORRECCIONES_DESCRIPCION, para el campo «Características» (experto.descripcion_tecnica).
+# 25-12-2026 · Novedades 2020-2026 y datos corregidos en seis fichas (docs/validacion/resultados/2026-12-25_novedades_fichas.md).
+# Se aplican después de la auditoría del 23-12-2026; un texto original vacío añade la frase al final del campo.
+CORRECCIONES_2026_12_25 = {'sahel': {'debate': [('¿Hominino basal o ancestro de gorilas?',
+                       '¿Hominino basal o ancestro de gorilas? También se discute su bipedia, con los mismos huesos: '
+                       'Daver et al. (2022) y Williams et al. (2026) la defienden; Macchiarelli et al. (2020) y '
+                       'Cazenave et al. (2025) no ven pruebas de una bipedia habitual.')],
+           'anatomia_postcraneal': [('Fémur sugiere bipedismo.',
+                                     'Un fémur sin sus extremos articulares y dos cúbitos. El fémur se parece en su '
+                                     'forma general al de los chimpancés, pero conserva rasgos que Williams et al. '
+                                     '(2026) interpretan como adaptaciones a la bipedia; Cazenave et al. (2025) ya '
+                                     'habían rechazado que el fémur demostrara una bipedia habitual. Los cúbitos '
+                                     'indican una notable actividad arborícola (Daver et al., 2022).')]},
+ 'deyiremeda': {'paleoecologia': [('corredor del Rift etíope.',
+                                   'corredor del Rift etíope. Los isótopos del esmalte de ocho dientes de Burtele '
+                                   'indican una dieta dominada por recursos C3 (Haile-Selassie et al., 2025).')]},
+ 'africanus': {'descripcion': [('apuntan a una dieta omnívora con componente animal significativo, incluyendo '
+                                'posiblemente médula ósea extraída de huesos.',
+                                'apuntan a una dieta variada. Los isótopos de nitrógeno del esmalte de siete '
+                                'ejemplares de Australopithecus de Sterkfontein indican una alimentación basada en '
+                                'plantas, sin consumo regular de carne de mamíferos (Lüdecke et al., 2025).')]},
+ 'erectus': {'debate': [('plantea solapamiento con H. sapiens.',
+                         'plantea solapamiento con H. sapiens. También se discute la edad de sus primeros fósiles '
+                         'etíopes: la mandíbula de Garba IV (Melka Kunture) se fechó en unos 2 Ma (Mussi et al., '
+                         '2023), pero Suwa et al. (2025) la sitúan en torno a 1,6 Ma. El cráneo DAN5 de Gona (Etiopía, '
+                         '1,6-1,5 Ma), con solo 598 cc, combina rasgos de los primeros Homo y de H. erectus (Baab et '
+                         'al., 2025).')]},
+ 'naledi': {'debate': [('Otros autores han pedido cautela',
+                        'Martinón-Torres et al. (2024) sostienen que no hay pruebas científicas de enterramiento ni de '
+                        'arte rupestre. Otros autores han pedido cautela'),
+                       ('enterramiento, grabados e intencionalidad simbólica.',
+                        'enterramiento, grabados e intencionalidad simbólica. En 2026, el análisis de las proteínas '
+                        'del esmalte de al menos 20 individuos no identificó con seguridad ningún varón (Madupe et '
+                        'al., 2026). Puede deberse a que todos fueran mujeres o a que los varones carecieran del '
+                        'marcador; no está resuelto.')]},
+ 'sapiens': {'debate': [('hipótesis activa pendiente de validación.',
+                         'en 2025, sin embargo, las proteínas del cráneo lo vincularon a los denisovanos (Fu et al., '
+                         '2025).'),
+                        ('',
+                         'Los fósiles de la cantera Thomas (Casablanca, ~773 ka) son muy anteriores a nuestra especie '
+                         'y se sitúan cerca de la separación entre el linaje africano y el de neandertales y '
+                         'denisovanos (Hublin et al., 2026). El cuello de botella propuesto entre 930 y 813 ka (Hu et '
+                         'al., 2023) no es un hecho establecido: Deng et al. (2025) y Cousins y Durvasula (2025) lo '
+                         'cuestionan, y parte de sus autores lo defiende (Zhou et al., 2026).')]}}
+
+# 25-12-2026 · Referencias del catálogo que no se muestran. Ward et al. (1999) no aparece en Crossref ni en Europe PMC con los
+# datos citados (criterio de la titular, 11-12-2026: lo que no tiene verificación se elimina). Begun figuraba con año y
+# publicación erróneos y se sustituye por la cita correcta en REFERENCIAS_ANADIDAS_2026_12_25. catalog.json no se modifica.
+REFERENCIAS_RETIRADAS = {("Maboko Island and the evolution of Proconsulidae", 1999), ("European hominoids", 2001)}
+TITULOS_CORREGIDOS = {"10.1038/nature00880": "Geology and palaeontology of the Upper Miocene Toros-Menalla hominid locality, Chad"}
+
+REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Macchiarelli et al.',
+            'y': 2020,
+            't': 'Nature and relationships of Sahelanthropus tchadensis',
+            'j': 'J Hum Evol',
+            'd': '10.1016/j.jhevol.2020.102898'},
+           {'a': 'Cazenave et al.',
+            'y': 2025,
+            't': 'Postcranial evidence does not support habitual bipedalism in Sahelanthropus tchadensis: A reply to '
+                 'Daver et al. (2022)',
+            'j': 'J Hum Evol',
+            'd': '10.1016/j.jhevol.2024.103557'},
+           {'a': 'Williams et al.',
+            'y': 2026,
+            't': 'Earliest evidence of hominin bipedalism in Sahelanthropus tchadensis',
+            'j': 'Sci Adv',
+            'd': '10.1126/sciadv.adv0130'}],
+ 'africanus': [{'a': 'Lüdecke et al.',
+                'y': 2025,
+                't': 'Australopithecus at Sterkfontein did not consume substantial mammalian meat',
+                'j': 'Science',
+                'd': '10.1126/science.adq7315'}],
+ 'erectus': [{'a': 'Mussi et al.',
+              'y': 2023,
+              't': 'Early Homo erectus lived at high altitudes and produced both Oldowan and Acheulean tools',
+              'j': 'Science',
+              'd': '10.1126/science.add9115'},
+             {'a': 'Suwa et al.',
+              'y': 2025,
+              't': 'A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: Implications '
+                   'for Acheulean and Homo erectus chronology',
+              'j': 'J Hum Evol',
+              'd': '10.1016/j.jhevol.2025.103748'},
+             {'a': 'Baab et al.',
+              'y': 2025,
+              't': 'New reconstruction of DAN5 cranium (Gona, Ethiopia) supports complex emergence of Homo erectus',
+              'j': 'Nat Commun',
+              'd': '10.1038/s41467-025-66381-9'}],
+ 'naledi': [{'a': 'Martinón-Torres et al.',
+             'y': 2024,
+             't': 'No scientific evidence that Homo naledi buried their dead and produced rock art',
+             'j': 'J Hum Evol',
+             'd': '10.1016/j.jhevol.2023.103464'},
+            {'a': 'Madupe et al.',
+             'y': 2026,
+             't': 'Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers',
+             'j': 'Cell',
+             'd': '10.1016/j.cell.2026.05.044'}],
+ 'sapiens': [{'a': 'Hublin et al.',
+              'y': 2026,
+              't': 'Early hominins from Morocco basal to the Homo sapiens lineage',
+              'j': 'Nature',
+              'd': '10.1038/s41586-025-09914-y'},
+             {'a': 'Hu et al.',
+              'y': 2023,
+              't': 'Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition',
+              'j': 'Science',
+              'd': '10.1126/science.abq7487'},
+             {'a': 'Deng et al.',
+              'y': 2025,
+              't': 'A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact',
+              'j': 'Genetics',
+              'd': '10.1093/genetics/iyae192'},
+             {'a': 'Cousins y Durvasula',
+              'y': 2025,
+              't': 'Insufficient evidence for a severe bottleneck in humans during the Early to Middle Pleistocene '
+                   'transition',
+              'j': 'Mol Biol Evol',
+              'd': '10.1093/molbev/msaf041'},
+             {'a': 'Zhou et al.',
+              'y': 2026,
+              't': 'Severe bottleneck of ancient Homo populations: insights from computational modeling and relevant '
+                   'fossil evidence',
+              'j': 'Mol Biol Evol',
+              'd': '10.1093/molbev/msag157'},
+             {'a': 'Fu et al.',
+              'y': 2025,
+              't': 'The proteome of the late Middle Pleistocene Harbin individual',
+              'j': 'Science',
+              'd': '10.1126/science.adu9677'}],
+ 'dryopithecus': [{'a': 'Begun',
+                   'y': 2002,
+                   't': 'European hominoids',
+                   'j': 'En W. C. Hartwig (ed.), The Primate Fossil Record, Cambridge University Press, pp. 339-368',
+                   'd': ''}]}
+
+
 CORRECCIONES_TECNICAS = {
     # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).
     "orrorin": [
@@ -1035,6 +1171,9 @@ def prosa(value: object) -> str:
 def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
     """Aplica las correcciones de un campo; se detiene si el texto original ya no aparece una sola vez."""
     for antes, despues in tabla.get(campo, []):
+        if not antes:
+            texto = (texto.rstrip() + " " + despues).strip()
+            continue
         if texto.count(antes) != 1:
             raise SystemExit(f"Corrección de {clave}.{campo}: el texto original no aparece una sola vez")
         texto = texto.replace(antes, despues)
@@ -1042,14 +1181,15 @@ def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
 
 
 def bibliography(species: dict) -> str:
-    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), [])
+    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), [])
+    refs = [r for r in refs if not (isinstance(r, dict) and (r.get("t"), r.get("y")) in REFERENCIAS_RETIRADAS)]
     if not refs:
         return "<p>No hay referencias detalladas en esta ficha del catálogo.</p>"
     lines = []
     for ref in refs:
         if not isinstance(ref, dict):
             continue
-        desc = ". ".join(filter(None, [str(ref.get("a") or ""), str(ref.get("y") or ""), str(ref.get("t") or ""), str(ref.get("j") or "")]))
+        desc = ". ".join(filter(None, [str(ref.get("a") or ""), str(ref.get("y") or ""), TITULOS_CORREGIDOS.get(str(ref.get("d") or ""), str(ref.get("t") or "")), str(ref.get("j") or "")]))
         doi = str(ref.get("d") or "").strip()
         link = (
             f' <a href="https://doi.org/{e(doi)}" target="_blank" rel="noopener noreferrer">DOI: {e(doi)}</a>'
@@ -1139,6 +1279,8 @@ def build() -> None:
                 texto_descripcion = texto_descripcion.replace(antes, despues, 1)
         auditoria = CORRECCIONES_AUDITORIA_2026_12_23.get(key, {})
         texto_descripcion = corregir(key, "descripcion", texto_descripcion, auditoria)
+        novedades = CORRECCIONES_2026_12_25.get(key, {})
+        texto_descripcion = corregir(key, "descripcion", texto_descripcion, novedades)
         description = prosa(texto_descripcion)
         detail = dict(sp.get("experto") or {})
         for antes, despues in CORRECCIONES_TECNICAS.get(key, []):
@@ -1148,6 +1290,9 @@ def build() -> None:
         for campo in auditoria:
             if campo != "descripcion":
                 detail[campo] = corregir(key, campo, detail.get(campo) or "", auditoria)
+        for campo in novedades:
+            if campo != "descripcion":
+                detail[campo] = corregir(key, campo, detail.get(campo) or "", novedades)
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
             for field, label in (("descripcion_tecnica", "Características"), ("anatomia_craneal", "Anatomía craneal"), ("anatomia_postcraneal", "Anatomía poscraneal"), ("paleoecologia", "Paleoecología"), ("debate", "Debate"))
