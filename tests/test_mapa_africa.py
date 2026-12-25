@@ -45,7 +45,13 @@ class MapaAfrica(unittest.TestCase):
 
     def test_intervalos_con_coma_decimal_y_sin_la_cifra_retirada(self):
         self.assertNotRegex(REGIONES, r"range: '[^']*\d\.\d")
-        self.assertIn("range: '22,5-6 Ma'", REGIONES)
+        self.assertIn("range: '≈22,5-6 Ma'", REGIONES)
+
+    def test_con_el_dedo_los_controles_actuan_al_soltar(self):
+        # Si actúan en pointerdown, desplazarse apoyando el dedo sobre una especie abría su ficha (25-12-2026).
+        self.assertEqual(JS.count("  if (esInicioDeToque(e)) return;"), 8)
+        for ruta in ("20-navigation/037-paleobot-v55-nav.js", "20-navigation/028-paleobot-v55-functional-router.js"):
+            self.assertRegex((ROOT / "atlas/assets/js" / ruta).read_text(encoding="utf-8"), r"pointerType [!=]== 'touch'", ruta)
 
 
 if __name__ == "__main__":

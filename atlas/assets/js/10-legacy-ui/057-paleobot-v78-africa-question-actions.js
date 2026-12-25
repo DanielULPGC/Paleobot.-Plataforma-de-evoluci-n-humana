@@ -35,7 +35,9 @@
       } catch(_) {}
     }
     window.setTimeout(() => {
-      const target = document.querySelector('.africa-layout') ||
+      // En pantallas estrechas, el detalle de la región; en las anchas, el mapa y el detalle caben juntos.
+      const target = (window.matchMedia('(max-width: 61.99rem)').matches && document.querySelector('#africaDashboard .africa-panel-card')) ||
+        document.querySelector('.africa-layout') ||
         document.querySelector('.africa-region-card.active') ||
         document.getElementById('africaDashboard');
       target?.scrollIntoView?.({ behavior:'smooth', block:'start' });

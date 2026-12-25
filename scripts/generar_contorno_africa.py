@@ -55,10 +55,10 @@ def generar():
     dea = (RAIZ / "dea/mapa-africa.js").read_text(encoding="utf-8")
     datos = json.loads(re.search(r"window\.DEA_MAPA = (\{.*\});", dea, re.S).group(1))
     africa = []
-    for sub in re.findall(r"M([^MZ]+)Z", datos["africa"]):
+    for sub in re.findall(r"M([^MZ]+)Z", datos["africa"] + datos["canarias"]):
         p = [tuple(map(float, q.split())) for q in sub.split("L")]
         area = abs(sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(p, p[1:] + p[:1]))) / 2
-        if area > 0.05:
+        if area > 0.02:
             africa.append(simplificar(p + p[:1], TOL))
     costas = (RAIZ / "atlas/assets/js/95-sistema/costas-datos.js").read_text(encoding="utf-8")
     anillos = json.loads(re.search(r"anillos:(\[\[.*\]\])", costas, re.S).group(1))

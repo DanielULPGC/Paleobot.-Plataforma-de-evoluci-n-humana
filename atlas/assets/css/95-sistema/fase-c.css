@@ -65,7 +65,11 @@
 @media (max-width: 47.99rem) {
   :root:root:root body #view-africa .africa-map-wrap { padding: 0 !important; }
   :root:root:root body .africa-region-marker .africa-rotulo { font-size: 36px !important; }
-  :root:root:root body .africa-region-marker .africa-cuenta text { font-size: 28px !important; }
-  :root:root:root body .africa-map-svg .africa-nota.africa-nota.africa-nota { font-size: 28px !important; }
+  :root:root:root body .africa-region-marker .africa-cuenta text { font-size: 38px !important; }
+  :root:root:root body .africa-map-svg .africa-nota.africa-nota.africa-nota { font-size: 34px !important; }
+  .africa-region-marker circle:not(.africa-punto, .africa-toque) { r: 28px; }
 }
 :root:root:root body #view-africa .africa-panel-head .africa-total { display: inline-block; margin-top: .5rem; padding: .25rem .8rem; border-radius: 999px; color: #ffffff !important; font-size: .9375rem !important; font-weight: 600; }
+.africa-region-marker circle.africa-toque { fill: transparent; stroke: none !important; } /* zona de pulsación */
+#view-africa .africa-panel-card { scroll-margin-top: 8rem; }
+#view-africa .africa-panel-head h3:focus { outline: none; }

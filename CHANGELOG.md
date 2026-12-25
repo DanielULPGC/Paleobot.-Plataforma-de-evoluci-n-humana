@@ -3,7 +3,8 @@
 ## Mapa de África con costa real · 25/12/2026
 
 - La vista «África» dibuja el contorno de Natural Earth, con la misma escala en los dos ejes, el ecuador en su sitio y el nombre de cada región. Se completa el Cuerno de África también en el mapa del curso.
-- Grandes Lagos: «22,5-6 Ma» en lugar de «23-8 Ma». Detalle en `docs/validacion/resultados/2026-12-25_mapa-africa.md`.
+- Se corrigen los intervalos de cinco regiones; Chorora pasa a Afar y Omo Kibish, a Turkana. En el teléfono, elegir una región lleva a su detalle.
+- **Teléfono, en todo el atlas:** los controles actúan al soltar el dedo, no al apoyarlo; antes, desplazarse sobre una especie abría su ficha. Detalle en `docs/validacion/resultados/2026-12-25_mapa-africa.md`.
 
 ## Fase C y auditoría de diseño · 25/12/2026
 

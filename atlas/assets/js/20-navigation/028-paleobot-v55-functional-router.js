@@ -252,7 +252,8 @@
     }
     return false;
   }
-  document.addEventListener('pointerdown', handle, true);
+  // Con el dedo actúa el clic: apoyar para desplazarse no activa nada.
+  document.addEventListener('pointerdown', function(ev){ if (ev.pointerType !== 'touch') handle(ev); }, true);
   window.addEventListener('click', handle, true);
   document.addEventListener('click', handle, true);
   document.addEventListener('keydown', event => {
