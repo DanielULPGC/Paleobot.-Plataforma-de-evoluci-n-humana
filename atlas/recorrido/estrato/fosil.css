@@ -1,6 +1,6 @@
-/* PaleoBot · portada con fósil (opción B, 25-12-2026). Se carga después de estrato.css y reutiliza sus tonos y tarjetas.
+/* PaleoBot · portada con fósil (25-12-2026). Se carga después de estrato.css y reutiliza sus tonos y tarjetas.
    Una sola apuesta visual: el cráneo como primera lección (se observa, se infiere, se debate). Lo demás, sobrio.
-   Contrastes sobre #263026: blanco 13,8:1; --tinta-clara-2 ≈ 10:1; --arena #e6cf9f ≈ 9:1. */
+   Contrastes calculados (WCAG 2.x) de blanco, --tinta-clara-2, --tinta-clara-3 y --arena: sobre #263026, 13,7 / 10,5 / 9,0 / 9,0; sobre #46573f, el tono más claro del fondo, 7,8 / 6,3 / 5,5 / 5,1. */
 .fosil { --arena: #e6cf9f; --fondo-apertura: #263026; }
 
 .apertura { position: relative; overflow: hidden; color: var(--tinta-clara);

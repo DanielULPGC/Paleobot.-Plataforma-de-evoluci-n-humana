@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## Portada con fósil · 25/12/2026
+
+Decisión de la titular: «Vamos con B […] que sea elegante y didáctica al tiempo» y, tras ver la maqueta, «adelante».
+- **Apertura:** la pregunta «¿Cómo sabemos de dónde venimos?» y el molde de *Sahelanthropus*, con tres pestañas: se observa, se infiere y se debate.
+- **Entradas:** el curso del DEA muestra sus seis sesiones; la introducción de dos minutos se enlaza desde la portada; la etiqueta del recorrido pasa a «Si no cursa el Diploma, empiece aquí».
+- **Corona 3D:** pasa a su propia sección, con tres claves de lectura y la explicación completa plegada. `three.js` y los datos solo se cargan al acercarse.
+- **Vitrina:** tres piezas con el fondo recortado y el mismo encuadre; la de *Sahelanthropus* abre la portada. Se retiran las cifras repetidas.
+- **Ficheros nuevos:** `estrato/fosil.css`, `estrato/fosil.js` y `estrato/piezas/`. La dirección de la portada no cambia; la versión anterior queda en el historial de Git.
+
 ## Novedades y correcciones en seis fichas · 25/12/2026
 
 Decisión de la titular: «corregimos y mejoramos». Detalle y fuentes en `docs/validacion/resultados/2026-12-25_novedades_fichas.md`.

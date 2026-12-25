@@ -1,4 +1,4 @@
-/* PaleoBot · portada con fósil (opción B, 25-12-2026).
+/* PaleoBot · portada con fósil (25-12-2026).
    1. Convierte las tres claves en pestañas (sin JavaScript se leen seguidas y se ven todos los trazos).
    2. Carga la corona 3D solo cuando la persona se acerca a ella: la primera pantalla no descarga three.js. */
 (function () {
