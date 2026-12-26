@@ -5241,6 +5241,19 @@
       "return": "Restaurar el snapshot anterior o revertir el commit."
     },
     {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "3e095d978dfa21e6adb495032d1aa82090f6d90fe55c16e9bddbf6d054e9f4af",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzy/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "3ce827d7ddb63b7013734f01ad491401fbbb0100f96303b6185bcd73d973e8e2",
+      "change": "Edades de Koobi Fora y cautela sobre DNH 134 (Phillips et al., 2023)",
+      "reason": "Artículo aportado por la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_phillips-turkana.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
       "path": "atlas/recorrido/datos.js",
       "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
       "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",

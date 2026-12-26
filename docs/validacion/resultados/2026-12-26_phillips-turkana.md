@@ -23,9 +23,8 @@ El texto no lo menciona. La entrada no cambia: 1,60 ± 0,05 Ma (Brown y Feibel, 
 
 ## Verificación independiente
 
-Veredicto del Datador: **apto con correcciones**. Cifras, cita y ausencia de KNM-WT 15000 confirmadas sobre el PDF. Aplicadas: las dos fechas de Koobi Fora se presentan como edades mínimas, la de KNM-ER 3733 con sus estimaciones anteriores, y la cautela de DNH 134 aclara que no se descarta la fecha original.
+Veredicto del Datador: **apto con correcciones**. Cifras, cita y ausencia de KNM-WT 15000 confirmadas sobre el PDF. Aplicadas: las dos fechas de Koobi Fora se presentan como edades mínimas, la de KNM-ER 3733 con sus estimaciones anteriores, y la cautela de DNH 134 aclara que no se descarta la fecha original. `atlas/data/taxones.json` queda igualado con el recorrido.
 
-Quedan anotadas y sin cambio:
+Queda anotado y sin cambio:
 
-- `atlas/data/taxones.json` conserva las notas antiguas: es un piloto que ninguna página carga.
 - La edad de KNM-ER 1470 (2,058 Ma) procede de Joordens et al. (2013); Phillips et al. consideran que su calibración por isótopos de estroncio no está probada y que fechar fósiles con ella puede ser prematuro.

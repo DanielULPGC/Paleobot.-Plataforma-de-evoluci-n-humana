@@ -423,10 +423,11 @@
       "fuentes": [
         "woodBoyle2016",
         "martin2026",
+        "phillips2023",
         "mussi2023",
         "suwa2025"
       ],
-      "notasIncertidumbre": "Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma. La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).",
+      "notasIncertidumbre": "Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma, aunque otro equipo plantea que podrían ser algo más recientes (Phillips et al., 2023). La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -695,9 +696,10 @@
       "fechaActualizacion": "2026-07-08",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "phillips2023"
       ],
-      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate.",
+      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
