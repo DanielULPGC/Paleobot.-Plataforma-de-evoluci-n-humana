@@ -716,7 +716,7 @@
         id: 'fig-corpus-continentes', ancla: '.detalle', posicion: 'despues', suelta: true, svg: svgCorpusContinentes,
         titulo: 'Cuántas entradas del Atlas hay en cada continente',
         lectura: 'Cada barra suma las entradas del atlas cuya región principal está en ese continente; los colores separan tres grupos. Fíjese en qué grupo aparece en un solo continente y en cuáles se reparten.',
-        muestra: 'El peso de África en el atlas y un dato que el mapa no deja ver de un vistazo: <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> solo aparecen en África. En Europa figuran hominoideos miocenos y entradas de <em>Homo</em>; en Asia, solo entradas de <em>Homo</em>.',
+        muestra: 'El peso de África en el atlas y un dato que el mapa no deja ver de un vistazo: <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> solo tienen entradas en África. En Europa figuran hominoideos miocenos y entradas de <em>Homo</em>; en Asia, solo entradas de <em>Homo</em>.',
         noMuestra: 'Todos los fósiles conocidos: es el recuento de las entradas de este Atlas, que es una selección; por ejemplo, no incluye los hominoideos miocenos de Asia. Tampoco muestra la distribución más amplia de algunas especies, que el mapa indica en el detalle. Dmanisi (Georgia), en el Cáucaso meridional, se cuenta en Asia.',
         nota: 'Recuento calculado a partir de los datos del propio Atlas (datos.js), que siguen la compilación de Wood y Boyle (2016) y los estudios primarios de la línea del tiempo.',
         fuentes: ['woodBoyle2016']

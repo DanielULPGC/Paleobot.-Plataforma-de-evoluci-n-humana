@@ -27,7 +27,7 @@ class TerminosClaros(unittest.TestCase):
         for pagina in ("territorio.html", "parentesco.html", "cronologia.html"):
             bloque = js[js.index("'" + pagina + "'"):]
             self.assertIn("'taxon', 'taxón'", bloque[:bloque.index("]\n    }")], pagina)
-        self.assertIn("50 taxones (especies y otros grupos de clasificación)", leer(ROOT / "atlas/index.html"))
+        self.assertIn("50 fichas de especies, linajes y fósiles destacados", leer(ROOT / "atlas/index.html"))
 
     def test_diagnostico_fuera_de_la_barra_y_dentro_de_aula(self):
         sis = ROOT / "atlas/assets/js/95-sistema"

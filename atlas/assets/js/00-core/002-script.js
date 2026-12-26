@@ -12691,7 +12691,7 @@ const TEACHING_DOWNLOADABLE_TEMPLATES = [
       'Tema amplio y delimitación cronologica/geografica.',
       'Pregunta investigable en una frase.',
       'Hipótesis provisional o expectativa analítica.',
-      'Corpus de datos: taxones, yacimientos, bibliografía y mapas.',
+      'Conjunto de datos: taxones, yacimientos, bibliografía y mapas.',
       'Método principal y justificación.',
       'Riesgos: sesgo del registro, dataciones, taxonomía o ausencia de ADN.'
     ]
