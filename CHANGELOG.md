@@ -2,7 +2,7 @@
 
 ## Inicio de *Paranthropus boisei* · 26/12/2026
 
-- El gráfico filogenético empieza la especie en 2,3 Ma, como la ficha y el recorrido. Detalle en `docs/validacion/resultados/2026-12-26_boisei-inicio.md`.
+- Se iguala a 2,3 Ma la fecha de un gráfico antiguo que ya no se muestra. Sin cambios visibles. Detalle en `docs/validacion/resultados/2026-12-26_boisei-inicio.md`.
 
 ## Edad de la mandíbula de Peninj · 26/12/2026
 
