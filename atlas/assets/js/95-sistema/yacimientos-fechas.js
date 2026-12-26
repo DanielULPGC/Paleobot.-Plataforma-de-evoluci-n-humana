@@ -508,11 +508,11 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Nariokotome, esqueleto KNM-WT 15000",
-    "edad": "cerca de 1,6 Ma en la publicación original; trabajos recientes usan 1,47 Ma",
+    "edad": "1,60 ± 0,05 Ma en la datación original; trabajos recientes usan 1,47 Ma",
     "fuentes": [
      {
-      "cita": "Brown et al. (1985)",
-      "doi": "10.1038/316788a0"
+      "cita": "Brown y Feibel (1985)",
+      "doi": "10.1038/316794a0"
      },
      {
       "cita": "Carlson et al. (2026)",

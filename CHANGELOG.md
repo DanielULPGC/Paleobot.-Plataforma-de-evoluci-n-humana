@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Edad del niño de Turkana · 26/12/2026
+
+- El esqueleto KNM-WT 15000 lleva su datación original, 1,60 ± 0,05 Ma (Brown y Feibel, 1985), y la cifra reciente de 1,47 Ma figura como dato de fuente secundaria. La tabla de fósiles del atlas deja de darle ~1,7 Ma. Detalle en `docs/validacion/resultados/2026-12-26_edad-nariokotome.md`.
+
 ## Puntos del mapa del curso del DEA · 26/12/2026
 
 - Turkana y Olduvai, y Kabwe y Bodo, tienen cada uno su punto; antes compartían uno intermedio donde no hay yacimientos. Se corrigen las posiciones de Nakali, Djurab y, en el mapa del atlas, Bodo. Detalle en `docs/validacion/resultados/2026-12-26_mapa-curso-dea.md`.
