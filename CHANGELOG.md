@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Edades de Koobi Fora · 26/12/2026
+
+- Se incorpora Phillips et al. (2023): cautela sobre la edad del cráneo DNH 134, fechas de KNM-ER 3228 y KNM-ER 3733, y convivencia de *H. habilis* y *H. rudolfensis* hacia 1,9 Ma. Detalle en `docs/validacion/resultados/2026-12-26_phillips-turkana.md`.
+
 ## Fotografías de huellas · 26/12/2026
 
 - Doce fichas más de «Huellas del mundo» llevan fotografía con licencia abierta, con autoría, licencia y qué observar. Detalle en `docs/validacion/resultados/2026-12-26_huellas-fotografias.md` y créditos en `img/huellas/CREDITOS.md`.

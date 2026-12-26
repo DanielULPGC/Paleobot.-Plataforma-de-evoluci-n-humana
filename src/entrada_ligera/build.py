@@ -177,6 +177,7 @@ FUENTES_CRONOLOGIA = {
     "mijares2010": {"cita": "Mijares, A. S., Détroit, F., Piper, P., et al. (2010). New evidence for a 67,000-year-old human presence at Callao Cave, Luzon, Philippines. Journal of Human Evolution, 59(1).", "doi": "10.1016/j.jhevol.2010.04.008"},
     "moyasola2009": {"cita": "Moyà-Solà, S., et al. (2009). A unique Middle Miocene European hominoid and the origins of the great ape and human clade. PNAS, 106(24), 9601-9606.", "doi": "10.1073/pnas.0811730106"},
     "nomade2011": {"cita": "Nomade, S., Muttoni, G., Guillou, H., Robin, E., y Scardia, G. (2011). First 40Ar/39Ar age of the Ceprano man (central Italy). Quaternary Geochronology, 6(5), 453-457.", "doi": "10.1016/j.quageo.2011.03.008"},
+    "phillips2023": {"cita": "Phillips, D., Matchan, E. L., Gleadow, A. J., et al. (2023). 40Ar/39Ar eruption ages of Turkana Basin tuffs: millennial-scale resolution constrains palaeoclimate proxy tuning models and hominin fossil ages. Journal of the Geological Society, 180(4), jgs2022-171.", "doi": "10.1144/jgs2022-171"},
     "pickering2011": {"cita": "Pickering, R., et al. (2011). Australopithecus sediba at 1.977 Ma and implications for the origins of the genus Homo. Science, 333, 1421-1423.", "doi": "10.1126/science.1203697"},
     "pickfordsenut2001": {"cita": "Pickford, M., y Senut, B. (2001). The geological and faunal context of Late Miocene hominid remains from Lukeino, Kenya. Comptes Rendus de l'Académie des Sciences, Série IIA, 332(2), 145-152."},
     "richter2017": {"cita": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546(7657), 293-296.", "doi": "10.1038/nature22335"},
@@ -339,6 +340,10 @@ CORRECCIONES_CRONOLOGIA: dict = {
         "_fuente": "Joordens et al. (2013)"},
     # 26-12-2026 · Localizada la datación primaria del esqueleto (Brown y Feibel, 1985: 1,60 ± 0,05 Ma). La cifra de 1,47 Ma se
     # leyó en una tabla de Carlson et al. (2026); no se ha podido leer en McDougall et al. (2012), que deja de figurar.
+    "erectus": {
+        "method": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que el cráneo podría ser algo más reciente, de entre 1,98 y 1,93 Ma, aunque no descarta la fecha original",
+        "source_ids": ["herries2020", "phillips2023"],
+        "_fuente": "Herries et al. (2020); Phillips et al. (2023)"},
     "ergaster": {
         "kind": "alternative_intervals", "intervals_ka": [[1470, 1470], [1550, 1650]],
         "display": "KNM-WT 15000 (Nariokotome), habitualmente atribuido a Homo ergaster/erectus: 1,60 ± 0,05 Ma en la datación original o ~1,47 Ma en trabajos recientes",

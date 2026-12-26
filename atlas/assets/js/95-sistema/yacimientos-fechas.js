@@ -507,6 +507,26 @@ window.PB_FECHAS_YACIMIENTOS = {
     ]
    },
    {
+    "que": "Koobi Fora, KNM-ER 3228, atribuido a un Homo erectus temprano",
+    "edad": "1,915 ± 0,015 Ma, como edad mínima",
+    "fuentes": [
+     {
+      "cita": "Phillips et al. (2023)",
+      "doi": "10.1144/jgs2022-171"
+     }
+    ]
+   },
+   {
+    "que": "Koobi Fora, cráneo KNM-ER 3733, de Homo erectus (u Homo ergaster)",
+    "edad": "1,591 ± 0,039 Ma, como edad mínima; estimaciones anteriores, entre 1,78 y 1,63 Ma",
+    "fuentes": [
+     {
+      "cita": "Phillips et al. (2023)",
+      "doi": "10.1144/jgs2022-171"
+     }
+    ]
+   },
+   {
     "que": "Nariokotome, esqueleto KNM-WT 15000",
     "edad": "1,60 ± 0,05 Ma en la datación original; trabajos recientes usan 1,47 Ma",
     "fuentes": [
