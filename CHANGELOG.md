@@ -2,7 +2,7 @@
 
 ## Las mismas fechas en el atlas y el recorrido · 26/12/2026
 
-- Las fichas y el árbol del atlas usan los intervalos del recorrido (19 entradas) y cada ficha explica qué significan sus fechas. Se corrigen cinco intervalos del recorrido con sus fuentes. Detalle en `docs/validacion/resultados/2026-12-26_intervalos-especies.md`.
+- Las fichas y el árbol del atlas usan los intervalos del recorrido (19 entradas) y cada ficha explica qué significan sus fechas. Se corrigen seis intervalos del recorrido con sus fuentes. Detalle en `docs/validacion/resultados/2026-12-26_intervalos-especies.md`.
 
 ## Inicio de *Paranthropus boisei* · 26/12/2026
 

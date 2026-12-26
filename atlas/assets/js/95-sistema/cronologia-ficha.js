@@ -7,15 +7,17 @@
    ===================================================================================================== */
 (function () {
   'use strict';
-  /* Entradas con un solo fósil o un solo lugar fechado: sus dos cifras son el margen de una fecha, no una duración. */
-  var UNA_FECHA = ['proconsul', 'morotopithecus', 'dryopithecus', 'pierolapithecus', 'anoiapithecus', 'nakalipithecus',
-    'chororapithecus', 'graecopithecus', 'sahel', 'ramidus', 'deyiremeda', 'bahrelghazali', 'kenyanthropus', 'prometheus', 'garhi',
-    'sediba', 'georgicus', 'antecessor', 'cepranensis', 'rhodesiensis', 'helmei', 'daliensis', 'juluensis', 'soloensis',
-    'penghu', 'gautengensis', 'naledi', 'jebel_irhoud', 'omo_i', 'idaltu', 'flores', 'luzon', 'longi'];
+  /* Entradas con un solo fósil o un solo lugar fechado: sus cifras son una fecha estimada, no una duración. */
+  var UNA_FECHA = ['dryopithecus', 'pierolapithecus', 'anoiapithecus', 'nakalipithecus', 'chororapithecus', 'sahel',
+    'deyiremeda', 'bahrelghazali', 'prometheus', 'garhi', 'sediba', 'georgicus', 'antecessor', 'cepranensis', 'rhodesiensis',
+    'helmei', 'daliensis', 'juluensis', 'soloensis', 'penghu', 'gautengensis', 'naledi', 'jebel_irhoud', 'idaltu', 'flores'];
+  var EDAD_MINIMA = ['omo_i', 'luzon', 'morotopithecus'];
   function alcance(id) {
-    return UNA_FECHA.indexOf(id) > -1
-      ? 'Las fechas que encabezan la ficha son la edad de un fósil o de un yacimiento, con su margen. No indican cuánto duró el grupo.'
-      : 'Las fechas que encabezan la ficha van del fósil más antiguo al más reciente que se le atribuyen. El cuadro siguiente puede dar la fecha de uno solo de ellos.';
+    if (id === 'longi') return 'El cráneo de Harbin tiene al menos 146 ka. Los 309 ka son el límite antiguo de la formación geológica de la que probablemente procede.';
+    if (EDAD_MINIMA.indexOf(id) > -1) return 'La fecha que encabeza la ficha es una edad mínima: el fósil puede ser más antiguo.';
+    if (UNA_FECHA.indexOf(id) > -1) return 'La fecha que encabeza la ficha es la edad estimada de un fósil o de un yacimiento, no el tiempo que duró el grupo.';
+    if (id === 'sapiens') return 'La fecha que encabeza la ficha es la de los fósiles más antiguos que se atribuyen a nuestra especie.';
+    return 'Las fechas que encabezan la ficha van del fósil más antiguo al más reciente que se le atribuyen. El cuadro siguiente puede dar la fecha de uno solo de ellos.';
   }
   function insertar(sp) {
     if (!sp || !window.PBCronologia || !window.PBCronologia.registro(sp.id)) return;

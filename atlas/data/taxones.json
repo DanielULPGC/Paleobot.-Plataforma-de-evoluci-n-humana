@@ -622,8 +622,8 @@
       "nombre": "Australopithecus garhi",
       "clado": "austra",
       "rangoMa": {
-        "desde": 2.6,
-        "hasta": 2.5
+        "desde": 2.5,
+        "hasta": 2.45
       },
       "region": "afar",
       "regionNombre": "Afar, Etiopía",
@@ -631,7 +631,7 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016"
@@ -799,7 +799,7 @@
         "fu2025proteoma",
         "fu2025adnmt"
       ],
-      "notasIncertidumbre": "Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.",
+      "notasIncertidumbre": "Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka; los 309 ka son el límite antiguo de la formación geológica de la que probablemente procede. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
