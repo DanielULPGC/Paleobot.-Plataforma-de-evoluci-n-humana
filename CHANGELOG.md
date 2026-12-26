@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Imagen inicial del atlas · 26/12/2026
+
+- Vuelve a la primera pantalla el cráneo de *Australopithecus afarensis* (Daderot, CC0), junto al título, con texto alternativo y pie. Detalle en `docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md`.
+
 ## Restos sin especie asignada · 26/12/2026
 
 - Ledi-Geraru deja de enumerar *H. habilis* y *A. afarensis*, y la Sima del Elefante TE7, *H. antecessor*: sus autores no atribuyen los restos a esas especies. Detalle en `docs/validacion/resultados/2026-12-26_restos-sin-especie.md`.

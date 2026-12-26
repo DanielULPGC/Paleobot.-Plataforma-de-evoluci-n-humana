@@ -52,6 +52,13 @@ class FaseC(unittest.TestCase):
         self.assertLess(ATLAS.index('id="pb-hub-blocks"'), ATLAS.index('id="pb-landing-index"'))
         self.assertIn('id="pb-skip-intro-bar">Abrir la cronología</a>', ATLAS)
 
+    def test_imagen_inicial_con_alternativa_y_credito(self):
+        fig = re.search(r'<figure class="pb-landing-figura">.*?</figure>', ATLAS, re.S).group(0)
+        self.assertRegex(fig, r'alt="[^"]{40,}"')
+        self.assertIn("Daderot, CC0", fig)
+        for img in re.findall(r"assets/media/landing/[\w-]+\.jpg", fig):
+            self.assertTrue((ROOT / "atlas" / img).is_file(), img)
+
 
 if __name__ == "__main__":
     unittest.main()
