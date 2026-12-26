@@ -742,22 +742,33 @@
   var ZONAS = [
     ['África septentrional', ['magreb']],
     ['África central', ['chad']],
-    ['Todo el continente', ['africa']],
+    ['Varios lugares del continente', ['africa']],
     ['África austral', ['sudafrica']],
     ['África oriental (Rift)', ['afar', 'chorora', 'omo', 'uganda', 'tugen', 'turkana', 'nakali', 'victoria']]
   ];
   var RIFT = ZONAS[4][1];
-  // Recuadro ampliado del Rift: longitudes 33-42 E, latitudes 12,5 N-3,5 S, a escala ×2,5 (mismos datos que el mapa).
-  var RECUADRO = { x0: 53, y0: 25.5, ancho: 9, alto: 16, k: 2.5 };
+  // Recuadro ampliado del Rift: longitudes 33-42 E, latitudes 12,5 N-5 S, a escala ×2,5 (mismos datos que el mapa).
+  var RECUADRO = { x0: 53, y0: 25.5, ancho: 9, alto: 17.5, k: 2.5 };
+  // 26-12-2026 · Regiones del atlas que reúnen yacimientos muy alejados: en lugar de un punto intermedio, que no señala
+  // ningún yacimiento, un punto por lugar con el mismo número. Posiciones aproximadas, las del mapa del atlas (002).
+  var LUGARES = {
+    turkana: { puntos: [{ lugar: 'Turkana', lat: 3.6, lon: 36 }, { lugar: 'Olduvai', lat: -2.9, lon: 35.4 }],
+      nota: 'Tiene dos puntos: la cuenca del Turkana, entre Kenia y Etiopía, y la garganta de Olduvai, en Tanzania.' },
+    africa: { nombre: 'África: Kabwe, Bodo y Homo sapiens', puntos: [{ lugar: 'Kabwe', lat: -14.4, lon: 28.4 }, { lugar: 'Bodo', lat: 10.6, lon: 40.5 }],
+      nota: 'Tiene dos puntos: Kabwe (Zambia), por Homo rhodesiensis, y Bodo (Etiopía), por Homo bodoensis. Homo sapiens no tiene punto propio: sus fósiles antiguos aparecen en lugares muy alejados, como Jebel Irhoud y el valle del Omo.' }
+  };
+  LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. Homo helmei procede de otro lugar: Florisbad, en el centro de Sudáfrica.' };
+  function puntosDe(clave) { var r = A.regiones[clave]; return LUGARES[clave] && LUGARES[clave].puntos ? LUGARES[clave].puntos : [{ lat: r.lat, lon: r.lon }]; }
+  function enRecuadro(q) { var x = q.lon + 20, y = 38 - q.lat; return x > RECUADRO.x0 && x < RECUADRO.x0 + RECUADRO.ancho && y > RECUADRO.y0 && y < RECUADRO.y0 + RECUADRO.alto; }
   var regionActiva = null, numeroDe = {};
   var NS = 'http://www.w3.org/2000/svg';
   function svgEl(tag, attrs) { var n = document.createElementNS(NS, tag); Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); }); return n; }
-  function nombreRegion(clave) { return A.regiones[clave].nombre; }
+  function nombreRegion(clave) { return (LUGARES[clave] && LUGARES[clave].nombre) || A.regiones[clave].nombre; }
   function recuento(clave) { return taxones.filter(function (t) { return t.region === clave; }).length; }
   // Punto pulsable y numerado; el foco es el contorno del propio grupo (ver dea.css).
-  function puntoMapa(svg, clave, x, y) {
+  function puntoMapa(svg, clave, x, y, lugar) {
     var n = recuento(clave), num = numeroDe[clave];
-    var etiqueta = num + '. ' + nombreRegion(clave) + ' (' + n + (n === 1 ? ' especie)' : ' especies)');
+    var etiqueta = num + '. ' + (lugar ? lugar + ', en ' : '') + nombreRegion(clave) + ' (' + n + (n === 1 ? ' especie)' : ' especies)');
     var g = svgEl('g', { 'class': 'punto', tabindex: '0', role: 'button', 'aria-label': etiqueta, 'aria-pressed': 'false', 'data-region': clave });
     var tt = svgEl('title'); tt.textContent = etiqueta; g.appendChild(tt);
     g.appendChild(svgEl('circle', { cx: x, cy: y, r: '2.7', 'class': 'zona' }));
@@ -799,12 +810,14 @@
     ZONAS.forEach(function (z) {
       z[1].forEach(function (clave) {
         var r = A.regiones[clave]; if (!r) return;
-        var x = r.lon + 20, y = 38 - r.lat;
-        if (RIFT.indexOf(clave) === -1) svg.appendChild(puntoMapa(svg, clave, x.toFixed(2), y.toFixed(2)));
-        else {
-          svg.appendChild(svgEl('circle', { cx: x.toFixed(2), cy: y.toFixed(2), r: '.7', 'class': 'punto-rift', 'aria-hidden': 'true' }));
-          posRift.push({ clave: clave, rx: (x - R.x0) * R.k, ry: (y - R.y0) * R.k, x: (x - R.x0) * R.k, y: (y - R.y0) * R.k });
-        }
+        puntosDe(clave).forEach(function (q) {
+          var x = q.lon + 20, y = 38 - q.lat;
+          if (!enRecuadro(q)) svg.appendChild(puntoMapa(svg, clave, x.toFixed(2), y.toFixed(2), q.lugar));
+          else {
+            svg.appendChild(svgEl('circle', { cx: x.toFixed(2), cy: y.toFixed(2), r: '.7', 'class': 'punto-rift', 'aria-hidden': 'true' }));
+            posRift.push({ clave: clave, lugar: q.lugar, rx: (x - R.x0) * R.k, ry: (y - R.y0) * R.k, x: (x - R.x0) * R.k, y: (y - R.y0) * R.k });
+          }
+        });
       });
     });
     separar(posRift, 5.8);
@@ -823,7 +836,7 @@
     });
     var riftDesc = document.getElementById('rift-desc');
     if (riftDesc) riftDesc.textContent = 'Ampliación de África oriental con las regiones del Rift, que en el mapa general se superponen. Cuando un número no cabe sobre su posición aproximada, una línea lo une con ella.';
-    posRift.forEach(function (p) { rift.appendChild(puntoMapa(rift, p.clave, p.x.toFixed(2), p.y.toFixed(2))); });
+    posRift.forEach(function (p) { rift.appendChild(puntoMapa(rift, p.clave, p.x.toFixed(2), p.y.toFixed(2), p.lugar)); });
     // Lista agrupada por zona, con el número del mapa y el recuento alineado.
     var cont = document.getElementById('lista-regiones');
     ZONAS.forEach(function (z) {
@@ -856,9 +869,10 @@
     taxones.filter(function (t) { return t.region === clave; }).forEach(function (t) {
       ul.appendChild(el('li', null, [el('a', { href: '#especies/' + t.id }, [el('i', { texto: t.n })]), ' · ', el('span', { clase: 'fechas', texto: corto(t) }), t.debatido ? ' ' : null, t.debatido ? el('span', { clase: 'etiqueta', texto: 'Debatida' }) : null]));
     });
-    var titulo = enMapa ? el('h2', null, [el('span', { clase: 'numero-region', 'aria-hidden': 'true', texto: String(numeroDe[clave]) }), ' ' + r.nombre]) : el('h2', { texto: r.nombre });
+    var titulo = enMapa ? el('h2', null, [el('span', { clase: 'numero-region', 'aria-hidden': 'true', texto: String(numeroDe[clave]) }), ' ' + nombreRegion(clave)]) : el('h2', { texto: r.nombre });
     var fuera = enMapa ? null : el('p', { clase: 'resumen' }, ['Esta región queda fuera del mapa de África, por eso no tiene número ni punto. ', el('a', { href: '#mapa', texto: 'Volver a las regiones africanas' })]);
-    det.appendChild(el('div', { clase: 'tarjeta' }, [titulo, fuera, ul.childNodes.length ? ul : el('p', { clase: 'resumen', texto: 'No hay fichas de esta región en el recurso.' })]));
+    var nota = LUGARES[clave] ? el('p', { clase: 'resumen', texto: LUGARES[clave].nota }) : null;
+    det.appendChild(el('div', { clase: 'tarjeta' }, [titulo, fuera, nota, ul.childNodes.length ? ul : el('p', { clase: 'resumen', texto: 'No hay fichas de esta región en el recurso.' })]));
     // Que el detalle quede a la vista (en el teléfono queda debajo del mapa).
     if (porUsuario) det.scrollIntoView({ block: 'nearest' });
   }

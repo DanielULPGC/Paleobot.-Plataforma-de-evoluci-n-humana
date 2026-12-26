@@ -14827,7 +14827,7 @@ const SITES = {
     antecessor:     [42.4,  -3.5],   // Atapuerca, España
     cepranensis:    [41.5,  13.5],   // Ceprano, Italia
     heidelbergensis:[49.4,   8.8],   // Mauer, Alemania
-    bodoensis:      [10.0,  39.0],   // Bodo, Etiopía
+    bodoensis:      [10.6,  40.5],   // Bodo, Etiopía
     rhodesiensis:   [-14.4, 28.4],   // Kabwe, Zambia
     helmei:         [-28.8, 26.1],   // Florisbad, S. África
     daliensis:      [34.8, 109.9],   // Dali, Shaanxi, China

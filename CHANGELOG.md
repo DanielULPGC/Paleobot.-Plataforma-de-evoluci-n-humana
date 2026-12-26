@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Puntos del mapa del curso del DEA · 26/12/2026
+
+- Turkana y Olduvai, y Kabwe y Bodo, tienen cada uno su punto; antes compartían uno intermedio donde no hay yacimientos. Se corrige la posición de Bodo en el mapa del atlas. Detalle en `docs/validacion/resultados/2026-12-26_mapa-curso-dea.md`.
+
 ## Imagen inicial del atlas · 26/12/2026
 
 - Vuelve a la primera pantalla el cráneo de *Australopithecus afarensis* (Daderot, CC0), junto al título, con texto alternativo y pie. Detalle en `docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md`.
