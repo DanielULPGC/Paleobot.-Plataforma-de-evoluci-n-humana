@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- Huellas del mundo (26-12-2026, petición de la titular): huellas fósiles de homininos, con las africanas diferenciadas.
+     Vista del bloque 04 (Métodos). Datos en huellas-datos.js; pintado en huellas.js. Licencia CC BY-NC 4.0 · FCEDU · ULPGC. -->
+<html lang="es" class="pb-recorrido">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huellas del mundo · Atlas de paleoantropología</title>
+<meta name="description" content="Huellas y pisadas fósiles de homininos en África y en el resto del mundo: dónde están, qué edad tienen, qué enseñan y qué no permiten afirmar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
+<meta property="og:title" content="Huellas del mundo · Atlas de paleoantropología">
+<meta property="og:description" content="Huellas y pisadas fósiles de homininos en África y en el resto del mundo: dónde están, qué edad tienen, qué enseñan y qué no permiten afirmar.">
+<meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/recorrido/huellas.html">
+<meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="Molde craneal de Australopithecus afarensis (Naturmuseum Senckenberg; fotografía de Daderot, CC0)">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/paleobot-base.css">
+<link rel="stylesheet" href="huellas.css">
+<link rel="stylesheet" href="integracion.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<div class="barra" role="navigation" aria-label="Navegación del recorrido">
+  <a class="volver" href="index.html" id="volver">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Volver al índice
+  </a>
+  <span class="marca">Huellas del mundo</span>
+  <nav aria-label="Otras vistas">
+    <a href="metodos.html">Métodos</a>
+    <a href="territorio.html">Territorio</a>
+  </nav>
+</div>
+<script src="integracion.js"></script>
+
+<main class="hu" id="contenido">
+  <header>
+    <p class="hu-k">Bloque 04 · Métodos</p>
+    <h1>Huellas del mundo</h1>
+    <p>Un hueso cuenta cómo era un cuerpo. Una huella guarda un momento: alguien pisó barro, arena o ceniza, y la superficie quedó cubierta o se endureció antes de que la marca se borrara. Por eso enseña cosas que un esqueleto no puede: cómo se caminaba, cuántos iban y si había niños.</p>
+    <p>Aquí se reúnen 22 lugares publicados en revistas científicas, siete de ellos en África. Es una selección, no una lista completa.</p>
+  </header>
+
+  <section class="hu-seccion" aria-labelledby="t-mapas">
+    <h2 id="t-mapas">Dónde están</h2>
+    <p>Pulse un número para leer su ficha. El círculo señala las huellas africanas; el rombo, las demás.</p>
+    <div class="hu-mapas" style="margin-top:var(--e-4)"><div id="mapa-africa"></div><div id="mapa-otros" class="otros"></div></div>
+    <p class="hu-nota">Las posiciones son aproximadas. Las costas son las actuales (Natural Earth, dominio público): el nivel del mar ha cambiado mucho desde entonces.</p>
+  </section>
+
+  <section class="hu-seccion" aria-labelledby="t-tiempo">
+    <h2 id="t-tiempo">Cuándo se dejaron</h2>
+    <p>De la más antigua a la más reciente. En esta escala, cada tramo hacia la derecha abarca diez veces menos tiempo que el anterior; así caben en el mismo gráfico millones y miles de años.</p>
+    <fieldset class="hu-filtro" style="margin-top:var(--e-4)">
+      <legend>Mostrar:</legend>
+      <button type="button" value="todas" aria-pressed="true">Todas <span class="hu-n"></span></button>
+      <button type="button" value="africa" aria-pressed="false"><span class="hu-m africa" aria-hidden="true"></span>África <span class="hu-n"></span></button>
+      <button type="button" value="fuera" aria-pressed="false"><span class="hu-m" aria-hidden="true"></span>Fuera de África <span class="hu-n"></span></button>
+    </fieldset>
+    <p id="hu-aviso" class="hu-nota" role="status"></p>
+    <div class="hu-eje" id="eje-huellas" aria-hidden="true"></div>
+    <ol class="hu-tiempo" id="tiempo-huellas"></ol>
+    <p class="hu-nota">Años antes del presente (M: millones de años). La barra indica el margen de la fecha o el periodo que abarca el conjunto. El trazo discontinuo señala un caso en debate: la edad, el autor o la interpretación.</p>
+  </section>
+
+  <section class="hu-seccion hu-grupo" data-grupo="africa" aria-labelledby="t-africa">
+    <h2 id="t-africa">En África</h2>
+    <p>Del este del continente proceden las huellas aceptadas más antiguas. Las de Sudáfrica y Marruecos, mucho más recientes, se relacionan con nuestra especie.</p>
+    <div id="fichas-africa" style="margin-top:var(--e-4)"></div>
+  </section>
+
+  <section class="hu-seccion hu-grupo" data-grupo="fuera" aria-labelledby="t-fuera">
+    <h2 id="t-fuera">Fuera de África</h2>
+    <p>Salvo el caso discutido de Creta, ninguna supera el millón de años.</p>
+    <div id="fichas-fuera"></div>
+  </section>
+
+  <section class="hu-seccion" aria-labelledby="t-compara">
+    <h2 id="t-compara">Qué se aprende al compararlas</h2>
+    <div class="hu-compara">
+      <div class="africa"><h3>África</h3><ul>
+        <li>En esta selección, reúne todas las huellas aceptadas de más de un millón de años.</li>
+        <li>Muestra más de una forma de caminar: en Laetoli y en el lago Turkana convivieron homininos con pies distintos.</li>
+        <li>Abarca desde hace 3,66 millones de años hasta el final del Pleistoceno.</li></ul></div>
+      <div><h3>Fuera de África</h3><ul>
+        <li>Las de Europa más antiguas se relacionan con otras especies humanas y con los neandertales.</li>
+        <li>Las de América y Australia se atribuyen a nuestra especie, por su fecha y su lugar, y documentan su presencia.</li>
+        <li>Reúne cinco de los siete casos en debate de esta selección.</li></ul></div>
+    </div>
+    <p class="hu-nota"><strong>Cautela.</strong> Que haya más huellas en un lugar no significa que viviera allí más gente. Hacen falta un suelo blando, un enterramiento rápido y alguien que las busque. El mapa muestra también dónde se ha investigado más.</p>
+  </section>
+
+  <section class="hu-seccion" aria-labelledby="t-preguntas">
+    <h2 id="t-preguntas">Para pensar</h2>
+    <div class="hu-preguntas">
+      <details><summary>¿Cómo se sabe la edad de una huella, si no contiene ningún resto que fechar?</summary><p>No se fecha la huella, sino la capa que la conserva o las que tiene encima y debajo: la ceniza volcánica, la última vez que la luz dio en los granos de arena, los restos de plantas, el magnetismo de las rocas o los microfósiles. Por eso muchas edades son un intervalo. En Matalascañas, una nueva datación cambió la edad de unos 106 000 a unos 296 000 años.</p></details>
+      <details><summary>¿Por qué casi nunca se puede asegurar qué especie dejó una huella?</summary><p>Porque el pie de varias especies era parecido, y el barro, la velocidad o el peso cambian la marca. Lo habitual es combinar la forma, el tamaño, la fecha y los fósiles cercanos. En Koobi Fora, la forma apunta a una especie y el tamaño, a otra.</p></details>
+      <details><summary>¿Qué tienen en común Laetoli, Melka Kunture, Le Rozel y Willandra, y qué puede deducirse de ello?</summary><p>En los cuatro lugares quedaron huellas de varias personas u homininos de tamaños distintos, y en los tres últimos se han reconocido niños. Las huellas documentan grupos, algo que un hueso aislado no muestra. Aun así, hay que probar que pasaron a la vez.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
+  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>.
+  Cada ficha indica sus fuentes, con DOI.
+</footer>
+<script src="../assets/js/95-sistema/costas-datos.js"></script>
+<script src="huellas-datos.js"></script>
+<script src="huellas.js"></script>
+<script src="../../assets/contador.js" defer></script>
+</body>
+</html>
