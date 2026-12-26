@@ -15,7 +15,7 @@
   function alcance(id) {
     return UNA_FECHA.indexOf(id) > -1
       ? 'Las fechas que encabezan la ficha son la edad de un fósil o de un yacimiento, con su margen. No indican cuánto duró el grupo.'
-      : 'Las fechas que encabezan la ficha van del fósil más antiguo al más reciente que se le atribuyen. El dato de este cuadro puede ser el de un solo fósil.';
+      : 'Las fechas que encabezan la ficha van del fósil más antiguo al más reciente que se le atribuyen. El cuadro siguiente puede dar la fecha de uno solo de ellos.';
   }
   function insertar(sp) {
     if (!sp || !window.PBCronologia || !window.PBCronologia.registro(sp.id)) return;
@@ -28,7 +28,7 @@
     var aviso = document.createElement('p');
     aviso.className = 'pb-crono-alcance';
     aviso.textContent = alcance(sp.id);
-    caja.appendChild(aviso);
+    caja.insertBefore(aviso, caja.firstChild);
     pane.insertBefore(caja, pane.firstChild);
   }
   function envolver() {

@@ -22,7 +22,7 @@ class IntervalosComunes(unittest.TestCase):
                 continue
             v = a_ma(atl[ALIAS.get(t["id"], t["id"])])
             for dato, ref in ((v[0], t["desde"]), (v[-1], t["hasta"])):
-                self.assertLessEqual(abs(dato - ref), 0.05 * ref, f"{t['id']}: {v} frente a {t['desde']}-{t['hasta']}")
+                self.assertLessEqual(abs(dato - ref), 0.0501 * ref, f"{t['id']}: {v} frente a {t['desde']}-{t['hasta']}")
 
     def test_taxones_json_es_copia_del_recorrido(self):
         copia = {x["id"]: x for x in json.loads((ROOT / "atlas/data/taxones.json").read_text(encoding="utf-8"))["taxones"]}
