@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Atlas más ligero · 26/12/2026
+
+- Las fotografías de la portada del atlas se sirven a la medida de la pantalla y las portadas ocultas dejan de descargar la suya. Detalle en `docs/validacion/resultados/2026-12-26_peso-atlas.md`.
+
 ## Términos claros · 26/12/2026
 
 - «Corpus» deja paso a «atlas», «taxón» se explica al pulsarlo y «Diagnóstico» sale de la barra del atlas (sigue en Aula). Detalle en `docs/validacion/resultados/2026-12-26_terminos-claros.md`.
