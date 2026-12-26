@@ -80,3 +80,5 @@
 :root:root body #siteGrid .site-edad li { margin: 0 0 var(--e-2); font-size: var(--t-s); line-height: 1.5; color: var(--tinta); }
 :root:root body #siteGrid .site-edad-que { font-weight: 600; }
 :root:root body #siteGrid .site-edad a { color: var(--acento) !important; text-decoration: underline; overflow-wrap: anywhere; }
+/* Restos sin especie asignada: rótulo, no botón */
+:root:root body #siteGrid .site-hallazgo { display: inline-block; padding: var(--e-1) var(--e-2); border: var(--linea) dashed var(--borde-control); border-radius: var(--r-control, 8px); font-size: var(--t-s); color: var(--tinta); }

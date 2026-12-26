@@ -4953,6 +4953,19 @@
       "evidence": "docs/validacion/resultados/2026-12-26_fechas-yacimientos.md",
       "impact": "Vista Yacimientos",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "d094f9f17da78319443e108bcc1a35bbed2bbae462853e7c782cf2d97236c323",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzr/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "c33bd9e53099deca95fa37aac7675bca118633c5e6dbcf0acf2476bf0984b4b5",
+      "change": "Restos sin especie asignada en Ledi-Geraru y Sima del Elefante TE7",
+      "reason": "La ficha atribuía los restos a especies que sus autores no asignan",
+      "evidence": "docs/validacion/resultados/2026-12-26_restos-sin-especie.md",
+      "impact": "Vista Yacimientos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
