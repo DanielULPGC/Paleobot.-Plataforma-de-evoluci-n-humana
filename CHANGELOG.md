@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Fotografías de huellas · 26/12/2026
+
+- Doce fichas más de «Huellas del mundo» llevan fotografía con licencia abierta, con autoría, licencia y qué observar. Detalle en `docs/validacion/resultados/2026-12-26_huellas-fotografias.md` y créditos en `img/huellas/CREDITOS.md`.
+
 ## Huellas del mundo · 26/12/2026
 
 - Página nueva del recorrido con 22 lugares con huellas fósiles, siete de ellos en África: mapas, línea del tiempo, fichas y preguntas. Detalle en `docs/validacion/resultados/2026-12-26_huellas-mundo.md`.
