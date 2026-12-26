@@ -218,7 +218,7 @@
       ],
       tiempo: '45-50 minutos con la actividad',
       tareas: [
-        'Observe los mapas y la línea del tiempo. Con los botones «África» y «Fuera de África», anote qué grupo empieza antes.',
+        'Observe los mapas y la línea del tiempo. Con los botones «África» y «Fuera de África», anote qué grupo empieza antes, sin contar los casos en debate.',
         'Abra tres fichas: una africana, una de fuera de África y otra marcada «En debate».',
         'Haga la <a href="#actividad">actividad con fotografías</a>: primero mire y después interprete.',
         'Compare dos lugares y escriba su conclusión al final de la página.'
@@ -240,7 +240,7 @@
           opciones: [
             ['Que las huellas no pueden fecharse.', false,
               'Sí pueden: se fecha la capa que las conserva. Lo que cambia es la precisión, el método o la muestra.'],
-            ['Que una fecha puede revisarse y que, al cambiar, cambia también quién pudo dejar las huellas.', true,
+            ['Que una fecha puede revisarse y que, al cambiar, puede cambiar también quién pudo dejar las huellas.', true,
               'Correcto. La propuesta sobre quién las dejó dependía de la fecha.'],
             ['Que el primer estudio era un fraude.', false,
               'No. Revisar un resultado con datos nuevos es parte normal del trabajo científico.']

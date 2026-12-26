@@ -119,7 +119,7 @@
   var porId = {}; H.sitios.forEach(function (s) { porId[s.id] = s; });
   var OPC = [['ve', 'Se ve'], ['deduce', 'Se deduce'], ['nose', 'No se sabe']], act = D.getElementById('act-fotos'), total = D.getElementById('act-total');
   if (act && total && H.actividad) {
-    var nFrases = 0, hechas = {}, bien = {};
+    var nFrases = 0, hechas = {};
     H.actividad.forEach(function (t, k) {
       var s = porId[t.id], caja = el('div', 'hu-act-foto'), fg = el('figure'), im = el('img');
       im.src = s.foto.src; im.width = s.foto.w; im.height = s.foto.h; im.alt = s.foto.alt; im.loading = 'lazy'; im.decoding = 'async';
@@ -127,18 +127,21 @@
       var pie = el('figcaption', '', 'Fotografía ' + (k + 1) + '. ' + s.foto.credito + ', ' + s.foto.licencia + '. '), ver = el('a', '', 'Ficha de ' + s.n); ver.href = '#' + s.id;
       pie.appendChild(ver); fg.appendChild(pie); caja.appendChild(fg);
       var col = el('div');
-      t.frases.forEach(function (f, i) {
+      // Orden al azar en cada carga, para que la posición no delate la respuesta.
+      var frases = t.frases.slice();
+      for (var q = frases.length - 1; q > 0; q--) { var z = Math.floor(Math.random() * (q + 1)), w = frases[q]; frases[q] = frases[z]; frases[z] = w; }
+      frases.forEach(function (f, i) {
         var id = 'act-' + t.id + '-' + i, fs = el('fieldset', 'hu-frase'), fila = el('div', 'hu-opc'), fb = el('p', 'hu-fb'); nFrases++;
         fs.appendChild(el('legend', '', f[0])); fb.setAttribute('role', 'status');
         OPC.forEach(function (o) {
           var l = el('label'), r = el('input'); r.type = 'radio'; r.name = id; r.value = o[0];
           r.addEventListener('change', function () {
             var ok = o[0] === f[1], buena = OPC.filter(function (x) { return x[0] === f[1]; })[0][1].toLowerCase();
-            if (!(id in hechas)) bien[id] = ok; hechas[id] = true;
+            hechas[id] = true;
             fs.className = 'hu-frase ' + (ok ? 'bien' : 'mal'); fb.textContent = '';
             fb.appendChild(el('strong', '', ok ? 'Correcto. ' : 'Mejor «' + buena + '». ')); fb.appendChild(D.createTextNode(f[2]));
-            var h = Object.keys(hechas).length, b = Object.keys(bien).filter(function (x) { return bien[x]; }).length;
-            total.textContent = h < nFrases ? 'Ha clasificado ' + h + ' de ' + nFrases + ' frases.' : 'Ha clasificado las ' + nFrases + ' frases; ' + b + ' a la primera. Comente las demás con otra persona.';
+            var h = Object.keys(hechas).length;
+            total.textContent = h < nFrases ? 'Ha clasificado ' + h + ' de ' + nFrases + ' frases.' : 'Ha clasificado las ' + nFrases + ' frases. Comente con otra persona las que le hayan hecho dudar.';
           });
           l.appendChild(r); l.appendChild(el('span', '', o[1])); fila.appendChild(l);
         });

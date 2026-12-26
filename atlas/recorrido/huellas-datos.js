@@ -81,7 +81,7 @@
     { id: 'engare-sero', zona: 'africa', n: 'Engare Sero', pais: 'Tanzania', lat: -2.6, lon: 35.9, dx: 26, dy: 20, ka: [5.8, 19.1], cuando: 'Entre hace unos 19 100 y 5800 años; lo más probable, al final del Pleistoceno (hace más de 11 700 años), sin descartar el comienzo del Holoceno',
       quien: 'Homo sapiens',
       hay: 'Más de 400 huellas humanas: en 2020, el mayor conjunto conocido del registro fósil africano.',
-      permite: 'Casi todos caminaban; un rastro indica carrera. Un grupo de 17 personas avanzó junto y al mismo paso; por el tamaño del pie, se interpreta que 14 eran mujeres.',
+      permite: 'Casi todos caminaban; un rastro indica carrera. Un grupo de 17 personas avanzó junto y al mismo paso; por el tamaño del pie, se calcula que 14 eran mujeres; es una estimación, no una certeza.',
       no: 'Que las mujeres recolectaran juntas. Es una propuesta de los autores a partir de comparaciones con grupos actuales.', foto: { src: '../../img/huellas/engare-sero.webp', w: 239, h: 360, alt: 'Huella de un pie en ceniza endurecida, con una escala a la derecha', pie: 'Una huella vista desde arriba. La escala mide 15 centímetros.', credito: 'Hatala y colaboradores (2020), figura 3', licencia: 'CC BY 4.0', licenciaUrl: 'https://creativecommons.org/licenses/by/4.0/', pagina: 'https://doi.org/10.1038/s41598-020-64095-0' }, f: ['liutkus2016', 'hatala2020'] },
 
     { id: 'trachilos', zona: 'europa', n: 'Trachilos', pais: 'Creta (Grecia)', lat: 35.5, lon: 23.6, dx: 0, dy: -24, ka: [3000, 6050], cuando: 'Unos 6 millones de años según unos autores; entre 3,6 y 3 millones según otros', discutido: 'edad y autoría',
@@ -162,18 +162,18 @@
       permite: 'Había vida en grupo en el interior árido de Australia durante el máximo glacial.',
       no: 'Que pasaran todos juntos: una superficie puede reunir pasos de momentos distintos.', f: ['webb2006'] }
   ];
-  // Actividad: «ve» = se ve en la foto; «deduce» = se deduce con otras pruebas; «nose» = no puede saberse solo con la huella.
+  // Actividad: «ve» = se ve en la foto; «deduce» = se deduce al medir, comparar o analizar; «nose» = no puede saberse solo con la huella.
   var ACT = [
     { id: 'white-sands', frases: [
       ['Hay huellas de distinto tamaño con los dedos marcados.', 've', 'Se ve en la foto, sin saber nada más.'],
       ['Las dejaron personas de distinta estatura.', 'deduce', 'El tamaño del pie se relaciona con la estatura, pero hay que medir, comparar con pies actuales y aceptar un margen de error.'],
       ['Eran de la misma familia.', 'nose', 'Ir por el mismo sitio, o pasar en momentos parecidos, no indica parentesco.'] ] },
     { id: 'laetoli', frases: [
-      ['Una hilera de marcas cruza una superficie endurecida.', 've', 'Se ve en la foto. Que la superficie sea ceniza volcánica ya hay que analizarlo.'],
-      ['Quien las dejó caminaba sobre dos pies.', 'deduce', 'Se deduce de la forma de las huellas y de su orden: no hay marcas de manos que las acompañen.'],
-      ['Era una hembra.', 'nose', 'El tamaño no basta: una huella pequeña puede ser de una hembra, de una cría o de un adulto bajo.'] ] },
+      ['Una hilera de marcas cruza una superficie endurecida.', 've', 'Se ve en la foto. Que la superficie sea ceniza volcánica ya hay que analizarlo. Los hoyos pequeños son, en su mayoría, pisadas de animales.'],
+      ['Quien las dejó caminaba sobre dos pies.', 'deduce', 'Se deduce de la forma de las huellas y de su orden: los pasos se suceden como los de quien camina sobre dos pies.'],
+      ['Era una hembra.', 'nose', 'Por el gran tamaño de estas huellas, sus autores proponen que era un macho, pero el tamaño solo no lo demuestra.'] ] },
     { id: 'pilauco', frases: [
-      ['Hay una sola marca, de forma alargada.', 've', 'Se ve en la foto. Decir que es un pie ya es interpretar.'],
+      ['En la foto hay una marca alargada.', 've', 'Se ve sin saber nada más. Decir que es un pie ya es interpretar.'],
       ['La dejó un adulto descalzo.', 'deduce', 'Es la conclusión de sus autores, a partir de la forma, de las medidas y de pisadas experimentales. No todos los especialistas la aceptan.'],
       ['Su grupo había llegado por la costa.', 'nose', 'Una huella no dice de dónde se viene. Para eso hacen falta otros lugares, con sus fechas.'] ] }
   ];

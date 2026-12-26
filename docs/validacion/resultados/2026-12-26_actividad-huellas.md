@@ -20,3 +20,12 @@ Para el alumnado adulto del DEA, sin formación previa. Está en `atlas/recorrid
 
 - Los tiempos no se han probado con estudiantes.
 - Clasificar una frase como «se deduce» admite discusión; la actividad invita a comentarla.
+
+## Verificación independiente
+
+Veredicto del Datador: **apto con correcciones**, ya aplicadas. Las nueve clasificaciones son defendibles con las fotografías. Se corrigió lo siguiente:
+
+- Las frases se muestran en orden aleatorio; antes la posición delataba la respuesta.
+- Laetoli: la explicación sobre el sexo recoge la propuesta de sus autores (un macho, por el tamaño) y su límite, y la del bipedismo ya no menciona marcas de manos, sin fuente explícita.
+- Engare Sero: el número de mujeres se presenta como estimación.
+- Se retira el recuento de aciertos, que con el teclado podía contar opciones de paso.
