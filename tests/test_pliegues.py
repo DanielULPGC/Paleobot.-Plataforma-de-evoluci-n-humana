@@ -55,6 +55,15 @@ class Pliegues(unittest.TestCase):
         vista = NUCLEO[NUCLEO.index("function renderSiteView()"):NUCLEO.index("function renderDebateView()")]
         self.assertNotIn("getSpeciesTimeRange", vista)
 
+    def test_restos_sin_especie_asignada(self):
+        for sitio, prohibidas in (("ledi_geraru", ("habilis", "afarensis")), ("sima_elefante_te7", ("antecessor",))):
+            linea = next(l for l in NUCLEO.split("\n") if f"id: '{sitio}'" in l)
+            with self.subTest(sitio):
+                self.assertIn("species: []", linea)
+                self.assertIn("hallazgos:", linea)
+                for p in prohibidas:
+                    self.assertNotIn(f"'{p}'", linea)
+
 
 if __name__ == "__main__":
     unittest.main()

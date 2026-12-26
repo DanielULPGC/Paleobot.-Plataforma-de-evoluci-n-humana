@@ -4953,6 +4953,32 @@
       "evidence": "docs/validacion/resultados/2026-12-26_fechas-yacimientos.md",
       "impact": "Vista Yacimientos",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "d094f9f17da78319443e108bcc1a35bbed2bbae462853e7c782cf2d97236c323",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzr/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "c33bd9e53099deca95fa37aac7675bca118633c5e6dbcf0acf2476bf0984b4b5",
+      "change": "Restos sin especie asignada en Ledi-Geraru y Sima del Elefante TE7",
+      "reason": "La ficha atribuía los restos a especies que sus autores no asignan",
+      "evidence": "docs/validacion/resultados/2026-12-26_restos-sin-especie.md",
+      "impact": "Vista Yacimientos",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "037fb189ac4a93f2df01a397745d89f8c7bbeeeeeaa655a9a9ad33e6a57c4399",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzr/atlas/index.html.snapshot",
+      "corrected_sha256": "2e8c9d9253f3ac4db96620327901d80d43ae5be3f8d0f7230f6c147eb01a0205",
+      "change": "Imagen inicial del atlas junto al título, con texto alternativo y pie",
+      "reason": "Petición de la titular: la fase C la había retirado",
+      "evidence": "docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md",
+      "impact": "Primera pantalla del atlas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Imagen inicial del atlas · 26/12/2026
+
+- Vuelve a la primera pantalla el cráneo de *Australopithecus afarensis* (Daderot, CC0), junto al título, con texto alternativo y pie. Detalle en `docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md`.
+
+## Restos sin especie asignada · 26/12/2026
+
+- Ledi-Geraru deja de enumerar *H. habilis* y *A. afarensis*, y la Sima del Elefante TE7, *H. antecessor*: sus autores no atribuyen los restos a esas especies. Detalle en `docs/validacion/resultados/2026-12-26_restos-sin-especie.md`.
+
 ## Edad publicada de los yacimientos · 26/12/2026
 
 - Cada una de las 41 fichas de yacimiento da la edad publicada del lugar o de sus fósiles, qué se fechó y el artículo, con enlace a su DOI. Sustituye al intervalo de las especies. Peninj consta como «sin fecha comprobada». Se corrigen la región de Nariokotome y la estratigrafía de Dmanisi. Detalle en `docs/validacion/resultados/2026-12-26_fechas-yacimientos.md`.
