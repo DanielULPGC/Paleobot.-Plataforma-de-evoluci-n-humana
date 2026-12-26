@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Inicio de *Paranthropus boisei* · 26/12/2026
+
+- Se iguala a 2,3 Ma la fecha de un gráfico antiguo que ya no se muestra. Sin cambios visibles. Detalle en `docs/validacion/resultados/2026-12-26_boisei-inicio.md`.
+
 ## Edad de la mandíbula de Peninj · 26/12/2026
 
 - La ficha «Omo / Olduvai / Peninj» da la edad publicada de la mandíbula (1,70-1,56 Ma) y avisa de que podría ser más reciente. Detalle en `docs/validacion/resultados/2026-12-26_peninj.md`.
