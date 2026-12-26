@@ -10,21 +10,19 @@ def raw(u,t=120):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=t).read()
         except Exception as e: err=e; print('reintento',u[:110],e); time.sleep(15*(i+1))
     raise err
-P={'melka':('PMC5809588',['Fig2_','Fig3_','Fig4_']),'cabo':('PMC5830700',['Fig7_','Fig2_']),'engare':('PMC7224389',['Fig3_']),'larache':('PMC10806055',['Fig']),
- 'happisburgh':('PMC3917592',['g005','g004','g007']),'matalascanas':('PMC7952904',['Fig4_','Fig1_']),'basura':('PMC6548500',['fig']),'alathar':('PMC7500939',['F4','F5']),
- 'pilauco':('PMC6481816',['g003']),'calvert':('PMC5873988',['g005','g007','g009']),'ileret':('PMC4941528',['f'])}
-for k,(p,q) in P.items():
+SN='https://media.springernature.com/full/springer-static/image/art%3A10.1038%2F{}/MediaObjects/{}_HTML.jpg'
+PL='https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.{}'
+U={'melka__Fig2':SN.format('s41598-018-21158-7','41598_2018_21158_Fig2'),'melka__Fig4':SN.format('s41598-018-21158-7','41598_2018_21158_Fig4'),
+ **{f'larache__Fig{n}':SN.format('s41598-024-52344-5',f'41598_2024_52344_Fig{n}') for n in (1,2,3,4)},
+ 'happisburgh__g005':PL.format('0088329.g005'),'happisburgh__g004':PL.format('0088329.g004'),'pilauco__g003':PL.format('0213572.g003')}
+for k,u in U.items():
     try:
-        z=zipfile.ZipFile(io.BytesIO(raw(f'https://www.ebi.ac.uk/europepmc/webservices/rest/{p}/supplementaryFiles?includeInlineImage=true')))
-        L=[m for m in z.infolist() if re.search(r'\.(jpe?g|png)$',m.filename,re.I)]
-        print(k,[(m.filename,m.file_size//1000) for m in L][:30])
-        for m in L:
-            b=m.filename.split('/')[-1]
-            if any(x in b for x in q) and m.file_size<6_000_000: (D/f'{k}__{b}').write_bytes(z.read(m))
+        d=raw(u); print(k,len(d),d[:4]); 
+        if d[:3]==b'\xff\xd8\xff' or d[:4]==b'\x89PNG': (D/(k+'.jpg')).write_bytes(d)
     except Exception as e: print('ERR',k,e)
-    time.sleep(3)
+    time.sleep(5)
 API='https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=960&gsrsearch='
-for k,q in {'roccamonfina':'Ciampate del diavolo','trachilos':'Trachilos footprints','rozel':'Le Rozel empreinte Néandertal','white':'White Sands fossil human footprints','willandra':'Willandra Mungo footprints'}.items():
+for k,q in {'happisburgh':'Happisburgh footprints','alathar':'Alathar footprints','larache':'Larache footprints','trachilos':'Trachilos'}.items():
     try:
         r=json.loads(raw(API+urllib.parse.quote(q)))
         for pg in (r.get('query') or {}).get('pages',{}).values():
@@ -34,6 +32,4 @@ for k,q in {'roccamonfina':'Ciampate del diavolo','trachilos':'Trachilos footpri
                 time.sleep(20); (D/(k+'__'+re.sub(r'[^\w.-]','_',pg['title'][5:]))).write_bytes(raw(i['thumburl']))
     except Exception as e: print('ERR',k,e)
     time.sleep(5)
-try: (D/'white__nps.jpg').write_bytes(raw('https://npgallery.nps.gov/GetAsset/fbf95d0c-47a9-4863-9836-bc2b57f702d8/proxy/hires'))
-except Exception as e: print('ERR nps',e)
-(D/'commons.json').write_text(json.dumps(M,ensure_ascii=False,indent=1))
+(D/'commons2.json').write_text(json.dumps(M,ensure_ascii=False,indent=1))
