@@ -387,12 +387,16 @@
      "doi": "10.1038/316794a0"
     },
     {
+     "cita": "Will, M., y Stock, J. T. (2015). Spatial and temporal variation of body size among early Homo. Journal of Human Evolution, 82, 15-33.",
+     "doi": "10.1016/j.jhevol.2015.02.009"
+    },
+    {
      "cita": "Carlson, K. J., Ruff, C. B., Burgess, M. L., et al. (2026). Proportional limb strengths signal an adaptive shift in arboreality in early human evolution. Science Advances, 12(38), eaeh1752.",
      "doi": "10.1126/sciadv.aeh1752"
     }
    ],
    "incierta": false,
-   "metodo": "Correlación de las capas de ceniza volcánica (tobas) que rodean el esqueleto con otras datadas en la cuenca del Turkana. La cifra reciente procede de una fuente secundaria y su datación primaria no se ha localizado. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
+   "metodo": "Correlación, por su composición, de las capas de ceniza volcánica (tobas) del Complejo Okote, en Koobi Fora, con estratos del oeste del lago Turkana y del bajo Omo. La cifra de ~1,47 Ma procede de fuentes secundarias y su datación primaria no se ha localizado. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",

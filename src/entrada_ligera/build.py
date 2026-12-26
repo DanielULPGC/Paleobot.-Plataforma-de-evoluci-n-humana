@@ -116,6 +116,7 @@ FUENTES_CRONOLOGIA = {
     "blumenschine2012": {"cita": "Blumenschine, R. J., et al. (2012). Environments and activity traces of Oldowan hominins across the FLK Peninsula during Zinjanthropus times (1.84 Ma), Olduvai Gorge, Tanzania. Journal of Human Evolution, 63(2), 364-383.", "doi": "10.1016/j.jhevol.2011.10.001"},
     "bohme2017": {"cita": "Böhme, M., et al. (2017). Messinian age and savannah environment of the possible hominin Graecopithecus from Europe. PLOS ONE, 12(5), e0177347.", "doi": "10.1371/journal.pone.0177347"},
     "brown_feibel1985": {"cita": "Brown, F. H., y Feibel, C. S. (1985). Stratigraphical notes on the Okote Tuff Complex at Koobi Fora, Kenya. Nature, 316(6031), 794-797.", "doi": "10.1038/316794a0"},
+    "will_stock2015": {"cita": "Will, M., y Stock, J. T. (2015). Spatial and temporal variation of body size among early Homo. Journal of Human Evolution, 82, 15-33.", "doi": "10.1016/j.jhevol.2015.02.009"},
     "carlson2026": {"cita": "Carlson, K. J., Ruff, C. B., Burgess, M. L., et al. (2026). Proportional limb strengths signal an adaptive shift in arboreality in early human evolution. Science Advances, 12(38), eaeh1752.", "doi": "10.1126/sciadv.aeh1752"},
     "brown2013": {"cita": "Brown, F. H., McDougall, I., y Gathogo, P. N. (2013). Age ranges of Australopithecus species, Kenya, Ethiopia, and Tanzania. En The Paleobiology of Australopithecus (pp. 7-20). Springer.", "doi": "10.1007/978-94-007-5919-0_2"},
     "brunet1995": {"cita": "Brunet, M., et al. (1995). The first australopithecine 2,500 kilometres west of the Rift Valley (Chad). Nature, 378, 273-275.", "doi": "10.1038/378273a0"},
@@ -341,9 +342,9 @@ CORRECCIONES_CRONOLOGIA: dict = {
     "ergaster": {
         "kind": "alternative_intervals", "intervals_ka": [[1470, 1470], [1550, 1650]],
         "display": "KNM-WT 15000 (Nariokotome), habitualmente atribuido a Homo ergaster/erectus: 1,60 ± 0,05 Ma en la datación original o ~1,47 Ma en trabajos recientes",
-        "method": "Correlación de las capas de ceniza volcánica (tobas) que rodean el esqueleto con otras datadas en la cuenca del Turkana. La cifra reciente procede de una fuente secundaria y su datación primaria no se ha localizado. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
-        "source_ids": ["brown_feibel1985", "carlson2026"],
-        "_fuente": "Brown y Feibel (1985); Carlson et al. (2026)"},
+        "method": "Correlación, por su composición, de las capas de ceniza volcánica (tobas) del Complejo Okote, en Koobi Fora, con estratos del oeste del lago Turkana y del bajo Omo. La cifra de ~1,47 Ma procede de fuentes secundarias y su datación primaria no se ha localizado. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
+        "source_ids": ["brown_feibel1985", "will_stock2015", "carlson2026"],
+        "_fuente": "Brown y Feibel (1985); Will y Stock (2015); Carlson et al. (2026)"},
     "georgicus": {
         "display": "«Homo georgicus»: el paleodeme de Dmanisi está firmemente situado hacia 1,77 Ma, pero la validez y el alcance del nombre específico no se convierten aquí en un rango taxonómico",
         "source_ids": ["gabounia2002", "ferring2011"],

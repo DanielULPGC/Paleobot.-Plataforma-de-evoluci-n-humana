@@ -5051,7 +5051,7 @@
       "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
       "previous_sha256": "a0866ec0fc1b3d209eee61b3e5059a8ee245f73ed7e5f033b923eb8a5320d551",
       "previous_snapshot": "docs/historial/PB_GH_11zzzt/ligera/index.html.snapshot",
-      "corrected_sha256": "abc6fb55bbc877bc782e895538af4a5f9eb0082c806bc2c1ece9ffc17587a1bc",
+      "corrected_sha256": "fb8421f6921c6ed50eab74d71bc78485fb469f630b46355e6d30091e4acfa827",
       "change": "Edad de KNM-WT 15000 (Nariokotome) unificada: 1,60 ± 0,05 Ma",
       "reason": "Edades distintas para el mismo esqueleto y cifra sin fuente primaria",
       "evidence": "docs/validacion/resultados/2026-12-26_edad-nariokotome.md",
