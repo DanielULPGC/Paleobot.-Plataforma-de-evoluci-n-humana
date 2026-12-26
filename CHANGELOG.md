@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Edad publicada de los yacimientos · 26/12/2026
+
+- Cada una de las 41 fichas de yacimiento da la edad publicada del lugar o de sus fósiles, qué se fechó y el artículo, con enlace a su DOI. Sustituye al intervalo de las especies. Peninj consta como «sin fecha comprobada». Se corrigen la región de Nariokotome y la estratigrafía de Dmanisi. Detalle en `docs/validacion/resultados/2026-12-26_fechas-yacimientos.md`.
+
 ## «Yacimientos» y «Recursos» plegados · 26/12/2026
 
 - Las 41 fichas de yacimiento se abren al pulsarlas; los recursos se agrupan por tipo. En el teléfono, las etiquetas de los enlaces ya no tapan el texto.

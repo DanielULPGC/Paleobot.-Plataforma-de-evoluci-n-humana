@@ -5,16 +5,16 @@
    sirve para ordenar las fichas. Lo pinta renderSiteView (002). */
 window.PB_FECHAS_YACIMIENTOS = {
  "koru_rusinga": {
-  "orden": 20,
-  "corta": "20-18 Ma",
+  "orden": 20.5,
+  "corta": "Koru, unos 20 Ma; Rusinga, unos 18 Ma",
   "detalle": [
    {
     "que": "Koru",
-    "edad": "unos 20-19 Ma",
+    "edad": "unos 20 Ma; las dataciones originales daban 19,5 Ma y se han recalculado",
     "fuentes": [
      {
-      "cita": "McNulty et al. (2015)",
-      "doi": "10.1016/j.jhevol.2015.03.009"
+      "cita": "Cote et al. (2018)",
+      "doi": "10.1016/j.jhevol.2017.12.001"
      }
     ]
    },
@@ -175,7 +175,7 @@ window.PB_FECHAS_YACIMIENTOS = {
  },
  "middle_awash": {
   "orden": 5.8,
-  "corta": "5,8 Ma-154 ka, en tres niveles",
+  "corta": "5,8-5,2 Ma; 4,4 Ma; 160 ka",
   "detalle": [
    {
     "que": "Localidades de Ardipithecus kadabba",
@@ -199,7 +199,7 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Herto, Homo sapiens",
-    "edad": "160-154 ka; el límite reciente se ha discutido",
+    "edad": "unos 160 ka; el límite reciente (154 ka) se ha cuestionado",
     "fuentes": [
      {
       "cita": "Clark et al. (2003)",
@@ -208,6 +208,10 @@ window.PB_FECHAS_YACIMIENTOS = {
      {
       "cita": "Faupl et al. (2003)",
       "doi": "10.1038/426621a"
+     },
+     {
+      "cita": "Vidal et al. (2022)",
+      "doi": "10.1038/s41586-021-04275-8"
      }
     ]
    }
@@ -407,11 +411,11 @@ window.PB_FECHAS_YACIMIENTOS = {
  },
  "omo_olduvai": {
   "orden": 3.4,
-  "corta": "3,4-1,8 Ma, según el lugar",
+  "corta": "Omo, 3,4-1,9 Ma; Olduvai, 1,84 Ma",
   "detalle": [
    {
-    "que": "Omo, Formación Shungura (miembros B-G)",
-    "edad": "3,4-1,9 Ma",
+    "que": "Omo, sedimentos de la Formación Shungura (miembros B-G)",
+    "edad": "3,4-1,9 Ma; es la edad de las capas, no la de cada especie",
     "fuentes": [
      {
       "cita": "Plummer et al. (2015)",
@@ -438,31 +442,59 @@ window.PB_FECHAS_YACIMIENTOS = {
  },
  "swartkrans_kromdraai": {
   "orden": 2.22,
-  "corta": "2,22-0,96 Ma (Swartkrans)",
+  "corta": "entre 2,2 y 1 Ma, según el nivel",
   "detalle": [
    {
-    "que": "Swartkrans, miembros 1 y 3",
-    "edad": "2,22-0,96 Ma",
+    "que": "Swartkrans, miembro 1",
+    "edad": "entre 2,22 y 1,80 Ma por nucleidos cosmogénicos, o 2,1-1,7 Ma por la fauna",
     "fuentes": [
      {
-      "cita": "Kuman et al. (2021)"
+      "cita": "Kuman et al. (2021)",
+      "doi": "10.1016/j.jhevol.2021.103000"
      },
      {
       "cita": "Gibbon et al. (2014)",
       "doi": "10.1016/j.quageo.2014.07.004"
+     },
+     {
+      "cita": "Frost et al. (2022)",
+      "doi": "10.1073/pnas.2210627119"
      }
     ]
    },
    {
-    "que": "Kromdraai",
-    "edad": "sin fecha comprobada en una fuente original",
-    "fuentes": []
+    "que": "Swartkrans, miembro 3",
+    "edad": "unos 0,96 Ma por nucleidos cosmogénicos, o 1,8-1,4 Ma por la fauna",
+    "fuentes": [
+     {
+      "cita": "Gibbon et al. (2014)",
+      "doi": "10.1016/j.quageo.2014.07.004"
+     },
+     {
+      "cita": "Frost et al. (2022)",
+      "doi": "10.1073/pnas.2210627119"
+     }
+    ]
+   },
+   {
+    "que": "Kromdraai B",
+    "edad": "2,1-1,7 Ma por la fauna; otro estudio da más de 1,95 Ma a algunos de sus niveles",
+    "fuentes": [
+     {
+      "cita": "Frost et al. (2022)",
+      "doi": "10.1073/pnas.2210627119"
+     },
+     {
+      "cita": "Braga et al. (2022)",
+      "doi": "10.1038/s41598-022-18223-7"
+     }
+    ]
    }
   ]
  },
  "koobi_fora": {
   "orden": 2.058,
-  "corta": "2,06-1,6 Ma",
+  "corta": "Koobi Fora, 2,06 Ma; Nariokotome, 1,6-1,5 Ma",
   "detalle": [
    {
     "que": "Koobi Fora, cráneo KNM-ER 1470",
@@ -476,11 +508,15 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Nariokotome, esqueleto KNM-WT 15000",
-    "edad": "cerca de 1,6 Ma según la publicación original; hay propuestas más recientes sin comprobar aquí",
+    "edad": "cerca de 1,6 Ma en la publicación original; trabajos recientes usan 1,47 Ma",
     "fuentes": [
      {
       "cita": "Brown et al. (1985)",
       "doi": "10.1038/316788a0"
+     },
+     {
+      "cita": "Carlson et al. (2026)",
+      "doi": "10.1126/sciadv.aeh1752"
      }
     ]
    }
@@ -488,7 +524,7 @@ window.PB_FECHAS_YACIMIENTOS = {
  },
  "dmanisi": {
   "orden": 1.85,
-  "corta": "1,85-1,76 Ma",
+  "corta": "herramientas, 1,85-1,78 Ma; fósiles, 1,77 Ma",
   "detalle": [
    {
     "que": "Primeras herramientas",
@@ -502,7 +538,7 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Fósiles humanos",
-    "edad": "1,78-1,76 Ma",
+    "edad": "unos 1,77 Ma",
     "fuentes": [
      {
       "cita": "Ferring et al. (2011)",
@@ -513,16 +549,20 @@ window.PB_FECHAS_YACIMIENTOS = {
   ]
  },
  "java": {
-  "orden": 1.3,
-  "corta": "1,3 Ma-108 ka, en dos lugares",
+  "orden": 1.8,
+  "corta": "Sangiran, 1,8 o 1,3 Ma; Ngandong, 117-108 ka",
   "detalle": [
    {
-    "que": "Sangiran, primeros Homo erectus",
-    "edad": "hacia 1,3 Ma",
+    "que": "Sangiran, primeros Homo erectus (discutida)",
+    "edad": "hacia 1,3 Ma según un estudio y hacia 1,8 Ma según otro posterior",
     "fuentes": [
      {
       "cita": "Matsu'ura et al. (2020)",
       "doi": "10.1126/science.aau8556"
+     },
+     {
+      "cita": "Husson et al. (2022)",
+      "doi": "10.1038/s41598-022-23206-9"
      }
     ]
    },
@@ -734,7 +774,7 @@ window.PB_FECHAS_YACIMIENTOS = {
   "detalle": [
    {
     "que": "Neandertal 1, radiocarbono directo",
-    "edad": "39 900 ± 620 años sin calibrar; unos 42 000 calibrados por sus autores",
+    "edad": "39 900 ± 620 años de radiocarbono; unos 42 000 años antes del presente, a partir de la calibración de sus autores",
     "fuentes": [
      {
       "cita": "Schmitz et al. (2002)",
