@@ -375,7 +375,7 @@
     }
    ],
    "incierta": false,
-   "metodo": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que podría ser algo más reciente, de entre 1,98 y 1,93 Ma",
+   "metodo": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que el cráneo podría ser algo más reciente, de entre 1,98 y 1,93 Ma, aunque no descarta la fecha original",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",

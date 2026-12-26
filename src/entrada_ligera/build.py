@@ -341,7 +341,7 @@ CORRECCIONES_CRONOLOGIA: dict = {
     # 26-12-2026 · Localizada la datación primaria del esqueleto (Brown y Feibel, 1985: 1,60 ± 0,05 Ma). La cifra de 1,47 Ma se
     # leyó en una tabla de Carlson et al. (2026); no se ha podido leer en McDougall et al. (2012), que deja de figurar.
     "erectus": {
-        "method": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que podría ser algo más reciente, de entre 1,98 y 1,93 Ma",
+        "method": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que el cráneo podría ser algo más reciente, de entre 1,98 y 1,93 Ma, aunque no descarta la fecha original",
         "source_ids": ["herries2020", "phillips2023"],
         "_fuente": "Herries et al. (2020); Phillips et al. (2023)"},
     "ergaster": {
