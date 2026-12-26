@@ -2,7 +2,7 @@
 
 ## Edad de la mandíbula de Peninj · 26/12/2026
 
-- La ficha «Omo / Olduvai / Peninj» da la edad publicada de la mandíbula (1,70-1,56 Ma) y avisa de que está en revisión. Detalle en `docs/validacion/resultados/2026-12-26_peninj.md`.
+- La ficha «Omo / Olduvai / Peninj» da la edad publicada de la mandíbula (1,70-1,56 Ma) y avisa de que podría ser más reciente. Detalle en `docs/validacion/resultados/2026-12-26_peninj.md`.
 
 ## Actividad con las huellas · 26/12/2026
 
