@@ -334,7 +334,7 @@
         'En cualquier ficha, separe lo que es un dato (lugar, fechas) de lo que es una interpretación.'
       ],
       trabajo: 'Explique con un ejemplo la diferencia entre un dato y una interpretación en el estudio de los orígenes humanos.',
-      mas: [['../atlas/recorrido/metodos.html', 'Métodos del recorrido']] },
+      mas: [['../atlas/recorrido/metodos.html', 'Métodos del recorrido'], ['../atlas/recorrido/huellas.html', 'Huellas del mundo']] },
     { n: 3, titulo: 'Muchos parientes, una sola humanidad', pregunta: '¿Ha existido siempre una sola especie humana a la vez?',
       pasos: [
         'En ' + enlace('tiempo', 'Tiempo') + ', observe el periodo entre hace 2,5 y 1,5 millones de años. ¿Cuántas especies africanas se superponen?',

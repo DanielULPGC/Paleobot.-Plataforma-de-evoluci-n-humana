@@ -5200,6 +5200,45 @@
       "evidence": "docs/validacion/resultados/2026-12-26_peso-atlas.md",
       "impact": "Portada del atlas",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/index.html",
+      "import_sha256": "69d4ba4b67dd6330ac26c432521ee9b346552ed921da2168d091b3ce81195f8b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/index.html.snapshot",
+      "previous_sha256": "97d379e2d4081713e29624056e30725c6eab270b420e1c5d2f0c354e21c641f9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzw/atlas/recorrido/index.html.snapshot",
+      "corrected_sha256": "398ae9973829fa1da3f878babe01ee0f0be1c08f63077a11b6b3aa7506fe86c4",
+      "change": "Página «Huellas del mundo» y sus enlaces",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_huellas-mundo.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "0c93051ce52985a94249ecfc5c2ad87a783b5fa6f4c64578296f2f25c3603574",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzw/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "9caea272639161b7c374be6aa41590407edf1caf9638406fe75d000681ac03cf",
+      "change": "Página «Huellas del mundo» y sus enlaces",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_huellas-mundo.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/metodos.html",
+      "import_sha256": "e1e451a754b8f13a7c45271f2ede4ef6b81831ffa7422bf998bba167d7de3cf8",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/metodos.html.snapshot",
+      "previous_sha256": "42ae22700d181c9816d8c40f78ee8a043fafd8a85ae6c364f3704da8d57ccc6c",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzw/atlas/recorrido/metodos.html.snapshot",
+      "corrected_sha256": "1c14ad0813fd4a1b25551ad66bda8b8c223e54482893866744eabc5b2c45f366",
+      "change": "Página «Huellas del mundo» y sus enlaces",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_huellas-mundo.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
