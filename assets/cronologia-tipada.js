@@ -378,21 +378,25 @@
    "tipo": "Ventana publicada"
   },
   "ergaster": {
-   "clase": "point_estimate",
-   "dato": "KNM-WT 15000 (Nariokotome), habitualmente atribuido a Homo ergaster/erectus: ~1,47 Ma",
+   "clase": "alternative_intervals",
+   "dato": "KNM-WT 15000 (Nariokotome), habitualmente atribuido a Homo ergaster/erectus: 1,60 ± 0,05 Ma en la datación original o ~1,47 Ma en trabajos recientes",
    "entidad": "espécimen",
    "fuentes": [
     {
-     "cita": "McDougall, I., et al. (2012). New single crystal 40Ar/39Ar ages improve time scale for deposition of the Omo Group. Journal of the Geological Society, 169(2), 213-226.",
-     "doi": "10.1144/0016-76492010-188"
+     "cita": "Brown, F. H., y Feibel, C. S. (1985). Stratigraphical notes on the Okote Tuff Complex at Koobi Fora, Kenya. Nature, 316(6031), 794-797.",
+     "doi": "10.1038/316794a0"
+    },
+    {
+     "cita": "Carlson, K. J., Ruff, C. B., Burgess, M. L., et al. (2026). Proportional limb strengths signal an adaptive shift in arboreality in early human evolution. Science Advances, 12(38), eaeh1752.",
+     "doi": "10.1126/sciadv.aeh1752"
     }
    ],
    "incierta": false,
-   "metodo": "Edad estratigráfica del esqueleto en la secuencia de Nariokotome; la cifra de ~1,47 Ma se cita a partir del marco 40Ar/39Ar del Grupo Omo y falta localizarla en el texto primario. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
+   "metodo": "Correlación de las capas de ceniza volcánica (tobas) que rodean el esqueleto con otras datadas en la cuenca del Turkana. La cifra reciente procede de una fuente secundaria y su datación primaria no se ha localizado. El registro se refiere al espécimen y no resuelve la delimitación ergaster/erectus",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",
-   "tipo": "Estimación puntual"
+   "tipo": "Ventanas alternativas"
   },
   "flores": {
    "clase": "closed_interval",
