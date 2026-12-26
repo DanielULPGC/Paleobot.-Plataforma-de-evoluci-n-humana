@@ -4888,6 +4888,45 @@
       "evidence": "docs/validacion/resultados/2026-12-26_vistas-plegadas.md",
       "impact": "Disposición de dos vistas; no se elimina contenido",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "96f9d87c046ac0e55ee7af586cc60d2550be620999142609b9fb7c63fae3ff86",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzp/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "18b8c903f8afc33f0688e08e121dafadb12ecf7c944be0c17539bc94ba0719c8",
+      "change": "«Yacimientos» y «Recursos» plegados; fechas rotuladas como de las especies",
+      "reason": "Vistas muy largas en el teléfono y fechas que se leían como edad del yacimiento",
+      "evidence": "docs/validacion/resultados/2026-12-26_yacimientos-recursos.md",
+      "impact": "Dos vistas del atlas; no se elimina contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js",
+      "import_sha256": "45906238e1068bd1961254c451b4448853e741be17de65bcf7c067128faa31ef",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js.snapshot",
+      "previous_sha256": "a43bfae2d44be6d2157a9f7895ae3c786bf1cad8a9eed723ed438a1c5df4c286",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzp/atlas/assets/js/80-features/080-paleobot-nutcracker-archive.js.snapshot",
+      "corrected_sha256": "7e53c5be3ffa529fa45f33808683dea41adae6a3c79a0c8a535155bf77816cf0",
+      "change": "«Yacimientos» y «Recursos» plegados; fechas rotuladas como de las especies",
+      "reason": "Vistas muy largas en el teléfono y fechas que se leían como edad del yacimiento",
+      "evidence": "docs/validacion/resultados/2026-12-26_yacimientos-recursos.md",
+      "impact": "Dos vistas del atlas; no se elimina contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "57bba51082e33f64c3f09fd25d66071296d3ba34dc81b0fc3c385ff68ed48c80",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzp/atlas/index.html.snapshot",
+      "corrected_sha256": "592c280dcf1bb862eaa66e59b50ba69873f31a10ce9c2b306b5e84ddb048a7ae",
+      "change": "«Yacimientos» y «Recursos» plegados; fechas rotuladas como de las especies",
+      "reason": "Vistas muy largas en el teléfono y fechas que se leían como edad del yacimiento",
+      "evidence": "docs/validacion/resultados/2026-12-26_yacimientos-recursos.md",
+      "impact": "Dos vistas del atlas; no se elimina contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

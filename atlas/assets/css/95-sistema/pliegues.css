@@ -45,3 +45,33 @@
   :root:root body .pb-pliegue-cuerpo :is(section, article, div) { min-width: 0; }
   :root:root body .pb-pliegue-cuerpo > .quality-dashboard > .quality-axis-grid { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* Yacimientos: la cabecera de cada ficha es el resumen del desplegable. */
+:root:root body #siteGrid { align-items: start; gap: var(--e-2) !important; }
+:root:root body #siteGrid > .site-card { padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; content-visibility: visible !important; contain: none !important; }
+:root:root body #siteGrid details.pb-pliegue { margin: 0; }
+:root:root body #siteGrid summary > .site-card-top { flex: 1 1 auto; min-width: 0; margin: 0 !important; align-items: center; }
+:root:root body #siteGrid summary .site-badge { flex: none; }
+@media (max-width: 47.99rem) {
+  :root:root body #siteGrid summary > .site-card-top { display: block !important; }
+  :root:root body #siteGrid summary .site-badge { display: none !important; } /* las especies se nombran al abrir */
+}
+:root:root body .site-aviso-fechas { margin-top: var(--e-2) !important; color: var(--tinta) !important; }
+:root:root body #siteGrid summary .site-meta { margin: 0 !important; }
+/* Recursos */
+:root:root body #resourceBankContent .pb-pliegue-cuerpo > section { margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; }
+:root:root body #resourceBankContent { row-gap: 0 !important; }
+:root:root body #resourceBankContent > .resources-kpis { margin-block: var(--e-3) !important; }
+:root:root body #resourceBankContent > details.pb-pliegue { margin: 0 0 var(--e-2) !important; }
+:root:root body #resourceBankContent .resources-section > .resources-section-head { display: none !important; }
+:root:root body #resourceBankContent .resource-links-panel > h3 { display: none !important; }
+@media (max-width: 47.99rem) {
+  :root:root body #resourceBankContent > .resources-kpis { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: var(--e-2) !important; }
+  :root:root body #resourceBankContent .resources-kpi { padding: var(--e-2) !important; min-height: 0 !important; }
+  /* Las etiquetas («prioritario», tipo, copiar) tapaban el texto del enlace: pasan debajo. */
+  :root:root body .resource-link-row { grid-template-columns: 44px minmax(0, 1fr) !important; row-gap: var(--e-2) !important; }
+  :root:root body .resource-link-row > .resource-link-flags { grid-column: 2; justify-content: flex-start; }
+}
+@media (max-width: 26rem) {
+  :root:root body #resourceBankContent .pb-pliegue-cuerpo [class*="-grid"] { grid-template-columns: minmax(0, 1fr) !important; }
+}

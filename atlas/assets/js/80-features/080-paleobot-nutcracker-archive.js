@@ -4,7 +4,7 @@
   const DATA_URL = 'data/nutcracker-corpus.json';
   const PANEL_CLASS = 'pbnm-bank';
   const ROUTES = [
-    { view: 'timeline', label: 'Cronologia' },
+    { view: 'timeline', label: 'Cronología' },
     { view: 'clima', label: 'Clima' },
     { view: 'map', label: 'Mapa' },
     { view: 'aula', label: 'Aula' },
@@ -120,7 +120,7 @@
     panel.innerHTML = `
       <div class="pbnm-head">
         <div>
-          <p class="pbnm-kicker">Hemeroteca critica externa</p>
+          <p class="pbnm-kicker">Hemeroteca crítica externa</p>
           <h3 id="pbnm-title">Nutcracker Man: lecturas atribuidas</h3>
           <p class="pbnm-intro">
             Selección de enlaces recientes del archivo didáctico integrado para contextualizar debates,
@@ -141,7 +141,7 @@
       <div class="pbnm-controls">
         <label>
           <span class="sr-only">Filtrar lecturas Nutcracker Man</span>
-          <input class="pbnm-search" type="search" placeholder="Filtrar por taxon, yacimiento, fecha o tema" autocomplete="off" data-pbnm-search>
+          <input class="pbnm-search" type="search" placeholder="Filtrar por taxón, yacimiento, fecha o tema" autocomplete="off" data-pbnm-search>
         </label>
         <div class="pbnm-route-list" aria-label="Rutas relacionadas del atlas">
           ${ROUTES.map((route) => `<button type="button" class="pbnm-route" data-pbnm-view="${escapeHtml(route.view)}">${escapeHtml(route.label)}</button>`).join('')}

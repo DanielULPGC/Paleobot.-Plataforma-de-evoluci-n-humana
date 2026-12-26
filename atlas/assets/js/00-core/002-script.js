@@ -6922,6 +6922,17 @@ function getVisibleSiteSpecies(site, term) {
   return siteText.includes(term) ? cladeFiltered : [];
 }
 
+// Ficha de yacimiento: el intervalo es el de sus taxones en todo su registro, no la edad del depósito (26-12-2026).
+function formatSiteTaxaRange(start, end) {
+  const una = v => {
+    if (v <= 0) return 'la actualidad';
+    const [n, u] = v >= 1 ? [Math.round(v * 100) / 100, 'Ma'] : [Math.round(v * 1000), 'ka'];
+    return `${String(n).replace('.', ',')} ${u}`;
+  };
+  const a = una(start), b = una(end);
+  return a === b ? a : end <= 0 ? `de ${a} a ${b}` : a.slice(-2) === b.slice(-2) ? `${a.slice(0, -3)}-${b}` : `${a}-${b}`;
+}
+
 function renderSiteView() {
   const grid = document.getElementById('siteGrid');
   if (!grid) return;
@@ -6950,9 +6961,10 @@ function renderSiteView() {
       <div class="site-card-top">
         <div>
           <h3>${escapeHtmlText(site.nombre)}</h3>
-          <div class="site-meta">${escapeHtmlText(site.region)} · ${escapeHtmlText(formatMaRange(oldest, youngest))}</div>
+          <div class="site-meta">${escapeHtmlText(site.region)}</div>
+          <div class="site-meta site-meta-fechas">${allSpecies.length === 1 ? 'Su especie' : 'Sus especies'}: ${escapeHtmlText(formatSiteTaxaRange(oldest, youngest))}</div>
         </div>
-        <div class="site-badge">${escapeHtmlText(visibleSpecies.length)}/${escapeHtmlText(allSpecies.length)} taxones</div>
+        <div class="site-badge">${visibleSpecies.length === allSpecies.length ? '' : `${escapeHtmlText(visibleSpecies.length)} de `}${escapeHtmlText(allSpecies.length)} ${allSpecies.length === 1 ? 'taxón' : 'taxones'}</div>
       </div>
 
       <div class="site-section">
@@ -7104,7 +7116,7 @@ function renderResourceLinksSection() {
     ${Object.entries(groupedLinks).map(([group, items]) => `
       <div class="resources-section-head" style="margin-top:12px">
         <h3>${escapeHtmlText(group)}</h3>
-        <span>${escapeHtmlText(items.length)} enlaces</span>
+        <span>${escapeHtmlText(items.length)} ${items.length === 1 ? 'enlace' : 'enlaces'}</span>
       </div>
       <div class="resource-link-list">
         ${items.map(item => {
@@ -7152,7 +7164,7 @@ function renderResourceBank() {
       <section class="resources-section">
         <div class="resources-section-head">
           <h3>${escapeHtmlText(category)}</h3>
-          <span>${escapeHtmlText(items.length)} recursos</span>
+          <span>${escapeHtmlText(items.length)} ${items.length === 1 ? 'recurso' : 'recursos'}</span>
         </div>
         <div class="resources-grid">
           ${items.map(item => `

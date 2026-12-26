@@ -34,6 +34,17 @@ class Pliegues(unittest.TestCase):
                 self.assertIn(clase, NUCLEO)
                 self.assertIn(clase, JS)
 
+    def test_yacimientos_y_recursos(self):
+        for clave in ("siteGrid", "resourceBankContent", "pbnm-bank", "resource-links-panel"):
+            with self.subTest(clave):
+                self.assertIn(clave, JS)
+
+    def test_la_fecha_del_yacimiento_se_rotula_como_de_sus_especies(self):
+        vista = NUCLEO[NUCLEO.index("function renderSiteView()"):NUCLEO.index("function renderDebateView()")]
+        self.assertIn("'Su especie' : 'Sus especies'", vista)
+        self.assertNotIn("formatMaRange", vista)
+        self.assertIn("no la edad del yacimiento", leer("atlas/index.html"))
+
 
 if __name__ == "__main__":
     unittest.main()
