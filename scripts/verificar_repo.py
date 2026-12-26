@@ -240,7 +240,7 @@ def verify(include_syntax=True):
     sin_contador=[ROOT/'dea/index.html',ROOT/'ligera/index.html',ROOT/'index.html',ROOT/'atlas/recorrido/medir-rendimiento.html']
     check('Contador de visitas acotado: recorrido y atlas sí; DEA, consulta ligera y portal no',
           bool(contador_js) and 'goatcounter.com/count?p=' in contador_js and 'doNotTrack' in contador_js and 'cookie' not in contador_js.split('*/',1)[-1].lower()
-          and len(con_contador)==12 and not [p for p in sin_contador if re.search(r'contador\.js|goatcounter',p.read_text(encoding='utf-8'))],
+          and len(con_contador)==13 and not [p for p in sin_contador if re.search(r'contador\.js|goatcounter',p.read_text(encoding='utf-8'))],
           f'{len(con_contador)} páginas con contador')
     check('Entrada DEA con CSP estricta y sin conexiones de red',"script-src 'self'" in dea_html and "connect-src 'none'" in dea_html and not re.search(r'fetch\(|XMLHttpRequest|sendBeacon|WebSocket',dea_js))
     gen=subprocess.run([node,str(ROOT/'scripts/generar_glosario_dea.cjs'),'--check'],capture_output=True,text=True,timeout=30) if node else None
@@ -340,11 +340,11 @@ def verify(include_syntax=True):
             if prop=='font' and valor.strip() not in ('inherit','initial','unset','revert') and not re.search(r'var\(--t-[a-z0-9]+\)',valor):
                 con_nombre.append(' '.join(selector.split())+' font: '+valor.strip())
     check('Hoja de la entrada DEA solo con tokens de color y de tamaño de letra',not tamanos_fuera and not colores and not con_nombre,', '.join(tamanos_fuera[:3]+colores[:3]+con_nombre[:3]))
-    recorrido=[ROOT/'atlas/recorrido'/f'{n}.html' for n in ('index','introduccion','cronologia','territorio','parentesco','ficha','metodos','clima','aula','atlas')]
+    recorrido=[ROOT/'atlas/recorrido'/f'{n}.html' for n in ('index','introduccion','cronologia','territorio','parentesco','ficha','metodos','huellas','clima','aula','atlas')]
     paginas_fuentes=[*recorrido,ROOT/'atlas/recorrido/portada-sylva.html',ROOT/'ligera/index.html',dea/'index.html',dea/'dea.css',ROOT/'src/entrada_ligera/estilos.css',ROOT/'assets/paleobot-base.css',ROOT/'atlas/recorrido/integracion.css']
     con_google=[str(f.relative_to(ROOT)) for f in paginas_fuentes if re.search(r'fonts\.(?:googleapis|gstatic)\.com',f.read_text(encoding='utf-8'))]
     sin_base=[f.name for f in recorrido if 'href="../../assets/paleobot-base.css"' not in f.read_text(encoding='utf-8')]
-    check('Recorrido, DEA y consulta ligera sin Google Fonts; las diez páginas del recorrido enlazan la hoja base',not con_google and not sin_base,', '.join(con_google[:3]+sin_base[:3]))
+    check('Recorrido, DEA y consulta ligera sin Google Fonts; las once páginas del recorrido enlazan la hoja base',not con_google and not sin_base,', '.join(con_google[:3]+sin_base[:3]))
     manifiesto_img=load('img/taxones/MANIFIESTO.json')['images']
     archivos_img={x['file'] for x in manifiesto_img.values()}
     figuras=re.findall(r'<figure class=media>(.*?)</figure>',ligera_html,re.S)

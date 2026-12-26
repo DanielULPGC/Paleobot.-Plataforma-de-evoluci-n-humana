@@ -2,7 +2,7 @@
 
 ## Huellas del mundo · 26/12/2026
 
-- Página nueva del recorrido con 21 lugares con huellas fósiles, siete de ellos en África: mapas, línea del tiempo, fichas y preguntas. Detalle en `docs/validacion/resultados/2026-12-26_huellas-mundo.md`.
+- Página nueva del recorrido con 22 lugares con huellas fósiles, siete de ellos en África: mapas, línea del tiempo, fichas y preguntas. Detalle en `docs/validacion/resultados/2026-12-26_huellas-mundo.md`.
 
 ## Atlas más ligero · 26/12/2026
 

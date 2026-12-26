@@ -88,6 +88,12 @@
     sm.appendChild(el('p', 'hu-dato', s.pais + '. ' + s.cuando + '.'));
     if (s.discutido) sm.appendChild(el('p', 'hu-discute', 'En debate: ' + s.discutido));
     a.appendChild(sm);
+    if (s.foto) {
+      var fg = el('figure', 'hu-foto'), im = el('img'), pie = el('figcaption', '', s.foto.pie + ' Foto: ' + s.foto.credito + ', ');
+      im.src = s.foto.src; im.width = s.foto.w; im.height = s.foto.h; im.alt = s.foto.alt; im.loading = 'lazy'; im.decoding = 'async';
+      [[s.foto.licencia, s.foto.licenciaUrl], ['origen', s.foto.pagina]].forEach(function (x, i) { var v = el('a', '', x[0]); v.href = x[1]; v.target = '_blank'; v.rel = 'noopener'; if (i) pie.appendChild(D.createTextNode(' · ')); pie.appendChild(v); });
+      fg.appendChild(im); fg.appendChild(pie); a.appendChild(fg);
+    }
     var dl = el('dl');
     [['Quién las dejó', s.quien + '.'], ['Qué se conserva', s.hay], ['Qué permite inferir', s.permite], ['Qué no permite afirmar', s.no]].forEach(function (p) {
       dl.appendChild(el('dt', '', p[0])); dl.appendChild(texto(el('dd'), p[1]));

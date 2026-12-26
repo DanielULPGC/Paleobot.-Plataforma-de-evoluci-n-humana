@@ -32,10 +32,10 @@ class HuellasMundo(unittest.TestCase):
     def test_recuentos_que_dice_la_pagina(self):
         s = self.d["sitios"]
         africa = [x for x in s if x["zona"] == "africa"]
-        self.assertEqual((len(s), len(africa)), (21, 7))
-        self.assertIn("21 lugares publicados en revistas científicas, siete de ellos en África", leer("atlas/recorrido/huellas.html"))
+        self.assertEqual((len(s), len(africa)), (22, 7))
+        self.assertIn("22 lugares publicados en revistas científicas, siete de ellos en África", leer("atlas/recorrido/huellas.html"))
         debate = [x for x in s if x.get("discutido")]
-        self.assertEqual((len(debate), len([x for x in debate if x["zona"] != "africa"])), (5, 4))
+        self.assertEqual((len(debate), len([x for x in debate if x["zona"] != "africa"])), (7, 5))
         # «Fuera de África», salvo Creta, ninguna supera el millón de años.
         self.assertEqual([x["id"] for x in s if x["zona"] != "africa" and x["ka"][1] > 1000], ["trachilos"])
 
