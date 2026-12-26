@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## «Yacimientos» y «Recursos» plegados · 26/12/2026
+
+- Las 41 fichas de yacimiento se abren al pulsarlas; los recursos se agrupan por tipo. En el teléfono, las etiquetas de los enlaces ya no tapan el texto.
+- **Yacimientos:** las fechas se rotulan como lo que son, el intervalo de sus especies; antes se leían como edad del yacimiento. Detalle en `docs/validacion/resultados/2026-12-26_yacimientos-recursos.md`.
+
 ## «Aula» y «África» por bloques plegables · 26/12/2026
 
 - En el teléfono, «Aula» pasa de unas 44 pantallas a 5, y «África», de 41 a 7. No se elimina contenido.
