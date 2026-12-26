@@ -2,7 +2,7 @@
 
 ## Puntos del mapa del curso del DEA · 26/12/2026
 
-- Turkana y Olduvai, y Kabwe y Bodo, tienen cada uno su punto; antes compartían uno intermedio donde no hay yacimientos. Se corrige la posición de Bodo en el mapa del atlas. Detalle en `docs/validacion/resultados/2026-12-26_mapa-curso-dea.md`.
+- Turkana y Olduvai, y Kabwe y Bodo, tienen cada uno su punto; antes compartían uno intermedio donde no hay yacimientos. Se corrigen las posiciones de Nakali, Djurab y, en el mapa del atlas, Bodo. Detalle en `docs/validacion/resultados/2026-12-26_mapa-curso-dea.md`.
 
 ## Imagen inicial del atlas · 26/12/2026
 

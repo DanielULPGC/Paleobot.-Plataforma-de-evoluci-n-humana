@@ -4990,7 +4990,33 @@
       "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
       "reason": "Puntos situados donde no hay yacimientos",
       "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
-      "impact": "Vista Yacimientos",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "246ec77abd823d8884605066a24f2177f5059d7e67b016aa09e73376f43acd1d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "3e095d978dfa21e6adb495032d1aa82090f6d90fe55c16e9bddbf6d054e9f4af",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "88958d18d1825581cd075861a72a456991c60c5ed11e19a4bf4f0cfe9352a659",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "71be4082ac81ba5b7adf98d5b4332b83e98f5ec24b9898286465b80807257b5c",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     },
     {
@@ -5003,7 +5029,7 @@
       "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
       "reason": "Puntos situados donde no hay yacimientos",
       "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
-      "impact": "Vista Yacimientos",
+      "impact": "Mapas del atlas, del recorrido y del curso",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]

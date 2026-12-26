@@ -757,7 +757,8 @@
     africa: { nombre: 'África: Kabwe, Bodo y Homo sapiens', puntos: [{ lugar: 'Kabwe', lat: -14.4, lon: 28.4 }, { lugar: 'Bodo', lat: 10.6, lon: 40.5 }],
       nota: 'Tiene dos puntos: Kabwe (Zambia), por Homo rhodesiensis, y Bodo (Etiopía), por Homo bodoensis. Homo sapiens no tiene punto propio: sus fósiles antiguos aparecen en lugares muy alejados, como Jebel Irhoud y el valle del Omo.' }
   };
-  LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. Homo helmei procede de otro lugar: Florisbad, en el centro de Sudáfrica.' };
+  LUGARES.victoria = { nota: 'Posición orientativa. Los fósiles de la isla de Rusinga se asignan hoy a Ekembo; Proconsul, en sentido estricto, procede de la zona de Tinderet, al este del lago, y de Uganda.' };
+  LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. Dos fósiles proceden de otros lugares del país: el de Taung (Australopithecus africanus) y el de Florisbad (Homo helmei).' };
   function puntosDe(clave) { var r = A.regiones[clave]; return LUGARES[clave] && LUGARES[clave].puntos ? LUGARES[clave].puntos : [{ lat: r.lat, lon: r.lon }]; }
   function enRecuadro(q) { var x = q.lon + 20, y = 38 - q.lat; return x > RECUADRO.x0 && x < RECUADRO.x0 + RECUADRO.ancho && y > RECUADRO.y0 && y < RECUADRO.y0 + RECUADRO.alto; }
   var regionActiva = null, numeroDe = {};

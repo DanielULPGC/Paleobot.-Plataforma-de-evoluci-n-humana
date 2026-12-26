@@ -18,6 +18,11 @@ class MapaCurso(unittest.TestCase):
         self.assertIn("Florisbad", bloque)
         self.assertIn("puntosDe(clave).forEach", JS)
 
+    def test_nakali_al_norte_de_tugen(self):
+        datos = (RAIZ / "atlas/recorrido/datos.js").read_text(encoding="utf-8")
+        lat = lambda r: float(re.search(rf"{r}: +\{{ nombre: '[^']+', lat: (-?[\d.]+)", datos).group(1))
+        self.assertGreater(lat("nakali"), lat("tugen"))
+
 
 if __name__ == "__main__":
     unittest.main()
