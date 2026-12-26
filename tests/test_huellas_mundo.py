@@ -1,4 +1,5 @@
 """Huellas del mundo (26-12-2026): datos completos, con fuente, y África diferenciada."""
+import hashlib
 import json
 import re
 import subprocess
@@ -38,6 +39,19 @@ class HuellasMundo(unittest.TestCase):
         self.assertEqual((len(debate), len([x for x in debate if x["zona"] != "africa"])), (7, 5))
         # «Fuera de África», salvo Creta, ninguna supera el millón de años.
         self.assertEqual([x["id"] for x in s if x["zona"] != "africa" and x["ka"][1] > 1000], ["trachilos"])
+
+    def test_fotografias_con_credito_licencia_y_huella(self):
+        creditos = leer("img/huellas/CREDITOS.md") + leer("img/herramientas/CREDITOS.md")
+        fotos = [s["foto"] for s in self.d["sitios"] if s.get("foto")]
+        self.assertEqual(len(fotos), 13)
+        self.assertIn("Trece fichas incluyen una fotografía", leer("atlas/recorrido/huellas.html"))
+        for f in fotos:
+            for c in ("alt", "pie", "credito", "licencia", "licenciaUrl", "pagina"):
+                self.assertTrue(f[c], (f["src"], c))
+            ruta = ROOT / f["src"].replace("../../", "")
+            datos = ruta.read_bytes()
+            self.assertLess(len(datos), 700_000, ruta.name)
+            self.assertIn(hashlib.sha256(datos).hexdigest(), creditos, ruta.name)
 
     def test_koobi_fora_no_da_la_especie_por_segura(self):
         k = next(x for x in self.d["sitios"] if x["id"] == "koobi-fora")
