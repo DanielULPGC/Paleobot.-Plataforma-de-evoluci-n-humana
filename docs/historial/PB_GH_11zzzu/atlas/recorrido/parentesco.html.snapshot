@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<!--
+  Lectura didáctica: diagrama de parentesco y diversidad del atlas. Representa
+  los taxones homininos agrupados por clado a lo largo del tiempo. Diales:
+  VARIANZA_VISUAL 5 / INTENSIDAD_ANIMACION 2 / DENSIDAD_CONTENIDO 6.
+
+  HONESTIDAD EPISTÉMICA. La filogenia de los homininos está genuinamente
+  debatida y no existe un cladograma de consenso único. Este diagrama NO afirma
+  un árbol definitivo: muestra agrupaciones convencionales por clado y su
+  distribución temporal, marca los nudos y placements contestados, y representa
+  las relaciones entre clados como hipótesis (líneas discontinuas). Es una
+  simplificación pedagógica, no una filogenia resuelta (Wood y Boyle, 2016,
+  https://doi.org/10.1002/ajpa.22902).
+
+  Consume la fuente única de datos (datos.js). Accesibilidad: nodos navegables
+  por teclado, alternativa textual, contraste alto, prefers-reduced-motion.
+  Autonomía salvo tipografías. Licencia CC BY-NC 4.0 · ULPGC.
+-->
+<html lang="es" class="pb-recorrido">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parentesco y diversidad · Atlas de paleoantropología</title>
+<meta name="description" content="Bloque 01 del recorrido: parentesco y diversidad de los homininos del corpus, con las hipótesis en debate.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
+<meta property="og:title" content="Parentesco y diversidad · Atlas de paleoantropología">
+<meta property="og:description" content="Bloque 01 del recorrido: parentesco y diversidad de los homininos del corpus, con las hipótesis en debate.">
+<meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/recorrido/parentesco.html">
+<meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="Molde craneal de Australopithecus afarensis (Naturmuseum Senckenberg; fotografía de Daderot, CC0)">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/paleobot-base.css">
+<style>
+:root{--fondo:var(--papel);--fondo-alt:var(--superficie);--tinta-suave:var(--tinta-2);--radio:var(--r-contenedor);
+  --c-basales:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;
+  --ft:var(--f-titulo);--fc:var(--f-lectura)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--tinta);font-family:var(--fc);line-height:1.6}
+a{color:var(--acento)}
+.salto{position:absolute;left:-999px;top:0;background:var(--acento);color:var(--sobre-acento);padding:var(--e-3) var(--e-4);z-index:50;font-weight:600}
+.salto:focus{left:0}
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:var(--e-4);padding:var(--e-4) var(--margen);background:var(--papel);border-bottom:1px solid var(--borde)}
+.volver{display:inline-flex;align-items:center;gap:var(--e-2);color:var(--tinta);text-decoration:none;font-weight:600;padding:var(--e-2) var(--e-4);border-radius:var(--r-control);border:1px solid var(--borde-control)}
+.volver:hover{border-color:var(--acento);color:var(--acento)}
+.volver:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
+.volver svg{width:18px;height:18px}
+.barra .marca{font-weight:600;color:var(--tinta-suave);font-size:var(--t-s)}
+.barra nav{display:flex;gap:var(--e-4)}
+.barra nav a{color:var(--acento);text-decoration:none;font-weight:600;font-size:var(--t-s)}
+
+.cabecera{max-width:1150px;margin:0 auto;padding:var(--e-7) var(--margen) var(--e-2)}
+.cabecera .k{font-size:var(--t-xs);letter-spacing:.22em;text-transform:uppercase;color:var(--acento);font-weight:600;margin-bottom:var(--e-3)}
+.cabecera h1{font-family:var(--ft);font-weight:700;font-size:var(--t-h1);margin-bottom:var(--e-2)}
+.cabecera p{color:var(--tinta-suave);max-width:72ch}
+.aviso{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
+.aviso .caja{background:var(--acento-suave);border:0;border-radius:var(--radio);padding:var(--e-4) var(--e-4);font-size:var(--t-s);color:var(--tinta-suave)}
+
+.leyenda{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen);display:flex;gap:var(--e-4);flex-wrap:wrap}
+.leyenda span{display:inline-flex;align-items:center;gap:var(--e-2);font-size:var(--t-s);color:var(--tinta-suave)}
+.leyenda i{width:16px;height:16px;border-radius:4px;display:inline-block}
+.leyenda .disc{width:24px;height:0;border-top:2px dashed var(--tinta-suave);border-radius:0}
+.leyenda .min{width:auto;height:auto;font-style:normal;line-height:1}
+.leyenda .zc{background:color-mix(in srgb,var(--tinta-3) 26%,var(--superficie))}
+.leyenda .deb{width:16px;height:16px;border:2px dashed var(--tinta);border-radius:50%}
+
+.lienzo{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
+/* 24-12-2026: el diagrama se dibuja al ancho disponible (escala 1:1), sin desplazamiento horizontal en el teléfono. */
+.lienzo svg{display:block;max-width:100%;height:auto;background:var(--superficie);border:1px solid var(--borde);border-radius:var(--radio)}
+.eje-l{font-size:13px;fill:var(--tinta-suave)}
+.tit{font-size:16px;font-weight:700;fill:var(--tinta)}
+.grupo{font-size:14px;font-weight:700;fill:var(--tinta)}
+.rejilla{stroke:var(--borde);stroke-width:1}
+.quiebre{stroke:var(--tinta-3);stroke-dasharray:2 3}
+.comprimido{fill:color-mix(in srgb,var(--tinta-3) 26%,var(--superficie))}
+.hip{stroke:var(--tinta);stroke-width:2;stroke-dasharray:6 5;fill:none}
+.duda{font-size:15px;font-weight:700;fill:var(--tinta)}
+.nodo{cursor:pointer}
+.nodo .zona{fill:transparent}
+.nodo:hover .zona,.nodo[aria-pressed="true"] .zona,.nodo.destacado .zona{fill:var(--acento-suave)}
+.nodo .disco{stroke:none}
+.nodo.deb .disco{fill:none;stroke:var(--tinta);stroke-width:2;stroke-dasharray:4 3}
+.nodo .etq{font-size:14px;fill:var(--tinta);font-style:italic}
+.estrecho .nodo .etq{font-size:13px}
+.nodo .rango{font-size:13px;fill:var(--tinta-suave)}
+.nodo:focus{outline:none}
+.nodo:focus-visible .zona{stroke:var(--foco);stroke-width:2.5}
+.nodo[aria-pressed="true"] .etq{font-weight:700}
+.nodo[aria-pressed="true"]:not(:focus-visible) .zona{stroke:var(--tinta);stroke-width:1.5}
+.volver-fila{font:inherit;font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);background:none;color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
+
+.detalle{max-width:1150px;margin:var(--e-6) auto 0;padding:0 var(--margen)}
+.detalle .panel{background:var(--superficie);border:1px solid var(--borde);border-left:4px solid var(--acento);border-radius:var(--radio);padding:var(--e-5) var(--e-6);min-height:120px}
+.detalle .panel h2{font-family:var(--ft);font-weight:700;font-size:var(--t-xl);margin-bottom:var(--e-1)}
+.detalle .panel .meta{color:var(--acento);font-weight:600;font-size:var(--t-s);margin-bottom:var(--e-3)}
+.detalle .panel p{color:var(--tinta-suave);margin-bottom:var(--e-2)}
+.detalle .panel .fuente{font-size:var(--t-xs);color:var(--tinta-3)}
+.detalle .panel .fuente a{word-break:break-all}
+
+.relaciones{max-width:1150px;margin:var(--e-7) auto 0;padding:0 var(--margen)}
+.relaciones h2{font-family:var(--ft);font-weight:700;font-size:var(--t-l);margin-bottom:var(--e-2)}
+.relaciones p{color:var(--tinta-suave);margin-bottom:var(--e-4)}
+.relaciones ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--e-4)}
+.relaciones li{background:var(--superficie);border:1px solid var(--borde);border-radius:var(--radio);padding:var(--e-4) var(--e-4);font-size:var(--t-s);color:var(--tinta-suave)}
+.relaciones li strong{color:var(--tinta)}
+
+.pie{border-top:1px solid var(--borde);margin-top:var(--e-8);padding:var(--e-6) var(--margen);color:var(--tinta-3);font-size:var(--t-xs);line-height:1.7}
+.pie a{color:var(--acento);word-break:break-all}
+
+</style>
+<link rel="stylesheet" href="integracion.css">
+<link rel="stylesheet" href="figuras.css">
+</head>
+<body>
+<a class="salto" href="#relaciones">Saltar a la descripción de relaciones</a>
+
+<div class="barra" role="navigation" aria-label="Navegación del recorrido">
+  <a class="volver" href="index.html" id="volver">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Volver al índice
+  </a>
+  <span class="marca">Parentesco y diversidad</span>
+  <nav aria-label="Otras vistas">
+    <a href="cronologia.html" id="ir-crono">Línea del tiempo</a>
+    <a href="introduccion.html">Introducción</a>
+  </nav>
+</div>
+<script src="integracion.js"></script>
+
+<header class="cabecera">
+  <p class="k">Bloque 01 · Parentesco</p>
+  <h1>Qué parentescos se proponen</h1>
+  <p>Las entradas del corpus se agrupan por afinidad y se distribuyen a lo largo del tiempo. El diagrama hace visible la diversidad y la coexistencia; las relaciones se muestran como hipótesis, no como certezas.</p>
+</header>
+
+<div class="aviso" role="region" aria-label="Advertencia epistémica">
+  <div class="caja">
+    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las posiciones especialmente controvertidas. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
+  </div>
+</div>
+
+<script src="guia.js"></script>
+<div class="leyenda" id="leyenda" aria-hidden="true"></div>
+
+<main id="lienzo" class="lienzo" aria-label="Diagrama de afinidad y diversidad del corpus paleoantropológico">
+  <p class="pb-alternativa">En texto: <a href="#relaciones">relaciones establecidas y cuestiones abiertas</a>; cada entrada, en su <a href="ficha.html">ficha</a>.</p>
+  <svg id="svg" viewBox="0 0 1000 760" role="group" aria-describedby="relaciones"></svg>
+</main>
+
+<section class="detalle" aria-live="polite">
+  <div class="panel" id="panel">
+    <h2>Seleccione una entrada</h2>
+    <p class="meta">Explore el diagrama</p>
+    <p>Pulse cualquier entrada (o navegue con el tabulador y pulse Intro) para ver el clado, el rango temporal y la fuente de cada taxón.</p>
+  </div>
+</section>
+
+<section class="relaciones" id="relaciones" aria-labelledby="tit-relaciones">
+  <h2 id="tit-relaciones">Relaciones establecidas y cuestiones abiertas</h2>
+  <p>Alternativa textual del diagrama. Distingue lo razonablemente sostenido de lo que permanece en debate.</p>
+  <ul>
+    <li><strong>Coexistencia.</strong> Varias especies vivieron a la vez; la evolución humana es ramificada, no lineal. Es el punto mejor sostenido y el que ordena el atlas.</li>
+    <li><strong>Relaciones hipotéticas del diagrama.</strong> Las líneas discontinuas son tres: de las formas basales a <em>Australopithecus</em>, de <em>Australopithecus</em> a <em>Paranthropus</em> y de <em>Australopithecus</em> a <em>Homo</em>. <em>Kenyanthropus</em> no lleva línea porque su posición se discute.</li>
+    <li><strong>Hominoideos miocenos y formas basales.</strong> Los grandes simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos. Sahelanthropus, Orrorin y Ardipithecus se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida.</li>
+    <li><strong>Grado australopiteco.</strong> Australopithecus se considera próximo al origen de los linajes posteriores, aunque cuál de sus especies conduce a Homo no está resuelto.</li>
+    <li><strong>Paranthropus.</strong> Los australopitecos robustos forman un grupo convencional, pero su monofilia, es decir, si descienden de un antepasado común exclusivo, está debatida.</li>
+    <li><strong>Homo.</strong> El género agrupa a nuestra especie y a formas afines; el flujo génico entre neandertales y sapiens no africanos está documentado por ADN antiguo. La validez de algunos taxones y la posición de naledi o floresiensis siguen abiertas.</li>
+  </ul>
+</section>
+
+<footer class="pie">
+  Atlas de paleoantropología · Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria ·
+  Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" target="_blank">CC BY-NC 4.0</a>.
+  Fuente de los taxones y rangos: Wood y Boyle (2016), <a href="https://doi.org/10.1002/ajpa.22902" target="_blank" rel="noopener">https://doi.org/10.1002/ajpa.22902</a>, y estudios primarios citados en la línea del tiempo.
+</footer>
+
+<script src="datos.js"></script>
+<script src="../../assets/cronologia-tipada.js"></script>
+<script>
+(() => {
+  'use strict';
+  const D = window.AtlasPaleo;
+  const panel = document.getElementById('panel');
+  if (!D) { panel.innerHTML = '<h2>Error de datos</h2><p>No se pudo cargar datos.js.</p>'; return; }
+
+  const SVG = 'http://www.w3.org/2000/svg';
+  const svg = document.getElementById('svg');
+  const el = (n, a) => { const e = document.createElementNS(SVG, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+  /* 24-12-2026 · El diagrama es proporcional al tiempo (petición de la titular: «¿se pueden mejorar los gráficos?»).
+     Antes, las filas iban con espaciado uniforme y las líneas discontinuas unían especies: una salía de A. sediba (2 Ma)
+     hacia P. aethiopicus (2,7 Ma) y H. rudolfensis (2,4 Ma), más antiguos que ella. Ahora:
+     · el tiempo corre de izquierda (antiguo) a derecha (reciente), como en la línea del tiempo;
+     · el tramo anterior a 8 Ma va comprimido y rotulado; de 8 Ma a hoy, la escala es lineal;
+     · las relaciones hipotéticas unen grupos, en el resumen superior, y nunca una especie con otra. */
+  const ORDEN = ['basales', 'kenya', 'paran', 'austra', 'homo'].filter(ck => D.clados[ck]);
+  Object.keys(D.clados).forEach(ck => { if (!ORDEN.includes(ck)) ORDEN.push(ck); });
+  const MAXMA = Math.ceil(Math.max.apply(null, D.taxones.map(t => t.desde))), QUIEBRE = 8;
+
+  /* 07-12-2026 · Mismo formato que la ficha (verificación del Datador, R4): unidad en Ma y ka, hasta dos decimales sin
+     ceros finales; un valor idéntico se muestra una vez. Antes, A. sediba salía «2,0 a 1,9» y Graecopithecus «7,2 a 7,2». */
+  const fmt = (ma) => ma >= 1 ? (Math.round(ma * 100) / 100).toFixed(2).replace(/0$/, '').replace(/\.0$/, '').replace('.', ',') + ' Ma' : Math.round(ma * 1000) + ' ka';
+  // 23-12-2026 · Las entradas puntuales (desde = hasta: Omo I y H. luzonensis) son edades mínimas: «≥».
+  const rango = (t) => t.desde === t.hasta ? '≥' + fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
+  const citar = (t) => t.fuentes.map(id => { const f = D.fuentes[id]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
+  function mostrar(t) {
+    const deb = t.debatido ? '<p class="fuente"><span class="pb-etiqueta">Debatida</span>Posición filogenética especialmente controvertida.</p>' : '';
+    panel.innerHTML = `<h2><em>${t.n}</em></h2><p class="meta">${D.clados[t.c].nombre} \u00b7 ${rango(t)}</p><p>${t.nota}</p>${deb}<p class="fuente">Fuente: ${citar(t)}</p><p><a href="ficha.html?id=${t.id}">Ver ficha completa</a></p>`;
+    elegida = t.id;
+    document.querySelectorAll('.nodo').forEach(g => { g.setAttribute('aria-pressed', String(g.dataset.id === t.id)); if (g.dataset.id !== t.id) g.classList.remove('destacado'); });
+  }
+
+  // El detalle queda bajo un diagrama largo: se lleva la vista hasta él y se ofrece volver a la fila.
+  function abrir(t) {
+    mostrar(t);
+    const suave = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'volver-fila'; b.textContent = 'Volver al diagrama';
+    b.addEventListener('click', () => {
+      const g = document.querySelector('.nodo[data-id="' + t.id + '"]');
+      if (g) { g.scrollIntoView({ block: 'center', behavior: suave }); g.focus({ preventScroll: true }); }
+    });
+    panel.appendChild(b);
+    panel.scrollIntoView({ block: 'center', behavior: suave });
+  }
+
+  const porClado = {};
+  D.taxones.forEach(t => { (porClado[t.c] = porClado[t.c] || []).push(t); });
+  Object.keys(porClado).forEach(ck => porClado[ck].sort((a, b) => b.desde - a.desde));
+
+  // Mismo criterio que la línea del tiempo: la cronología revisada dice qué fechas son edades mínimas. En Harbin (longi)
+  // el extremo antiguo de la barra no es la edad mínima, así que no lleva flecha.
+  const esMinima = t => {
+    const c = window.PBCronologia && window.PBCronologia.registro(t.id);
+    return t.desde === t.hasta || (!!c && c.clase === 'minimum_age' && t.id !== 'longi');
+  };
+  let elegida = null;
+  const txt = (x, y, s, a) => { const e = el('text', Object.assign({ x: x, y: y }, a || {})); e.textContent = s; return e; };
+
+  function dibujar() {
+    const caja = document.getElementById('lienzo'), cs = getComputedStyle(caja);
+    const W = Math.max(280, Math.floor(caja.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) - 2);
+    const movil = W < 700, M = movil ? 10 : 18;
+    // Ordenador: rótulo | barra | rango. Teléfono: rótulo y rango en una línea y la barra debajo.
+    const X0 = movil ? M : 250, X1 = movil ? W - M : W - 170, XQ = X0 + (X1 - X0) * (movil ? .2 : .18);
+    const X = ma => ma > QUIEBRE ? X0 + (MAXMA - ma) / (MAXMA - QUIEBRE) * (XQ - X0) : XQ + (QUIEBRE - ma) / QUIEBRE * (X1 - XQ);
+    const FILA = movil ? 44 : 28, CARRIL = movil ? 50 : 40, CAB = 40, EJE = 52;
+    svg.textContent = '';
+    const fondo = el('g', { 'aria-hidden': 'true' }), res = el('g', { 'aria-hidden': 'true' }), nodos = el('g', {});
+    svg.appendChild(fondo); svg.appendChild(res); svg.appendChild(nodos);
+
+    // 1 · Resumen: los cinco grupos, del registro más antiguo al más reciente de cada uno
+    res.appendChild(txt(M, 24, 'Los grupos, en resumen', { class: 'tit' }));
+    const g0 = 24 + EJE, lin = {};
+    ORDEN.forEach((ck, i) => {
+      const a = porClado[ck]; if (!a) return;
+      const y = g0 + i * CARRIL + (movil ? 30 : 18), d = Math.max.apply(null, a.map(t => t.desde)), h = Math.min.apply(null, a.map(t => t.hasta));
+      lin[ck] = { y: y, d: d, h: h };
+      const nombre = D.clados[ck].nombre;
+      res.appendChild(txt(M, movil ? y - 12 : y + 5, (movil && W >= 312) || nombre.length < 30 ? nombre : 'Hominoideos y formas basales', { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic' }));
+      res.appendChild(el('rect', { x: X(d), y: y - 6, width: Math.max(6, X(h) - X(d)), height: 12, rx: 3, fill: D.clados[ck].color }));
+    });
+    // Enlaces hipotéticos entre grupos: el punto de partida dentro del grupo es orientativo y siempre anterior a la llegada.
+    [['basales', 'austra', 0], ['austra', 'paran', .55], ['austra', 'homo', .55]].forEach(e => {
+      const a = lin[e[0]], b = lin[e[1]]; if (!a || !b) return;
+      const sale = Math.max(a.h, Math.min(a.d, b.d + e[2])), xa = X(sale), xb = X(b.d) + 3, baja = b.y > a.y ? 1 : -1;
+      const ya = a.y + 7 * baja, yb = b.y - 7 * baja, m = (ya + yb) / 2;
+      res.appendChild(el('path', { class: 'hip', d: `M${xa},${ya} C${xa},${m} ${xb},${m} ${xb},${yb}` }));
+      // El signo va fuera de la línea y lejos de las barras de otros grupos.
+      res.appendChild(txt(Math.min(xa, xb) - 11, e[0] === 'basales' ? b.y - 16 : m + 5, '?', { class: 'duda', 'text-anchor': 'middle' }));
+    });
+
+    // 2 · Las entradas, grupo a grupo, sobre el mismo eje
+    let y = g0 + ORDEN.length * CARRIL + 22;
+    const finResumen = y - 12;
+    nodos.appendChild(txt(M, y + 14, 'Las entradas, una a una', { class: 'tit', 'aria-hidden': 'true' }));
+    const eje2 = y + 14; y = eje2 + EJE - 12;
+    ORDEN.forEach(ck => {
+      const a = porClado[ck]; if (!a) return;
+      const cab = txt(M, y + 26, W < 312 && ck === 'basales' ? 'Hominoideos y formas basales' : D.clados[ck].nombre, { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic', 'aria-hidden': 'true' });
+      nodos.appendChild(cab); nodos.appendChild(el('line', { x1: M, y1: y + 33, x2: W - M, y2: y + 33, stroke: D.clados[ck].color, 'stroke-width': 1.5 }));
+      y += CAB;
+      a.forEach(t => {
+        const g = el('g', { class: 'nodo' + (t.debatido ? ' deb' : ''), tabindex: '0', role: 'button', 'aria-pressed': String(elegida === t.id), 'aria-label': `${t.n}. ${D.clados[ck].nombre}. Rango aproximado ${rango(t)}.` });
+        g.dataset.id = t.id;
+        const cy = y + (movil ? 14 : FILA / 2), by = movil ? y + 26 : y + FILA / 2 - 6, xd = X(t.desde), an = Math.max(2, X(t.hasta) - xd);
+        g.appendChild(el('rect', { class: 'zona', x: 2, y: y, width: W - 4, height: FILA, rx: 4 }));
+        g.appendChild(el('circle', { class: 'disco', cx: M + 7, cy: cy, r: 6, fill: D.clados[ck].color }));
+        g.appendChild(txt(M + 20, cy + 5, W < 312 ? t.n.replace(/^(Homo|[A-Z]\w{8,}) (?=[a-z])/, m => m[0] + '. ') : t.n, { class: 'etq' }));
+        g.appendChild(txt(W - M, cy + 5, rango(t).replace(/ (Ma|ka) a (.+ \1)$/, ' a $2'), { class: 'rango', 'text-anchor': 'end' }));
+        // Edad mínima (una sola fecha): la flecha hacia lo antiguo recuerda que puede ser mayor.
+        const bx = Math.min(xd, X1 - an);
+        if (esMinima(t)) g.appendChild(el('path', { d: `M${bx - 2},${by} l-7,6 l7,6 z`, fill: D.clados[ck].color }));
+        g.appendChild(el('rect', { class: 'tramo', x: bx, y: by, width: an, height: 12, rx: an < 6 ? 0 : 2, fill: D.clados[ck].color }));
+        g.addEventListener('click', () => abrir(t));
+        g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(t); } });
+        nodos.appendChild(g); y += FILA;
+      });
+    });
+    const H = y + 16;
+
+    // Rejilla, tramo comprimido y rótulos del eje (se repiten sobre cada parte)
+    const marcas = movil ? [20, 8, 6, 4, 2, 0] : W < 1000 ? [20, 8, 7, 6, 5, 4, 3, 2, 1, 0] : [20, 15, 10, 8, 7, 6, 5, 4, 3, 2, 1, 0];
+    [[24, finResumen], [eje2, H - 6]].forEach(z => {
+      const ye = z[0] + 32;
+      fondo.appendChild(el('rect', { class: 'comprimido', x: X0, y: ye + 6, width: XQ - X0, height: z[1] - ye - 6 }));
+      marcas.forEach(ma => {
+        fondo.appendChild(el('line', { class: 'rejilla' + (ma === QUIEBRE ? ' quiebre' : ''), x1: X(ma), y1: ye + 6, x2: X(ma), y2: z[1] }));
+        fondo.appendChild(txt(X(ma), ye, ma === 0 ? 'hoy' : ma + (ma === marcas[marcas.length - 2] ? ' Ma' : ''), { class: 'eje-l', 'text-anchor': ma === 0 && movil ? 'end' : 'middle' }));
+      });
+    });
+    svg.classList.toggle('estrecho', W < 340);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  }
+
+  dibujar();
+  // Se vuelve a dibujar al cambiar el ancho (giro del teléfono, ventana): conserva la entrada elegida y el foco.
+  let ancho = document.getElementById('lienzo').clientWidth, espera = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(espera);
+    espera = setTimeout(() => {
+      const w = document.getElementById('lienzo').clientWidth;
+      if (w === ancho) return;
+      ancho = w;
+      const act = document.activeElement, foco = act && act.closest && act.closest('.nodo') ? act.closest('.nodo').dataset.id : null;
+      const dest = document.querySelector('.nodo.destacado'), did = dest && dest.dataset.id;
+      dibujar();
+      if (did) { const g = document.querySelector('.nodo[data-id="' + did + '"]'); if (g) g.classList.add('destacado'); }
+      if (foco) { const g = document.querySelector('.nodo[data-id="' + foco + '"]'); if (g) g.focus({ preventScroll: true }); }
+    }, 120);
+  });
+
+  const ley = document.getElementById('leyenda');
+  ORDEN.map(ck => D.clados[ck]).forEach(cl => { const s = document.createElement('span'); s.innerHTML = `<i style="background:${cl.color}"></i>${cl.nombre}`; ley.appendChild(s); });
+  const s1 = document.createElement('span'); s1.innerHTML = `<i class="disc"></i>Relación hipotética entre grupos`; ley.appendChild(s1);
+  const s2 = document.createElement('span'); s2.innerHTML = `<i class="deb"></i>Posición especialmente debatida`; ley.appendChild(s2);
+  const s3 = document.createElement('span'); s3.innerHTML = `<i class="min">◂</i>Edad mínima: puede ser más antiguo`; ley.appendChild(s3);
+  const s4 = document.createElement('span'); s4.innerHTML = `<i class="zc"></i>Más de 8 Ma: escala comprimida`; ley.appendChild(s4);
+  // Resaltado por identidad: parentesco.html?taxon=<id>
+  (function () {
+    const rd = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pid = new URLSearchParams(location.search).get('taxon');
+    if (!pid) return;
+    const t = D.taxones.find(x => x.id === pid);
+    if (!t) return;
+    mostrar(t);
+    const g = document.querySelector('.nodo[data-id="' + pid + '"]');
+    if (g) { g.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); g.classList.add('destacado'); try { g.focus({ preventScroll: true }); } catch (e) { g.focus(); } }
+  })();
+
+})();
+</script>
+<script src="figuras.js"></script>
+<script src="../../dea/glosario.js"></script>
+<script src="glosario-contextual.js"></script>
+<script src="../../assets/contador.js" defer></script>
+</body>
+</html>

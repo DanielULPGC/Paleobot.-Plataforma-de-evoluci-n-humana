@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Términos claros · 26/12/2026
+
+- «Corpus» deja paso a «atlas», «taxón» se explica al pulsarlo y «Diagnóstico» sale de la barra del atlas (sigue en Aula). Detalle en `docs/validacion/resultados/2026-12-26_terminos-claros.md`.
+
 ## Edad del niño de Turkana · 26/12/2026
 
 - El esqueleto KNM-WT 15000 lleva su datación original, 1,60 ± 0,05 Ma (Brown y Feibel, 1985), y la cifra reciente de 1,47 Ma figura como dato de fuente secundaria. La tabla de fósiles del atlas deja de darle ~1,7 Ma. Detalle en `docs/validacion/resultados/2026-12-26_edad-nariokotome.md`.

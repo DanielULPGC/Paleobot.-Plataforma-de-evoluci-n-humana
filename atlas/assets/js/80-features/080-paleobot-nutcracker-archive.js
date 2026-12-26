@@ -131,7 +131,7 @@
             la revisión científica del atlas ni modifica las fichas validadas.
           </p>
         </div>
-        <div class="pbnm-kpis" aria-label="Resumen del corpus Nutcracker Man">
+        <div class="pbnm-kpis" aria-label="Resumen del archivo Nutcracker Man">
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.observedPosts)}</strong><span>entradas observadas</span></div>
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.resources.length)}</strong><span>lecturas seleccionadas</span></div>
           <div class="pbnm-kpi"><strong>${escapeHtml(corpus.externalReferenceLinks)}</strong><span>enlaces externos registrados</span></div>
