@@ -5291,6 +5291,45 @@
       "evidence": "docs/validacion/resultados/2026-12-26_boisei-inicio.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "481dbffcca06da647a8ec01d7f9272fd19d7321314af148251570d246544b7a0",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "d109c3fbecb0fefcfd6f86534c5a78186ce54a20b1799ffeef3a76a9af08dc0c",
+      "change": "Las mismas fechas en el atlas y el recorrido",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_intervalos-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "3ce827d7ddb63b7013734f01ad491401fbbb0100f96303b6185bcd73d973e8e2",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "a67a551f79782fe87df8131a9506b88912025578ef5492c4df627cf1fa877ce5",
+      "change": "Las mismas fechas en el atlas y el recorrido",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_intervalos-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "618cff1180eadb1ef336dd4115e9b2b6f2ae87d651068ca93386a03a0a6902b6",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "9b95125036a492cb91849bee53690d10a10b6824d2af54800b5b56f522d761f2",
+      "change": "Las mismas fechas en el atlas y el recorrido",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_intervalos-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
