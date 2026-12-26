@@ -301,7 +301,7 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Australopithecus sin especie asignada",
-    "edad": "2,63 Ma",
+    "edad": "en torno a 2,63 Ma",
     "fuentes": [
      {
       "cita": "Villmoare et al. (2025)",

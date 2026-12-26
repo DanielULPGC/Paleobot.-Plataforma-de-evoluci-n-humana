@@ -4974,10 +4974,10 @@
       "previous_sha256": "037fb189ac4a93f2df01a397745d89f8c7bbeeeeeaa655a9a9ad33e6a57c4399",
       "previous_snapshot": "docs/historial/PB_GH_11zzzr/atlas/index.html.snapshot",
       "corrected_sha256": "2e8c9d9253f3ac4db96620327901d80d43ae5be3f8d0f7230f6c147eb01a0205",
-      "change": "Restos sin especie asignada en Ledi-Geraru y Sima del Elefante TE7",
-      "reason": "La ficha atribuía los restos a especies que sus autores no asignan",
-      "evidence": "docs/validacion/resultados/2026-12-26_restos-sin-especie.md",
-      "impact": "Vista Yacimientos",
+      "change": "Imagen inicial del atlas junto al título, con texto alternativo y pie",
+      "reason": "Petición de la titular: la fase C la había retirado",
+      "evidence": "docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md",
+      "impact": "Primera pantalla del atlas",
       "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
