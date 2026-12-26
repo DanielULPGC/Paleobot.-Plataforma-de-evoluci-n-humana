@@ -434,9 +434,18 @@ window.PB_FECHAS_YACIMIENTOS = {
     ]
    },
    {
-    "que": "Peninj",
-    "edad": "sin fecha comprobada en una fuente original",
-    "fuentes": []
+    "que": "Peninj, mandíbula de Paranthropus boisei",
+    "edad": "entre 1,70 y 1,56 Ma. La fecha está en revisión: una datación posterior, adelantada en un congreso, da 1,19 ± 0,03 Ma a una colada de lava situada por encima del nivel de la mandíbula",
+    "fuentes": [
+     {
+      "cita": "Wood y Constantino (2007)",
+      "doi": "10.1002/ajpa.20732"
+     },
+     {
+      "cita": "De la Torre et al. (2008)",
+      "doi": "10.1016/j.jaa.2007.12.001"
+     }
+    ]
    }
   ]
  },
