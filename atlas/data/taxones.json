@@ -350,12 +350,13 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "mongle2025"
       ],
-      "notasIncertidumbre": "Robusto, con gran aparato masticatorio adaptado a dietas duras.",
+      "notasIncertidumbre": "Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -372,12 +373,13 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-12-10",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "madupe2025"
       ],
-      "notasIncertidumbre": "Forma robusta sudafricana, coetánea de los primeros Homo.",
+      "notasIncertidumbre": "Forma robusta sudafricana, coetánea de los primeros Homo. En 2025, las proteínas del esmalte de cuatro dientes de Swartkrans (~2 Ma) permitieron identificar dos varones y dos mujeres y detectar variabilidad genética dentro del grupo.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -409,8 +411,8 @@
       "nombre": "Homo erectus",
       "clado": "homo",
       "rangoMa": {
-        "desde": 1.9,
-        "hasta": 0.1
+        "desde": 2,
+        "hasta": 0.108
       },
       "region": "turkana",
       "regionNombre": "Rift oriental (Turkana y Olduvai)",
@@ -418,14 +420,15 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
         "martin2026",
         "phillips2023",
         "mussi2023",
-        "suwa2025"
+        "suwa2025",
+        "rizal2020"
       ],
       "notasIncertidumbre": "Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma, aunque otro equipo plantea que podrían ser algo más recientes (Phillips et al., 2023). La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).",
       "estadoMigracion": "piloto_compatible_no_runtime"
@@ -596,8 +599,8 @@
       "nombre": "Australopithecus bahrelghazali",
       "clado": "austra",
       "rangoMa": {
-        "desde": 3.6,
-        "hasta": 3
+        "desde": 3.85,
+        "hasta": 3.31
       },
       "region": "chad",
       "regionNombre": "Djurab, Chad",
@@ -605,12 +608,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "lebatard2008"
       ],
-      "notasIncertidumbre": "Hallado en Chad (Abel), lejos del Rift, lo que amplía la distribución de los australopitecos hacia el centro de África. Su validez específica es discutida.",
+      "notasIncertidumbre": "Hallado en Chad (Abel), lejos del Rift, lo que amplía la distribución de los australopitecos hacia el centro de África. Su validez específica es discutida. Solo hay un yacimiento fechado: el intervalo es el margen de esa fecha, 3,58 ± 0,27 Ma, no la duración de la especie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -671,12 +675,13 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "alemseged2026"
       ],
-      "notasIncertidumbre": "Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana.",
+      "notasIncertidumbre": "Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana. En 2026 se describió en Mille-Logya (Afar, Etiopía) una mandíbula de Paranthropus de ~2,6 Ma, la primera de la región y 1000 km al norte de los hallazgos anteriores; las fuentes consultadas la asignan al género, no a una especie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -693,13 +698,14 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "medio",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
-        "phillips2023"
+        "phillips2023",
+        "kimbelVillmoare2016"
       ],
-      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023).",
+      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023). El límite de 2,4 Ma es dudoso: depende de una mandíbula de Malaui (UR 501) que podría tener solo 1,9 Ma (Kimbel y Villmoare, 2016).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -716,12 +722,13 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "kimbelVillmoare2016"
       ],
-      "notasIncertidumbre": "Homo temprano africano de piernas largas y proporciones próximas a las actuales; con frecuencia se considera la forma africana de H. erectus.",
+      "notasIncertidumbre": "Homo temprano africano de piernas largas y proporciones próximas a las actuales; con frecuencia se considera la forma africana de H. erectus. Su comienzo depende de qué fósiles se incluyan: Wood y Boyle (2016) lo sitúan en 1,7 Ma, y llega a 1,9 Ma si se cuenta un occipital de Koobi Fora (KNM-ER 2598) que otros autores asignan a H. erectus.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -785,12 +792,14 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "ji2021",
       "fuentes": [
-        "ji2021"
+        "ji2021",
+        "fu2025proteoma",
+        "fu2025adnmt"
       ],
-      "notasIncertidumbre": "Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. Su denominación es discutida y se ha planteado su vínculo con los denisovanos.",
+      "notasIncertidumbre": "Propuesto en 2021 sobre el cráneo de Harbin (China), datado en al menos 146 ka. En 2025, el proteoma del cráneo y el ADN mitocondrial de su sarro dental lo vincularon al linaje denisovano; el nombre Homo longi sigue en discusión.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -798,8 +807,8 @@
       "nombre": "Homo daliensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.3,
-        "hasta": 0.25
+        "desde": 0.27,
+        "hasta": 0.26
       },
       "region": "shaanxi",
       "regionNombre": "Dali, Shaanxi, China",
@@ -807,13 +816,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "wuAthreya2013",
       "fuentes": [
         "wuAthreya2013",
         "athreyaWu2017"
       ],
-      "notasIncertidumbre": "Nombre propuesto para el cráneo de Dali (China). Su combinación de rasgos arcaicos y derivados es informativa, pero Homo daliensis no cuenta con aceptación taxonómica general.",
+      "notasIncertidumbre": "Nombre propuesto para el cráneo de Dali (China). Su combinación de rasgos arcaicos y derivados es informativa, pero Homo daliensis no cuenta con aceptación taxonómica general. El intervalo es la edad estimada de ese cráneo, no la duración de una especie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -961,8 +970,8 @@
       "nombre": "Homo rhodesiensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.6,
-        "hasta": 0.3
+        "desde": 0.324,
+        "hasta": 0.274
       },
       "region": "africa",
       "regionNombre": "África (origen de H. sapiens)",
@@ -970,12 +979,13 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "grun2020"
       ],
-      "notasIncertidumbre": "Nombre del cráneo de Kabwe (Zambia). Su uso está en revisión: se ha propuesto abandonarlo, en parte por su asociación colonial, en favor de otras denominaciones.",
+      "notasIncertidumbre": "Nombre del cráneo de Kabwe (Zambia). Su uso está en revisión: se ha propuesto abandonarlo, en parte por su asociación colonial, en favor de otras denominaciones. El intervalo es el margen de la fecha del cráneo, 299 ± 25 ka, no la duración de una especie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -1007,7 +1017,7 @@
       "nombre": "Homo cepranensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.45,
+        "desde": 0.43,
         "hasta": 0.35
       },
       "region": "europa",
@@ -1016,12 +1026,14 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "manzi2010",
+        "nomade2011"
       ],
-      "notasIncertidumbre": "Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido.",
+      "notasIncertidumbre": "Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido. El intervalo reúne dos fechas del mismo cráneo que no coinciden: 430-385 ka (Manzi et al., 2010) y 353 ± 4 ka (Nomade et al., 2011).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -1099,7 +1111,7 @@
       "clado": "homo",
       "rangoMa": {
         "desde": 0.233,
-        "hasta": 0.2
+        "hasta": 0.233
       },
       "region": "omo",
       "regionNombre": "Kibish, valle del Omo, Etiopía",
@@ -1107,7 +1119,7 @@
       "debatido": false,
       "nivelEvidencia": "alta",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "mcdougall2005",
       "fuentes": [
         "mcdougall2005",
@@ -1193,8 +1205,8 @@
       "nombre": "Homo erectus soloensis",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.14,
-        "hasta": 0.1
+        "desde": 0.117,
+        "hasta": 0.108
       },
       "region": "java",
       "regionNombre": "Java, Indonesia",
@@ -1202,12 +1214,13 @@
       "debatido": false,
       "nivelEvidencia": "media",
       "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "fechaActualizacion": "2026-12-26",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "rizal2020"
       ],
-      "notasIncertidumbre": "Subespecie tardía de Ngandong (río Solo, Java), descrita por Oppenoorth en 1932; representa una persistencia tardía de Homo erectus en el sudeste asiático.",
+      "notasIncertidumbre": "Subespecie tardía de Ngandong (río Solo, Java), descrita por Oppenoorth en 1932; representa una persistencia tardía de Homo erectus en el sudeste asiático. Su categoría taxonómica (subespecie o especie) se discute.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     }
   ]

@@ -7,6 +7,16 @@
    ===================================================================================================== */
 (function () {
   'use strict';
+  /* Entradas con un solo fósil o un solo lugar fechado: sus dos cifras son el margen de una fecha, no una duración. */
+  var UNA_FECHA = ['proconsul', 'morotopithecus', 'dryopithecus', 'pierolapithecus', 'anoiapithecus', 'nakalipithecus',
+    'chororapithecus', 'graecopithecus', 'sahel', 'ramidus', 'deyiremeda', 'bahrelghazali', 'kenyanthropus', 'prometheus', 'garhi',
+    'sediba', 'georgicus', 'antecessor', 'cepranensis', 'rhodesiensis', 'helmei', 'daliensis', 'juluensis', 'soloensis',
+    'penghu', 'gautengensis', 'naledi', 'jebel_irhoud', 'omo_i', 'idaltu', 'flores', 'luzon', 'longi'];
+  function alcance(id) {
+    return UNA_FECHA.indexOf(id) > -1
+      ? 'Las fechas que encabezan la ficha son la edad de un fósil o de un yacimiento, con su margen. No indican cuánto duró el grupo.'
+      : 'Las fechas que encabezan la ficha van del fósil más antiguo al más reciente que se le atribuyen. El dato de este cuadro puede ser el de un solo fósil.';
+  }
   function insertar(sp) {
     if (!sp || !window.PBCronologia || !window.PBCronologia.registro(sp.id)) return;
     var pane = document.getElementById('pane-gen');
@@ -14,6 +24,11 @@
     var caja = document.createElement('div');
     caja.className = 'pb-crono-caja';
     caja.innerHTML = window.PBCronologia.html(sp.id, 3);
+    // 26-12-2026 · Qué significan las fechas de la cabecera frente al dato de este bloque (petición de la titular).
+    var aviso = document.createElement('p');
+    aviso.className = 'pb-crono-alcance';
+    aviso.textContent = alcance(sp.id);
+    caja.appendChild(aviso);
     pane.insertBefore(caja, pane.firstChild);
   }
   function envolver() {
