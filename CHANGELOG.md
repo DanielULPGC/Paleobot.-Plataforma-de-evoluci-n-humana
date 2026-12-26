@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## «Aula» y «África» por bloques plegables · 26/12/2026
+
+- En el teléfono, «Aula» pasa de unas 44 pantallas a 5, y «África», de 41 a 7. No se elimina contenido.
+- Los paneles internos de revisión quedan aparte, al final de «Aula»; las 31 fuentes de «África», al final de la vista. Detalle en `docs/validacion/resultados/2026-12-26_vistas-plegadas.md`.
+
 ## Botón «Inicio» · 25/12/2026
 
 Petición de la titular: «Antes habría que añadir un botón de volver a inicio».
