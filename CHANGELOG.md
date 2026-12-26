@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Inicio de *Paranthropus boisei* · 26/12/2026
+
+- El gráfico filogenético empieza la especie en 2,3 Ma, como la ficha y el recorrido. Detalle en `docs/validacion/resultados/2026-12-26_boisei-inicio.md`.
+
 ## Edad de la mandíbula de Peninj · 26/12/2026
 
 - La ficha «Omo / Olduvai / Peninj» da la edad publicada de la mandíbula (1,70-1,56 Ma) y avisa de que podría ser más reciente. Detalle en `docs/validacion/resultados/2026-12-26_peninj.md`.

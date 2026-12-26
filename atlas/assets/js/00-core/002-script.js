@@ -14504,7 +14504,7 @@ function renderPhyloTimelineLegacy() {
       { id:'paran', label:'PARANTHROPUS', color:'#aa1f1f', icon:'💪', desc:'Los robustos — cresta sagital y megadontia',
         taxa:[
           {id:'aethiopicus', s:2.7, e:2.3},
-          {id:'boisei',      s:2.4, e:1.2},
+          {id:'boisei',      s:2.3, e:1.2},
           {id:'robustus',    s:1.9, e:1.0},
         ]},
       { id:'homo', label:'GÉNERO HOMO', color:'#1a4fa0', icon:'🧠', desc:'Encefalización, tecnología y dispersión global',
