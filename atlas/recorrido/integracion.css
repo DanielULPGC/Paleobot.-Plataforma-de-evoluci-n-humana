@@ -226,6 +226,9 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas { background: var(--acento); border-color: var(--acento); color: var(--papel, #1c261d); }
 .barra.pb-barra-comun .pb-barra-dcha .pb-barra-atlas:hover { color: var(--papel, #1c261d); filter: brightness(1.08); }
 .volver.pb-volver { border-radius: 999px; }
+.pb-barra-inicio { gap: .35rem; }
+.pb-barra-inicio svg { width: 1.15em; height: 1.15em; flex: none; }
+.pb-barra-completo { white-space: pre; }
 
 /* Tira de pasos */
 .pb-pasos { position: sticky; top: var(--pb-alto-barra, 4.25rem); z-index: 19; background: var(--papel); border-bottom: 1px solid var(--borde); padding: .5rem var(--margen, 1rem); overflow-x: auto; }
@@ -288,6 +291,13 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
   .pb-pasos ol > li.es-actual { flex: 1 0 auto; min-width: max-content; }
   .pb-pager { grid-template-columns: 1fr; }
   .pb-pager .pb-pager-sig { text-align: left; }
+}
+@media (max-width: 63.99rem) { .pb-barra-completo { display: none; } }
+@media (max-width: 23rem) {
+  .barra.pb-barra-comun .volver:has(+ .marca .pb-paso) { padding: 0; width: 2.75rem; justify-content: center; }
+  .volver:has(+ .marca .pb-paso) span { display: none; }
+  .barra.pb-barra-comun .pb-barra-dcha .pb-barra-inicio { padding: 0; width: 2.75rem; justify-content: center; }
+  .pb-barra-dcha .pb-barra-inicio span { display: none; }
 }
 @media print { .pb-pasos, .pb-pager, .pb-barra-dcha, .pb-volver-flotante { display: none !important; } }
 /* Algunas páginas dan a «.barra nav» anchura completa; el bloque de accesos ocupa solo lo que necesita. */

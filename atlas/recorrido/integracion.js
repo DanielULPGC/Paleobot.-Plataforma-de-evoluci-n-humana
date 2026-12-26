@@ -35,6 +35,8 @@
   const enlace=(href,cls,txt)=>{const a=crear('a',cls,txt);a.href=href;return a;};
   const flecha='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
+  const casa='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h4.5v-5.5h3V20H18V9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
   // Regreso: a la página anterior si se llegó desde este mismo sitio; si no, a su destino por defecto.
   function vieneDelSitio(){
     try{
@@ -59,7 +61,7 @@
     const volver=barra.querySelector('.volver');
     if(volver&&page==='index.html'){
       // El índice lleva siempre a la portada: con history.back() podía formarse un bucle bloque → índice → bloque.
-      volver.innerHTML=flecha+'<span>Portada</span>';volver.classList.add('pb-volver');
+      volver.innerHTML=casa+'<span>Inicio</span>';volver.setAttribute('aria-label','Inicio: volver a la portada de PaleoBot');volver.classList.add('pb-volver');
     }else if(volver)prepararVolver(volver,'index.html');
     // Rótulo central: bloque actual.
     const marca=barra.querySelector('.marca');
@@ -68,12 +70,18 @@
       marca.insertBefore(paso,marca.firstChild);
       marca.insertBefore(document.createTextNode(' · '),paso.nextSibling);
     }
-    // Derecha: siempre «Índice» (salvo en el propio índice) y «Atlas completo».
+    // Derecha: siempre «Inicio» (portada) e «Índice» (salvo en el propio índice) y «Atlas completo».
     barra.classList.add('pb-barra-comun');
     const dcha=crear('nav','pb-barra-dcha');
     dcha.setAttribute('aria-label','Accesos del recorrido');
-    if(page!=='index.html')dcha.appendChild(enlace('index.html','pb-barra-enlace','Índice'));
-    const ac=enlace(hrefAtlas,'pb-barra-enlace pb-barra-atlas','Atlas completo');
+    if(page!=='index.html'){
+      const ini=enlace('portada-estrato.html','pb-barra-enlace pb-barra-inicio');
+      ini.innerHTML=casa+'<span>Inicio</span>';ini.setAttribute('aria-label','Inicio: volver a la portada de PaleoBot');
+      dcha.appendChild(ini);
+      dcha.appendChild(enlace('index.html','pb-barra-enlace','Índice'));
+    }
+    const ac=enlace(hrefAtlas,'pb-barra-enlace pb-barra-atlas','Atlas');
+    ac.appendChild(crear('span','pb-barra-completo',' completo'));
     ac.setAttribute('aria-label','Abrir el atlas completo de PaleoBot');
     dcha.appendChild(ac);
     barra.appendChild(dcha);

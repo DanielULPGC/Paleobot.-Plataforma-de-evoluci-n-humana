@@ -632,6 +632,17 @@ i { font-family: var(--f-display); }
   .boton-ajustes { color: var(--sobre-noche); }
   .boton-ajustes[aria-expanded="true"] { background: var(--noche-2); color: var(--sobre-noche); }
 }
+/* Regreso a la portada de PaleoBot (el «Inicio» de las pestañas es el del curso). */
+.a-portada {
+  display: inline-flex; align-items: center; gap: var(--e-1); min-height: var(--control); padding: 0 var(--e-3) 0 var(--e-2);
+  border: var(--linea) solid var(--sobre-noche-2); border-radius: 999px; color: var(--sobre-noche); font-size: var(--t-s); font-weight: 600; text-decoration: none;
+}
+.a-portada:hover { background: var(--noche-2); color: var(--sobre-noche); }
+.a-portada svg { width: 1.25em; height: 1.25em; flex: none; }
+@media (min-width: 48rem) { .cabecera-texto { flex: 1 1 0; } }
+@media (max-width: 23rem) { .a-portada-largo { display: none; } }
+@media (max-width: 47.99rem) { .cabecera-interior { row-gap: var(--e-1); } .cabecera-interior::before { content: ""; order: 1; flex-basis: 100%; } .a-portada { order: 0; } .cabecera-texto, .ajustes { order: 2; } .boton-ajustes { order: 0; margin-left: auto; } }
+@media print { .a-portada { display: none; } }
 @media print {
   .cabecera { background: none; border-bottom-color: var(--borde); }
   .antetitulo, .marca { color: var(--tinta); }

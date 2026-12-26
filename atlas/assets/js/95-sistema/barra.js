@@ -91,6 +91,10 @@
     franja = el('div', 'pb-barra-franja');
     var insignia = document.getElementById('pb-v55-badge');
     if (insignia) franja.appendChild(insignia);          // reubicada, no oculta
+    // «Inicio»: regreso a la portada de PaleoBot, siempre a la vista (25-12-2026, petición de la titular).
+    var inicio = el('a', 'pb-barra-inicio', { href: 'recorrido/portada-estrato.html', 'aria-label': 'Inicio: volver a la portada de PaleoBot' });
+    inicio.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h4.5v-5.5h3V20H18V9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inicio</span>';
+    franja.appendChild(inicio);
     boton = el('button', 'pb-barra-vistas', { type: 'button', id: 'pbBarraVistasBoton', 'aria-expanded': 'false', 'aria-controls': 'pbBarraPanel' });
     var rotulo = el('span', 'pb-barra-vistas-rotulo');
     rotulo.textContent = 'Vistas';
