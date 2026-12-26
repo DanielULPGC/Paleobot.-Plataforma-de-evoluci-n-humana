@@ -24,4 +24,10 @@ Koobi Fora, Trachilos, Schöningen, Portugal, Le Rozel, Gibraltar, Quesang, Alat
 ## Límites
 
 - Varias imágenes son pequeñas (221 a 400 px), porque proceden de figuras compuestas.
-- No se ha podido leer el pie completo de la figura 3 de Larache; solo se describe lo que se ve.
+
+
+## Verificación independiente
+
+Veredicto del Datador: **apto con correcciones**, ya aplicadas. Las doce imágenes corresponden a lo que se dice y ninguna es de animal. Se corrigieron los pies o los textos alternativos de Larache (cinta métrica, no lápiz; escala de 20 cm), Matalascañas, Melka Kunture, White Sands, Calvert y Pilauco.
+
+Sin confirmar de forma independiente: la autoría y la licencia de las dos fotografías de Commons (Roccamonfina y White Sands), que proceden de los metadatos de Wikimedia. Las versiones 4.0 de Pilauco y Calvert constan en el XML de los artículos en Europe PMC.
