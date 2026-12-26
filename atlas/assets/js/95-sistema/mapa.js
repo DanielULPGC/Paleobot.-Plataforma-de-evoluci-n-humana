@@ -97,7 +97,7 @@
     var svg = lay && lay.querySelector('.africa-map-svg');
     var wrap = lay && lay.querySelector('.africa-map-wrap');
     if (svg && wrap && !lay.querySelector('.pb-africa-alt')) {
-      var p = el('p', 'pb-africa-alt', 'Alternativa textual: cada marcador es una región fosilífera; la lista de regiones bajo el mapa da su nombre, su intervalo, su resumen y sus yacimientos, y elegir una abre su detalle. El contorno es real (Natural Earth). El Rift y la franja del Sahara son orientativos, y cada marcador señala el centro aproximado de una región, no un yacimiento.');
+      var p = el('p', 'pb-africa-alt', 'Alternativa textual: cada marcador es una región fosilífera; la lista de regiones bajo el mapa da su nombre, su intervalo y sus yacimientos, y elegir una abre su detalle. El contorno es real (Natural Earth). El Rift y la franja del Sahara son orientativos, y cada marcador señala el centro aproximado de una región, no un yacimiento.');
       p.id = 'pbAfricaAlt';
       wrap.insertAdjacentElement('afterend', p);
       svg.setAttribute('aria-describedby', 'pbAfricaAlt');

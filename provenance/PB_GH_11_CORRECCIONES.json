@@ -4875,6 +4875,19 @@
       "evidence": "docs/validacion/resultados/2026-12-25_volver-inicio.md",
       "impact": "Barras y cabeceras de navegación; sin cambios de contenido",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "6059531a17aa5b6c763e148013c830c05c1e162cc46c5fbb585d0bf70f322b75",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzo/atlas/index.html.snapshot",
+      "corrected_sha256": "57bba51082e33f64c3f09fd25d66071296d3ba34dc81b0fc3c385ff68ed48c80",
+      "change": "«Aula» y «África» por bloques plegables",
+      "reason": "Las dos vistas superaban las 40 pantallas en el teléfono",
+      "evidence": "docs/validacion/resultados/2026-12-26_vistas-plegadas.md",
+      "impact": "Disposición de dos vistas; no se elimina contenido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

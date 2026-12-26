@@ -1,0 +1,47 @@
+/* 95-sistema/pliegues.css · Desplegables de «Aula» y «África» (pliegues.js, 26-12-2026). Solo tokens del sistema. */
+:root:root body .pb-aula-grupo { margin: var(--e-6) 0 0; }
+:root:root body .pb-aula-grupo > .pb-aula-grupo-titulo { margin: 0 0 var(--e-3) !important; font-family: var(--f-display) !important; font-size: var(--t-l) !important; color: var(--tinta) !important; }
+:root:root body .pb-aula-grupo-nota { margin: 0 0 var(--e-3); color: var(--tinta-2); font-size: var(--t-s); }
+:root:root body details.pb-pliegue {
+  box-sizing: border-box; min-width: 0; margin: 0 0 var(--e-2);
+  border: var(--linea) solid var(--borde); border-radius: var(--r-contenedor); background: var(--superficie);
+}
+:root:root body details.pb-pliegue > summary {
+  display: flex; align-items: center; gap: var(--e-3);
+  min-height: 3.25rem; padding: var(--e-2) var(--e-4); cursor: pointer; list-style: none; border-radius: var(--r-contenedor);
+}
+:root:root body details.pb-pliegue > summary::-webkit-details-marker { display: none; }
+:root:root body details.pb-pliegue > summary::before {
+  content: ""; flex: none; width: .5rem; height: .5rem; color: var(--acento);
+  border-right: var(--linea-gruesa) solid currentColor; border-bottom: var(--linea-gruesa) solid currentColor; transform: rotate(-45deg);
+}
+:root:root body details.pb-pliegue[open] > summary::before { transform: rotate(45deg); }
+:root:root body details.pb-pliegue > summary:hover { background: var(--hundido); }
+:root:root body details.pb-pliegue > summary:focus-visible { outline: var(--foco-ancho) solid var(--foco); outline-offset: calc(-1 * var(--foco-ancho)); }
+:root:root body details.pb-pliegue > summary > :is(.teaching-section-title, .pb-pliegue-rotulo) {
+  display: flex !important; flex-direction: column; align-items: flex-start !important; justify-content: center; gap: 0 !important;
+  flex: 1 1 auto; min-width: 0; margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important;
+}
+:root:root body details.pb-pliegue > summary :is(h3, strong) { margin: 0 !important; font-family: var(--f-titulo) !important; font-size: var(--t-m) !important; font-weight: 600 !important; line-height: 1.3 !important; color: var(--acento) !important; text-align: left; }
+:root:root body details.pb-pliegue > summary :is(.teaching-section-title, .pb-pliegue-rotulo) > span { font-size: var(--t-s) !important; line-height: 1.35 !important; font-weight: 400 !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--tinta-2) !important; text-align: left; }
+:root:root body .pb-pliegue-cuerpo { padding: var(--e-2) var(--e-4) var(--e-4); min-width: 0; }
+:root:root body #africaDashboard > details.pb-pliegue { margin-top: 0; }
+:root:root body #africaDashboard > .africa-layout { margin-bottom: var(--e-4) !important; }
+:root:root body #africaDashboard .pb-pliegue-cuerpo > :is(section, .africa-sources, .africa-didactic-box) { margin: 0 !important; border: 0 !important; box-shadow: none !important; background: none !important; padding-inline: 0 !important; }
+@media (max-width: 47.99rem) {
+  :root:root body .pb-pliegue-cuerpo { padding-inline: var(--e-3); }
+  /* La lista de regiones se elige por nombre, fechas y yacimientos; el resumen se lee en el detalle, que lo repite entero. */
+  :root:root body #view-africa .africa-region-card > p { display: none !important; }
+}
+:root:root body #view-africa .africa-region-card, :root:root body #view-africa .africa-region-card * { text-align: left !important; }
+:root:root body #view-africa .africa-region-card[aria-pressed="true"] { outline: var(--linea-gruesa) solid var(--acento); outline-offset: -1px; }
+:root:root body #view-africa .africa-detail-grid > details.pb-pliegue { grid-column: 1 / -1; margin: 0; }
+:root:root body #view-africa .africa-panel-card { align-self: start; }
+:root:root body #view-africa .africa-panel-card > details.pb-pliegue { margin: 0 var(--e-3) var(--e-3); }
+:root:root body #view-africa .pb-africa-alt { padding-inline: var(--e-3); }
+@media (max-width: 26rem) {
+  :root:root body .pb-pliegue-cuerpo > [class*="-grid"] { grid-template-columns: minmax(0, 1fr) !important; }
+  :root:root body .pb-pliegue-cuerpo { overflow-wrap: anywhere; }
+  :root:root body .pb-pliegue-cuerpo :is(section, article, div) { min-width: 0; }
+  :root:root body .pb-pliegue-cuerpo > .quality-dashboard > .quality-axis-grid { grid-template-columns: minmax(0, 1fr) !important; }
+}
