@@ -50,7 +50,8 @@
       lista: [
         [/dispersiones/, 'dispersal', 'dispersión'],
         [/tobas/, 'tobas volcánicas'],
-        [/brechas/, 'brecha osifera', 'brecha osífera']
+        [/brechas/, 'brecha osifera', 'brecha osífera'],
+        [/tax[oó]n(?:es)?/, 'taxon', 'taxón']
       ]
     },
     'parentesco.html': {
@@ -61,13 +62,15 @@
         [/rasgo derivado(?= que solo)/, 'sinapomorfia', 'sinapomorfía'],
         [/bipedismo/, 'bipedismo'],
         [/foramen magnum/, 'foramen magnum'],
-        [/arco(?=, empuja)/, 'arco longitudinal']
+        [/arco(?=, empuja)/, 'arco longitudinal'],
+        [/tax[oó]n(?:es)?/, 'taxon', 'taxón']
       ]
     },
     'cronologia.html': {
-      zona: '.criterio, .pb-figuras-suelta',
+      zona: '.criterio, .pb-figuras-suelta, #tabla > p',
       lista: [
-        [/registro fósil/, 'registro fósil']
+        [/registro fósil/, 'registro fósil'],
+        [/tax[oó]n(?:es)?/, 'taxon', 'taxón']
       ]
     }
   };

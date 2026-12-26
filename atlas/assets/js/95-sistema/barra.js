@@ -7,7 +7,7 @@
    flotante #pb-v55-badge, y añade solo cromado nuevo:
      · .pb-barra-franja: franja fija (sticky) de 56 px como máximo: insignia «PaleoBot» (reubicada), botón
        «Vistas» (con la ubicación actual: «Explorar evidencias › Cronología») y, desde 48 rem, las
-       herramientas rápidas (Bibliografía, Glosario, Exportar, Diagnóstico);
+       herramientas rápidas (Bibliografía, Glosario, Exportar);
      · #pbBarraPanel: panel «Vistas» (desplegable en escritorio y tableta, hoja inferior en teléfono) con las
        pestañas de familia, el panel del bloque con sus chips y, en teléfono, las herramientas rápidas.
    Comportamiento: «Vistas» abre y cierra el panel (aria-expanded, aria-controls). Al elegir una vista con el
@@ -87,6 +87,10 @@
     var bloque = document.getElementById('pbV50BlockPanel');
     herramientas = bar.querySelector(':scope > .pb-v50-quick-tools');
     if (!tabs || !bloque) return false;
+    // 26-12-2026 · «Diagnóstico» comprueba el propio recurso, no enseña nada al alumnado: sale de la barra y
+    // sigue en Aula › Revisión del recurso › Diagnóstico técnico.
+    var tecnico = herramientas && herramientas.querySelector('[data-pb-v50-action="runSelfAudit"]');
+    if (tecnico) tecnico.parentNode.removeChild(tecnico);
 
     franja = el('div', 'pb-barra-franja');
     var insignia = document.getElementById('pb-v55-badge');

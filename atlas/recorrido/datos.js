@@ -543,7 +543,7 @@
 
   var meta = {
     ejeMaxMa: 23.0,
-    notaDatos: 'El atlas integra cincuenta y dos entradas taxonómicas y paleopoblacionales procedentes de sus dos recorridos. El corpus distingue especies y subespecies de hominoideos miocenos contextuales, linajes genéticos y series fósiles; por tanto, no todas las entradas equivalen a especies formales. El número de especies homininas es objeto de debate y depende de posturas más agrupadoras o más divisoras. Los rangos son aproximados, están redondeados en millones de años (Ma) y son revisables. Las propuestas controvertidas se marcan expresamente como debatidas y se anclan a bibliografía primaria.'
+    notaDatos: 'El atlas integra cincuenta y dos entradas taxonómicas y paleopoblacionales procedentes de sus dos recorridos. La selección distingue especies y subespecies de hominoideos miocenos contextuales, linajes genéticos y series fósiles; por tanto, no todas las entradas equivalen a especies formales. El número de especies homininas es objeto de debate y depende de posturas más agrupadoras o más divisoras. Los rangos son aproximados, están redondeados en millones de años (Ma) y son revisables. Las propuestas controvertidas se marcan expresamente como debatidas y se anclan a bibliografía primaria.'
   };
 
   // Dimensión geográfica. ESCALA REGIONAL, no de yacimiento: las coordenadas son

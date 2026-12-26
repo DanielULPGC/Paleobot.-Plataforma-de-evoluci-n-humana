@@ -32,7 +32,7 @@
     'cronologia.html': {
       pregunta: '¿Vivió una sola especie humana en cada momento, o varias a la vez?',
       objetivos: [
-        ['situar', 'Situar en el tiempo los grandes grupos del corpus y leer un rango expresado en Ma o en ka.'],
+        ['situar', 'Situar en el tiempo los grandes grupos del atlas y leer un rango expresado en Ma o en ka.'],
         ['interpretar', 'Reconocer la coexistencia de varias formas y explicar por qué contradice la imagen de una escalera.']
       ],
       tiempo: '15-20 minutos',
@@ -48,11 +48,11 @@
           enunciado: 'Hacia 1,9 Ma, ¿qué muestra la línea del tiempo?',
           opciones: [
             ['Que varias especies de <em>Homo</em> y de <em>Paranthropus</em> vivían en el mismo intervalo.', true,
-              'Correcto. Según el corpus, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em> y <em>H. erectus</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
+              'Correcto. Según el atlas, hacia 1,9 Ma coinciden <em>H. habilis</em>, <em>H. rudolfensis</em>, <em>H. ergaster</em> y <em>H. erectus</em>, junto con <em>P. boisei</em> y <em>P. robustus</em>.'],
             ['Que una única especie de <em>Homo</em> había sustituido ya a todas las formas anteriores.', false,
               'Esa es la imagen de la escalera. Las barras muestran lo contrario: varias formas se solapan en el tiempo.'],
             ['Que <em>Paranthropus</em> había desaparecido antes de que surgiera el género <em>Homo</em>.', false,
-              '<em>P. boisei</em> llega hasta hace unos 1,2 Ma y <em>P. robustus</em>, hasta cerca de 1,0 Ma, mucho después de los primeros <em>Homo</em> del corpus (hacia 2,4 Ma).']
+              '<em>P. boisei</em> llega hasta hace unos 1,2 Ma y <em>P. robustus</em>, hasta cerca de 1,0 Ma, mucho después de los primeros <em>Homo</em> del atlas (hacia 2,4 Ma).']
           ]
         },
         {
@@ -68,7 +68,7 @@
         }
       ],
       abierta: {
-        enunciado: 'Explique con sus palabras por qué la línea del tiempo contradice la imagen de una escalera evolutiva. Apóyese en un ejemplo del corpus.',
+        enunciado: 'Explique con sus palabras por qué la línea del tiempo contradice la imagen de una escalera evolutiva. Apóyese en un ejemplo del atlas.',
         modelo: 'En muchos momentos coexistieron varias formas. Hacia 1,9 Ma convivían varias especies de <em>Homo</em> y dos de <em>Paranthropus</em>; hacia 60 ka, <em>Homo sapiens</em> coincidía con los neandertales, el linaje denisovano y <em>H. floresiensis</em>, y quizá con <em>H. luzonensis</em>, de la que solo se conoce una edad mínima (unos 134 ka); el fósil de Penghu 1, cuyo intervalo es amplio, se atribuye también a los denisovanos. Una escalera supone una sola especie en cada peldaño que se transforma en la siguiente; el registro muestra ramas que se solapan y muchas que se extinguen sin descendencia conocida.'
       },
       idea: 'La evolución humana se parece más a un arbusto que a una escalera: en casi cualquier momento convivieron varias formas, y muchas ramas se extinguieron sin dejar descendientes conocidos.'
@@ -142,14 +142,14 @@
             ['no coincidieron, porque <em>H. naledi</em> desapareció antes de que surgiera <em>H. sapiens</em>.', false,
               'Los dos rangos se solapan entre unos 300 y 236 ka.'],
             ['coincidieron en el tiempo y se hallaron juntos en el mismo yacimiento de Sudáfrica.', false,
-              '<em>H. naledi</em> procede de la cámara de Dinaledi (Sudáfrica); los fósiles de <em>H. sapiens</em> más antiguos del corpus, de Jebel Irhoud (Marruecos) y del Omo (Etiopía).']
+              '<em>H. naledi</em> procede de la cámara de Dinaledi (Sudáfrica); los fósiles de <em>H. sapiens</em> más antiguos del atlas, de Jebel Irhoud (Marruecos) y del Omo (Etiopía).']
           ]
         },
         {
           enunciado: '¿Qué indica que una entrada esté marcada como debatida?',
           opciones: [
             ['Que la investigación reciente tiende a considerarla inexistente.', false,
-              'Debatida no es falsa: la entrada sigue en el corpus porque hay evidencia publicada que la sostiene.'],
+              'Debatida no es falsa: la entrada sigue en el atlas porque hay evidencia publicada que la sostiene.'],
             ['Que hay desacuerdo sobre su clasificación, cronología o posición.', true,
               'Correcto. La etiqueta señala el estado del debate científico.'],
             ['Que su ficha se apoya sobre todo en fuentes no revisadas por pares.', false,
@@ -173,14 +173,14 @@
       tiempo: '15 minutos',
       tareas: [
         { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
-        'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este corpus.',
+        'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este atlas.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
         'Relea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
-        'Observe las figuras 1 y 2 bajo el mapa: ¿qué grupo aparece en este corpus solo en África? ¿Basta ese dato para afirmar que nunca salió de allí? Piense en qué indica la ausencia de fósiles y en dónde se conservan y se buscan.'
+        'Observe las figuras 1 y 2 bajo el mapa: ¿qué grupo aparece en este atlas solo en África? ¿Basta ese dato para afirmar que nunca salió de allí? Piense en qué indica la ausencia de fósiles y en dónde se conservan y se buscan.'
       ],
       preguntas: [
         {
-          enunciado: 'En este corpus, ¿cuál es la entrada del género <em>Homo</em> más antigua documentada fuera de África?',
+          enunciado: 'En este atlas, ¿cuál es la entrada del género <em>Homo</em> más antigua documentada fuera de África?',
           opciones: [
             ['<em>Homo georgicus</em>, en Dmanisi (Cáucaso), hacia 1,85-1,77 Ma.', true,
               'Correcto. Su ficha la presenta como la salida de África más temprana documentada; con frecuencia se incluye en un <em>Homo erectus</em> de sentido amplio.'],
@@ -196,7 +196,7 @@
             ['Que los homininos vivieron solo en África hasta hace unos 100 ka.', false,
               'Dmanisi (hacia 1,8 Ma) y Java muestran presencia humana fuera de África mucho antes.'],
             ['Que <em>Australopithecus</em>, <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos.', true,
-              'Correcto. En el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y las de <em>Homo</em> anteriores a 2 Ma son africanas.'],
+              'Correcto. En el atlas, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y las de <em>Homo</em> anteriores a 2 Ma son africanas.'],
             ['Que todas las entradas de fuera de África son posteriores a 1 Ma.', false,
               '<em>Homo georgicus</em> (Dmanisi) ronda 1,8 Ma, y varios hominoideos miocenos de Europa superan los 7 Ma.']
           ]
@@ -264,7 +264,7 @@
         'Para cada método, anote su pregunta, lo que aporta y su límite principal.',
         'Observe la figura 1: ¿qué toba da la edad máxima del fósil y cuál la mínima? Justifíquelo con el principio de superposición. ¿Qué podría afirmar de la edad del fósil si solo estuviera datada la toba A?',
         'Aplíquelo a un caso: en la ficha de <a href="ficha.html?id=naledi"><em>Homo naledi</em></a>, ¿qué tipo de método responde a «cuántos años tiene» y cuál a «cómo llegaron los restos a la cámara»?',
-        'Explique por qué el ADN antiguo solo está disponible para una pequeña parte del corpus (consulte «Sus límites»).'
+        'Explique por qué el ADN antiguo solo está disponible para una pequeña parte del atlas (consulte «Sus límites»).'
       ],
       preguntas: [
         {
@@ -304,7 +304,7 @@
     'Aporta un marco cronológico absoluto que ordena el registro y permite comparar yacimientos distantes. Sus límites: necesita materiales datables cercanos al fósil, como niveles volcánicos; cada método tiene un rango de aplicación y un margen de error, y el potasio-argón y el argón-argón fechan la roca volcánica asociada, no el hueso. Otros métodos pueden fechar directamente dientes o huesos, como la serie del uranio o la resonancia de espín electrónico, que mide la radiación natural acumulada; así se dataron los dientes de <em>Homo naledi</em>.',
     'La señal biológica, como cortes o mordeduras, informa del organismo y de su conducta; las alteraciones físicas, químicas o geológicas posteriores son ruido. La distinción es inferencial y a veces ambigua, porque procesos distintos pueden dejar marcas semejantes (equifinalidad); por eso se combinan varios criterios y se estudia el contexto.',
     'Reveló flujo génico: las poblaciones actuales de <em>Homo sapiens</em> de fuera de África conservan una pequeña proporción de ascendencia neandertal. Neandertales y sapiens no fueron linajes completamente aislados, algo que la morfología sola no podía demostrar. En menor medida, también se ha detectado una señal neandertal en poblaciones africanas, que se explica por migraciones de retorno desde Eurasia y por ADN de <em>H. sapiens</em> que había entrado antes en los neandertales.',
-    'Porque África reúne el registro más antiguo: en el corpus, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos, y también los fósiles más antiguos de <em>Homo sapiens</em>. Ese peso refleja dónde se ha conservado y buscado la evidencia, y no debe leerse como un relato cerrado.'
+    'Porque África reúne el registro más antiguo: en el atlas, todas las entradas de <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> y los <em>Homo</em> anteriores a 2 Ma son africanos, y también los fósiles más antiguos de <em>Homo sapiens</em>. Ese peso refleja dónde se ha conservado y buscado la evidencia, y no debe leerse como un relato cerrado.'
   ];
 
   function el(tag, cls, html) {
@@ -476,7 +476,7 @@
     var btn = el('button', 'pb-abierta-btn', 'Ver respuesta modelo');
     btn.type = 'button';
     btn.disabled = true;
-    var mod = el('div', 'pb-abierta-modelo', '<strong>Respuesta modelo.</strong> ' + modelo + ' <span class="pb-abierta-nota">Compárela con la suya: ¿ha usado un ejemplo del corpus y ha distinguido lo que se sabe de lo que se debate?</span>');
+    var mod = el('div', 'pb-abierta-modelo', '<strong>Respuesta modelo.</strong> ' + modelo + ' <span class="pb-abierta-nota">Compárela con la suya: ¿ha usado un ejemplo del atlas y ha distinguido lo que se sabe de lo que se debate?</span>');
     mod.hidden = true;
     mod.setAttribute('aria-live', 'polite');
     ta.addEventListener('input', function () { btn.disabled = ta.value.trim().length < 30; });

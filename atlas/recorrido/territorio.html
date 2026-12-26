@@ -155,7 +155,7 @@ th{color:var(--acento);font-weight:600}
 <header class="cabecera">
   <p class="k">Bloque 02 · Territorio</p>
   <h1>Dónde se documenta cada entrada</h1>
-  <p>Situar el corpus en el mapa muestra el peso de África en la evolución de los hominoideos y homininos, junto con radiaciones miocenas europeas y dispersiones humanas posteriores por Eurasia.</p>
+  <p>Situar las especies y los demás fósiles en el mapa muestra el peso de África en la evolución de los hominoideos y homininos, junto con radiaciones miocenas europeas y dispersiones humanas posteriores por Eurasia.</p>
 </header>
 
 <div class="aviso" role="region" aria-label="Nota sobre las posiciones">
@@ -165,9 +165,9 @@ th{color:var(--acento);font-weight:600}
 </div>
 
 <script src="guia.js"></script>
-<main id="lienzo" class="lienzo" aria-label="Esquema geográfico de las regiones del corpus paleoantropológico">
+<main id="lienzo" class="lienzo" aria-label="Esquema geográfico de las regiones del atlas">
   <p class="pb-alternativa">Los mismos datos, en texto: <a href="#tabla">tabla de regiones</a>.</p>
-  <svg id="svg" viewBox="0 0 1000 660" role="group" aria-label="Mapa de las regiones del corpus" aria-describedby="tabla"></svg>
+  <svg id="svg" viewBox="0 0 1000 660" role="group" aria-label="Mapa de las regiones del atlas" aria-describedby="tabla"></svg>
   <p class="clave-mapa"><span><i class="m-reg"></i>Región aproximada</span><span><i class="m-gen"></i>Continente entero: hay fósiles, pero el punto no señala una región</span><span class="solo-ancho">A mayor tamaño, más entradas</span></p>
   <p id="sin-costas" class="clave-mapa" hidden>No se han podido cargar las costas: el fondo solo muestra la retícula.</p>
   <div id="lista-regiones" class="lista-regiones" hidden></div>
@@ -450,7 +450,7 @@ th{color:var(--acento);font-weight:600}
     document.querySelector('.solo-ancho').hidden = modo !== 1;
     // En el teléfono el mapa es una imagen que remite a la lista; en el ordenador, un grupo de botones.
     svg.setAttribute('role', modo === 1 ? 'group' : 'img');
-    svg.setAttribute('aria-label', modo === 1 ? 'Mapa de las regiones del corpus' : 'Mapa de las regiones del corpus, numeradas como en la lista que sigue');
+    svg.setAttribute('aria-label', modo === 1 ? 'Mapa de las regiones del atlas' : 'Mapa de las regiones del atlas, numeradas como en la lista que sigue');
     lista.hidden = modo === 1;
     if (modo === 1) mapaAncho(); else mapaMovil(w);
     if (elegida) marcar(elegida);

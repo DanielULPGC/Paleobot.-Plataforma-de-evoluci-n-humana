@@ -5057,6 +5057,84 @@
       "evidence": "docs/validacion/resultados/2026-12-26_edad-nariokotome.md",
       "impact": "Atlas, versión ligera y cronología tipada",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "2e8c9d9253f3ac4db96620327901d80d43ae5be3f8d0f7230f6c147eb01a0205",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/index.html.snapshot",
+      "corrected_sha256": "f0611cb3c2866b5e9ce76b854a4322991c52463483c3f3b6db11cf1091034d8c",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "6c2eadf53b5bfa6982f5c98cd85053e42b4500e4cb6fc991b5baf0e382c96dd1",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "a8de579144282b0742c25ac2c59ad1dc719141cc9d2316afdd5cb6db2bbfbb18",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "71be4082ac81ba5b7adf98d5b4332b83e98f5ec24b9898286465b80807257b5c",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "2f8fa84353286c9768cda2c3f8377efb1bf9ec2242f97681b7f8c250cce49118",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "ee983681b4962074f7b188924ea65b3f69a958c7ce77e101637ee7a0ede76d98",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "625dc4c96e561c47b61d93b560fb386b20f52c541dfdddf5fac7fbfbe756bfc0",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "6f1dfc5b7ba35fee8012c7b1a6832364b16084e94c1e8f49263f879f00122e99",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "092864a5968cbd1a300e803116d021fb906b84f3396dbc9ddb47af3ddf858115",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "08e9380304bdc755cf7d98fab3e6d405f53355a0adc36f1f12f4a2ac79db470d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzu/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "346baa6280c545e4621cad6317429ee2ce0aa5db2c3c6e7f06b8e202c42fc312",
+      "change": "Términos claros: «corpus», «taxón» y botón «Diagnóstico»",
+      "reason": "Jerga sin explicar y botón técnico a la vista del alumnado",
+      "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
+      "impact": "Textos de interfaz del atlas y del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
