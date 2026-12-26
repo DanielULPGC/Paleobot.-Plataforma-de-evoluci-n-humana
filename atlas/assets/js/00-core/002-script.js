@@ -4411,7 +4411,7 @@ const CHARACTER_OVERRIDES = {
 };
 const SITE_CATALOG = [
   { id: 'koru_rusinga', nombre: 'Koru / Rusinga', region: 'Kenia, lago Victoria', resumen: 'Conjunto mioceno clave para los primeros hominoideos africanos y para estudiar la transición desde catarrinos más primitivos.', estratigrafia: 'Series volcanosedimentarias del Mioceno inferior con varios niveles fosilíferos insulares y lacustres.', metodos: ['K-Ar', 'bioestratigrafía'], species: ['proconsul'] },
-  { id: 'moroto_ii', nombre: 'Moroto II', region: 'Uganda, monte Moroto', resumen: 'Localidad clásica para discutir el origen temprano de la ortogradía en hominoideos.', estratigrafia: 'Depósitos continentales del Mioceno inferior con paleosuelos y niveles volcánicos intercalados.', metodos: ['K-Ar', 'correlación faunística'], species: ['morotopithecus'] },
+  { id: 'moroto_ii', nombre: 'Moroto II', region: 'Uganda, monte Moroto', resumen: 'Localidad clásica para discutir el origen temprano de la ortogradía en hominoideos.', estratigrafia: 'Depósitos continentales del Mioceno inferior con paleosuelos y niveles volcánicos intercalados.', metodos: ['40Ar/39Ar', 'correlación faunística'], species: ['morotopithecus'] },
   { id: 'saint_gaudens', nombre: 'Saint-Gaudens y cuencas europeas', region: 'Europa occidental', resumen: 'Registro de grandes simios miocenos usado para comparar la radiación europea de hominoideos.', estratigrafia: 'Sedimentos continentales y fluviales del Mioceno medio-superior en varias cuencas europeas.', metodos: ['bioestratigrafía', 'magnetoestratigrafía'], species: ['dryopithecus'] },
   { id: 'can_mata', nombre: 'Abocador de Can Mata / Els Hostalets de Pierola', region: 'Cataluña, España', resumen: 'Complejo mioceno excepcional para estudiar la radiación europea de hominoideos y el origen del plan corporal de los grandes simios.', estratigrafia: 'Series continentales del Vallès-Penedès con control bioestratigráfico y magnetoestratigráfico.', metodos: ['bioestratigrafía', 'magnetoestratigrafía'], species: ['pierolapithecus', 'anoiapithecus'] },
   { id: 'nakali', nombre: 'Nakali', region: 'Kenia central', resumen: 'Yacimiento del Mioceno tardío africano clave para reducir el vacío fósil entre hominoideos tempranos y primeros homininos.', estratigrafia: 'Depósitos continentales con fauna catarrina diversa y niveles correlacionables regionalmente.', metodos: ['K-Ar', 'bioestratigrafía'], species: ['nakalipithecus'] },
@@ -4426,7 +4426,7 @@ const SITE_CATALOG = [
   { id: 'ledi_geraru', nombre: 'Ledi-Geraru', region: 'Etiopía, Afar', resumen: 'Actualización 2025: nuevos dientes de Homo y Australopithecus indeterminado muestran coexistencia de linajes no robustos antes de 2,5 Ma, junto a Paranthropus y otros australopitecos regionales.', estratigrafia: 'Exposiciones pliocenas de la zona de investigación Ledi-Geraru con niveles de 2,78, 2,63 y 2,59 Ma integrados por geología, fauna y tefras.', metodos: ['40Ar/39Ar', 'tefrocronología', 'bioestratigrafía'], species: ['habilis', 'afarensis'] },
   { id: 'koro_toro', nombre: 'Koro Toro', region: 'Chad', resumen: 'Registro occidental de australopitecos que amplió la geografía del linaje fuera del corredor oriental africano.', estratigrafia: 'Sedimentos lacustres y eólicos del Plioceno con fauna asociada de sabana árida.', metodos: ['bioestratigrafía', 'isótopos estables'], species: ['bahrelghazali'] },
   { id: 'west_turkana_lomekwi', nombre: 'Lomekwi / Turkana occidental', region: 'Kenia', resumen: 'Área clave para discutir si la producción lítica puede anteceder al género Homo.', estratigrafia: 'Depósitos del Plioceno medio en el margen occidental del Turkana.', metodos: ['magnetoestratigrafía', '40Ar/39Ar'], species: ['kenyanthropus'] },
-  { id: 'sterkfontein', nombre: 'Sterkfontein', region: 'Sudáfrica, Cradle of Humankind', resumen: 'Sistema kárstico crucial para anatomía, tafonomía y controversias taxonómicas de los australopitecos sudafricanos.', estratigrafia: 'Miembros de relleno cavernario con brechas calcificadas y espeleotemas fechables.', metodos: ['U-Pb', 'cosmogenic burial dating', 'tafonomía de cuevas'], species: ['africanus', 'prometheus'] },
+  { id: 'sterkfontein', nombre: 'Sterkfontein', region: 'Sudáfrica, Cradle of Humankind', resumen: 'Sistema kárstico crucial para anatomía, tafonomía y controversias taxonómicas de los australopitecos sudafricanos.', estratigrafia: 'Miembros de relleno cavernario con brechas calcificadas y espeleotemas fechables.', metodos: ['U-Pb', 'nucleidos cosmogénicos', 'tafonomía de cuevas'], species: ['africanus', 'prometheus'] },
   { id: 'bouri', nombre: 'Bouri', region: 'Etiopía, Middle Awash', resumen: 'Localidad importante para debatir el uso temprano de herramientas y el acceso a cadáveres animales antes del Homo clásico.', estratigrafia: 'Sedimentos del Plioceno tardío con cenizas volcánicas correlacionadas.', metodos: ['40Ar/39Ar', 'estratigrafía volcánica'], species: ['garhi'] },
   { id: 'malapa', nombre: 'Malapa', region: 'Sudáfrica', resumen: 'Yacimiento de conservación excepcional para estudiar mosaicos anatómicos próximos al origen de Homo.', estratigrafia: 'Relleno de cueva con brechas y colapsos, sellado rápidamente.', metodos: ['U-Pb', 'paleomagnetismo'], species: ['sediba'] },
   { id: 'omo_olduvai', nombre: 'Omo / Olduvai / Peninj', region: 'Etiopía y Tanzania', resumen: 'Conjunto de yacimientos del Plio-Pleistoceno oriental fundamentales para dieta, megadontia y primeras industrias líticas.', estratigrafia: 'Secuencias lacustres, fluviales y tufáceas muy bien calibradas del este africano.', metodos: ['K-Ar', 'Ar-Ar', 'bioestratigrafía'], species: ['aethiopicus', 'boisei', 'habilis'] },
@@ -6922,15 +6922,17 @@ function getVisibleSiteSpecies(site, term) {
   return siteText.includes(term) ? cladeFiltered : [];
 }
 
-// Ficha de yacimiento: el intervalo es el de sus taxones en todo su registro, no la edad del depósito (26-12-2026).
-function formatSiteTaxaRange(start, end) {
-  const una = v => {
-    if (v <= 0) return 'la actualidad';
-    const [n, u] = v >= 1 ? [Math.round(v * 100) / 100, 'Ma'] : [Math.round(v * 1000), 'ka'];
-    return `${String(n).replace('.', ',')} ${u}`;
-  };
-  const a = una(start), b = una(end);
-  return a === b ? a : end <= 0 ? `de ${a} a ${b}` : a.slice(-2) === b.slice(-2) ? `${a.slice(0, -3)}-${b}` : `${a}-${b}`;
+// Edad publicada de cada yacimiento, con su fuente (95-sistema/yacimientos-fechas.js, 26-12-2026).
+function renderSiteAge(site) {
+  const f = window.PB_FECHAS_YACIMIENTOS?.[site.id];
+  if (!f) return '';
+  const fuente = x => x.doi
+    ? `<a href="https://doi.org/${encodeURI(x.doi)}" target="_blank" rel="noopener noreferrer">${escapeHtmlText(x.cita)}</a>`
+    : escapeHtmlText(x.cita);
+  return `<div class="site-section site-edad">
+        <strong>Edad publicada</strong>
+        <ul>${f.detalle.map(d => `<li><span class="site-edad-que">${escapeHtmlText(d.que)}:</span> ${escapeHtmlText(d.edad)}.${d.fuentes.length ? ` ${d.fuentes.map(fuente).join('; ')}.` : ''}</li>`).join('')}</ul>
+      </div>`;
 }
 
 function renderSiteView() {
@@ -6943,29 +6945,28 @@ function renderSiteView() {
       const visibleSpecies = getVisibleSiteSpecies(site, term);
       if (!visibleSpecies.length) return null;
       const allSpecies = getSiteSpecies(site);
-      const ranges = allSpecies.map(getSpeciesTimeRange);
-      const oldest = Math.max(...ranges.map(r => r.start));
-      const youngest = Math.min(...ranges.map(r => r.end));
-      return { site, visibleSpecies, allSpecies, oldest, youngest };
+      return { site, visibleSpecies, allSpecies, orden: window.PB_FECHAS_YACIMIENTOS?.[site.id]?.orden || 0 };
     })
     .filter(Boolean)
-    .sort((a, b) => b.oldest - a.oldest);
+    .sort((a, b) => b.orden - a.orden);
 
   if (!cards.length) {
     grid.innerHTML = `<div class="site-empty">No hay yacimientos que coincidan con esta búsqueda o con el filtro de clado activo.</div>`;
     return;
   }
 
-  grid.innerHTML = cards.map(({ site, visibleSpecies, allSpecies, oldest, youngest }) => `
+  grid.innerHTML = cards.map(({ site, visibleSpecies, allSpecies }) => `
     <article class="site-card">
       <div class="site-card-top">
         <div>
           <h3>${escapeHtmlText(site.nombre)}</h3>
           <div class="site-meta">${escapeHtmlText(site.region)}</div>
-          <div class="site-meta site-meta-fechas">${allSpecies.length === 1 ? 'Su especie' : 'Sus especies'}: ${escapeHtmlText(formatSiteTaxaRange(oldest, youngest))}</div>
+          <div class="site-meta site-meta-fechas">${escapeHtmlText(window.PB_FECHAS_YACIMIENTOS?.[site.id]?.corta || 'Sin fecha comprobada')}</div>
         </div>
         <div class="site-badge">${visibleSpecies.length === allSpecies.length ? '' : `${escapeHtmlText(visibleSpecies.length)} de `}${escapeHtmlText(allSpecies.length)} ${allSpecies.length === 1 ? 'taxón' : 'taxones'}</div>
       </div>
+
+      ${renderSiteAge(site)}
 
       <div class="site-section">
         <strong>Valor metodológico</strong>

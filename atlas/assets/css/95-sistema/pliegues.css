@@ -75,3 +75,8 @@
 @media (max-width: 26rem) {
   :root:root body #resourceBankContent .pb-pliegue-cuerpo [class*="-grid"] { grid-template-columns: minmax(0, 1fr) !important; }
 }
+/* Edad publicada del yacimiento */
+:root:root body #siteGrid .site-edad ul { margin: var(--e-1) 0 0; padding-left: 1.1rem; }
+:root:root body #siteGrid .site-edad li { margin: 0 0 var(--e-2); font-size: var(--t-s); line-height: 1.5; color: var(--tinta); }
+:root:root body #siteGrid .site-edad-que { font-weight: 600; }
+:root:root body #siteGrid .site-edad a { color: var(--acento) !important; text-decoration: underline; overflow-wrap: anywhere; }

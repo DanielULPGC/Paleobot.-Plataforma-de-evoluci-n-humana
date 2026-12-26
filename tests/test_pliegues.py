@@ -39,11 +39,21 @@ class Pliegues(unittest.TestCase):
             with self.subTest(clave):
                 self.assertIn(clave, JS)
 
-    def test_la_fecha_del_yacimiento_se_rotula_como_de_sus_especies(self):
+    def test_cada_yacimiento_tiene_edad_con_fuente(self):
+        import json
+        bruto = leer("atlas/assets/js/95-sistema/yacimientos-fechas.js")
+        fechas = json.loads(bruto[bruto.index("= {") + 2:bruto.index("};") + 1])
+        catalogo = NUCLEO[NUCLEO.index("const SITE_CATALOG"):]
+        catalogo = catalogo[:catalogo.index("\n];")]
+        self.assertEqual(set(re.findall(r"\{ id: '(\w+)'", catalogo)), set(fechas))
+        for sitio, f in fechas.items():
+            with self.subTest(sitio):
+                self.assertTrue(any(d["fuentes"] for d in f["detalle"]))
+                for d in f["detalle"]:
+                    if not d["fuentes"]:
+                        self.assertRegex(d["edad"], "sin fecha comprobada|no se da una fecha")
         vista = NUCLEO[NUCLEO.index("function renderSiteView()"):NUCLEO.index("function renderDebateView()")]
-        self.assertIn("'Su especie' : 'Sus especies'", vista)
-        self.assertNotIn("formatMaRange", vista)
-        self.assertIn("no la edad del yacimiento", leer("atlas/index.html"))
+        self.assertNotIn("getSpeciesTimeRange", vista)
 
 
 if __name__ == "__main__":
