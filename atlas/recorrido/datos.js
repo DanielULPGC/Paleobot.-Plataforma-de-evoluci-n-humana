@@ -357,6 +357,10 @@
       cita: 'Mussi, M., et al. (2023). Early Homo erectus lived at high altitudes and produced both Oldowan and Acheulean tools. Science, 382(6671), 713-718.',
       doi: '10.1126/science.add9115'
     },
+    phillips2023: {
+      cita: 'Phillips, D., Matchan, E. L., Gleadow, A. J., et al. (2023). 40Ar/39Ar eruption ages of Turkana Basin tuffs: millennial-scale resolution constrains palaeoclimate proxy tuning models and hominin fossil ages. Journal of the Geological Society, 180(4), jgs2022-171.',
+      doi: '10.1144/jgs2022-171'
+    },
     suwa2025: {
       cita: 'Suwa, G., et al. (2025). A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: Implications for Acheulean and Homo erectus chronology. Journal of Human Evolution, 207, 103748.',
       doi: '10.1016/j.jhevol.2025.103748'
@@ -435,8 +439,8 @@
       nota:'Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).',
       fuentes:['woodBoyle2016','spoor2007','spoor2015'] },
     { id:'erectus', n:'Homo erectus', c:'homo', desde:2.0, hasta:0.1,
-      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma. La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).',
-      fuentes:['woodBoyle2016','martin2026','mussi2023','suwa2025'] },
+      nota:'Amplia distribución y larga persistencia; primera salida sostenida de África. Sus fósiles más antiguos, de Drimolen (Sudáfrica), rondan los 2,0 Ma, aunque otro equipo plantea que podrían ser algo más recientes (Phillips et al., 2023). La mandíbula etíope de Garba IV se fechó en unos 2 Ma (Mussi et al., 2023), pero otro equipo la sitúa en torno a 1,6 Ma (Suwa et al., 2025).',
+      fuentes:['woodBoyle2016','martin2026','phillips2023','mussi2023','suwa2025'] },
     { id:'heidelbergensis', n:'Homo heidelbergensis', c:'homo', desde:0.7, hasta:0.2,
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
@@ -471,8 +475,8 @@
       nota:'Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana. En 2026 se describió en Mille-Logya (Afar, Etiopía) una mandíbula de Paranthropus de ~2,6 Ma, la primera de la región y 1000 km al norte de los hallazgos anteriores; las fuentes consultadas la asignan al género, no a una especie.',
       fuentes:['woodBoyle2016','alemseged2026'] },
     { id:'rudolfensis', n:'Homo rudolfensis', c:'homo', desde:2.4, hasta:1.8,
-      nota:'Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate.',
-      fuentes:['woodBoyle2016'] },
+      nota:'Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023).',
+      fuentes:['woodBoyle2016','phillips2023'] },
     { id:'ergaster', n:'Homo ergaster', c:'homo', desde:1.9, hasta:1.4,
       nota:'Homo temprano africano de piernas largas y proporciones próximas a las actuales; con frecuencia se considera la forma africana de H. erectus.',
       fuentes:['woodBoyle2016'] },

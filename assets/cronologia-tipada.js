@@ -368,10 +368,14 @@
     {
      "cita": "Herries, A. I. R., et al. (2020). Contemporaneity of Australopithecus, Paranthropus, and early Homo erectus in South Africa. Science, 368(6486), eaaw7293.",
      "doi": "10.1126/science.aaw7293"
+    },
+    {
+     "cita": "Phillips, D., Matchan, E. L., Gleadow, A. J., et al. (2023). 40Ar/39Ar eruption ages of Turkana Basin tuffs: millennial-scale resolution constrains palaeoclimate proxy tuning models and hominin fossil ages. Journal of the Geological Society, 180(4), jgs2022-171.",
+     "doi": "10.1144/jgs2022-171"
     }
    ],
    "incierta": false,
-   "metodo": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus",
+   "metodo": "Marco cronológico combinado de Drimolen Main Quarry; intervalo contextual del cráneo DNH 134, no duración global de Homo erectus. Otro equipo (Phillips et al., 2023) plantea que podría ser algo más reciente, de entre 1,98 y 1,93 Ma",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",

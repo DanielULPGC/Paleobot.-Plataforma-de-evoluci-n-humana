@@ -5239,6 +5239,32 @@
       "evidence": "docs/validacion/resultados/2026-12-26_huellas-mundo.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "2f8fa84353286c9768cda2c3f8377efb1bf9ec2242f97681b7f8c250cce49118",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzy/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "618cff1180eadb1ef336dd4115e9b2b6f2ae87d651068ca93386a03a0a6902b6",
+      "change": "Edades de Koobi Fora y cautela sobre DNH 134 (Phillips et al., 2023)",
+      "reason": "Artículo aportado por la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_phillips-turkana.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "fb8421f6921c6ed50eab74d71bc78485fb469f630b46355e6d30091e4acfa827",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzy/ligera/index.html.snapshot",
+      "corrected_sha256": "0582c9f9561642ea5dac839c7b14532c2b92b0f6dd1cea5478b8ac83761e2ff0",
+      "change": "Edades de Koobi Fora y cautela sobre DNH 134 (Phillips et al., 2023)",
+      "reason": "Artículo aportado por la titular",
+      "evidence": "docs/validacion/resultados/2026-12-26_phillips-turkana.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
