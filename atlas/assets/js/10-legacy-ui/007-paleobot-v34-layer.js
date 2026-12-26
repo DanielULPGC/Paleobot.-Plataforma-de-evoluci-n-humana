@@ -6,7 +6,7 @@
   const V34_BLOCK_COVERS = {
     taxonomia: {
       label:'Taxonomía',
-      image:'assets/media/landing/hero.jpg',
+      image:'assets/media/landing/hero-800.webp',
       title:'Ordenar linajes y tiempos',
       copy:'Cronología, cladogramas y revisiones antes de pasar al territorio.'
     },

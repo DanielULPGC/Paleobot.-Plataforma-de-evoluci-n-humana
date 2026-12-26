@@ -5161,6 +5161,45 @@
       "evidence": "docs/validacion/resultados/2026-12-26_terminos-claros.md",
       "impact": "Textos de interfaz del atlas y del recorrido",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js",
+      "import_sha256": "fab0d660b913db50208c5e53587fa80534563928c10ce053eba16b973bacf75c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "previous_sha256": "2f5445700407d63aab78e194bd589fa46e3cd23e1c091149d8111ee63bc2d36d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzv/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "corrected_sha256": "235040867033ce148360f16f93f2ec7c6265e38d7344ef259b934a436d81c851",
+      "change": "Fotografías de la portada a la medida y carga diferida de las ocultas",
+      "reason": "Descarga innecesaria al abrir el atlas",
+      "evidence": "docs/validacion/resultados/2026-12-26_peso-atlas.md",
+      "impact": "Portada del atlas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js",
+      "import_sha256": "cd34caef39e8df21b22ca8c6a7c583e68c3da31907f26ceb1f9d5309c80504f9",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js.snapshot",
+      "previous_sha256": "8df9c7b1ddfe1c565ee36f8dbdcf0ee015c024b6ae9639df3b553633d702d067",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzv/atlas/assets/js/10-legacy-ui/024-paleobot-v50-unified-ux-layer.js.snapshot",
+      "corrected_sha256": "1d8448b7d71a1590f5d9efc8eaba8ebb1482337ce13a4d7613cbaa56bbd2082c",
+      "change": "Fotografías de la portada a la medida y carga diferida de las ocultas",
+      "reason": "Descarga innecesaria al abrir el atlas",
+      "evidence": "docs/validacion/resultados/2026-12-26_peso-atlas.md",
+      "impact": "Portada del atlas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "064282ebf3ab1ade1b606233e0775a4d70ca262002edd4b68a46e46ca2170a11",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzv/atlas/index.html.snapshot",
+      "corrected_sha256": "b31bca15384410057830aea46b13df344639b7c67c7de19d5d8f4ebe38a0a405",
+      "change": "Fotografías de la portada a la medida y carga diferida de las ocultas",
+      "reason": "Descarga innecesaria al abrir el atlas",
+      "evidence": "docs/validacion/resultados/2026-12-26_peso-atlas.md",
+      "impact": "Portada del atlas",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
