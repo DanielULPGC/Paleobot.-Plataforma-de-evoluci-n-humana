@@ -4979,6 +4979,58 @@
       "evidence": "docs/validacion/resultados/2026-12-26_imagen-inicial-atlas.md",
       "impact": "Primera pantalla del atlas",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "c33bd9e53099deca95fa37aac7675bca118633c5e6dbcf0acf2476bf0984b4b5",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "d223bcf0b836fff5ed568e5fec850d03fe486d92e576c5ed116d18cebbdd5899",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "246ec77abd823d8884605066a24f2177f5059d7e67b016aa09e73376f43acd1d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "3e095d978dfa21e6adb495032d1aa82090f6d90fe55c16e9bddbf6d054e9f4af",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "88958d18d1825581cd075861a72a456991c60c5ed11e19a4bf4f0cfe9352a659",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "71be4082ac81ba5b7adf98d5b4332b83e98f5ec24b9898286465b80807257b5c",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "022ec3c076b64eeb1d8c917036500fee1bcb244f81395d4e306d80740302a6c7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzs/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "08e9380304bdc755cf7d98fab3e6d405f53355a0adc36f1f12f4a2ac79db470d",
+      "change": "Posiciones y avisos de los mapas (Bodo, región «África»)",
+      "reason": "Puntos situados donde no hay yacimientos",
+      "evidence": "docs/validacion/resultados/2026-12-26_mapa-curso-dea.md",
+      "impact": "Mapas del atlas, del recorrido y del curso",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
