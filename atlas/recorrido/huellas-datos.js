@@ -162,6 +162,21 @@
       permite: 'Había vida en grupo en el interior árido de Australia durante el máximo glacial.',
       no: 'Que pasaran todos juntos: una superficie puede reunir pasos de momentos distintos.', f: ['webb2006'] }
   ];
-  window.PB_HUELLAS = { fuentes: F, sitios: S,
+  // Actividad: «ve» = se ve en la foto; «deduce» = se deduce con otras pruebas; «nose» = no puede saberse solo con la huella.
+  var ACT = [
+    { id: 'white-sands', frases: [
+      ['Hay huellas de distinto tamaño con los dedos marcados.', 've', 'Se ve en la foto, sin saber nada más.'],
+      ['Las dejaron personas de distinta estatura.', 'deduce', 'El tamaño del pie se relaciona con la estatura, pero hay que medir, comparar con pies actuales y aceptar un margen de error.'],
+      ['Eran de la misma familia.', 'nose', 'Ir por el mismo sitio, o pasar en momentos parecidos, no indica parentesco.'] ] },
+    { id: 'laetoli', frases: [
+      ['Una hilera de marcas cruza una superficie endurecida.', 've', 'Se ve en la foto. Que la superficie sea ceniza volcánica ya hay que analizarlo.'],
+      ['Quien las dejó caminaba sobre dos pies.', 'deduce', 'Se deduce de la forma de las huellas y de su orden: no hay marcas de manos que las acompañen.'],
+      ['Era una hembra.', 'nose', 'El tamaño no basta: una huella pequeña puede ser de una hembra, de una cría o de un adulto bajo.'] ] },
+    { id: 'pilauco', frases: [
+      ['Hay una sola marca, de forma alargada.', 've', 'Se ve en la foto. Decir que es un pie ya es interpretar.'],
+      ['La dejó un adulto descalzo.', 'deduce', 'Es la conclusión de sus autores, a partir de la forma, de las medidas y de pisadas experimentales. No todos los especialistas la aceptan.'],
+      ['Su grupo había llegado por la costa.', 'nose', 'Una huella no dice de dónde se viene. Para eso hacen falta otros lugares, con sus fechas.'] ] }
+  ];
+  window.PB_HUELLAS = { fuentes: F, sitios: S, actividad: ACT,
     zonas: [['africa', 'África'], ['europa', 'Europa'], ['asia', 'Asia'], ['america', 'América'], ['oceania', 'Oceanía']] };
 }());

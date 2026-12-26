@@ -115,6 +115,58 @@
     cont.appendChild(l);
   });
 
+  /* ---------- Actividad con fotografías y comparador ---------- */
+  var porId = {}; H.sitios.forEach(function (s) { porId[s.id] = s; });
+  var OPC = [['ve', 'Se ve'], ['deduce', 'Se deduce'], ['nose', 'No se sabe']], act = D.getElementById('act-fotos'), total = D.getElementById('act-total');
+  if (act && total && H.actividad) {
+    var nFrases = 0, hechas = {}, bien = {};
+    H.actividad.forEach(function (t, k) {
+      var s = porId[t.id], caja = el('div', 'hu-act-foto'), fg = el('figure'), im = el('img');
+      im.src = s.foto.src; im.width = s.foto.w; im.height = s.foto.h; im.alt = s.foto.alt; im.loading = 'lazy'; im.decoding = 'async';
+      fg.appendChild(im);
+      var pie = el('figcaption', '', 'Fotografía ' + (k + 1) + '. ' + s.foto.credito + ', ' + s.foto.licencia + '. '), ver = el('a', '', 'Ficha de ' + s.n); ver.href = '#' + s.id;
+      pie.appendChild(ver); fg.appendChild(pie); caja.appendChild(fg);
+      var col = el('div');
+      t.frases.forEach(function (f, i) {
+        var id = 'act-' + t.id + '-' + i, fs = el('fieldset', 'hu-frase'), fila = el('div', 'hu-opc'), fb = el('p', 'hu-fb'); nFrases++;
+        fs.appendChild(el('legend', '', f[0])); fb.setAttribute('role', 'status');
+        OPC.forEach(function (o) {
+          var l = el('label'), r = el('input'); r.type = 'radio'; r.name = id; r.value = o[0];
+          r.addEventListener('change', function () {
+            var ok = o[0] === f[1], buena = OPC.filter(function (x) { return x[0] === f[1]; })[0][1].toLowerCase();
+            if (!(id in hechas)) bien[id] = ok; hechas[id] = true;
+            fs.className = 'hu-frase ' + (ok ? 'bien' : 'mal'); fb.textContent = '';
+            fb.appendChild(el('strong', '', ok ? 'Correcto. ' : 'Mejor «' + buena + '». ')); fb.appendChild(D.createTextNode(f[2]));
+            var h = Object.keys(hechas).length, b = Object.keys(bien).filter(function (x) { return bien[x]; }).length;
+            total.textContent = h < nFrases ? 'Ha clasificado ' + h + ' de ' + nFrases + ' frases.' : 'Ha clasificado las ' + nFrases + ' frases; ' + b + ' a la primera. Comente las demás con otra persona.';
+          });
+          l.appendChild(r); l.appendChild(el('span', '', o[1])); fila.appendChild(l);
+        });
+        fs.appendChild(fila); fs.appendChild(fb); col.appendChild(fs);
+      });
+      caja.appendChild(col); act.appendChild(caja);
+    });
+  }
+  var sa = D.getElementById('cmp-africa'), sf = D.getElementById('cmp-fuera'), tb = D.getElementById('cmp-tabla');
+  if (sa && sf && tb) {
+    [[sa, africa, 'laetoli'], [sf, fuera, 'white-sands']].forEach(function (x) {
+      x[1].forEach(function (s) { var o = el('option', '', s.n + ', ' + s.pais); o.value = s.id; x[0].appendChild(o); });
+      x[0].value = x[2]; x[0].addEventListener('change', comparar);
+    });
+    comparar();
+  }
+  function comparar() {
+    var a = porId[sa.value], b = porId[sf.value], t = el('table'), th = el('thead'), tr = el('tr'), bd = el('tbody');
+    t.appendChild(el('caption', '', 'Comparación de ' + a.n + ' y ' + b.n));
+    [['', ''], [a.n, 'africa'], [b.n, '']].forEach(function (x, i) { var c = el(i ? 'th' : 'td', '', x[0]); if (i) c.scope = 'col'; tr.appendChild(c); });
+    th.appendChild(tr); t.appendChild(th);
+    [['Cuándo', 'cuando'], ['Quién', 'quien'], ['Qué se conserva', 'hay'], ['Qué permite inferir', 'permite'], ['Qué no permite afirmar', 'no']].forEach(function (f) {
+      var r = el('tr'), h = el('th', '', f[0]); h.scope = 'row'; r.appendChild(h);
+      [a, b].forEach(function (s) { var c = texto(el('td'), s[f[1]]); c.setAttribute('data-lugar', s.n); r.appendChild(c); }); bd.appendChild(r);
+    });
+    t.appendChild(bd); tb.textContent = ''; tb.appendChild(t);
+  }
+
   /* ---------- Filtro: todas, África, fuera de África ---------- */
   var botones = [].slice.call(D.querySelectorAll('.hu-filtro button')), aviso = D.getElementById('hu-aviso');
   function filtrar(v, anunciar) {

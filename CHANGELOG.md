@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Actividad con las huellas · 26/12/2026
+
+- «Huellas del mundo» incorpora guía de estudio, una actividad con fotografías (se ve, se deduce, no se sabe), un comparador de lugares y orientaciones para el aula. Detalle en `docs/validacion/resultados/2026-12-26_actividad-huellas.md`.
+
 ## Edades de Koobi Fora · 26/12/2026
 
 - Se incorpora Phillips et al. (2023): cautela sobre la edad del cráneo DNH 134, fechas de KNM-ER 3228 y KNM-ER 3733, y convivencia de *H. habilis* y *H. rudolfensis* hacia 1,9 Ma. Detalle en `docs/validacion/resultados/2026-12-26_phillips-turkana.md`.
