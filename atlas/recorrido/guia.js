@@ -209,6 +209,51 @@
       idea: 'África concentra el registro más antiguo de homininos; el mapa muestra dónde se conserva y se busca la evidencia, no las fronteras de una especie.'
     },
 
+    'huellas.html': {
+      pregunta: '¿Qué puede decir una huella y qué no?',
+      objetivos: [
+        ['situar', 'Comparar las huellas africanas con las del resto del mundo por su lugar y su fecha.'],
+        ['saber', 'Separar lo que se ve en una huella de lo que se deduce y de lo que no puede saberse.'],
+        ['interpretar', 'Reconocer un caso en debate y explicar qué se discute.']
+      ],
+      tiempo: '45-50 minutos con la actividad',
+      tareas: [
+        'Observe los mapas y la línea del tiempo. Con los botones «África» y «Fuera de África», anote qué grupo empieza antes, sin contar los casos en debate.',
+        'Abra tres fichas: una africana, una de fuera de África y otra marcada «En debate».',
+        'Haga la <a href="#actividad">actividad con fotografías</a>: primero mire y después interprete.',
+        'Compare dos lugares y escriba su conclusión al final de la página.'
+      ],
+      preguntas: [
+        {
+          enunciado: 'En esta selección, ¿dónde están todas las huellas aceptadas de más de un millón de años?',
+          opciones: [
+            ['En África oriental.', true,
+              'Correcto. Son las de Laetoli, Ileret y Koobi Fora, en Tanzania y Kenia. Las marcas de Trachilos (Creta) serían más antiguas, pero no hay acuerdo ni en que sean huellas.'],
+            ['Repartidas entre África y Europa.', false,
+              'Las más antiguas aceptadas de Europa, las de Happisburgh, tienen como máximo un millón de años. Las de Trachilos se discuten.'],
+            ['En Asia.', false,
+              'Las de Asia de esta selección, Quesang y Alathar, tienen menos de 230 000 años.']
+          ]
+        },
+        {
+          enunciado: 'La edad de Matalascañas pasó de unos 106 000 a unos 296 000 años con una nueva datación. ¿Qué enseña este caso?',
+          opciones: [
+            ['Que las huellas no pueden fecharse.', false,
+              'Sí pueden: se fecha la capa que las conserva. Lo que cambia es la precisión, el método o la muestra.'],
+            ['Que una fecha puede revisarse y que, al cambiar, puede cambiar también quién pudo dejar las huellas.', true,
+              'Correcto. La propuesta sobre quién las dejó dependía de la fecha.'],
+            ['Que el primer estudio era un fraude.', false,
+              'No. Revisar un resultado con datos nuevos es parte normal del trabajo científico.']
+          ]
+        }
+      ],
+      abierta: {
+        enunciado: 'Elija un lugar africano y otro de fuera de África. ¿Qué comparten y en qué se distinguen? Incluya una afirmación segura y otra dudosa, y diga por qué lo es.',
+        modelo: 'Por ejemplo, Laetoli y White Sands. En los dos lugares caminaron varios individuos sobre dos pies, y las huellas se conservaron porque la superficie quedó cubierta. Los separan más de 3,6 millones de años: las de Laetoli suelen atribuirse a <em>Australopithecus afarensis</em> y las de White Sands, a <em>Homo sapiens</em>. Es seguro que en Laetoli ya se caminaba sobre dos pies hace 3,66 millones de años. Es más dudoso quién dejó las huellas del sitio A: su forma es distinta de las del sitio G, y la huella sola no basta para nombrar una especie.'
+      },
+      idea: 'Una huella prueba que alguien pasó por allí. Quién era, cuándo pasó y para qué son preguntas distintas, y cada una necesita sus propias pruebas.'
+    },
+
     'clima.html': {
       pregunta: '¿Fue el clima la causa de la evolución humana o su contexto?',
       objetivos: [
