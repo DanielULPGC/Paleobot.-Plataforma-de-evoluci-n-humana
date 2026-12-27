@@ -5330,6 +5330,19 @@
       "evidence": "docs/validacion/resultados/2026-12-26_intervalos-especies.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/introduccion.html",
+      "import_sha256": "a52667e4e48e81ec0fa9bb92ef5039a1281b9fcf4cad0f34309abb24a9089c1a",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/introduccion.html.snapshot",
+      "previous_sha256": "fd2594f4263e667020fbb396910eb5a7029d892547c657ecfdf44ab6baef0d6f",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzz/atlas/recorrido/introduccion.html.snapshot",
+      "corrected_sha256": "6f6b9a18624c1c38145f66f199aa6f5655e212a926e867adccc1a3413f5f4bda",
+      "change": "Introducción renovada",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_introduccion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
