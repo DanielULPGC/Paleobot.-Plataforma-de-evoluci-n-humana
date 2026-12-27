@@ -5369,6 +5369,58 @@
       "evidence": "docs/validacion/resultados/2026-12-27_introduccion.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "1422c5994e2e6e1a7bf9b1b5a0af44df83363f4dad60c12dfc2ff8b40eb313ac",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzz/atlas/index.html.snapshot",
+      "corrected_sha256": "5fe58c9c59867fe0139c903182fe2bda04e975ef2a5672eedb711a0fd0d63de2",
+      "change": "Voz grabada en la introducción y autoría",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_introduccion-audio.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/index.html",
+      "import_sha256": "69d4ba4b67dd6330ac26c432521ee9b346552ed921da2168d091b3ce81195f8b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/index.html.snapshot",
+      "previous_sha256": "e03adebf6775d8dc6d8c6521239f114adcb6690e4b72eac5abe0bd87d23771cf",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzz/atlas/recorrido/index.html.snapshot",
+      "corrected_sha256": "9b214f4012cbb0d994dbc91828028435df13ce66234a512e81c5059afd8b2b71",
+      "change": "Voz grabada en la introducción y autoría",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_introduccion-audio.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/introduccion.html",
+      "import_sha256": "a52667e4e48e81ec0fa9bb92ef5039a1281b9fcf4cad0f34309abb24a9089c1a",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/introduccion.html.snapshot",
+      "previous_sha256": "b44890c8d8de04479c2ffaab37afc4fe52531f5faf43607f28551902b0ae3012",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzz/atlas/recorrido/introduccion.html.snapshot",
+      "corrected_sha256": "8f93985bdf96e941d7a0eb58c3a2dfa7b3710d1557b0e591740517637cfb5d53",
+      "change": "Voz grabada en la introducción y autoría",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_introduccion-audio.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "143f35e154094fec7930a5987ef5ab3a440f2b64269c452aac3e6118bc510913",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzz/ligera/index.html.snapshot",
+      "corrected_sha256": "f55dea62dd48160a08d10f3b55047ca0693a78b2e165c00536cc756da8768148",
+      "change": "Voz grabada en la introducción y autoría",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_introduccion-audio.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -35,6 +35,15 @@ class Introduccion(unittest.TestCase):
         for u in usadas:
             self.assertIn(u, creditos)
 
+    def test_narracion_en_archivo_propio(self):
+        self.assertIn('src="audio/introduccion.mp3"', HTML)
+        self.assertGreater((ROOT / "atlas/recorrido/audio/introduccion.mp3").stat().st_size, 500_000)
+        self.assertNotIn("speechSynthesis", HTML)
+        guion = json.loads(re.search(r"var GUION = (\[.*?\n\]);", HTML, re.S)[1])
+        fin = json.loads(re.search(r"var FIN = (\[.*?\]);", HTML)[1])
+        self.assertEqual(len(fin), sum(len(e["f"]) for e in guion))
+        self.assertEqual(fin, sorted(fin))
+
     def test_huellas_del_mundo_se_encuentra(self):
         for pagina, enlace in (("portada-estrato.html", "huellas.html"), ("index.html", "huellas.html"), ("../index.html", "recorrido/huellas.html")):
             self.assertIn(f'href="{enlace}"', (ROOT / "atlas/recorrido" / pagina).read_text(encoding="utf-8"), pagina)

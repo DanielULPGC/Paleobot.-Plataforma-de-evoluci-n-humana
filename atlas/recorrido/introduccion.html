@@ -3,8 +3,9 @@
   Introducción animada de PaleoBot (27-12-2026). Sustituye a la versión de dibujos; estado previo en docs/historial.
   Público: personas adultas del Diploma de Estudios Africanos, sin formación previa.
   Un solo guion (GUION): cada frase es a la vez subtítulo, narración y transcripción. La escena se dibuja a partir del
-  tiempo, así que se puede avanzar y retroceder sin perder nada. La voz es la del dispositivo; si va más lenta que el
-  subtítulo, la imagen la espera.
+  tiempo, así que se puede avanzar y retroceder sin perder nada. La narración es un archivo de audio propio
+  (audio/introduccion.mp3) y marca el paso: FIN guarda el segundo en que acaba cada frase. Si se cambia el guion, hay
+  que volver a grabarla. Hasta el 27-12-2026 usaba la voz del dispositivo, que en muchos teléfonos no sonaba.
   Fuentes y créditos: al pie de la página. Informe: docs/validacion/resultados/2026-12-27_introduccion.md
 -->
 <html lang="es" class="pb-recorrido">
@@ -220,6 +221,7 @@ figure{margin:0}
 <div class="escena" data-escena="6"><div class="marcas"><figure data-paso="0"><svg viewBox="0 0 300 200" aria-hidden="true"><rect x="0" y="0" width="300" height="200" rx="14" fill="#d9cdb0"/><path d="M0 40 Q150 25 300 44 M0 150 Q150 168 300 148" stroke="#c4b592" stroke-width="3" fill="none"/><g stroke="#5a4427" stroke-linecap="round"><path d="M95 60 L150 138" stroke-width="3.5"/><path d="M122 54 L180 134" stroke-width="3"/><path d="M152 56 L204 128" stroke-width="3.5"/></g></svg><figcaption><b>Corte</b>Rayas finas y rectas</figcaption></figure><figure data-paso="1"><svg viewBox="0 0 300 200" aria-hidden="true"><rect x="0" y="0" width="300" height="200" rx="14" fill="#d9cdb0"/><path d="M0 40 Q150 25 300 44 M0 150 Q150 168 300 148" stroke="#c4b592" stroke-width="3" fill="none"/><g fill="#5a4427"><ellipse cx="105" cy="82" rx="15" ry="12"/><ellipse cx="152" cy="68" rx="11" ry="10"/><ellipse cx="192" cy="88" rx="14" ry="11"/><ellipse cx="134" cy="126" rx="12" ry="10"/></g><g fill="none" stroke="#a08a5e" stroke-width="3"><ellipse cx="105" cy="82" rx="19" ry="16"/><ellipse cx="192" cy="88" rx="18" ry="15"/></g></svg><figcaption><b>Mordisco</b>Hoyos en el hueso</figcaption></figure><figure data-paso="1"><svg viewBox="0 0 300 200" aria-hidden="true"><rect x="0" y="0" width="300" height="200" rx="14" fill="#d9cdb0"/><path d="M0 40 Q150 25 300 44 M0 150 Q150 168 300 148" stroke="#c4b592" stroke-width="3" fill="none"/><g fill="none" stroke="#5a4427" stroke-width="4" stroke-linecap="round"><path d="M50 60 C90 90 100 60 140 98 S200 150 252 128"/><path d="M118 80 C124 112 98 124 108 150"/><path d="M170 118 C186 92 212 96 230 66"/><path d="M196 142 C200 156 192 164 200 176" stroke-width="3"/></g></svg><figcaption><b>Raíces</b>Líneas curvas y ramificadas</figcaption></figure></div></div>
 <div class="escena" data-escena="7"><figure class="par"><img src="../../img/intro/neandertal.webp" width="960" height="499" alt="Dos cráneos de perfil, frente a frente: Homo sapiens, de frente alta, y un neandertal, de cráneo alargado" decoding="async"><figcaption><span><i>Homo sapiens</i></span><span>Neandertal</span></figcaption></figure><p class="union" data-paso="1">Tuvieron descendencia en común</p></div>
   </div>
+  <audio id="narracion" src="audio/introduccion.mp3" preload="auto"></audio>
   <div class="subtitulos"><p id="subtitulo"></p></div>
   <div class="controles" id="controles">
     <button type="button" class="ctrl" id="btnPlay" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icoPlay" d="M8 5v14l11-7z"/></svg></button>
@@ -232,7 +234,7 @@ figure{margin:0}
     <h1>¿Cómo sabemos de dónde venimos?</h1>
     <p>Una introducción a la evolución humana en dos minutos: qué se estudia, con qué pruebas y por qué el punto de partida es África.</p>
     <button type="button" class="btn btn-primario" id="btnComenzar"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Comenzar</button>
-    <p class="aparte" id="nota-voz">Lleva voz y subtítulos. La voz es la de su dispositivo.</p>
+    <p class="aparte" id="nota-voz">Lleva voz y subtítulos. Si no la oye, suba el volumen.</p>
   </div>
   <div class="tarjeta" id="pausa" hidden>
     <h2 id="fin-t" tabindex="-1">Tres ideas para empezar</h2>
@@ -250,9 +252,9 @@ figure{margin:0}
 </section>
 <section class="debajo" aria-label="Texto, imágenes y fuentes del vídeo">
   <details><summary>Leer el texto del vídeo</summary><h3>1. Un árbol, no una fila</h3><p>La evolución humana no es una fila de especies, una detrás de otra. Se parece más a un árbol con muchas ramas. Hace unos 1,9 millones de años, varias especies del linaje humano vivían a la vez en África oriental. No todas son antepasadas nuestras.</p><h3>2. Las pruebas</h3><p>La paleoantropología estudia ese pasado a partir de lo que ha quedado. Huesos, dientes, huellas y herramientas de piedra. Los fósiles son pocos y casi siempre están incompletos.</p><h3>3. Respuestas que se revisan</h3><p>Por eso un mismo fósil puede interpretarse de varias maneras. Unos especialistas llaman a este cráneo <i>Homo ergaster</i>. Otros lo incluyen en <i>Homo erectus</i>. No es un fallo de la ciencia: sus respuestas son hipótesis y se revisan cuando aparecen pruebas nuevas.</p><h3>4. El punto de partida: África</h3><p>En África se han encontrado los fósiles más antiguos que se atribuyen a nuestro linaje, aunque los primeros se debaten. Y también los más antiguos que se atribuyen a nuestra especie, <i>Homo sapiens</i>.</p><h3>5. El método</h3><p>¿Y cómo lo sabemos? Se excava capa a capa, se anota dónde estaba cada resto y se comparan las pruebas.</p><h3>6. Primera pista: el tiempo</h3><p>Algunas cenizas volcánicas se pueden fechar. Si un fósil está entre dos capas de ceniza, su edad queda entre las dos.</p><h3>7. Segunda pista: el contexto</h3><p>Una marca en un hueso puede ser el corte de una herramienta. O el mordisco de un animal, o el rastro de una raíz. La tafonomía estudia lo que le ocurrió a ese resto desde la muerte.</p><h3>8. Tercera pista: los genes</h3><p>El ADN antiguo aporta datos que los huesos no muestran con claridad. Gracias a él sabemos que <i>Homo sapiens</i> y los neandertales tuvieron descendencia en común. En gran parte de África, el calor lo degrada antes. Por eso allí los fósiles son aún más importantes.</p></details>
-  <details><summary>Imágenes</summary><p>Fotografías recortadas y reducidas; las que proceden de obras CC BY-SA mantienen esa licencia. El mapa usa el contorno de Natural Earth (dominio público). El gráfico, las capas y las marcas son dibujos propios.</p><ul><li>Garganta de Olduvai (Tanzania), en la portada: Noel Feans, <a href="https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li><li><i>P. boisei</i>, reproducción de museo: Durova, <a href="https://commons.wikimedia.org/wiki/File:Paranthropus_boisei_skull.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li><i>H. habilis</i>; no consta si es original o copia: Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Homo_habilis_skull.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li><i>H. rudolfensis</i>, reconstrucción de KNM-ER 1470: Durova, <a href="https://commons.wikimedia.org/wiki/File:Homo_rudolfensis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Cráneo expuesto como <i>H. ergaster</i>; no consta si es original o copia: Daderot, <a href="https://commons.wikimedia.org/wiki/File:Homo_ergaster_skull_-_Naturmuseum_Senckenberg_-_DSC02098.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li><li>Húmero KNM-KP 271, de Kanapoi: Guérin Nicolas, <a href="https://commons.wikimedia.org/wiki/File:Australopithecus_anamensis_bone_%28University_of_Zurich%29.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li>Molar Denisova 4: Thilo Parg, <a href="https://commons.wikimedia.org/wiki/File:Denisova_4_molar_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Huellas de Laetoli, sitio S: Fidelis T. Masao y colaboradores, <a href="https://commons.wikimedia.org/wiki/File:Test-pit_L8_at_Laetoli_Site_S.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li><li>Canto tallado de Olduvai, British Museum: BabelStone, <a href="https://commons.wikimedia.org/wiki/File:Olduvai_stone_chopping_tool_at_British_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li>Excavación de Nesher Ramla: Yossi Zaidner, <a href="https://commons.wikimedia.org/wiki/File:Excavation_of_the_layer_with_fossils_of_Nesher_Ramla_Homo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Cráneos de <i>H. sapiens</i> y neandertal, Cleveland Museum of Natural History: hairymuseummatt; fondo de DrMikeBaxter, <a href="https://commons.wikimedia.org/wiki/File:Sapiens_neanderthal_comparison_en_blackbackground.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li></ul></details>
+  <details><summary>Imágenes y voz</summary><p>Fotografías recortadas y reducidas; las que proceden de obras CC BY-SA mantienen esa licencia. El mapa usa el contorno de Natural Earth (dominio público). El gráfico, las capas y las marcas son dibujos propios.</p><p>La voz es sintética, no de una persona: se generó con Piper y la voz «davefx», entrenada con grabaciones de dominio público (CC0).</p><ul><li>Garganta de Olduvai (Tanzania), en la portada: Noel Feans, <a href="https://commons.wikimedia.org/wiki/File:Olduvai_Gorge_or_Oldupai_Gorge.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li><li><i>P. boisei</i>, reproducción de museo: Durova, <a href="https://commons.wikimedia.org/wiki/File:Paranthropus_boisei_skull.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li><i>H. habilis</i>; no consta si es original o copia: Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Homo_habilis_skull.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li><i>H. rudolfensis</i>, reconstrucción de KNM-ER 1470: Durova, <a href="https://commons.wikimedia.org/wiki/File:Homo_rudolfensis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Cráneo expuesto como <i>H. ergaster</i>; no consta si es original o copia: Daderot, <a href="https://commons.wikimedia.org/wiki/File:Homo_ergaster_skull_-_Naturmuseum_Senckenberg_-_DSC02098.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li><li>Húmero KNM-KP 271, de Kanapoi: Guérin Nicolas, <a href="https://commons.wikimedia.org/wiki/File:Australopithecus_anamensis_bone_%28University_of_Zurich%29.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li>Molar Denisova 4: Thilo Parg, <a href="https://commons.wikimedia.org/wiki/File:Denisova_4_molar_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Huellas de Laetoli, sitio S: Fidelis T. Masao y colaboradores, <a href="https://commons.wikimedia.org/wiki/File:Test-pit_L8_at_Laetoli_Site_S.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li><li>Canto tallado de Olduvai, British Museum: BabelStone, <a href="https://commons.wikimedia.org/wiki/File:Olduvai_stone_chopping_tool_at_British_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li><li>Excavación de Nesher Ramla: Yossi Zaidner, <a href="https://commons.wikimedia.org/wiki/File:Excavation_of_the_layer_with_fossils_of_Nesher_Ramla_Homo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li><li>Cráneos de <i>H. sapiens</i> y neandertal, Cleveland Museum of Natural History: hairymuseummatt; fondo de DrMikeBaxter, <a href="https://commons.wikimedia.org/wiki/File:Sapiens_neanderthal_comparison_en_blackbackground.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li></ul></details>
   <details><summary>Fuentes</summary><ul><li>Varias especies a la vez y sus fechas: Wood y Boyle (2016). <a href="https://doi.org/10.1002/ajpa.22902">https://doi.org/10.1002/ajpa.22902</a></li><li>Edades en la cuenca del Turkana: Phillips et al. (2023). <a href="https://doi.org/10.1144/jgs2022-171">https://doi.org/10.1144/jgs2022-171</a></li><li>Huellas de Laetoli: Masao et al. (2016). <a href="https://doi.org/10.7554/eLife.19568">https://doi.org/10.7554/eLife.19568</a></li><li>Edad de Lucy: Walter (1994). <a href="https://doi.org/10.1130/0091-7613(1994)022&lt;0006:AOLATF&gt;2.3.CO;2">https://doi.org/10.1130/0091-7613(1994)022&lt;0006:AOLATF&gt;2.3.CO;2</a></li><li><i>Sahelanthropus</i>: Brunet et al. (2002). <a href="https://doi.org/10.1038/nature00879">https://doi.org/10.1038/nature00879</a></li><li><i>Homo sapiens</i> de Jebel Irhoud: Hublin et al. (2017). <a href="https://doi.org/10.1038/nature22336">https://doi.org/10.1038/nature22336</a></li><li>Datación de cenizas volcánicas: Deino, Renne y Swisher (1998). <a href="https://doi.org/10.1002/(SICI)1520-6505(1998)6:2&lt;63::AID-EVAN4&gt;3.0.CO;2-X">https://doi.org/10.1002/(SICI)1520-6505(1998)6:2&lt;63::AID-EVAN4&gt;3.0.CO;2-X</a></li><li>Marcas en los huesos: Fisher (1995). <a href="https://doi.org/10.1007/BF02228434">https://doi.org/10.1007/BF02228434</a></li><li>Descendencia con los neandertales: Green et al. (2010). <a href="https://doi.org/10.1126/science.1188021">https://doi.org/10.1126/science.1188021</a></li><li>ADN antiguo en África: Lipson et al. (2022). <a href="https://doi.org/10.1038/s41586-022-04430-9">https://doi.org/10.1038/s41586-022-04430-9</a></li></ul><p>Las fechas del gráfico y del mapa son las del <a href="cronologia.html">recorrido</a>, con sus cautelas.</p></details>
-  <p class="pie">Facultad de Ciencias de la Educación, ULPGC. <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">CC BY-NC 4.0</a>, salvo las fotografías.</p>
+  <p class="pie">Autoría: Dr. Daniel Becerra Romero. Facultad de Ciencias de la Educación, ULPGC. <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">CC BY-NC 4.0</a>, salvo las fotografías.</p>
 </section>
 </main>
 <script>
@@ -317,36 +319,29 @@ figure{margin:0}
   ]
  }
 ];
-  // Cada frase dura lo que se tarda en leerla con calma (unas 145 palabras por minuto) más una pausa.
+  // Segundo en que termina cada frase en audio/introduccion.mp3.
+  var FIN = [8.07, 18.2, 22.83, 30.06, 34.29, 40.18, 47.49, 54.91, 59.86, 68.35, 71.75, 77.18, 80.83, 88.69, 93.01, 98.96, 106.31];
   var SUBS = [], INICIO = [], t = 0;
   GUION.forEach(function (e, i) {
     INICIO.push(t);
-    e.f.forEach(function (f, k) { var d = Math.max(3600, f.split(' ').length / 2.4 * 1000 + 900); SUBS.push({ a: t, b: t + d, txt: f, esc: i, paso: k }); t += d; });
+    e.f.forEach(function (f, k) { var b = FIN[SUBS.length] * 1000; SUBS.push({ a: t, b: b, txt: f, esc: i, paso: k }); t = b; });
   });
   var DUR = t, $ = function (id) { return document.getElementById(id); };
   var cine = $('cine'), escenas = [].slice.call(document.querySelectorAll('.escena')), prog = $('progreso'), sub = $('subtitulo');
-  var pos = 0, anterior = 0, andando = false, raf = 0, voz = true, actual = -1, hablando = 0, turno = 0, muda = false;
-  var S = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null;
+  var pos = 0, anterior = 0, andando = false, raf = 0, voz = true, actual = -1, espera = 0, sinAudio = false;
+  var audio = $('narracion');
   INICIO.slice(1).forEach(function (x) { var i = document.createElement('i'); i.style.left = x / DUR * 100 + '%'; $('pista').appendChild(i); });
   prog.setAttribute('aria-valuemax', Math.round(DUR / 1000));
 
-  function vozEs() { var v = S ? S.getVoices() : []; return v.filter(function (x) { return /^es[-_]ES/i.test(x.lang); })[0] || v.filter(function (x) { return /^es/i.test(x.lang); })[0] || null; }
-  function sinVozEs() { return !S || (S.getVoices().length > 0 && !vozEs()); }
-  function callar() { turno++; hablando = 0; if (S) S.cancel(); }
-  function hablar(txt) {
-    callar();
-    if (!voz || sinVozEs()) return;
-    var u = new SpeechSynthesisUtterance(txt), v = vozEs(), mio = turno;
-    if (v) u.voice = v;
-    u.lang = v ? v.lang : 'es-ES';
-    hablando = performance.now();
-    // Si en 2,5 s la voz no ha empezado, se da por muda: la imagen no espera y los subtítulos se anuncian.
-    var empezo = false;
-    u.onstart = function () { empezo = true; if (muda) { muda = false; avisos(); } };
-    setTimeout(function () { if (mio === turno && !empezo && hablando) { hablando = 0; if (!muda) { muda = true; avisos(); } } }, 2500);
-    u.onend = u.onerror = function () { if (mio === turno) hablando = 0; };
-    S.speak(u);
+  // El audio es el reloj. Si no llega a cargarse, el vídeo sigue con su propio tiempo y con los subtítulos.
+  function sonar() {
+    if (sinAudio) return;
+    if (Math.abs(audio.currentTime - pos / 1000) > .25) audio.currentTime = pos / 1000;
+    espera = performance.now();
+    var p = audio.play();
+    if (p && p.catch) p.catch(function (e) { if (e && e.name !== 'AbortError') fallo(); });
   }
+  function fallo() { if (!sinAudio) { sinAudio = true; avisos(); } }
   function reloj(ms) { var s = Math.round(ms / 1000); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   function indice(x) { for (var i = 0; i < SUBS.length; i++) if (x < SUBS[i].b) return i; return SUBS.length - 1; }
 
@@ -370,15 +365,14 @@ figure{margin:0}
         x.classList.toggle('on', k === s.esc && s.paso >= +(x.dataset.paso || x.dataset.pasoG));
       });
     });
-    if (andando) hablar(s.txt);
   }
   function bucle(ahora) {
     if (!andando) return;
     var dt = Math.min(200, ahora - anterior); anterior = ahora;
-    var fin = SUBS[indice(pos)].b, n = pos + dt;
-    // Si la voz no ha terminado la frase, la imagen espera (12 s como máximo, por si el navegador no avisa del final).
-    if (n >= fin && hablando && ahora - hablando < (fin - SUBS[indice(pos)].a) + 12000) n = fin - 1;
-    pos = n;
+    if (!sinAudio && !audio.paused && !audio.seeking && audio.readyState > 2) { pos = audio.currentTime * 1000; espera = ahora; }
+    else if (!sinAudio && audio.ended) pos = DUR;
+    else if (!sinAudio && ahora - espera < 6000) { raf = requestAnimationFrame(bucle); return; } // el audio está cargando
+    else { fallo(); pos += dt; }
     if (pos >= DUR) { pos = DUR; terminar(); return; }
     pintar();
     raf = requestAnimationFrame(bucle);
@@ -387,14 +381,17 @@ figure{margin:0}
   function reproducir() {
     if (andando) return;
     andando = true; anterior = performance.now(); boton();
-    // La pausa de la voz no es fiable en todos los teléfonos: al reanudar se repite la frase desde su principio.
-    pos = SUBS[indice(pos)].a; actual = -1; pintar();
+    if (pos >= DUR - 1) pos = 0;
+    pintar(); sonar();
     raf = requestAnimationFrame(bucle);
   }
-  function pausar() { andando = false; cancelAnimationFrame(raf); callar(); boton(); }
-  function irA(x) { pos = Math.max(0, Math.min(DUR - 1, x)); if (andando) { pos = SUBS[indice(pos)].a; actual = -1; } pintar(); }
+  function pausar() { andando = false; cancelAnimationFrame(raf); audio.pause(); boton(); }
+  function irA(x) {
+    pos = Math.max(0, Math.min(DUR - 1, x)); pintar();
+    if (!sinAudio) { audio.currentTime = pos / 1000; espera = performance.now(); }
+  }
   function empezar() {
-    callar(); andando = false; pos = 0; actual = -1;
+    andando = false; cancelAnimationFrame(raf); pos = 0; actual = -1;
     $('poster').hidden = true; $('pausa').hidden = true; cine.classList.remove('con-tarjeta');
     reproducir(); $('btnPlay').focus({ preventScroll: true });
   }
@@ -406,8 +403,7 @@ figure{margin:0}
   $('btnPlay').addEventListener('click', function () { andando ? pausar() : reproducir(); });
   $('escenas').addEventListener('click', function () { andando ? pausar() : reproducir(); });
   $('btnVoz').addEventListener('click', function () {
-    voz = !voz; this.setAttribute('aria-pressed', voz); avisos();
-    if (!voz) callar(); else if (andando) irA(pos);
+    voz = !voz; audio.muted = !voz; avisos();
   });
   $('btnCC').addEventListener('click', function () {
     var si = this.getAttribute('aria-pressed') !== 'true'; this.setAttribute('aria-pressed', si); cine.classList.toggle('sin-subtitulos', !si);
@@ -431,16 +427,17 @@ figure{margin:0}
   });
   // Sin voz, los subtítulos se anuncian a los lectores de pantalla; con voz no, para no oírlos dos veces.
   function avisos() {
-    sub.setAttribute('aria-live', !voz || sinVozEs() || muda ? 'polite' : 'off');
-    if (sinVozEs()) { $('nota-voz').textContent = 'Lleva subtítulos. Su dispositivo no ofrece una voz en español.'; $('btnVoz').disabled = true; $('btnVoz').setAttribute('aria-pressed', 'false'); }
-    else { $('nota-voz').textContent = 'Lleva voz y subtítulos. La voz es la de su dispositivo.'; $('btnVoz').disabled = false; $('btnVoz').setAttribute('aria-pressed', voz); }
+    sub.setAttribute('aria-live', !voz || sinAudio ? 'polite' : 'off');
+    $('btnVoz').disabled = sinAudio;
+    $('btnVoz').setAttribute('aria-pressed', voz && !sinAudio);
+    if (sinAudio) $('nota-voz').textContent = 'La voz no se ha podido cargar. Puede seguir el vídeo con los subtítulos.';
   }
-  if (S) S.onvoiceschanged = avisos;
+  audio.addEventListener('error', fallo);
   avisos();
   document.addEventListener('visibilitychange', function () { if (document.hidden && andando) pausar(); });
-  window.addEventListener('pagehide', callar);
+  window.addEventListener('pagehide', pausar);
   $('volverVideo').addEventListener('click', function () {
-    callar();
+    pausar();
     var previo = false;
     try { previo = document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1; } catch (e) {}
     if (previo) history.back(); else location.href = 'index.html';

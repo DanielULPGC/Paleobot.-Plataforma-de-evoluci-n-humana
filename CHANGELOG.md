@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## Voz grabada en la introducción y autoría · 27/12/2026
+
+- La narración pasa a ser un archivo de audio propio: la voz del dispositivo no sonaba en el teléfono de la titular. Detalle en `docs/validacion/resultados/2026-12-27_introduccion-audio.md`.
+- La línea de autoría dice «Dr. Daniel Becerra Romero» (petición de la titular).
+
 ## Introducción renovada · 27/12/2026
 
 - La introducción de dos minutos usa fotografías de fósiles, un gráfico con las fechas del recorrido y un mapa de África. Se corrigen los controles y el texto. «Huellas del mundo» se abre también desde la portada, el inicio del recorrido y el mapa del atlas. Detalle en `docs/validacion/resultados/2026-12-27_introduccion.md`.
