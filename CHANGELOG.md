@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Introducción renovada · 27/12/2026
+
+- La introducción de dos minutos usa fotografías de fósiles, un gráfico con las fechas del recorrido y un mapa de África. Se corrigen los controles y el texto. «Huellas del mundo» se abre también desde la portada, el inicio del recorrido y el mapa del atlas. Detalle en `docs/validacion/resultados/2026-12-27_introduccion.md`.
+
 ## Las mismas fechas en el atlas y el recorrido · 26/12/2026
 
 - Las fichas y el árbol del atlas usan los intervalos del recorrido (19 entradas) y cada ficha explica qué significan sus fechas. Se corrigen seis intervalos del recorrido con sus fuentes. Detalle en `docs/validacion/resultados/2026-12-26_intervalos-especies.md`.
