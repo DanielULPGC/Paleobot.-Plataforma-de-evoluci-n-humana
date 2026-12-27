@@ -143,3 +143,7 @@
 :root:root body #mapSelectionCard .pt-badge-australo { border-left-color: var(--c-australo) !important; }
 :root:root body #mapSelectionCard .pt-badge-paran { border-left-color: var(--c-paran) !important; }
 :root:root body #mapSelectionCard .pt-badge-homo { border-left-color: var(--c-homo) !important; }
+
+/* 27-12-2026 · Acceso a «Huellas del mundo» desde el mapa. */
+.pb-enlace-huellas { margin-top: .35rem; }
+.pb-enlace-huellas a { display: inline-block; padding-block: .35rem; font-weight: 600; text-decoration: underline; text-underline-offset: .15em; }

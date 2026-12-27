@@ -35,6 +35,10 @@ class Introduccion(unittest.TestCase):
         for u in usadas:
             self.assertIn(u, creditos)
 
+    def test_huellas_del_mundo_se_encuentra(self):
+        for pagina, enlace in (("portada-estrato.html", "huellas.html"), ("index.html", "huellas.html"), ("../index.html", "recorrido/huellas.html")):
+            self.assertIn(f'href="{enlace}"', (ROOT / "atlas/recorrido" / pagina).read_text(encoding="utf-8"), pagina)
+
     def test_controles_accesibles(self):
         for x in ('id="btnVoz"', 'id="btnCC"', 'role="slider"', "aria-valuetext", "prefers-reduced-motion", 'href="#cine"'):
             self.assertIn(x, HTML)

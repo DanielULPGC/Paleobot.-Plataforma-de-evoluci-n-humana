@@ -105,3 +105,10 @@
   .fosil .lectura.activa .claves h2 { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
 }
 .estrato .salto { color: var(--tarjeta-tinta); } /* el color general de los enlaces lo dejaba blanco sobre claro */
+
+/* 27-12-2026 · Acceso a «Huellas del mundo» desde la portada: la titular no lo encontraba. */
+.camino-huellas { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1rem; padding: 1rem; }
+.camino-huellas img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-grande); }
+.camino-huellas > div { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
+.camino-huellas small { color: var(--tarjeta-rotulo); font-size: .875rem; }
+@media (min-width: 48rem) { .camino-huellas { grid-template-columns: 11rem minmax(0, 1fr); padding: 1.25rem; gap: 2rem; } }
