@@ -77,7 +77,7 @@
       doi: '10.1038/nature17179'
     },
     martinonTorres2023: {
-      cita: 'Martinón-Torres, M., Garate, D., Herries, A. I. R., y Petraglia, M. D. (2023). No scientific evidence that Homo naledi buried their dead and produced rock art. Journal of Human Evolution, 103464.',
+      cita: 'Martinón-Torres, M., Garate, D., Herries, A. I. R., y Petraglia, M. D. (2024). No scientific evidence that Homo naledi buried their dead and produced rock art. Journal of Human Evolution, 195, 103464.',
       doi: '10.1016/j.jhevol.2023.103464'
     },
     veatch2026: {
