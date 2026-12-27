@@ -996,6 +996,45 @@ REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Brunet et al.',
                    'd': ''}]}
 
 
+# 27-12-2026 · Correcciones científicas señaladas por la titular (docs/validacion/resultados/2026-12-27_correcciones-titular.md).
+CORRECCIONES_2026_12_27 = {'naledi': {'descripcion': [('presenta un cerebro diminuto de ~465 cc (comparable al de Au. africanus), extremidades '
+                             'superiores curvadas para el trepado, y pies y piernas plenamente modernos y bípedos.',
+                             'presenta un cerebro pequeño, de 465 a 610 cc según el cráneo (560 en el holotipo, '
+                             'DH1), dedos de la mano curvados, aptos para trepar, y piernas y pies parecidos en '
+                             'muchos rasgos a los nuestros, pero no iguales. Caminaba erguida, con una anatomía '
+                             'locomotora propia.')],
+            'descripcion_tecnica': [('Cc ~465 cc (pequeño como Au. africanus).',
+                                     'Cc 465-610 cc: DH3, 465; DH1, 560; LES1, 610.'),
+                                    ('Pies modernos bípedos.',
+                                     'Pie en gran parte parecido al actual, con el arco más bajo y las falanges algo '
+                                     'más curvadas.')],
+            'anatomia_craneal': [('Cc ~465 cc.', 'Cc 465-610 cc.')],
+            'anatomia_postcraneal': [('manos con rasgos primitivos (dedos curvados), pies y piernas modernos '
+                                      '(bípedos eficientes).',
+                                      'dedos de la mano muy curvados; pierna y pie en gran parte parecidos a los '
+                                      'actuales, con diferencias en el arco y en las falanges. Bípeda, pero sin una '
+                                      'locomoción plenamente moderna.')]},
+ 'morotopithecus': {'paleoecologia': [('Bosque húmedo del Mioceno inferior del África oriental.',
+                                       'Arbolado abierto y estacionalmente seco, con abundantes gramíneas C4 '
+                                       '(hierbas de ambientes cálidos), en Moroto II, hace unos 21 Ma (MacLatchy et '
+                                       'al., 2023). No era un bosque húmedo cerrado.')]}}
+REFERENCIAS_ANADIDAS_2026_12_27 = {'morotopithecus': [{'a': 'MacLatchy et al.',
+                     'y': 2023,
+                     't': 'The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in '
+                          'Uganda',
+                     'j': 'Science',
+                     'd': '10.1126/science.abq2835'}],
+ 'naledi': [{'a': 'Hawks et al.',
+             'y': 2017,
+             't': 'New fossil remains of Homo naledi from the Lesedi Chamber, South Africa',
+             'j': 'eLife',
+             'd': '10.7554/eLife.24232'},
+            {'a': 'Harcourt-Smith et al.',
+             'y': 2015,
+             't': 'The foot of Homo naledi',
+             'j': 'Nature Communications',
+             'd': '10.1038/ncomms9432'}]}
+
 CORRECCIONES_TECNICAS = {
     # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).
     "orrorin": [
@@ -1206,7 +1245,7 @@ def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
 
 
 def bibliography(species: dict) -> str:
-    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), [])
+    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_27.get(species.get("id"), [])
     refs = [r for r in refs if not (isinstance(r, dict) and (r.get("t"), r.get("y")) in REFERENCIAS_RETIRADAS)]
     if not refs:
         return "<p>No hay referencias detalladas en esta ficha del catálogo.</p>"
@@ -1306,6 +1345,8 @@ def build() -> None:
         texto_descripcion = corregir(key, "descripcion", texto_descripcion, auditoria)
         novedades = CORRECCIONES_2026_12_25.get(key, {})
         texto_descripcion = corregir(key, "descripcion", texto_descripcion, novedades)
+        titular = CORRECCIONES_2026_12_27.get(key, {})
+        texto_descripcion = corregir(key, "descripcion", texto_descripcion, titular)
         description = prosa(texto_descripcion)
         detail = dict(sp.get("experto") or {})
         for antes, despues in CORRECCIONES_TECNICAS.get(key, []):
@@ -1318,6 +1359,9 @@ def build() -> None:
         for campo in novedades:
             if campo != "descripcion":
                 detail[campo] = corregir(key, campo, detail.get(campo) or "", novedades)
+        for campo in titular:
+            if campo != "descripcion":
+                detail[campo] = corregir(key, campo, detail.get(campo) or "", titular)
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
             for field, label in (("descripcion_tecnica", "Características"), ("anatomia_craneal", "Anatomía craneal"), ("anatomia_postcraneal", "Anatomía poscraneal"), ("paleoecologia", "Paleoecología"), ("debate", "Debate"))

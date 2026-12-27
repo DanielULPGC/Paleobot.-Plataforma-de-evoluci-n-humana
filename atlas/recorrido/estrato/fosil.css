@@ -112,3 +112,4 @@
 .camino-huellas > div { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
 .camino-huellas small { color: var(--tarjeta-rotulo); font-size: .875rem; }
 @media (min-width: 48rem) { .camino-huellas { grid-template-columns: 11rem minmax(0, 1fr); padding: 1.25rem; gap: 2rem; } }
+.camino-preguntas { margin-top: 1rem; }

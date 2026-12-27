@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Cuatro correcciones científicas de la titular · 27/12/2026
+
+- La ESR data también cuarzo del sedimento; Moroto II era un arbolado abierto, estacionalmente seco y con gramíneas C4; *Homo naledi* tiene entre 465 y 610 cc y una anatomía locomotora en mosaico; las huellas de Laetoli indican diversidad, no un encuentro, y las de Koobi Fora sí comparten superficie. Detalle en `docs/validacion/resultados/2026-12-27_correcciones-titular.md`.
+
+## Preguntas y dudas abiertas · 27/12/2026
+
+- Página nueva con 17 preguntas frecuentes y nueve hipótesis pendientes de verificación, su grado de acuerdo y sus fuentes. Un aviso indica la fecha de revisión y se refuerza solo al cumplirse un año. Detalle en `docs/validacion/resultados/2026-12-27_preguntas-dudas.md`.
+
 ## Voz grabada en la introducción y autoría · 27/12/2026
 
 - La narración pasa a ser un archivo de audio propio: la voz del dispositivo no sonaba en el teléfono de la titular. Detalle en `docs/validacion/resultados/2026-12-27_introduccion-audio.md`.

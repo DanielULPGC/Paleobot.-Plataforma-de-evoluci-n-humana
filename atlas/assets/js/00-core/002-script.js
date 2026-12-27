@@ -2739,7 +2739,7 @@ const DB = [
 
   { id: "morotopithecus", clado: "basal", nombre: "Morotopithecus bishopi", anos: "~21 Ma", ubicacion: "Uganda", holo: "UMP 62-11", datacion: "Ar-Ar", cc: null, dieta: "Frugívora / folívora", herramientas: "Ninguna", imagen: "https://upload.wikimedia.org/wikipedia/commons/2/25/Morotopithecus_bishopi_Tubingen.JPG", mapa: MAPS.africa,
     descripcion: "Morotopithecus bishopi procede de Moroto II (Uganda) y es uno de los hominoideos más antiguos con indicios de ortogradía. Su columna lumbar, la escápula y el húmero sugieren una postura vertical más frecuente que la observada en Proconsul.",
-    experto: { descripcion_tecnica: "Vértebras lumbares con lordosis relativa. Escápula dorsalizada. Húmero robusto con rasgos de trepa vertical.", debate: "La interpretación ortógrada es aceptada por muchos autores, aunque otros advierten que el material es fragmentario y quizá no implique una postura vertical tan derivada.", anatomia_craneal: "Material craneal escaso; dentición de hominoideo temprano.", anatomia_postcraneal: "Columna, escápula y miembro superior compatibles con ortogradía incipiente.", paleoecologia: "Bosque húmedo del Mioceno inferior del África oriental.", cultura: "No documentada.", referencias: [{a:"Gebo et al.", y:1997, t:"A hominoid genus from the early Miocene of Uganda", j:"Science", d:"10.1126/science.276.5311.401"}, {a:"MacLatchy et al.", y:2000, t:"Postcranial functional morphology of Morotopithecus bishopi, with implications for the evolution of modern ape locomotion", j:"J Hum Evol", d:"10.1006/jhev.2000.0407"}] }, val_time: 20.0 },
+    experto: { descripcion_tecnica: "Vértebras lumbares con lordosis relativa. Escápula dorsalizada. Húmero robusto con rasgos de trepa vertical.", debate: "La interpretación ortógrada es aceptada por muchos autores, aunque otros advierten que el material es fragmentario y quizá no implique una postura vertical tan derivada.", anatomia_craneal: "Material craneal escaso; dentición de hominoideo temprano.", anatomia_postcraneal: "Columna, escápula y miembro superior compatibles con ortogradía incipiente.", paleoecologia: "Arbolado abierto y estacionalmente seco, con abundantes gramíneas C4 (hierbas de ambientes cálidos), en Moroto II, hace unos 21 Ma (MacLatchy et al., 2023). No era un bosque húmedo cerrado.", cultura: "No documentada.", referencias: [{a:"Gebo et al.", y:1997, t:"A hominoid genus from the early Miocene of Uganda", j:"Science", d:"10.1126/science.276.5311.401"}, {a:"MacLatchy et al.", y:2000, t:"Postcranial functional morphology of Morotopithecus bishopi, with implications for the evolution of modern ape locomotion", j:"J Hum Evol", d:"10.1006/jhev.2000.0407"}, {a:"MacLatchy et al.", y:2023, t:"The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in Uganda", j:"Science", d:"10.1126/science.abq2835"}] }, val_time: 20.0 },
 
   { id: "dryopithecus", clado: "basal", nombre: "Dryopithecus", anos: "12.5-11.1 Ma", ubicacion: "Europa", holo: "Saint-Gaudens", datacion: "Bio", cc: null, dieta: "Frugívora", herramientas: "Ninguna", imagen: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dryopithecus_Fontani_jaw.jpg", mapa: MAPS.europa,
     descripcion: "Dryopithecus agrupa varios grandes simios fósiles del Mioceno medio-tardío europeo. Presenta adaptaciones a locomoción arbórea avanzada y rasgos faciales que recuerdan a grandes simios actuales.",
@@ -2905,9 +2905,9 @@ const DB = [
     descripcion: "Homo gautengensis fue propuesto por Darren Curnoe para reunir restos sudafricanos de Sterkfontein, Swartkrans y Drimolen que habían sido asignados de forma variable a H. habilis, H. ergaster, Australopithecus o Paranthropus. Se añade porque completa el debate sobre la diversidad temprana de Homo en el sur de África, aunque su aceptación sigue siendo limitada.",
     experto: { descripcion_tecnica: "Holotipo Stw 53 y paratipos craneales, mandibulares y dentales. El diagnóstico se apoya en combinación de dientes relativamente grandes, mandíbulas robustas y morfología craneodental de Homo temprano del Plio-Pleistoceno sudafricano.", debate: "Muchos autores mantienen los especímenes dentro de Homo habilis sensu lato, Homo ergaster o incluso fuera de Homo. Es útil para enseñar el problema de clasificar fósiles fragmentarios, pero no debe presentarse como taxón consolidado.", anatomia_craneal: "Registro craneal fragmentario; Stw 53 y SK 847 se han usado en discusiones sobre Homo temprano sudafricano.", anatomia_postcraneal: "Material postcraneal escaso o difícil de atribuir con seguridad.", paleoecologia: "Cuevas kársticas del Cradle of Humankind y entornos mixtos de sabana arbolada durante el Plio-Pleistoceno.", cultura: "Posible asociación con herramientas olduvayenses y restos quemados en algunos contextos sudafricanos, pero la atribución taxonómica directa es incierta.", referencias: [{a:"Curnoe", y:2010, t:"A review of early Homo in southern Africa focusing on cranial, mandibular and dental remains, with the description of a new species (Homo gautengensis sp. nov.)", j:"HOMO", d:"10.1016/j.jchb.2010.04.002"}, {a:"Antón", y:2012, t:"Early Homo: Who, When, and Where", j:"Current Anthropology", d:"10.1086/667695"}, {a:"Hughes y Tobias", y:1977, t:"A fossil skull probably of the genus Homo from Sterkfontein, Transvaal", j:"Nature", d:"10.1038/265310a0"}] }, val_time: 1.8 },
 
-  { id: "naledi", clado: "homo", nombre: "Homo naledi", anos: "335-236 ka", ubicacion: "Sudáfrica", holo: "DH1", datacion: "Múltiples (ESR, U-Series, OSL, paleomagnetismo)", cc: 465, dieta: "Omnívora", herramientas: "Posible", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Homo_naledi_LE1_skull.jpg/800px-Homo_naledi_LE1_skull.jpg", mapa: MAPS.sudafrica, 
-    descripcion: "Homo naledi, hallada en 2013 en la Cámara de Dinaledi (Rising Star Cave, Sudáfrica) y descrita por Lee Berger et al. en 2015, fue uno de los hallazgos más mediáticos de la última década: más de 1550 fragmentos óseos de al menos 15 individuos en una cámara de acceso extremadamente difícil. Lo más perturbador de naledi es su cronología: con 335-236 ka —cuando en África ya existía H. sapiens— presenta un cerebro diminuto de ~465 cc (comparable al de Au. africanus), extremidades superiores curvadas para el trepado, y pies y piernas plenamente modernos y bípedos. Este mosaico de rasgos primitivos y derivados coexistió con humanos modernos. Berger et al. han defendido la hipótesis de depósito deliberado de cadáveres y posibles motivos geométricos, pero la interpretación sigue en debate y debe contrastarse con críticas tafonómicas, sedimentológicas y de replicación independiente.",
-    experto: { descripcion_tecnica: "Cc ~465 cc (pequeño como Au. africanus). Manos curvadas para arborealismo. Pies modernos bípedos. Pelvis amplia. Alta densidad de especímenes en cueva de acceso muy difícil (~12 m de paso estrecho).", debate: "Debate sobre el depósito de la cueva: ¿entierro intencional? Berger et al. (2025) proponen evidencias de enterramiento deliberado y motivos geométricos en el sistema Rising Star. Martinón-Torres et al. (2024) sostienen que no hay pruebas científicas de enterramiento ni de arte rupestre. Otros autores han pedido cautela, análisis sedimentológicos independientes y separación clara entre depósito de cuerpos, enterramiento, grabados e intencionalidad simbólica. En 2026, el análisis de las proteínas del esmalte de al menos 20 individuos no identificó con seguridad ningún varón (Madupe et al., 2026). Puede deberse a que todos fueran mujeres o a que los varones carecieran del marcador; no está resuelto.", anatomia_craneal: "Cc ~465 cc. Cráneo pequeño con morfología de Homo. Toro supraorbitario moderado.", anatomia_postcraneal: "Mosaico: manos con rasgos primitivos (dedos curvados), pies y piernas modernos (bípedos eficientes).", paleoecologia: "Cueva profunda del Cradle of Humankind. El acceso restringido reduce algunas explicaciones simples, pero no elimina la necesidad de evaluar procesos naturales y postdeposicionales.", cultura: "Posibles prácticas mortuorias y posibles marcas o grabados en la cueva; debate activo, sin consenso cerrado sobre intencionalidad simbólica.", referencias: [{a:"Berger et al.", y:2015, t:"Homo naledi, a new species of the genus Homo from the Dinaledi Chamber, South Africa", j:"eLife", d:"10.7554/eLife.09560"}, {a:"Dirks et al.", y:2017, t:"The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa", j:"eLife", d:"10.7554/eLife.24231"}, {a:"Berger et al.", y:2025, t:"Evidence for deliberate burial of the dead by Homo naledi", j:"eLife", d:"10.7554/eLife.89106.3"}, {a:"Martinón-Torres et al.", y:2024, t:"No scientific evidence that Homo naledi buried their dead and produced rock art", j:"J Hum Evol", d:"10.1016/j.jhevol.2023.103464"}, {a:"Madupe et al.", y:2026, t:"Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers", j:"Cell", d:"10.1016/j.cell.2026.05.044"}] }, val_time: 0.3 },
+  { id: "naledi", clado: "homo", nombre: "Homo naledi", anos: "335-236 ka", ubicacion: "Sudáfrica", holo: "DH1", datacion: "Múltiples (ESR, U-Series, OSL, paleomagnetismo)", cc: 560, ccRango: "465-610", dieta: "Omnívora", herramientas: "Posible", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Homo_naledi_LE1_skull.jpg/800px-Homo_naledi_LE1_skull.jpg", mapa: MAPS.sudafrica, 
+    descripcion: "Homo naledi, hallada en 2013 en la Cámara de Dinaledi (Rising Star Cave, Sudáfrica) y descrita por Lee Berger et al. en 2015, fue uno de los hallazgos más mediáticos de la última década: más de 1550 fragmentos óseos de al menos 15 individuos en una cámara de acceso extremadamente difícil. Lo más perturbador de naledi es su cronología: con 335-236 ka —cuando en África ya existía H. sapiens— presenta un cerebro pequeño, de 465 a 610 cc según el cráneo (560 en el holotipo, DH1), dedos de la mano curvados, aptos para trepar, y piernas y pies parecidos en muchos rasgos a los nuestros, pero no iguales. Caminaba erguida, con una anatomía locomotora propia. Este mosaico de rasgos primitivos y derivados coexistió con humanos modernos. Berger et al. han defendido la hipótesis de depósito deliberado de cadáveres y posibles motivos geométricos, pero la interpretación sigue en debate y debe contrastarse con críticas tafonómicas, sedimentológicas y de replicación independiente.",
+    experto: { descripcion_tecnica: "Cc 465-610 cc: DH3, 465; DH1, 560; LES1, 610. Manos curvadas para arborealismo. Pie en gran parte parecido al actual, con el arco más bajo y las falanges algo más curvadas. Pelvis amplia. Alta densidad de especímenes en cueva de acceso muy difícil (~12 m de paso estrecho).", debate: "Debate sobre el depósito de la cueva: ¿entierro intencional? Berger et al. (2025) proponen evidencias de enterramiento deliberado y motivos geométricos en el sistema Rising Star. Martinón-Torres et al. (2024) sostienen que no hay pruebas científicas de enterramiento ni de arte rupestre. Otros autores han pedido cautela, análisis sedimentológicos independientes y separación clara entre depósito de cuerpos, enterramiento, grabados e intencionalidad simbólica. En 2026, el análisis de las proteínas del esmalte de al menos 20 individuos no identificó con seguridad ningún varón (Madupe et al., 2026). Puede deberse a que todos fueran mujeres o a que los varones carecieran del marcador; no está resuelto.", anatomia_craneal: "Cc 465-610 cc. Cráneo pequeño con morfología de Homo. Toro supraorbitario moderado.", anatomia_postcraneal: "Mosaico: dedos de la mano muy curvados; pierna y pie en gran parte parecidos a los actuales, con diferencias en el arco y en las falanges. Bípeda, pero sin una locomoción plenamente moderna.", paleoecologia: "Cueva profunda del Cradle of Humankind. El acceso restringido reduce algunas explicaciones simples, pero no elimina la necesidad de evaluar procesos naturales y postdeposicionales.", cultura: "Posibles prácticas mortuorias y posibles marcas o grabados en la cueva; debate activo, sin consenso cerrado sobre intencionalidad simbólica.", referencias: [{a:"Berger et al.", y:2015, t:"Homo naledi, a new species of the genus Homo from the Dinaledi Chamber, South Africa", j:"eLife", d:"10.7554/eLife.09560"}, {a:"Dirks et al.", y:2017, t:"The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa", j:"eLife", d:"10.7554/eLife.24231"}, {a:"Berger et al.", y:2025, t:"Evidence for deliberate burial of the dead by Homo naledi", j:"eLife", d:"10.7554/eLife.89106.3"}, {a:"Martinón-Torres et al.", y:2024, t:"No scientific evidence that Homo naledi buried their dead and produced rock art", j:"J Hum Evol", d:"10.1016/j.jhevol.2023.103464"}, {a:"Madupe et al.", y:2026, t:"Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers", j:"Cell", d:"10.1016/j.cell.2026.05.044"}, {a:"Hawks et al.", y:2017, t:"New fossil remains of Homo naledi from the Lesedi Chamber, South Africa", j:"eLife", d:"10.7554/eLife.24232"}, {a:"Harcourt-Smith et al.", y:2015, t:"The foot of Homo naledi", j:"Nature Communications", d:"10.1038/ncomms9432"}] }, val_time: 0.3 },
 
   { id: "jebel_irhoud", clado: "homo", nombre: "H. sapiens (Jebel Irhoud)", anos: "315 ka", ubicacion: "Marruecos", holo: "Irhoud 1", datacion: "TL/ESR", cc: 1450, dieta: "Omnívora", herramientas: "MSA", imagen: "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jebel_Irhoud-1_NMNH.jpg", mapa: MAPS.africa,
     descripcion: "La serie fósil de Jebel Irhoud, re-datada en 2017 a unos 315 ka, desplazó el origen de Homo sapiens hacia el noroeste de África y reforzó un modelo panafricano. Los cráneos combinan una cara moderna con una bóveda todavía alargada, mostrando que la morfología sapiens surgió por etapas.",
@@ -4459,7 +4459,7 @@ const ACTIVE_DEBATES = [
     resumen: 'Naledi combina un neurocráneo pequeño con pies, manos y dentición que encajan solo parcialmente en Homo, lo que mantiene abierta su posición dentro del árbol.',
     clados: ['homo'],
     temas: ['Homo naledi', 'mosaico anatómico', 'deposición funeraria'],
-    pro: 'Un sector lo interpreta como Homo muy basal, quizá cercano a los primeros linajes del género, porque combina locomoción plenamente bípeda, dentición relativamente Homo y un patrón evolutivo en mosaico.',
+    pro: 'Un sector lo interpreta como Homo muy basal, quizá cercano a los primeros linajes del género, porque combina un bipedismo habitual con rasgos propios, dentición relativamente Homo y un patrón evolutivo en mosaico.',
     con: 'Otros autores creen que la mezcla de rasgos no basta para fijar su posición y advierten que puede estar más derivado de lo esperado o representar una rama lateral muy especializada sin relación directa con sapiens.',
     refs: [
       { a:'Berger et al.', y:2025, t:'Evidence for deliberate burial of the dead by Homo naledi', j:'eLife', d:'10.7554/eLife.89106.3', kind:'debated', status:'caution', note:'Leer junto con las respuestas críticas y la revisión tafonomica.' },
@@ -7808,7 +7808,7 @@ function renderMisconceptionGuard(sp, expert = getSpeciesExpert(sp)) {
   if (sp.cc) {
     items.push({
       wrong: 'Más cerebro no equivale automáticamente a “más avanzado”.',
-      fix: `${sp.cc} cc debe compararse con cuerpo, ecología, conducta documentada y parentesco, no leerse como ranking.`
+      fix: `${sp.ccRango || sp.cc} cc debe compararse con cuerpo, ecología, conducta documentada y parentesco, no leerse como ranking.`
     });
   } else if (expert.debate) {
     items.push({
@@ -8386,8 +8386,8 @@ function renderGuidedScientificComparison(sp, expert = getSpeciesExpert(sp)) {
   const otherExpert = getSpeciesExpert(other);
   const statusA = ESTADO_LABEL[sp.estado || 'aceptada'] || 'Aceptada';
   const statusB = ESTADO_LABEL[other.estado || 'aceptada'] || 'Aceptada';
-  const ccA = Number.isFinite(Number(sp.cc)) ? `${sp.cc} cc` : 'sin dato';
-  const ccB = Number.isFinite(Number(other.cc)) ? `${other.cc} cc` : 'sin dato';
+  const ccA = Number.isFinite(Number(sp.cc)) ? `${sp.ccRango || sp.cc} cc` : 'sin dato';
+  const ccB = Number.isFinite(Number(other.cc)) ? `${other.ccRango || other.cc} cc` : 'sin dato';
   const rows = [
     ['Cronología', sp.anos || 's/d', other.anos || 's/d', `Pregunta: ¿son contemporáneos o forman una secuencia? (${getComparisonAgeGapLabel(sp, other)})`],
     ['Región', sp.ubicacion || 's/d', other.ubicacion || 's/d', 'Pregunta: ¿comparar regiones ayuda o introduce sesgo geográfico?'],
@@ -8753,7 +8753,7 @@ function showDetail(sp) {
   const safeYears = escapeHtmlText(sp.anos);
   const safeHolotype = escapeHtmlText(sp.holo);
   const safeDating = escapeHtmlText(sp.datacion);
-  const safeCc = escapeHtmlText(sp.cc || '?');
+  const safeCc = escapeHtmlText(sp.ccRango || sp.cc || '?');
   
   let mapCard = '';
   const coords = SITES[sp.id];
@@ -9943,7 +9943,7 @@ function renderMatrix() {
         const safeHolo  = escapeHtmlText(s.holo);
         const safeDat   = escapeHtmlText(s.datacion);
         const safeDiet  = escapeHtmlText(s.dieta || '—');
-        const safeCC    = escapeHtmlText(String(s.cc || '—'));
+        const safeCC    = escapeHtmlText(String(s.ccRango || s.cc || '—'));
         const safeClado = escapeHtmlText(CLADE_NAMES[s.clado] || s.clado);
         const safeEst   = escapeHtmlText(est);
 
@@ -10010,9 +10010,9 @@ function morphState(sp, key) {
     if (key === 'cc') {
         if (!sp.cc) return { state:'unknown', label:'Sin dato', pct:0 };
         const pct = Math.min(100, Math.round((sp.cc / 1600) * 100));
-        if (sp.cc >= 1100) return { state:'present', label:`Alta (${sp.cc} cc)`, pct };
-        if (sp.cc >= 600) return { state:'partial', label:`Media (${sp.cc} cc)`, pct };
-        return { state:'absent', label:`Baja (${sp.cc} cc)`, pct };
+        if (sp.cc >= 1100) return { state:'present', label:`Alta (${sp.ccRango || sp.cc} cc)`, pct };
+        if (sp.cc >= 600) return { state:'partial', label:`Media (${sp.ccRango || sp.cc} cc)`, pct };
+        return { state:'absent', label:`Baja (${sp.ccRango || sp.cc} cc)`, pct };
     }
     return { state:'unknown', label:'No documentado' };
 }
@@ -10290,7 +10290,7 @@ function renderMultiComparison() {
             <div class="cmp-card-kicker" style="color:${seriesColors[sp.id]}">${CLADE_NM[sp.clado] || sp.clado}</div>
             <div class="cmp-card-name" lang="la">${escapeHtmlText(sp.nombre)}</div>
             <div class="cmp-card-sub">${escapeHtmlText(sp.anos || '—')} · 📍 ${escapeHtmlText(sp.ubicacion || '—')}</div>
-            ${sp.cc ? `<div class="cmp-card-sub">🧠 ${sp.cc} cc</div>` : ''}
+            ${sp.cc ? `<div class="cmp-card-sub">🧠 ${sp.ccRango || sp.cc} cc</div>` : ''}
           </article>`).join('')}
       </div>
 
@@ -10523,7 +10523,7 @@ function _cmpRenderTraitsTable(species, estadoLabel, cladeNames) {
   const rows = [
     { label: 'Cronología', fn: sp => escapeHtmlText(sp.anos || '—') },
     { label: 'Datación', fn: sp => escapeHtmlText(sp.datacion || '—') },
-    { label: 'Cap. craneal', fn: sp => sp.cc ? `${sp.cc} cc` : '<span class="cmp-empty-note">sin dato</span>' },
+    { label: 'Cap. craneal', fn: sp => sp.cc ? `${sp.ccRango || sp.cc} cc` : '<span class="cmp-empty-note">sin dato</span>' },
     { label: 'Holotipo', fn: sp => `<span class="cmp-mono-value">${escapeHtmlText(sp.holo || '—')}</span>` },
     { label: 'Dieta', fn: sp => escapeHtmlText(sp.dieta || '—') },
     { label: 'Herramientas', fn: sp => escapeHtmlText(sp.herramientas || '—') },
@@ -10971,7 +10971,7 @@ function buildAcademicPrintSheet(sp) {
     const safePrintLocation = escapeHtmlText(sp.ubicacion);
     const safePrintHolotype = escapeHtmlText(sp.holo);
     const safePrintDating = escapeHtmlText(sp.datacion);
-    const safePrintCc = escapeHtmlText(sp.cc ? sp.cc + ' cc' : 'No disponible');
+    const safePrintCc = escapeHtmlText(sp.cc ? (sp.ccRango || sp.cc) + ' cc' : 'No disponible');
     const safePrintDiscovery = escapeHtmlText(disc ? `${disc.anio} · ${disc.autor}` : 'No cargado');
     const safePrintStatus = escapeHtmlText(ESTADO_LABEL[sp.estado || 'aceptada'] || 'Aceptada');
     const safePrintSummary = escapeHtmlText(sp.descripcion);
@@ -11104,7 +11104,7 @@ function renderSpeciesGuideQuestions(sp) {
 
   // Pregunta sobre cognición para Homo
   if (isHomo && sp.cc && sp.cc > 600) {
-    questions.push(`La capacidad craneal de ${escapeHtmlText(sp.nombre)} es ${sp.cc} cc. ¿Implica necesariamente mayor complejidad cognitiva? ¿Qué otras evidencias acompañarían esa inferencia?`);
+    questions.push(`La capacidad craneal de ${escapeHtmlText(sp.nombre)} es ${sp.ccRango || sp.cc} cc. ¿Implica necesariamente mayor complejidad cognitiva? ¿Qué otras evidencias acompañarían esa inferencia?`);
   }
 
   if (questions.length === 0) return '';
@@ -13824,7 +13824,7 @@ const ITINERARIES = [
     intro: 'Desde los primeros hominoideos del Mioceno africano hasta el género más representativo del Plioceno, esta ruta recorre la gradual conquista del medio abierto: el paso del arborealismo cuadrúpedo al bipedismo obligado en el mosaico de bosque-sabana del corredor africano oriental.',
     stops: [
       { id: 'proconsul',  transition: null },
-      { id: 'morotopithecus', transition: 'El hallazgo de Morotopithecus en Uganda sugiere que la postura más erguida emergió muy pronto en los hominoideos, mucho antes de la separación del linaje humano. Los bosques del Mioceno africano serán el escenario de los próximos 15 millones de años de experimentos locomotores.' },
+      { id: 'morotopithecus', transition: 'El hallazgo de Morotopithecus en Uganda sugiere que la postura más erguida emergió muy pronto en los hominoideos, mucho antes de la separación del linaje humano. Moroto II era un arbolado abierto y seco en parte del año, no un bosque cerrado. Los paisajes variados del Mioceno africano serán el escenario de los próximos 15 millones de años de experimentos locomotores.' },
       { id: 'dryopithecus', transition: 'Con la extensión de hominoideos hacia Europa durante el Mioceno medio, el género Dryopithecus ilustra la gran radiación de grandes simios que dominó el Viejo Mundo antes del enfriamiento global que los reduciría a unos pocos linajes.' },
       { id: 'graecopithecus', transition: 'A 7.2 Ma, los registros del Mediterráneo oriental muestran fragmentos que algunos investigadores interpretan como los primeros candidatos a homininos fuera de África, reflejo de las drásticas transformaciones ambientales del Mioceno tardío.' },
       { id: 'sahel',       transition: 'Toumaï, hallado en el Chad a 7 Ma, disloca definitivamente el eje del árbol evolutivo: los primeros homininos no vivían solo en el Valle del Rift. Su foramen magnum ya apunta hacia abajo, primer indicio de locomoción más vertical.' },
@@ -13907,7 +13907,7 @@ function renderItinStop() {
           <span class="sp-tag">${sp.anos}</span>
           <span class="sp-tag itin-clade-tag">${CLADE_NM[sp.clado]||sp.clado}</span>
           <span class="sp-tag itin-location-tag">📍 ${sp.ubicacion}</span>
-          ${sp.cc ? `<span class="sp-tag">🧠 ${sp.cc} cc</span>` : ''}
+          ${sp.cc ? `<span class="sp-tag">🧠 ${sp.ccRango || sp.cc} cc</span>` : ''}
           ${sp.herramientas && sp.herramientas !== 'Ninguna' && sp.herramientas !== 'No' ? `<span class="sp-tag">🪨 ${sp.herramientas}</span>` : ''}
         </div>
         <h2 class="itin-card-title">${sp.nombre}</h2>
@@ -14686,7 +14686,7 @@ function renderPhyloTimelineLegacy() {
 
         // Debated badge
         if (deb) p.push(`<text x="${(x1+5).toFixed(1)}" y="${(y+3.5).toFixed(1)}" font-size="8" fill="white" font-weight="700" font-family="'JetBrains Mono',monospace">⚠</text>`);
-        p.push(`<title>${sp.nombre} · ${sp.anos}${sp.cc?' · '+sp.cc+' cc':''}${disc?' · Desc. '+disc.anio:''}</title>`);
+        p.push(`<title>${sp.nombre} · ${sp.anos}${sp.cc?' · '+(sp.ccRango||sp.cc)+' cc':''}${disc?' · Desc. '+disc.anio:''}</title>`);
         p.push(`</g>`);
       });
 
@@ -14774,7 +14774,7 @@ function renderPhyloTimelineLegacy() {
           if (sp.cc) {
             cw.style.display='';
             const ce=document.getElementById('pt-cc'), cf=document.getElementById('pt-cc-fill');
-            if (ce) ce.textContent=sp.cc+' cc';
+            if (ce) ce.textContent=(sp.ccRango||sp.cc)+' cc';
             if (cf) { cf.style.width=Math.round((sp.cc/MAX_CC_T)*100)+'%'; cf.style.background=CLADE_COLORS[sp.clado]||'#888'; }
           } else cw.style.display='none';
         }
@@ -15313,7 +15313,7 @@ function renderMapSelectionCard(sp) {
     const safeMapCladeClass = escapeHtmlAttr(sp.clado === 'basal' ? 'pt-badge-basal' : sp.clado === 'australo' ? 'pt-badge-australo' : sp.clado === 'paran' ? 'pt-badge-paran' : 'pt-badge-homo');
     const safeMapYears = escapeHtmlText(sp.anos);
     const safeMapHolotype = escapeHtmlText(sp.holo);
-    const safeMapCc = escapeHtmlText(sp.cc ? sp.cc + ' cc' : 'No disponible');
+    const safeMapCc = escapeHtmlText(sp.cc ? (sp.ccRango || sp.cc) + ' cc' : 'No disponible');
     const safeMapLensLabel = escapeHtmlText(lens ? lens.label : 'Fuera de las lentes principales');
     const safeMapStateLabel = escapeHtmlText(stateLabel);
     const safeMapId = escapeHtmlAttr(sp.id);
@@ -15630,7 +15630,7 @@ function renderMapView() {
             const ccWrap = document.getElementById('pt-cc-wrap');
             if (sp.cc) {
                 ccWrap.style.display = '';
-                document.getElementById('pt-cc').textContent = sp.cc + ' cc';
+                document.getElementById('pt-cc').textContent = (sp.ccRango || sp.cc) + ' cc';
                 document.getElementById('pt-cc-fill').style.width = Math.round((sp.cc / MAX_CC_T) * 100) + '%';
                 document.getElementById('pt-cc-fill').style.background = CLADE_COLORS[sp.clado] || '#888';
             } else { ccWrap.style.display = 'none'; }
@@ -16133,7 +16133,7 @@ function renderPresSlide() {
   if (statsEl) {
     statsEl.innerHTML =
       '<div class="pres-stat"><span class="pres-stat-icon">' + PRES_ICON_SVG.time + '</span><span class="pres-stat-val">' + escapeHtmlText(sp.anos || '—') + '</span><span class="pres-stat-lbl">Cronología</span></div>' +
-      '<div class="pres-stat"><span class="pres-stat-icon">' + PRES_ICON_SVG.cranial + '</span><span class="pres-stat-val">' + escapeHtmlText(sp.cc ? sp.cc + ' cc' : '—') + '</span><span class="pres-stat-lbl">Cap. craneal</span></div>' +
+      '<div class="pres-stat"><span class="pres-stat-icon">' + PRES_ICON_SVG.cranial + '</span><span class="pres-stat-val">' + escapeHtmlText(sp.cc ? (sp.ccRango || sp.cc) + ' cc' : '—') + '</span><span class="pres-stat-lbl">Cap. craneal</span></div>' +
       '<div class="pres-stat"><span class="pres-stat-icon">' + PRES_ICON_SVG.diet + '</span><span class="pres-stat-val compact">' + escapeHtmlText(sp.dieta || '—') + '</span><span class="pres-stat-lbl">Dieta</span></div>';
   }
 
@@ -19314,7 +19314,7 @@ function filterBuilderPalette(query) {
 const DATING_METHODS = {
   c14: { label: '14C', min: 0, max: 0.05, error: 0.003, needs: 'materia orgánica joven' },
   arar: { label: 'Ar-Ar', min: 0.1, max: 10, error: 0.04, needs: 'cenizas volcánicas' },
-  esr: { label: 'ESR', min: 0.05, max: 2.5, error: 0.08, needs: 'dientes o carbonatos' },
+  esr: { label: 'ESR', min: 0.05, max: 2.5, error: 0.08, needs: 'dientes, carbonatos o cuarzo del sedimento' },
   useries: { label: 'U-Series', min: 0.01, max: 0.6, error: 0.03, needs: 'calcita/espeleotemas' },
   bio: { label: 'Biocronología', min: 0, max: 23, error: 0.25, needs: 'fauna asociada' }
 };
@@ -19322,7 +19322,7 @@ const DATING_METHODS = {
 const DATING_SITES = {
   olduvai: { label: 'Olduvai Gorge', age: 1.85, site: 'Tanzania', raw: ['Toba/cenizas volcánicas intercaladas', 'Fauna africana de Pleistoceno inferior', 'Industria olduvayense y niveles achelenses'], allowed: ['arar','esr','bio'] },
   hadar: { label: 'Hadar', age: 3.18, site: 'Etiopía', raw: ['Tufos volcánicos regionales', 'Estratigrafía de la Formación Hadar', 'Fauna de mosaico boscoso-abierto'], allowed: ['arar','bio'] },
-  atapuerca: { label: 'Atapuerca Gran Dolina', age: 0.85, site: 'España', raw: ['Rellenos kársticos estratificados', 'ESR en dientes y paleomagnetismo', 'Fauna europea del Pleistoceno inferior'], allowed: ['esr','bio'] },
+  atapuerca: { label: 'Atapuerca Gran Dolina', age: 0.85, site: 'España', raw: ['Rellenos kársticos estratificados', 'ESR en dientes y en cuarzo del sedimento, y paleomagnetismo', 'Fauna europea del Pleistoceno inferior'], allowed: ['esr','bio'] },
   sterkfontein: { label: 'Sterkfontein', age: 2.2, age_max: 3.67, site: 'Sudáfrica', raw: ['Brechas calcificadas', 'Fauna de cueva', 'U-Pb (Granger et al. 2022: ~3.67 Ma) vs. biocronología clásica (~2.2 Ma): debate activo. Ver ficha de Au. prometheus.'], allowed: ['bio','esr'] },
   denisova: { label: 'Cueva de Denisova', age: 0.10, site: 'Siberia', raw: ['Sedimentos con ADN antiguo', 'Carbones puntuales en niveles superiores', 'OSL/14C según unidad'], allowed: ['c14','useries','esr','bio'] },
   jebel: { label: 'Jebel Irhoud', age: 0.315, site: 'Marruecos', raw: ['Sílex calentado', 'ESR/TL en contexto arqueológico', 'Fauna norteafricana del Pleistoceno medio'], allowed: ['esr','useries','bio'] }
@@ -19402,7 +19402,7 @@ const _socraticState = new Map();
 const SOCRATIC_REFUTATIONS = {
   naledi_position: {
     A: 'Los críticos señalan que la mezcla de rasgos podría reflejar un linaje muy especializado y sin relación directa con los primeros Homo, y que el material postcraneal conocido no permite resolver aún su posición filogenética con criterios estrictos.',
-    B: 'Sus defensores argumentan que la locomoción plenamente bípeda y los patrones dentales, aunque mixtos, sí son compatibles con una posición basal dentro del género Homo, y que el mosaico anatómico es precisamente esperable en linajes de transición.'
+    B: 'Sus defensores argumentan que el bipedismo habitual, con rasgos propios, y los patrones dentales, aunque mixtos, sí son compatibles con una posición basal dentro del género Homo, y que el mosaico anatómico es precisamente esperable en linajes de transición.'
   },
   bodoensis_validity: {
     A: 'Los críticos la consideran una etiqueta nomenclatural innecesaria porque el material africano del Pleistoceno medio forma probablemente un continuum difícil de parcelar en especies discretas sin un diagnóstico anatómico más sólido.',
