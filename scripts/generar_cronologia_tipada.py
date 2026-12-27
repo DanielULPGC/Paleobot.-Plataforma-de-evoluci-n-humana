@@ -66,6 +66,19 @@ PLANTILLA = r"""/* PaleoBot · cronología tipada común (GENERADO: no editar a 
     if (f.doi) t += ' <a href="https://doi.org/' + e(f.doi) + '" rel="noopener" target="_blank">https://doi.org/' + e(f.doi) + '</a>';
     return '<li>' + t + '</li>';
   }
+  /* 27-12-2026 · Aviso de vigencia (petición de la titular). La fecha es la de la revisión de los registros
+     (FECHA_REVISION_CRONOLOGIA, en build.py). Pasados doce meses se refuerza solo; no busca novedades. */
+  function vencida() {
+    var f = D.fecha.split('-').map(Number), hoy = new Date();
+    var meses = (hoy.getFullYear() - f[2]) * 12 + hoy.getMonth() + 1 - f[1] - (hoy.getDate() < f[0] ? 1 : 0);
+    return meses >= 12 ? 'Atención: han pasado ' + meses + ' meses desde esa revisión. Compruebe si hay estudios posteriores.' : '';
+  }
+  function vigencia() {
+    var f = D.fecha.split('-').map(Number), v = vencida();
+    var mes = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'][f[1] - 1];
+    return '<aside class="pb-vigencia' + (v ? ' pb-vencida' : '') + '" aria-label="Vigencia de las fechas"><p><strong>Estas fechas pueden quedarse anticuadas.</strong> Se revisaron una a una el ' +
+      f[0] + ' de ' + mes + ' de ' + f[2] + '. Antes de citar una, busque si hay estudios posteriores.</p>' + (v ? '<p><strong>' + v + '</strong></p>' : '') + '</aside>';
+  }
   /* Bloque HTML con el mismo contenido que la ficha de la consulta ligera. nivel: nivel del encabezado (2-4). */
   function html(id, nivel) {
     var r = registro(id);
@@ -78,10 +91,10 @@ PLANTILLA = r"""/* PaleoBot · cronología tipada común (GENERADO: no editar a 
       '<p><strong>Tipo de evidencia:</strong> ' + e(r.tipo) + '; ' + e(r.entidad) + '. <strong>Método:</strong> ' + e(r.metodo) +
       '. <strong>Relación de la datación:</strong> ' + e(r.relacion) + '.</p>';
     if (r.fuentes.length) s += '<details class="pb-crono-fuentes"><summary>Fuentes de la datación</summary><ul>' + r.fuentes.map(cita).join('') + '</ul></details>';
-    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(D.fecha) + '. «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
+    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(D.fecha) + '. Una datación posterior puede cambiarlo.' + (vencida() ? ' <strong>' + vencida() + '</strong>' : '') + ' «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
     return s;
   }
-  window.PBCronologia = { registro: registro, html: html, datos: D };
+  window.PBCronologia = { registro: registro, html: html, vigencia: vigencia, datos: D };
 })();
 """
 

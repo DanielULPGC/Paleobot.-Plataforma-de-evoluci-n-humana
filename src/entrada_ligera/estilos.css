@@ -182,6 +182,11 @@
 .pb-crono .pb-crono-tipo { font-size: var(--t-xs); font-family: var(--f-titulo); padding: .1rem .55rem; border-radius: 999px; border: 1px solid var(--borde-control); }
 .pb-crono p { margin: .35rem 0; line-height: 1.55; }
 .pb-crono .pb-crono-nota { color: var(--tinta-2); font-size: var(--t-s); }
+/* 27-12-2026 · Aviso de vigencia de las fechas. */
+.pb-vigencia { border: 1px solid var(--debatida); border-left-width: 6px; border-radius: 8px; background: var(--debatida-fondo); color: var(--tinta); padding: .8rem 1rem; margin: 1rem 0; }
+.pb-vigencia p { margin: 0; max-width: 68ch; }
+.pb-vigencia p + p { margin-top: .5rem; }
+.pb-vigencia.pb-vencida { border-width: 3px; border-left-width: 10px; }
 .pb-crono-fuentes summary { cursor: pointer; font-weight: 600; margin-top: .35rem; }
 .pb-crono-fuentes ul { margin: .35rem 0 0; padding-left: 1.2rem; }
 .pb-crono a { overflow-wrap: anywhere; }
