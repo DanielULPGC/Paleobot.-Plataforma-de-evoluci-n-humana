@@ -5512,6 +5512,45 @@
       "evidence": "docs/validacion/resultados/2026-12-27_preguntas-dudas.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "2327e56fd748b8d163218463c072d827abc985cadc4a3b2fd20e8259d7a47d00",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzz/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "4ff895a9793e4e630a6216b7cf9262b1142187879eb8ab1e9e4579e2cea0fdfe",
+      "change": "Aviso de vigencia en la cronología y las fichas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_aviso-vigencia.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "625dc4c96e561c47b61d93b560fb386b20f52c541dfdddf5fac7fbfbe756bfc0",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzz/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "70f6d06e4f7e75fb0fc5c1b9f35a6a702f2a516893575ca23e54f22338332ed4",
+      "change": "Aviso de vigencia en la cronología y las fichas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_aviso-vigencia.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "1be58c334553e0d788a7e8dee5c123df2fac12418031865f3499a570f7d619a9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzz/ligera/index.html.snapshot",
+      "corrected_sha256": "46b24eab8fe950458e73a257e175ca5e3f13284f15741852be038b26e685d336",
+      "change": "Aviso de vigencia en la cronología y las fichas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-27_aviso-vigencia.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

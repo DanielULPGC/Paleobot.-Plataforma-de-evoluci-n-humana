@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Aviso de vigencia en la cronología y las fichas · 27/12/2026
+
+- La línea del tiempo y el índice de fichas avisan de que las fechas pueden quedarse anticuadas y dicen cuándo se revisaron. Cada ficha lo recuerda junto a su datación. Al año, el aviso se refuerza solo (salvo en la consulta en texto). Detalle en `docs/validacion/resultados/2026-12-27_aviso-vigencia.md`.
+
 ## Cuatro correcciones científicas de la titular · 27/12/2026
 
 - La ESR data también cuarzo del sedimento; Moroto II era un arbolado abierto, estacionalmente seco y con gramíneas C4; *Homo naledi* tiene entre 465 y 610 cc y una anatomía locomotora en mosaico; las huellas de Laetoli indican diversidad, no un encuentro, y las de Koobi Fora sí comparten superficie. Detalle en `docs/validacion/resultados/2026-12-27_correcciones-titular.md`.

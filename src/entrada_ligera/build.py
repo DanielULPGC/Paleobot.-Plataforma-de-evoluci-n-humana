@@ -217,7 +217,7 @@ def fuentes_datacion(entry: dict) -> str:
     if not items:
         return ""
     return ('<details class="pb-crono-fuentes"><summary>Fuentes de la datación</summary><ul>' + "".join(items) + "</ul></details>"
-            f'<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el {FECHA_REVISION_CRONOLOGIA}.</p>')
+            f'<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el {FECHA_REVISION_CRONOLOGIA}. Una datación posterior puede cambiarlo.</p>')
 
 
 def fmt_ma(ma: float) -> str:
