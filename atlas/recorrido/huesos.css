@@ -91,3 +91,10 @@
 .mv-caso p img{display:block;width:100%;max-width:18rem;height:auto;margin-top:var(--e-3);border-radius:var(--r-control)}
 .mv-dos{display:grid;gap:var(--e-4);margin-top:var(--e-4)}
 @media (min-width:48rem){.mv-dos,.mv-fotos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mv-real h3{font-size:var(--t-l)}
+.mv-fig.mv-real svg{max-width:40rem}
+.mv-fig.mv-real svg[aria-labelledby^="r3s-"]{max-width:26rem}
+.mv-fig .halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:round}
+.mv-fig .sombra{fill:none;stroke:#2b332c;stroke-width:4}
+.mv-fig.mv-real .linea{stroke:#fff}
+.mv-fig.mv-real .cota{stroke:#a3271b}
