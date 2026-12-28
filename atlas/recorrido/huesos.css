@@ -63,6 +63,7 @@
 .mv-fig .vert{fill:none;stroke:var(--mv-rojo);stroke-width:1.8;stroke-dasharray:4 4}
 .mv-fig .pie .h{stroke-width:1.1}
 .mv-fig .duda{fill:none;stroke:var(--mv-rojo);stroke-width:2;stroke-dasharray:4 4}
+.mv-fig svg[aria-labelledby^="d3-"]{max-width:24rem}
 .mv-sol{margin:var(--e-2) 0 var(--e-3)}
 .mv-leyenda{font-size:var(--t-s);color:var(--tinta-2);max-width:68ch}
 .mv-med{margin-top:var(--e-5);max-width:36rem}

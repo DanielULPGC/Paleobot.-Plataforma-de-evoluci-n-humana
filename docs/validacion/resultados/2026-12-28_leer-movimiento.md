@@ -8,7 +8,7 @@
 
 **Límites**
 
-- Solo están a escala la posición del agujero del cráneo, el ángulo del fémur y la separación del dedo gordo. El resto de los dibujos es orientativo; la inclinación del cuerpo está exagerada. La página lo indica en cada figura.
+- Solo están a escala la posición del agujero del cráneo, el ángulo del fémur y la separación del dedo gordo. La longitud del fémur y la separación de las caderas siguen aproximadamente la proporción de Lucy (se toma la anchura de la entrada de la pelvis como referencia). El resto de los dibujos es orientativo; la inclinación del cuerpo está exagerada. La página lo indica en cada figura.
 - La pelvis se dibuja sin escala: no se ha encontrado en fuentes accesibles una serie comparable de medidas del ilion para las tres especies.
 - Las medidas de Gruss et al. (2017) se han leído en la tabla que muestra el buscador, no en el artículo completo.
 - El grado de apoyo asignado a cada caso es un criterio didáctico propio y admite discusión.
@@ -42,3 +42,15 @@ Veredicto: apto con correcciones, todas aplicadas. Confirmó los 16 DOI de la pr
 - **Pie, contraste, cursivas y botones:** ajustados según sus recomendaciones.
 
 No pudo confirmar la posición exacta del foramen magnum de *Au. afarensis* respecto a los oídos; por eso el texto solo dice que está «más adelantado» y el dibujo se declara simplificado.
+
+## Segunda verificación independiente (Datador), sobre la versión mejorada
+
+Veredicto: apto con correcciones, todas aplicadas. Sin cifras erróneas; los 23 DOI y las tres licencias, confirmados.
+
+- **Cráneo:** se retira la deducción sobre el cuello, que la propia fuente considera insegura, y se expone el debate entre Russo y Kirk (2013) y Landi et al. (2020).
+- **Fémur:** el hueso se dibujaba demasiado corto; se rehace con la proporción aproximada de Lucy. También se corrige la inclinación de los muslos en la figura de la pelvis.
+- **Pelvis:** se aclara que los valores de mujeres actuales son medias de poblaciones.
+- **Pie, casos B y C, y ángulo en personas que no caminaban erguidas:** matizados.
+- **Gill et al. (2015):** el verificador no pudo abrir el artículo. El autor ha cotejado después las siete cifras con sus tablas 2 y 3, que indican media ± desviación estándar, mediante una herramienta de extracción de texto.
+
+Límites de la comprobación: varias fuentes se leyeron con una herramienta que extrae el texto, no en la página original; no se han probado la impresión ni un lector de pantalla. Este informe no sustituye a la revisión experta ni al piloto.

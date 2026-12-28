@@ -30,8 +30,8 @@ class LeerMovimiento(unittest.TestCase):
 
     def test_el_dibujo_muestra_el_angulo_indicado(self):
         js = leer("atlas/recorrido/huesos.js")
-        # La diáfisis va de (cadera + 17, yt) a (rodilla, yb): su tangente es la del ángulo indicado.
-        self.assertIn("rod = cad + 17 - (yb - yt) * Math.tan(v * Math.PI / 180)", js)
+        # La diáfisis va de (cadera + 20, yt) a (rodilla, yb): su tangente es la del ángulo indicado.
+        self.assertIn("rod = cad + 20 - (yb - yt) * Math.tan(v * Math.PI / 180)", js)
         self.assertIn("' 34 L' + xt + ' ' + yt + ' L' + xr + ' ' + yb", js)
 
     def grafico(self, i):
