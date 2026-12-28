@@ -1,0 +1,92 @@
+[
+ {
+  "nombre": "craneo-176237",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:2b2664bc-19fe-4cf5-80fb-50f96789d6ed/USNM176237_Cranium_-800-150k-1024-low.glb",
+  "sha256": "abf39fb574363533c7dc90138723d1568d656239ae08e4e080f09007126579e4",
+  "bytes": 1104268,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:2b2664bc-19fe-4cf5-80": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:2b2664bc-19fe-4cf5-80fb-50f967": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:2b2664bc-1": []
+  }
+ },
+ {
+  "nombre": "craneo-176233",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:0a99841c-b1b7-4780-bb41-09b995323a3d/USNM176233_cranium_-600_dec-150k-1024-low.glb",
+  "sha256": "1be2fa1de106ce004565959cd8750d2b76392db1dbd4c8ea2edeb6d1f22c7774",
+  "bytes": 1690564,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:0a99841c-b1b7-4780-bb": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:0a99841c-b1b7-4780-bb41-09b995": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:0a99841c-b": []
+  }
+ },
+ {
+  "nombre": "craneo-236977",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:1370ed09-04d4-4250-8bdf-def316bb38b2/USNM236977_Cranium_-800_dec-150k-1024-low.glb",
+  "sha256": "28a540e75f18d62824f00b04157c63d290ee5c33b1b65698a7fcc75ce49ff520",
+  "bytes": 1433540,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:1370ed09-04d4-4250-8b": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:1370ed09-04d4-4250-8bdf-def316": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:1370ed09-0": []
+  }
+ },
+ {
+  "nombre": "craneo-176229",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:804f24b2-09a4-4f96-8d9a-03ac78909066/USNM176229_cranium_-400_dec-150k-1024-low.glb",
+  "sha256": "3752fa7dbe7bb82e98029602e40d6e050d5350fd3dbe13811de97c658257142d",
+  "bytes": 1439068,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:804f24b2-09a4-4f96-8d": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:804f24b2-09a4-4f96-8d9a-03ac78": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:804f24b2-0": []
+  }
+ },
+ {
+  "nombre": "craneo-084655",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:f21b8197-af78-48ef-8145-498b2002b54a/USNM084655_Cranium_-500_dec-150k-1024-low.glb",
+  "sha256": "10dc93b581d61d41627ea68ce20fae9a3891e2bbe2d92ae61b795ceb04d3b848",
+  "bytes": 1461268,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:f21b8197-af78-48ef-81": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:f21b8197-af78-48ef-8145-498b20": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:f21b8197-a": []
+  }
+ }
+]
