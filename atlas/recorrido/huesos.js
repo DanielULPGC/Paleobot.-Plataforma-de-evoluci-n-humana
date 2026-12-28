@@ -30,24 +30,25 @@
       b.textContent = on ? b.dataset.b : b.dataset.a; poner(r, on ? si : no);
     });
   }
-  conmutar('b1', 'ver', 'En el chimpancé, el agujero queda detrás de la línea de los oídos. En los otros dos está más adelantado.', '');
+  conmutar('b1', 'ver', 'El borde del agujero queda al 13 % de la longitud del cráneo en el chimpancé, al 22 % en _Au. afarensis_ y al 31 % en nuestra especie, contando desde la nuca.', '');
   conmutar('b2', 'alza', 'El chimpancé inclina el cuerpo hacia la pierna de apoyo. En los otros dos, el músculo del lado de la cadera ayuda a mantener el tronco casi vertical.', '');
 
   /* Fémur: la cadera no se mueve; la rodilla se acerca al centro según la tangente del ángulo. */
-  var ang = id('ang'), num = id('ang-n'), r3 = id('r3'), patas = [].slice.call(D.querySelectorAll('.pata'));
+  var ang = id('ang'), num = id('ang-n'), r3 = id('r3'), marca = id('marca'), patas = [].slice.call(D.querySelectorAll('.pata'));
   function femur(v, hablar) {
-    var cad = 52, y0 = 40, y1 = 138, y2 = 224, rod = cad + 9 - (y1 - y0 - 12) * Math.tan(v * Math.PI / 180); // la diáfisis dibujada forma exactamente ese ángulo con la vertical
+    var cad = 56, yt = 48, yb = 150, y2 = 256, rod = cad + 17 - (yb - yt) * Math.tan(v * Math.PI / 180); // la diáfisis dibujada forma exactamente ese ángulo con la vertical
     patas.forEach(function (g) {
-      var k = Number(g.dataset.lado), xc = 180 + k * cad, xr = 180 + k * rod;
-      [].forEach.call(g.querySelectorAll('.fe,.fe-b'), function (p) { p.setAttribute('d', 'M' + (xc + k * 9) + ' ' + (y0 + 4) + ' L' + xr + ' ' + (y1 - 8)); });
-      [].forEach.call(g.querySelectorAll('.ti,.ti-b'), function (p) { p.setAttribute('d', 'M' + xr + ' ' + (y1 + 10) + ' V' + (y2 - 6)); });
-      var c = g.querySelector('circle'); c.setAttribute('cx', xc); c.setAttribute('cy', y0);
-      var e = g.querySelector('[data-r]'); e.setAttribute('cx', xr); e.setAttribute('cy', y1);
-      e = g.querySelector('[data-p]'); e.setAttribute('cx', xr); e.setAttribute('cy', y2 + 4);
+      var k = Number(g.dataset.lado), xc = 180 + k * cad, xt = 180 + k * (cad + 17), xr = 180 + k * rod;
+      var pon = function (e, x, y) { var n = g.querySelector('[data-e="' + e + '"]'); n.setAttribute('cx', x); n.setAttribute('cy', y); };
+      [].forEach.call(g.querySelectorAll('.fe,.fe-b'), function (p) { p.setAttribute('d', 'M' + xc + ' 34 L' + xt + ' ' + yt + ' L' + xr + ' ' + yb); });
+      g.querySelector('.vert').setAttribute('d', 'M' + xt + ' ' + yt + ' V' + (yb + 24));
+      [].forEach.call(g.querySelectorAll('.ti,.ti-b'), function (p) { p.setAttribute('d', 'M' + xr + ' 184 V' + (y2 - 6)); });
+      pon('cab', xc, 32); pon('t', xt + k * 5, yt - 6); pon('c1', xr - 9, yb + 10); pon('c2', xr + 9, yb + 10); pon('m', xr, 176); pon('p', xr, y2);
     });
+    marca.setAttribute('transform', 'translate(' + (112 + 226 * v / 16) + ' 0)');
     num.textContent = v + '°';
     var t = v < 1 ? '0°: como en un recién nacido humano.' : v <= 4 ? 'Como en el chimpancé: las rodillas quedan separadas.' : v < 8 ? 'Entre el chimpancé y una persona adulta. En la infancia, el ángulo humano pasa por aquí al aprender a caminar.' :
-      v <= 11 ? 'Dentro del intervalo de nuestra especie: las rodillas quedan cerca del centro.' : v <= 15 ? 'Dentro del intervalo de _Australopithecus_: a menudo mayor que el nuestro, aunque algunos fósiles coinciden con nuestro intervalo.' : 'Por encima de los intervalos de esta comparación.';
+      v < 9 ? 'Dentro del intervalo de nuestra especie: las rodillas quedan cerca del centro.' : v <= 11 ? 'Aquí coinciden nuestra especie y algunos fósiles de _Australopithecus_: con este ángulo solo, no se podrían distinguir.' : v === 12 ? 'El ángulo de Lucy, por encima del intervalo de nuestra especie.' : v <= 15 ? 'Por encima del intervalo de nuestra especie: aquí hay varios fósiles de _Australopithecus_, entre ellos la rodilla A.L. 129-1, con 15°.' : 'Por encima de todas las medidas de esta comparación.';
     ang.setAttribute('aria-valuetext', v + ' grados. ' + t.replace(/_/g, '')); poner(r3, hablar ? t : '');
   }
   ang.addEventListener('input', function () { femur(Number(ang.value), true); });

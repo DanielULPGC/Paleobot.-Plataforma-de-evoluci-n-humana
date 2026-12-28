@@ -1,6 +1,6 @@
 # Leer el movimiento en los huesos · 28-12-2026
 
-**Qué es.** Actividad de unos 25 minutos en `atlas/recorrido/huesos.html`. Compara chimpancé, *Australopithecus afarensis* y *Homo sapiens* en cuatro pistas: foramen magnum, pelvis, ángulo del fémur y pie. En cada una se predice, se prueba el dibujo y se separa lo que se observa, lo que se deduce y lo que no puede saberse. Termina con cuatro casos en los que se valora cuánto apoyan unos huesos la marcha erguida.
+**Qué es.** Actividad de unos 30 minutos en `atlas/recorrido/huesos.html`. Compara chimpancé, *Australopithecus afarensis* y *Homo sapiens* en cuatro pistas: foramen magnum, pelvis, ángulo del fémur y pie. En cada una se predice, se prueba el dibujo y se separa lo que se observa, lo que se deduce y lo que no puede saberse. Termina con cuatro casos en los que se valora cuánto apoyan unos huesos la marcha erguida.
 
 **Origen.** La titular propuso valorar el recurso externo «Bones and Muscles» (Techartist). No se incorpora: trata solo la anatomía humana actual, no cita fuentes y su licencia no está clara. De él se toma únicamente la idea general de tocar una estructura y ver qué movimiento permite. Todos los dibujos y textos son propios; los contornos de dos pelvis proceden de la figura «Cómo se reconoce el bipedismo», del propio PaleoBot.
 
@@ -8,13 +8,30 @@
 
 **Límites**
 
-- Los dibujos son esquemas sin escala; la inclinación del cuerpo está exagerada, y así se indica.
-- Los intervalos del ángulo del fémur proceden de Shefelbine et al. (2002), según su resumen y las citas de Miller y DeSilva (2024). Otras muestras varían, y así se indica.
+- Solo están a escala la posición del agujero del cráneo, el ángulo del fémur y la separación del dedo gordo. El resto de los dibujos es orientativo; la inclinación del cuerpo está exagerada. La página lo indica en cada figura.
+- La pelvis se dibuja sin escala: no se ha encontrado en fuentes accesibles una serie comparable de medidas del ilion para las tres especies.
+- Las medidas de Gruss et al. (2017) se han leído en la tabla que muestra el buscador, no en el artículo completo.
 - El grado de apoyo asignado a cada caso es un criterio didáctico propio y admite discusión.
 - Varias fuentes se han consultado por su resumen, no por el texto completo.
 - No se ha probado con estudiantes.
 
-## Verificación independiente (Datador)
+## Mejora de exactitud (petición de la titular: «lo más exacto posible»)
+
+| Pista | Medida | Fuente |
+| --- | --- | --- |
+| Cráneo | Borde posterior del agujero a la nuca, en % de la longitud: chimpancé 12 (machos) y 14 (hembras); *Au. afarensis* 19, 23 y 24; *H. sapiens* 31 (28-34) | Kimbel y Rak (2010), tabla 2 |
+| Cráneo | Inclinación: chimpancé 18° y 20°; *Au. afarensis* 14° y 16°; *H. sapiens* −8° | Kimbel y Rak (2010), tabla 2 |
+| Pelvis | Anchura de la entrada: Lucy 123-132 mm, mujer actual 124-132 mm. Fémur: Lucy 280-286 mm, mujer actual 380-441 mm | Gruss et al. (2017), tabla 1 |
+| Fémur | Chimpancé 1°-4,2°; *H. sapiens* 8°-11°; ocho fósiles de *Australopithecus* entre 9° y 15° | Miller y DeSilva (2024), tabla 2 |
+| Pie | Articulación del dedo gordo: chimpancé 118,9 ± 8,0 (n = 36); *H. sapiens* 93,4 ± 6,0 (n = 20); A.L. 333-28 94,0; StW 573 103,7; OH 8 104,8 | Gill et al. (2015), tabla 3 |
+
+- Se retira la línea de los oídos: su relación con el agujero de *Au. afarensis* no se había podido confirmar.
+- Se corrige el intervalo de *Australopithecus*: antes 12°-15°; los fósiles publicados van de 9° a 15° y se solapan con nuestra especie.
+- Cada pista lleva una etiqueta de solidez, que es una valoración propia.
+- Se añaden *Homo naledi* y *Au. sediba* como ejemplos de otras combinaciones de rasgos.
+- Se añaden tres fotografías de moldes que ya estaban en PaleoBot, con autoría y licencia.
+
+## Primera verificación independiente (Datador), sobre la versión anterior
 
 Veredicto: apto con correcciones, todas aplicadas. Confirmó los 16 DOI de la primera redacción.
 

@@ -3,6 +3,7 @@
 ## Leer el movimiento en los huesos · 28/12/2026
 
 - Actividad nueva con cuatro pistas del bipedismo (cráneo, pelvis, fémur y pie), dibujos propios que se prueban y cuatro casos para valorar. Detalle en `docs/validacion/resultados/2026-12-28_leer-movimiento.md`.
+- Los dibujos se rehacen sobre medidas publicadas; se añaden gráficos con los valores de cada fósil, una etiqueta de solidez por pista, tres fotografías de moldes y dos ejemplos de otras formas de caminar.
 
 ## Aviso de vigencia en la cronología y las fichas · 27/12/2026
 
