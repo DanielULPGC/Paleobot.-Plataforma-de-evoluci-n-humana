@@ -1,0 +1,73 @@
+"""Leer el movimiento en los huesos (28-12-2026): estructura, respuestas, fuentes y accesos."""
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+leer = lambda p: (ROOT / p).read_text(encoding="utf-8")
+H = leer("atlas/recorrido/huesos.html")
+
+
+class LeerMovimiento(unittest.TestCase):
+    def test_cuatro_pistas_con_fuentes(self):
+        est = re.findall(r'<section class="hu-seccion mv-est".*?</section>', H, re.S)
+        self.assertEqual(len(est), 4)
+        for e in est:
+            for x in ("Qué se observa", "Qué se deduce", "Qué no permite saber", 'href="https://doi.org/10.', "<title id=", "<desc id="):
+                self.assertIn(x, e)
+
+    def test_cada_opcion_tiene_su_explicacion(self):
+        pr = re.findall(r'<fieldset class="hu-frase mv-preg" data-ok="(\d)">(.*?)</fieldset>', H, re.S)
+        self.assertEqual(len(pr), 8)
+        for ok, x in pr:
+            n = x.count('type="radio"')
+            self.assertEqual(n, len(re.findall(r"<p>", x.split("<template>")[1])))
+            self.assertLess(int(ok), n)
+
+    def test_intervalos_del_femur(self):
+        for x in ("Chimpancé, 1°-4°", "Nuestra especie, 8°-11°", "Lucy, 12°", "Rodilla A.L. 129-1, 15°"):
+            self.assertIn(x, H)
+
+    def test_el_dibujo_muestra_el_angulo_indicado(self):
+        js = leer("atlas/recorrido/huesos.js")
+        # La diáfisis va de (cadera + 20, yt) a (rodilla, yb): su tangente es la del ángulo indicado.
+        self.assertIn("rod = cad + 20 - (yb - yt) * Math.tan(v * Math.PI / 180)", js)
+        self.assertIn("' 34 L' + xt + ' ' + yt + ' L' + xr + ' ' + yb", js)
+
+    def grafico(self, i):
+        g = re.search(r'aria-labelledby="%s-t.*?</svg>' % i, H, re.S)[0]
+        return [float(x) for x in re.findall(r'<circle cx="([\d.]+)"[^>]*class="fosil"', g)]
+
+    def test_graficos_con_los_valores_publicados(self):
+        x = lambda v, a, b: round(112 + 226 * (v - a) / (b - a), 1)
+        # Kimbel y Rak (2010), tabla 2; Miller y DeSilva (2024), tabla 2; Gill et al. (2015).
+        self.assertEqual(self.grafico("g1"), [x(v, 0, 40) for v in (19, 23, 24)])
+        self.assertEqual(self.grafico("g3"), [x(v, 0, 16) for v in (9, 10.5, 12, 15, 14, 15, 11, 9)])
+        self.assertEqual(self.grafico("g4"), [x(v, 80, 130) for v in (94.0, 103.7, 104.8)])
+
+    def test_agujero_del_craneo_a_escala(self):
+        d = re.search(r'aria-labelledby="d1-t.*?</svg>', H, re.S)[0]
+        y = [float(v) for v in re.findall(r'<path d="M0 ([\d.]+) V120" class="cota"', d)]
+        self.assertEqual([round(100 - v / 1.2) for v in y], [13, 22, 31])
+
+    def test_dedo_gordo_segun_la_media(self):
+        self.assertEqual(re.findall(r'--a:(-?[\d.]+)deg', H), ["-25.5", "-0.6", "0.0"])
+
+    def test_cada_pista_dice_su_solidez(self):
+        self.assertEqual(H.count('class="mv-sol"'), 4)
+
+    def test_fotografias_con_autoria(self):
+        for i in re.findall(r'<img src="\.\./\.\./([^"]+)"', H):
+            self.assertTrue((ROOT / i).is_file(), i)
+        for x in ("Vicpeters", "Jonathan Chen", "Didier Descouens"):
+            self.assertIn(x, H)
+        self.assertIn("little-foot.webp", leer("img/huesos/CREDITOS.md"))
+
+    def test_se_encuentra(self):
+        for r in ("atlas/recorrido/portada-estrato.html", "atlas/recorrido/index.html", "atlas/index.html", "atlas/recorrido/integracion.js", "atlas/recorrido/preguntas.html", "dea/dea.js"):
+            self.assertIn("huesos.html", leer(r), r)
+        self.assertNotRegex(leer("atlas/recorrido/huesos.js"), r"innerHTML|fetch\(|eval\(")
+
+
+if __name__ == "__main__":
+    unittest.main()
