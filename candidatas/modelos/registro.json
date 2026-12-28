@@ -1,0 +1,144 @@
+[
+ {
+  "nombre": "craneo-220062",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:ee734d95-b451-42f8-89ce-3507bbde41a7/USNM220062_Cranium_-600_dec-150k-2048-medium.glb",
+  "sha256": "d40eb57b115de7216f47253cdf1f6c4d5348b09d82be43b33001a610e6540a01",
+  "bytes": 2631156,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:ee734d95-b451-42f8-89": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:ee734d95-b451-42f8-89ce-3507bb": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:ee734d95-b": []
+  }
+ },
+ {
+  "nombre": "femur-d-220062",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:f9d4c750-b0b2-4769-9ae5-0604112e430e/USNM220062_femur_right_-500_dec-150k-2048-medium.glb",
+  "sha256": "3d1633ad354eff7b021100c5226d7a8914ea4edb275a8cf490fcea96f1b951e6",
+  "bytes": 2490792,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:f9d4c750-b0b2-4769-9a": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:f9d4c750-b0b2-4769-9ae5-060411": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:f9d4c750-b": []
+  }
+ },
+ {
+  "nombre": "femur-d-220063",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:1ef5e73b-faab-490c-8b0c-c881caccafc0/USNM220063_femur_right_-500_dec-150k-1024-low.glb",
+  "sha256": "7103a2cbdf05e93922b9ce5ea61c9af67f857ac7417359148f5d889b879da5eb",
+  "bytes": 1745492,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:1ef5e73b-faab-490c-8b": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:1ef5e73b-faab-490c-8b0c-c881ca": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:1ef5e73b-f": []
+  }
+ },
+ {
+  "nombre": "femur-d-176231",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:a7a4f2d5-c8b6-467a-a5f2-179ce351560f/USNM176231_femur_right_-500-150k-1024-low.glb",
+  "sha256": "0852f273b48287a8526ffc1b2ee5f08f8d610ea8c19ef1468e4e759cc05adc0b",
+  "bytes": 1089168,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:a7a4f2d5-c8b6-467a-a5": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:a7a4f2d5-c8b6-467a-a5f2-179ce3": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:a7a4f2d5-c": []
+  }
+ },
+ {
+  "nombre": "femur-d-395820",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:fbd3a368-be6f-4f14-8320-648a167d347d/USNM395820_femur_right_-600-150k-1024-low.glb",
+  "sha256": "79663df2787c3521185bf3c30aaed0574129c0f547ffa1e2e758aa2040207af9",
+  "bytes": 1323288,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:fbd3a368-be6f-4f14-83": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:fbd3a368-be6f-4f14-8320-648a16": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:fbd3a368-b": []
+  }
+ },
+ {
+  "nombre": "bodyparts3d",
+  "uri": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+  "sha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+  "bytes": 64785437,
+  "piezas": {
+   "FJ1282": "8db9f3a0c600ac3f6501cfdf8a073f725789442c7fb5f73244e2f002dbe83d15",
+   "FJ1285": "af966b3fd0c8c66f249d1715dbb7d8e86de1ba21ad69904618278aba1ae7391b",
+   "FJ1286": "ab6b1618951a2250ac8dc0d7c0621eb3f6483c52cb400775825b81431ee1eae4",
+   "FJ1289": "00ebaf7d6ea80e2d547164c7bcd6e71c4ca380a8af5daf58ac58b035d4ca98e9",
+   "FJ1297": "524fdd53932e95a014f5f154a5b5cdcbf2c6364518dbf5acee1554f06889c18d",
+   "FJ1299": "0d92e418cbd1acfd3a19b1cbaf2f1a08a4e2f1f90587aafa40587298acb11ed9",
+   "FJ1305": "1a24d6fdd04cd6c05f33c50852596dfa341edb04d8e7045a0e97a129c0f8c31a",
+   "FJ1317": "d0f02d658db2c556ae6302eb23e2d8b6f9816554ad8530c9d14050c025dc1a9b",
+   "FJ1320": "90d75755921871851eff8beab9413dbbe1b5bcb03290f77c22aaa7f1af809cf2",
+   "FJ1331": "93fad8aaeddc76005e158ac1c9ebc677f1be194a23fddcaba9d3f77dca400a3a",
+   "FJ1336": "7cc7653d3f2401dc538e858390468f2e9a284dc8509e0f13586f78af9a8b30e3",
+   "FJ1337": "e16fb76780c2aba1bf3e90fe7df57fb5510937c6989ed8cd49a39e0d2876202b",
+   "FJ1340": "52a1834fc941bda5d6da3f00eef4df1fffeca9b5b01fbe5fe61f0593b46c4ab8",
+   "FJ1348": "701ffdc7c4e25f3b143acb12c93dac376cd53130f88c9ec4944fa03c764c0978",
+   "FJ1350": "cedf142a2c2582d48d33b79226dab3b0a2bca4cb04d26d2e1573e9d3ee8b8e24",
+   "FJ1356": "05e6d04f0d7427c6d3f31fa86ab82a9aff0e48ba656faa7c861a765fc916f2ec",
+   "FJ1368": "f070c1626c3020edd13168224116ec7d86c968ebcf5312f0c58bea4839162d0b",
+   "FJ1371": "d699af2dc3e2ce83208e03fb8eaba7fb9e9f0275d61360fa4f660c8d05f95aba",
+   "FJ1382": "8eff61a8243d9e4ae74b0d7d09ca92390d25fb92728a1a975eb4888e52920251",
+   "FJ2772": "808574d71831cfbdb88451fc1b7b236c34b4432ea0812ba99c89941a79b8ec56",
+   "FJ3199": "ecbb64e348d0021dfd8618a23909f1b36e8731e883f21e25fdb3e7d847e0e18b",
+   "FJ3200": "4068197ba8b014ad2ea64be2efb84adad5ee075eaa53e04eba51364591b1c4ec",
+   "FJ3201": "3cf2ea3ed6e9611bf45d3d5094a5dcc08bec8e631cd3b488d48576bc455ca316",
+   "FJ3263": "76a287285b8b65372887b3d7d933b782779254b0f99305a197dde7f388a2f72e",
+   "FJ3265": "1b956593f8ad7b79945f8dfd4e44e7025cf08878d60afdb9a918c9fe786282ff",
+   "FJ3269": "466ef77760eefcb7355aaa3144478d403130146e57bd121e5d28ddb1f2167dc2",
+   "FJ3272": "d84ffc15c857d684d36def8e1d861fb80fb213161f31b689dcbe593c872bc00f",
+   "FJ3273": "51228c666b1ea6a4edcd12f670939418ece521bf8d77ea8c392528a5b287ba3d",
+   "FJ3274": "41e2ef373760d307b74a0f421d2a8c131577349ad6ce4d9d33fec54079fa1572",
+   "FJ3281": "69a3690b5820a639e4b1cfdd96a3669693f1645cd43a8fdb8967bac6d1ee3048",
+   "FJ3287": "7ca7a2901e2637378cd19c7b3a74946043b352841bb5c06a6430ecd2a6fd99d5",
+   "FJ3309": "c3c5f06d322d93dd42794d02fa15307e7c584ddb8c1552250b26c93b9abece1a",
+   "FJ3369": "883a58c6bf48b9d5516faf7db1551a609bcff6f3a094c67306e489dad73dfe1f",
+   "FJ3371": "1f657d26a87a04ec1aaa005d05cbc1ce8d54a5c1ef43d263d3932d69747436ec",
+   "FJ3375": "8b0b16be96d672758f4ac9e7d487cb3788b470a1183a2adc82e0c76b9ddca55a",
+   "FJ3378": "079022b3b20c2da22fcf45aa9520a88c57515496bc27889e4f686238b3b01103",
+   "FJ3379": "cecbe1bfd4a742291fe397bd6e61b41621599bc4b8223dc088afdcb4e22463ef",
+   "FJ3380": "a773b0c6b823f1921c1bf76172f1ff8f92bd7ebfa106c2dd5f682ef3a77da319",
+   "FJ3386": "aed014a0012b6b5523f408d8f49dca95fc8ff71b212297f9489ae3b68baeaee2",
+   "FJ3392": "931545efb29b073462474b55963f1e665da42ec668cc3363710c2273f60f03b3",
+   "FJ3394": "6590871cbbc2e33f3f2d9386216704b4e665d1bfb421c493ffd1b21e7859388b",
+   "FJ3395": "749524ea7c9d44aebb93c50fe2da0e301d08e7612aa25a5ec451a5af2f962d8a",
+   "FJ3365": "78bffb93abf14aecb926ba03413dd35dfdd82c6ae7be1e90c427aa6009e42209",
+   "FJ3259": "6f2de5269294785a414623bc8c4322edecea52e617a4629da89fece5fb504812"
+  }
+ }
+]
