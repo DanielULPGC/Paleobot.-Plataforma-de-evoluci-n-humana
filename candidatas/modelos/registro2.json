@@ -1,0 +1,20 @@
+[
+ {
+  "nombre": "craneo-220067",
+  "uri": "https://3d-api.si.edu/content/document/3d_package:a91dc246-0f24-414d-b236-840244c325c3/USNM220067_Cranium_-700_dec-150k-1024-low.glb",
+  "sha256": "73aa194eed284885819d33f23f58c7ddd31a415e6c92798fb8381d7706c9a0f2",
+  "bytes": 1383700,
+  "extensiones": [
+   "KHR_draco_mesh_compression"
+  ],
+  "asset": {
+   "generator": "MeshSmith mesh conversion tool",
+   "version": "2.0"
+  },
+  "licencia": {
+   "https://3d.si.edu/object/3d/3d_package:a91dc246-0f24-414d-b2": "<HTTPError 403: 'Forbidden'>",
+   "https://3d.si.edu/object/3d/x:a91dc246-0f24-414d-b236-840244": "<HTTPError 403: 'Forbidden'>",
+   "https://3d-api.si.edu/content/document/3d_package:a91dc246-0": []
+  }
+ }
+]
