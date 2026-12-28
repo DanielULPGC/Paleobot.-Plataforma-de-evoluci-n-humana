@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Leer el movimiento en los huesos · 28/12/2026
+
+- Actividad nueva con cuatro pistas del bipedismo (cráneo, pelvis, fémur y pie), dibujos propios que se prueban y cuatro casos para valorar. Detalle en `docs/validacion/resultados/2026-12-28_leer-movimiento.md`.
+
 ## Aviso de vigencia en la cronología y las fichas · 27/12/2026
 
 - La línea del tiempo y el índice de fichas avisan de que las fechas pueden quedarse anticuadas y dicen cuándo se revisaron. Cada ficha lo recuerda junto a su datación. Al año, el aviso se refuerza solo (salvo en la consulta en texto). Detalle en `docs/validacion/resultados/2026-12-27_aviso-vigencia.md`.

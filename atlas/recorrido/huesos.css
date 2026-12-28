@@ -1,0 +1,61 @@
+/* Leer el movimiento en los huesos (28-12-2026). Se apoya en huellas.css y preguntas.css. Dibujos propios. */
+.mv-est{scroll-margin-top:7rem}
+.mv-num{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;margin-right:var(--e-2);border-radius:50%;background:var(--acento);color:var(--sobre-acento);font-size:var(--t-l)}
+.mv .hu-frase{margin-top:var(--e-4)}
+.mv-fig{margin-top:var(--e-5);padding:var(--e-4);background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor)}
+.mv-fig svg{display:block;width:100%;max-width:44rem;height:auto;margin:var(--e-3) auto 0;overflow:hidden}
+.mv-fig figcaption{font-size:var(--t-s);color:var(--tinta-2);margin-top:var(--e-3);max-width:68ch}
+.mv-res{min-height:3.2em;margin-top:var(--e-3);font-weight:600;max-width:68ch}
+.mv-n{font-size:14px;font-weight:600;text-anchor:middle;fill:var(--tinta)}
+.mv-i{font-style:italic}
+.mv-p{font-size:13px;text-anchor:middle;fill:var(--tinta-2)}
+/* Mezcla con la tinta de cada tema: contorno y flechas ≥ 3:1 también en oscuro. */
+.mv-fig{--mv-borde:color-mix(in srgb,var(--siena) 55%,var(--tinta));--mv-rojo:color-mix(in srgb,#c0392b 62%,var(--tinta))}
+.mv-fig .h{fill:#f3ecdc;stroke:var(--mv-borde);stroke-width:1.8;stroke-linejoin:round}
+.mv-fig .arco{fill:none;stroke:var(--mv-borde);stroke-width:5;stroke-linecap:round}
+.mv-fig .dientes{fill:none;stroke:#fff;stroke-width:5;stroke-dasharray:3.5 1.6;paint-order:stroke}
+.mv-fig .linea{fill:none;stroke:var(--tinta-3);stroke-width:1.6;stroke-dasharray:5 5}
+.mv-fig .suelo{stroke:var(--tinta-3);stroke-width:2}
+.mv-fig .fm{fill:var(--terracota);stroke:var(--tinta);stroke-width:1.8;opacity:0;transition:opacity .35s}
+.mv-fig .ver .fm,.mv-fig.ver .fm{opacity:1}
+.mv-fig .col{fill:none;stroke:var(--mv-borde);stroke-width:7;stroke-linecap:round;stroke-dasharray:4 3.5;stroke-linecap:butt}
+.mv-fig .cab{fill:#f3ecdc;stroke:var(--mv-borde);stroke-width:1.8}
+.mv-fig .pierna{fill:none;stroke:var(--mv-borde);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.mv-fig .mus{fill:none;stroke:var(--mv-rojo);stroke-width:5;stroke-linecap:round}
+.mv-fig .mus.atras{stroke-dasharray:5 8}
+.mv-fig .fig,.mv-fig .libre,.mv-fig .gordo{transition:transform .5s}
+.mv-fig.alza .simio{transform:rotate(9deg)}
+.mv-fig.alza .bip{transform:rotate(1.5deg)}
+.mv-fig.alza .libre{transform:translateY(-6px) scaleY(.8)}
+.mv-fig .fe-b,.mv-fig .ti-b{fill:none;stroke:var(--mv-borde);stroke-width:15;stroke-linecap:round}
+.mv-fig .fe,.mv-fig .ti{fill:none;stroke:#f3ecdc;stroke-width:11.5;stroke-linecap:round}
+.mv-fig .de-b{fill:none;stroke:var(--mv-borde);stroke-linecap:round}
+.mv-fig .de{fill:none;stroke:#f3ecdc;stroke-linecap:round}
+.mv-fig .gordo{transform:rotate(var(--a))}
+.mv-fig .rama{fill:#7a5a36;stroke:var(--tinta);stroke-width:1.5;opacity:0;transition:opacity .35s}
+.mv-fig .empuje{fill:none;stroke:var(--mv-rojo);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .35s}
+.mv-fig.agarrar .rama{opacity:1}
+.mv-fig.agarrar .chi .gordo{transform:rotate(-24deg)}
+.mv-fig.empujar :is(.afa,.sap) .empuje{opacity:1}
+.mv-ang label{display:block;font-weight:600}
+.mv-ang output{display:inline-block;min-width:3ch;font-size:var(--t-xl);color:var(--acento)}
+.mv-ang input{display:block;width:100%;min-height:44px;margin:0;accent-color:var(--acento)}
+.mv-esc{position:relative;height:2.3rem;margin-inline:8px;font-size:var(--t-xs)}
+.mv-esc span{position:absolute;left:calc(var(--d)/16*100%);width:calc((var(--h) - var(--d))/16*100%);min-width:10px;border-top:8px solid var(--acento);padding-top:2px;font-style:normal;white-space:nowrap}
+.mv-esc span:last-child{border-color:var(--terracota)}
+.mv-esc span:first-child{border-color:var(--tinta-3)}
+.mv-saltos{margin-top:var(--e-2)}
+.mv-lee{display:grid;gap:var(--e-4);margin-top:var(--e-5)}
+.mv-lee dt{font-weight:700;color:var(--acento)}
+.mv-lee dd{color:var(--tinta-2);max-width:60ch}
+@media (min-width:60rem){.mv-lee{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e-6)}}
+.mv-casos{display:grid;gap:var(--e-4);margin-top:var(--e-4)}
+@media (min-width:60rem){.mv-casos{grid-template-columns:1fr 1fr;align-items:start}}
+.mv-caso{background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:var(--e-5);min-width:0}
+.mv-caso h3{font-size:var(--t-l);margin-bottom:var(--e-2)}
+.mv-caso details{margin-top:var(--e-4);border-top:1px solid var(--borde)}
+.mv-caso summary{min-height:44px;padding:var(--e-3) 0;font-weight:600;cursor:pointer}
+.mv-idea{margin-top:var(--e-5);padding:var(--e-5);background:var(--acento-suave);border-radius:var(--r-contenedor)}
+.mv-idea p{max-width:68ch}
+@media (prefers-reduced-motion:reduce){.mv-fig *{transition:none!important}}
+@media print{.mv-ctl,.mv-ang,.mv-res{display:none}.mv-fig .fm{opacity:1}.mv-fig,.mv-caso{break-inside:avoid}}

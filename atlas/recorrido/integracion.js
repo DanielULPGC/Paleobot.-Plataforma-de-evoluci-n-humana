@@ -9,6 +9,7 @@
     'metodos.html':'datacion',
     'huellas.html':'map',
     'preguntas.html':'debates',
+    'huesos.html':'phylo',
     'aula.html':'aula',
     'ficha.html':'timeline'
   };
@@ -29,7 +30,7 @@
     {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
     {f:'territorio.html',t:'Territorio'},
     {f:'clima.html',t:'Clima'},
-    {f:'metodos.html',t:'Métodos',sub:[{f:'metodos.html',t:'Cómo lo sabemos'},{f:'huellas.html',t:'Huellas del mundo'},{f:'preguntas.html',t:'Preguntas y dudas'}]},
+    {f:'metodos.html',t:'Métodos',sub:[{f:'metodos.html',t:'Cómo lo sabemos'},{f:'huellas.html',t:'Huellas del mundo'},{f:'huesos.html',t:'Leer el movimiento'},{f:'preguntas.html',t:'Preguntas y dudas'}]},
     {f:'aula.html',t:'Aula'}
   ];
   const n=PASOS.findIndex(p=>p.f===page||(p.sub||[]).some(s=>s.f===page));
