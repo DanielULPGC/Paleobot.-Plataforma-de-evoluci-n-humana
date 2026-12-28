@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Los huesos, de cerca · 28/12/2026
+
+- «Leer el movimiento en los huesos» muestra un cráneo y un fémur de chimpancé escaneados (Smithsonian, CC0) junto a los de un modelo anatómico humano (BodyParts3D, CC BY 4.0), con sus medidas. Detalle en `docs/validacion/resultados/2026-12-28_huesos-de-cerca.md`.
+
 ## Leer el movimiento en los huesos · 28/12/2026
 
 - Actividad nueva con cuatro pistas del bipedismo (cráneo, pelvis, fémur y pie), dibujos propios que se prueban y cuatro casos para valorar. Detalle en `docs/validacion/resultados/2026-12-28_leer-movimiento.md`.
