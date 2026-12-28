@@ -95,4 +95,6 @@
 .mv-fig.mv-real svg{max-width:40rem}
 .mv-fig.mv-real svg[aria-labelledby^="r3s-"]{max-width:26rem}
 .mv-fig .halo{fill:none;stroke:#fff;stroke-width:5.5;stroke-linecap:round}
+.mv-fig .sombra{fill:none;stroke:#2b332c;stroke-width:4}
+.mv-fig.mv-real .linea{stroke:#fff}
 .mv-fig.mv-real .cota{stroke:#a3271b}

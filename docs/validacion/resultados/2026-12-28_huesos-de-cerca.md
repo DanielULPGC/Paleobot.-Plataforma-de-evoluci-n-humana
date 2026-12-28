@@ -27,5 +27,21 @@
 ## Límites
 
 - Son dos individuos por especie como máximo; ilustran, no sustituyen a los datos publicados.
-- El modelo humano procede de imágenes médicas de un hombre adulto, no de un hueso escaneado.
+- El modelo humano procede de resonancias de un hombre adulto, completadas y retocadas con manuales y atlas (Mitsuhashi et al., 2009, 10.1093/nar/gkn613): no es un hueso escaneado ni un individuo tal cual.
 - No se ha encontrado una pelvis de chimpancé en el catálogo ni un modelo de *Au. afarensis* con licencia abierta. El pie se conserva en huesos sueltos: montarlo exigiría interpretar su articulación. Esas pistas siguen con esquemas.
+
+## Verificación independiente (Datador)
+
+Veredicto: confirmado con observaciones, todas atendidas. Repitió las medidas con código propio.
+
+| Pieza | Página | Datador |
+| --- | --- | --- |
+| Cráneo de chimpancé | 14 % | 14,4 % (13,3-15,6 % si la orientación varía ±3°) |
+| Cráneo humano | 34 % | 34,0 % (32,1-36,0 % si varía ±3°) |
+| Fémur de chimpancé | unos 5° | 4,3°-4,9° |
+| Fémur humano | unos 12° | 12,4°-12,7° |
+
+- Se corrige la descripción del modelo humano, que se presentaba como un individuo concreto.
+- Se explica que los cráneos están igualados en longitud y qué significa el porcentaje.
+- Se advierte que el fémur elegido es el más inclinado de los cuatro medidos (los otros tres dan entre 2,5° y 4,7°, según el Datador).
+- No pudo abrir las fichas del Smithsonian. El autor leyó en los resultados del buscador el texto de las fichas del cráneo 84655 y del fémur 220063, ambas con CC0; conviene que la titular las abra una vez en su navegador.
