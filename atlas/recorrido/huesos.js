@@ -23,6 +23,35 @@
     });
   });
 
+  /* Pasos: la explicación se abre sola cuando se ha predicho y probado; el índice marca las pistas resueltas. */
+  var est = [].slice.call(D.querySelectorAll('.mv-est')), todo = id('todo'), avance = id('avance'), pliegues = [].slice.call(D.querySelectorAll('.mv-pliega'));
+  function contar() {
+    var n = est.filter(function (s) { return s.dataset.predicho && s.dataset.probado; }).length;
+    avance.textContent = n ? 'Pistas trabajadas: ' + n + ' de 4.' : '';
+  }
+  function paso(s, cual) {
+    if (!s || s.dataset[cual]) return;
+    s.dataset[cual] = '1';
+    if (s.dataset.predicho && s.dataset.probado) {
+      s.querySelector('.mv-comprueba').open = true;
+      var a = D.querySelector('.mv a[href="#' + s.id + '"]');
+      if (a && !a.querySelector('.mv-ok')) { var m = D.createElement('span'); m.className = 'mv-ok'; m.textContent = '✓'; m.setAttribute('role', 'img'); m.setAttribute('aria-label', 'trabajada'); a.appendChild(m); }
+      contar();
+    }
+  }
+  est.forEach(function (s) {
+    s.addEventListener('change', function (e) { if (e.target.type === 'radio') paso(s, 'predicho'); });
+    s.addEventListener('input', function (e) { if (e.target.type === 'range') paso(s, 'probado'); });
+    s.addEventListener('click', function (e) { if (e.target.closest('.mv-fig button')) paso(s, 'probado'); });
+  });
+  todo.parentNode.hidden = false;
+  todo.addEventListener('click', function () {
+    var on = todo.getAttribute('aria-pressed') !== 'true';
+    todo.setAttribute('aria-pressed', String(on)); todo.textContent = on ? 'Cerrar todas las explicaciones' : 'Abrir todas las explicaciones';
+    pliegues.forEach(function (d) { d.open = on; });
+  });
+  window.addEventListener('beforeprint', function () { [].forEach.call(D.querySelectorAll('.mv details'), function (d) { d.open = true; }); });
+
   function conmutar(boton, clase, si, no) {
     var b = id(boton), f = b.closest('.mv-fig'), r = f.querySelector('.mv-res');
     b.addEventListener('click', function () {

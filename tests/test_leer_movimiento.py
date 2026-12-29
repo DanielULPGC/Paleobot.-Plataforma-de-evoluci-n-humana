@@ -64,6 +64,17 @@ class LeerMovimiento(unittest.TestCase):
             self.assertIn(x, H)
         self.assertIn("little-foot.webp", leer("img/huesos/CREDITOS.md"))
 
+    def test_la_respuesta_no_se_ve_antes_de_predecir(self):
+        est = re.findall(r'<section class="hu-seccion mv-est".*?</section>', H, re.S)
+        for s in est:
+            i = s.index('class="mv-pliega mv-comprueba"')
+            self.assertLess(s.index("<fieldset"), i)
+            self.assertGreater(s.index("Qué se observa"), i)
+            if "mv-real" in s:
+                self.assertGreater(s.index("mv-real"), i)
+        self.assertNotIn("<details open", H)
+        self.assertIn("beforeprint", leer("atlas/recorrido/huesos.js"))
+
     def test_huesos_reales(self):
         cr = leer("img/huesos/CREDITOS.md")
         im = re.findall(r'<image href="\.\./\.\./(img/huesos/[^"]+)"', H)
