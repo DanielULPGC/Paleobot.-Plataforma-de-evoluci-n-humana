@@ -107,9 +107,19 @@
 .estrato .salto { color: var(--tarjeta-tinta); } /* el color general de los enlaces lo dejaba blanco sobre claro */
 
 /* 27-12-2026 · Acceso a «Huellas del mundo» desde la portada: la titular no lo encontraba. */
-.camino-huellas { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1.25rem; align-items: center; margin-top: 1rem; padding: 1rem; }
-.camino-huellas img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-grande); }
-.camino-huellas > div { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
-.camino-huellas small { color: var(--tarjeta-rotulo); font-size: .875rem; }
-@media (min-width: 48rem) { .camino-huellas { grid-template-columns: 11rem minmax(0, 1fr); padding: 1.25rem; gap: 2rem; } }
-.camino-preguntas { margin-top: 1rem; }
+/* Segundo nivel (29-12-2026): los temas no compiten con las tres maneras de entrar. */
+.estrato .caminos .temas-titulo { margin-top: 3rem; font-size: 1.6rem; font-weight: 400; }
+.temas-rejilla { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.tema { position: relative; min-width: 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.1rem; align-items: start; padding: 1.1rem; border: 1px solid rgba(255, 255, 255, .24); border-radius: var(--r-grande); }
+.tema img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 1rem; }
+.tema .tema-pieza { object-fit: contain; padding: .35rem; background: #1d241f; }
+.tema > div { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.tema h3 { font-size: 1.25rem; font-weight: 400; line-height: 1.25; }
+.estrato .tema h3 a { color: inherit; text-decoration: none; }
+.estrato .tema h3 a:hover { text-decoration: underline; }
+.tema h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-grande); }
+.estrato .tema h3 a:focus-visible { outline: none; }
+.estrato .tema h3 a:focus-visible::after { outline: 3px solid #f2c46d; outline-offset: 3px; }
+.tema p { margin: 0; }
+.tema .tarjeta-guia, .tema small { color: inherit; opacity: .82; font-size: .875rem; }
+@media (min-width: 64rem) { .temas-rejilla { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

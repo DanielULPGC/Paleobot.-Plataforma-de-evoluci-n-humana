@@ -2,7 +2,8 @@
 
 ## Leer el movimiento, paso a paso · 29/12/2026
 
-- Cada pista de «Leer el movimiento en los huesos» sigue cuatro pasos: predecir, probar, comprobar y profundizar. La respuesta ya no se ve antes de predecir. No se elimina contenido. Detalle en `docs/validacion/resultados/2026-12-29_leer-movimiento-pasos.md`.
+- Cada pista de «Leer el movimiento en los huesos» sigue cuatro pasos: predecir, probar, comprobar y profundizar. La respuesta ya no se ve antes de predecir. No se elimina contenido.
+- La portada vuelve a tener tres maneras de entrar; huellas, huesos y preguntas pasan a un segundo nivel, «Temas para profundizar». Detalle en `docs/validacion/resultados/2026-12-29_leer-movimiento-pasos.md`.
 
 ## Los huesos, de cerca · 28/12/2026
 

@@ -75,6 +75,13 @@ class LeerMovimiento(unittest.TestCase):
         self.assertNotIn("<details open", H)
         self.assertIn("beforeprint", leer("atlas/recorrido/huesos.js"))
 
+    def test_portada_con_tres_entradas_y_temas_aparte(self):
+        p = leer("atlas/recorrido/portada-estrato.html")
+        a, b = p.index("Tres maneras de entrar"), p.index("Temas para profundizar")
+        self.assertEqual(p[a:b].count('<article class="camino'), 3)
+        self.assertEqual(p.count('<article class="camino'), 3)
+        self.assertEqual(p.count('<article class="tema"'), 3)
+
     def test_huesos_reales(self):
         cr = leer("img/huesos/CREDITOS.md")
         im = re.findall(r'<image href="\.\./\.\./(img/huesos/[^"]+)"', H)

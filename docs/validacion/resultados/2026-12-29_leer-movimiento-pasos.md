@@ -20,6 +20,11 @@
 
 Al abrir la página en un teléfono: 11 304 px de alto y unas 920 palabras a la vista.
 
+## Portada
+
+- La titular advirtió que las opciones de la portada no eran correctas: bajo «Tres maneras de entrar» había seis tarjetas del mismo peso.
+- Quedan tres entradas (curso, recorrido y atlas). «Huellas del mundo», «Leer el movimiento en los huesos» y «Preguntas y dudas abiertas» pasan a «Temas para profundizar», con tarjetas más discretas y una imagen cada una, ya presentes en PaleoBot.
+
 ## Límites
 
 - No se cambia ninguna cifra ni ninguna conclusión científica, y no se elimina contenido.

@@ -38,7 +38,7 @@ class PortadaEstrato(unittest.TestCase):
         # Decisión de la titular (23-12-2026): curso, recorrido y atlas, en el mismo orden en el menú y en las tarjetas.
         orden = ["../../dea/", "index.html", "../index.html"]
         self.assertEqual(re.findall(r'class="dock-item" href="([^"]+)"', HTML), orden)
-        self.assertEqual(re.findall(r'<h3><a href="([^"]+)"', HTML), orden)
+        self.assertEqual(re.findall(r'<h3[^>]*><a href="([^"]+)"', HTML[HTML.index("Tres maneras de entrar"):HTML.index("Temas para profundizar")]), orden)
         self.assertIn('class="boton boton-principal" href="../../dea/"', HTML)
         self.assertEqual(HTML.count('href="../../ligera/">versión en texto</a>') + HTML.count('href="../../ligera/">Versión en texto</a>'), 2)
 
