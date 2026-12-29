@@ -35,7 +35,7 @@
     if (s.dataset.predicho && s.dataset.probado) {
       s.querySelector('.mv-comprueba').open = true;
       var a = D.querySelector('.mv a[href="#' + s.id + '"]');
-      if (a && !a.querySelector('.mv-ok')) { var m = D.createElement('span'); m.className = 'mv-ok'; m.textContent = '✓'; m.setAttribute('role', 'img'); m.setAttribute('aria-label', 'trabajada'); a.appendChild(m); }
+      if (a && !a.querySelector('.mv-ok')) { var m = D.createElement('span'); m.className = 'mv-ok'; m.textContent = '✓'; m.setAttribute('role', 'img'); m.setAttribute('aria-label', 'pista trabajada'); a.appendChild(m); }
       contar();
     }
   }
@@ -45,12 +45,16 @@
     s.addEventListener('click', function (e) { if (e.target.closest('.mv-fig button')) paso(s, 'probado'); });
   });
   todo.parentNode.hidden = false;
+  function rotulo() { todo.textContent = pliegues.every(function (d) { return d.open; }) ? 'Cerrar todas las explicaciones' : 'Abrir todas las explicaciones'; }
   todo.addEventListener('click', function () {
-    var on = todo.getAttribute('aria-pressed') !== 'true';
-    todo.setAttribute('aria-pressed', String(on)); todo.textContent = on ? 'Cerrar todas las explicaciones' : 'Abrir todas las explicaciones';
-    pliegues.forEach(function (d) { d.open = on; });
+    var on = !pliegues.every(function (d) { return d.open; });
+    pliegues.forEach(function (d) { d.open = on; }); rotulo();
   });
-  window.addEventListener('beforeprint', function () { [].forEach.call(D.querySelectorAll('.mv details'), function (d) { d.open = true; }); });
+  pliegues.forEach(function (d) { d.addEventListener('toggle', rotulo); });
+  // Al imprimir se despliega todo y después cada apartado vuelve a su estado.
+  var cerrados = [];
+  window.addEventListener('beforeprint', function () { cerrados = [].filter.call(D.querySelectorAll('.mv details'), function (d) { return !d.open; }); cerrados.forEach(function (d) { d.open = true; }); });
+  window.addEventListener('afterprint', function () { cerrados.forEach(function (d) { d.open = false; }); cerrados = []; });
 
   function conmutar(boton, clase, si, no) {
     var b = id(boton), f = b.closest('.mv-fig'), r = f.querySelector('.mv-res');

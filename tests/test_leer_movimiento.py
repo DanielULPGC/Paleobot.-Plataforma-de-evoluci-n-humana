@@ -73,6 +73,11 @@ class LeerMovimiento(unittest.TestCase):
             if "mv-real" in s:
                 self.assertGreater(s.index("mv-real"), i)
         self.assertNotIn("<details open", H)
+        # Ni el dibujo inicial ni su descripción adelantan la posición del agujero.
+        d = re.search(r'aria-labelledby="d1-t.*?</svg>', H, re.S)[0]
+        self.assertNotIn("%", re.search(r"<desc.*?</desc>", d, re.S)[0])
+        for m in re.findall(r"M-7 37\.2 ", d):
+            self.assertEqual(d.count('<g class="fm"><path d="' + m), 3)
         self.assertIn("beforeprint", leer("atlas/recorrido/huesos.js"))
 
     def test_portada_con_tres_entradas_y_temas_aparte(self):

@@ -108,7 +108,9 @@
 
 /* 27-12-2026 · Acceso a «Huellas del mundo» desde la portada: la titular no lo encontraba. */
 /* Segundo nivel (29-12-2026): los temas no compiten con las tres maneras de entrar. */
-.estrato .caminos .temas-titulo { margin-top: 3rem; font-size: 1.6rem; font-weight: 400; }
+.caminos:has(+ .temas) { padding-bottom: 0; }
+.estrato .temas { padding-top: 3rem; }
+.estrato .caminos .temas-titulo { margin-top: 0; font-size: 1.6rem; font-weight: 400; }
 .temas-rejilla { display: grid; gap: 1rem; margin-top: 1.25rem; }
 .tema { position: relative; min-width: 0; display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.1rem; align-items: start; padding: 1.1rem; border: 1px solid rgba(255, 255, 255, .24); border-radius: var(--r-grande); }
 .tema img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 1rem; }

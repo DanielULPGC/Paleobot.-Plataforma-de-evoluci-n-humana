@@ -29,3 +29,15 @@ Al abrir la página en un teléfono: 11 304 px de alto y unas 920 palabras a la 
 
 - No se cambia ninguna cifra ni ninguna conclusión científica, y no se elimina contenido.
 - La mejora se apoya en revisión propia, no en datos de uso: la confirmará o no el piloto con el alumnado del Diploma.
+
+## Verificación independiente (Datador)
+
+Veredicto: apto con correcciones, todas aplicadas salvo una menor. Confirmó que no se pierde ninguna afirmación, cifra, fuente ni licencia, y que créditos y enlaces son correctos.
+
+- **Respuesta a la vista:** el dibujo del cráneo mostraba la pieza ósea que llega hasta el agujero, y las descripciones para lector de pantalla daban el resultado. Corregido.
+- **Impresión:** sin JavaScript faltaban las explicaciones, y los gráficos perdían las barras (fallo anterior). Corregido; al terminar de imprimir, cada apartado vuelve a su estado.
+- **Rótulos:** en pelvis y pie, donde no hay imágenes de huesos, el paso se llama «Compruebe qué se sabe»; se aclara la pregunta del fémur.
+- **Portada:** los temas forman una sección propia y se corrige el texto alternativo de un cráneo que no consta si es original o copia.
+- **Sin aplicar:** la línea roja de la pelvis sigue visible desde el principio; en esa pista se responde observando el dibujo.
+
+Límites: solo se probó Chromium, sin lector de pantalla real ni estudiantes.

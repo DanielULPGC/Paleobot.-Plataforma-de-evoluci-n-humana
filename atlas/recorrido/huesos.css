@@ -100,7 +100,7 @@
 .mv-fig.mv-real .linea{stroke:#fff}
 .mv-fig.mv-real .cota{stroke:#a3271b}
 /* Pasos de cada pista (29-12-2026): predecir, probar, comprobar y profundizar. */
-.mv-paso{margin-top:var(--e-5);font-size:var(--t-s);font-weight:700;color:var(--acento)}
+.mv h3.mv-paso{margin-top:var(--e-5);font-size:var(--t-s);font-weight:700;color:var(--acento)}
 .mv-paso+*{margin-top:var(--e-2)}
 .mv-pliega{margin-top:var(--e-4);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:0 var(--e-4)}
 .mv-pliega>summary{min-height:48px;padding:var(--e-2) 0;display:flex;align-items:center;gap:.6rem;font-weight:700;cursor:pointer;list-style:none}
@@ -117,3 +117,4 @@
 .mv-ok{font-weight:700;margin-left:.4rem}
 .mv-todo #avance{align-self:center}
 @media print{.mv-todo,.mv-pliega>summary::before{display:none}}
+@media print{.mv details::details-content{content-visibility:visible;display:block;height:auto}.mv-med .barra{display:inline}}
