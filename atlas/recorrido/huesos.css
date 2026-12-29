@@ -3,9 +3,10 @@
 .mv-num{display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;margin-right:var(--e-2);border-radius:50%;background:var(--acento);color:var(--sobre-acento);font-size:var(--t-l)}
 .mv .hu-frase{margin-top:var(--e-4)}
 .mv-fig{margin-top:var(--e-5);padding:var(--e-4);background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor)}
-.mv-fig svg{display:block;width:100%;max-width:56rem;height:auto;margin:var(--e-3) auto 0;overflow:hidden}
+.mv-fig svg{display:block;width:100%;max-width:46rem;height:auto;margin:var(--e-3) auto 0;overflow:hidden}
 .mv-fig figcaption{font-size:var(--t-s);color:var(--tinta-2);margin-top:var(--e-3);max-width:68ch}
-.mv-res{min-height:3.2em;margin-top:var(--e-3);font-weight:600;max-width:68ch}
+.mv-res:empty{display:none}
+.mv-res{margin-top:var(--e-3);font-weight:600;max-width:68ch}
 .mv-n{font-size:14px;font-weight:600;text-anchor:middle;fill:var(--tinta)}
 .mv-i{font-style:italic}
 .mv-p{font-size:13px;text-anchor:middle;fill:var(--tinta-2)}
@@ -98,3 +99,22 @@
 .mv-fig .sombra{fill:none;stroke:#2b332c;stroke-width:4}
 .mv-fig.mv-real .linea{stroke:#fff}
 .mv-fig.mv-real .cota{stroke:#a3271b}
+/* Pasos de cada pista (29-12-2026): predecir, probar, comprobar y profundizar. */
+.mv h3.mv-paso{margin-top:var(--e-5);font-size:var(--t-s);font-weight:700;color:var(--acento)}
+.mv-paso+*{margin-top:var(--e-2)}
+.mv-pliega{margin-top:var(--e-4);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:0 var(--e-4)}
+.mv-pliega>summary{min-height:48px;padding:var(--e-2) 0;display:flex;align-items:center;gap:.6rem;font-weight:700;cursor:pointer;list-style:none}
+.mv-pliega>summary::-webkit-details-marker{display:none}
+.mv-pliega>summary::before{content:"";flex:none;width:.55rem;height:.55rem;border:solid var(--acento);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg)}
+.mv-pliega[open]>summary::before{transform:rotate(45deg)}
+.mv-pliega[open]{padding-bottom:var(--e-4)}
+.mv-comprueba{border-color:var(--acento)}
+.mv-pliega .mv-real{margin-top:0;border:0;padding:0;background:none}
+.mv-pliega .mv-med{margin-top:var(--e-2)}
+.mv-nota{margin-top:var(--e-1)}
+.mv-nota>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;list-style:none}
+.mv-nota>summary::-webkit-details-marker{display:none}
+.mv-ok{font-weight:700;margin-left:.4rem}
+.mv-todo #avance{align-self:center}
+@media print{.mv-todo,.mv-pliega>summary::before{display:none}}
+@media print{.mv details::details-content{content-visibility:visible;display:block;height:auto}.mv-med .barra{display:inline}}

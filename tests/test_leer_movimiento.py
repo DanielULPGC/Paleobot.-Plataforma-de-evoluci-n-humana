@@ -64,6 +64,29 @@ class LeerMovimiento(unittest.TestCase):
             self.assertIn(x, H)
         self.assertIn("little-foot.webp", leer("img/huesos/CREDITOS.md"))
 
+    def test_la_respuesta_no_se_ve_antes_de_predecir(self):
+        est = re.findall(r'<section class="hu-seccion mv-est".*?</section>', H, re.S)
+        for s in est:
+            i = s.index('class="mv-pliega mv-comprueba"')
+            self.assertLess(s.index("<fieldset"), i)
+            self.assertGreater(s.index("Qué se observa"), i)
+            if "mv-real" in s:
+                self.assertGreater(s.index("mv-real"), i)
+        self.assertNotIn("<details open", H)
+        # Ni el dibujo inicial ni su descripción adelantan la posición del agujero.
+        d = re.search(r'aria-labelledby="d1-t.*?</svg>', H, re.S)[0]
+        self.assertNotIn("%", re.search(r"<desc.*?</desc>", d, re.S)[0])
+        for m in re.findall(r"M-7 37\.2 ", d):
+            self.assertEqual(d.count('<g class="fm"><path d="' + m), 3)
+        self.assertIn("beforeprint", leer("atlas/recorrido/huesos.js"))
+
+    def test_portada_con_tres_entradas_y_temas_aparte(self):
+        p = leer("atlas/recorrido/portada-estrato.html")
+        a, b = p.index("Tres maneras de entrar"), p.index("Temas para profundizar")
+        self.assertEqual(p[a:b].count('<article class="camino'), 3)
+        self.assertEqual(p.count('<article class="camino'), 3)
+        self.assertEqual(p.count('<article class="tema"'), 3)
+
     def test_huesos_reales(self):
         cr = leer("img/huesos/CREDITOS.md")
         im = re.findall(r'<image href="\.\./\.\./(img/huesos/[^"]+)"', H)

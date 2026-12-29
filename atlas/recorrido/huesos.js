@@ -23,6 +23,39 @@
     });
   });
 
+  /* Pasos: la explicación se abre sola cuando se ha predicho y probado; el índice marca las pistas resueltas. */
+  var est = [].slice.call(D.querySelectorAll('.mv-est')), todo = id('todo'), avance = id('avance'), pliegues = [].slice.call(D.querySelectorAll('.mv-pliega'));
+  function contar() {
+    var n = est.filter(function (s) { return s.dataset.predicho && s.dataset.probado; }).length;
+    avance.textContent = n ? 'Pistas trabajadas: ' + n + ' de 4.' : '';
+  }
+  function paso(s, cual) {
+    if (!s || s.dataset[cual]) return;
+    s.dataset[cual] = '1';
+    if (s.dataset.predicho && s.dataset.probado) {
+      s.querySelector('.mv-comprueba').open = true;
+      var a = D.querySelector('.mv a[href="#' + s.id + '"]');
+      if (a && !a.querySelector('.mv-ok')) { var m = D.createElement('span'); m.className = 'mv-ok'; m.textContent = '✓'; m.setAttribute('role', 'img'); m.setAttribute('aria-label', 'pista trabajada'); a.appendChild(m); }
+      contar();
+    }
+  }
+  est.forEach(function (s) {
+    s.addEventListener('change', function (e) { if (e.target.type === 'radio') paso(s, 'predicho'); });
+    s.addEventListener('input', function (e) { if (e.target.type === 'range') paso(s, 'probado'); });
+    s.addEventListener('click', function (e) { if (e.target.closest('.mv-fig button')) paso(s, 'probado'); });
+  });
+  todo.parentNode.hidden = false;
+  function rotulo() { todo.textContent = pliegues.every(function (d) { return d.open; }) ? 'Cerrar todas las explicaciones' : 'Abrir todas las explicaciones'; }
+  todo.addEventListener('click', function () {
+    var on = !pliegues.every(function (d) { return d.open; });
+    pliegues.forEach(function (d) { d.open = on; }); rotulo();
+  });
+  pliegues.forEach(function (d) { d.addEventListener('toggle', rotulo); });
+  // Al imprimir se despliega todo y después cada apartado vuelve a su estado.
+  var cerrados = [];
+  window.addEventListener('beforeprint', function () { cerrados = [].filter.call(D.querySelectorAll('.mv details'), function (d) { return !d.open; }); cerrados.forEach(function (d) { d.open = true; }); });
+  window.addEventListener('afterprint', function () { cerrados.forEach(function (d) { d.open = false; }); cerrados = []; });
+
   function conmutar(boton, clase, si, no) {
     var b = id(boton), f = b.closest('.mv-fig'), r = f.querySelector('.mv-res');
     b.addEventListener('click', function () {
