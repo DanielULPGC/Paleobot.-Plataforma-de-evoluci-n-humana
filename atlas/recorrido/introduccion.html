@@ -12,13 +12,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Introducción en dos minutos · PaleoBot</title>
+<title>La evolución humana en dos minutos · PaleoBot</title>
 <meta name="description" content="Introducción a la paleoantropología, punto de partida del recorrido del Atlas de paleoantropología (Facultad de Ciencias de la Educación, ULPGC).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
-<meta property="og:title" content="Introducción en dos minutos · PaleoBot">
+<meta property="og:title" content="La evolución humana en dos minutos · PaleoBot">
 <meta property="og:description" content="Introducción a la paleoantropología, punto de partida del recorrido del Atlas de paleoantropología (Facultad de Ciencias de la Educación, ULPGC).">
 <meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/recorrido/introduccion.html">
 <meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
@@ -133,6 +133,8 @@ figure{margin:0}
 .tarjeta h1{font-size:clamp(2.1rem,5.2vw,4.25rem);line-height:1.08;margin:0 0 .8rem;max-width:18ch;text-wrap:balance;color:#fff}
 .tarjeta h2{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.15;margin:0 0 1rem;color:#fff}
 .tarjeta p{max-width:46ch;margin:0 0 1.5rem;font-size:var(--t-m);line-height:1.5;color:#fff}
+.tarjeta .marca-intro{font-size:var(--t-s);font-weight:600;margin:0 0 1rem;color:var(--acento)}
+.tarjeta .pregunta-intro{font-size:clamp(1.25rem,2.2vw,1.7rem);line-height:1.3;margin:0 0 .9rem;text-wrap:balance}
 .tarjeta .aparte{font-size:var(--t-s);margin:1.4rem 0 0}
 .tarjeta ol{margin:0 0 1.4rem;padding:0;list-style:none;display:grid;gap:.6rem;max-width:44rem;text-align:left;font-size:var(--t-m);line-height:1.45;color:#fff}
 .tarjeta li b{color:var(--acento)}
@@ -199,6 +201,7 @@ figure{margin:0}
   .par{height:96%}.par img{padding-top:2.3rem}.union{top:.2rem;font-size:.875rem;padding:.3rem .9rem}.tarjeta{padding-top:3.5rem}
 }
 @media (prefers-reduced-motion:reduce){.escena,.escena.activa,[data-paso],.barra-sp,.corte,.g-punto{transition:none!important;transform:none}.union{transform:translate(-50%,0)}.activa .plena img{animation:none}}
+@media (max-height:30rem){#poster{padding-block:3.25rem 1rem}#poster h1{font-size:2rem;max-width:none;margin-bottom:.4rem}#poster p{margin-bottom:.7rem}#poster .marca-intro{margin-bottom:.4rem}#poster .aparte{margin-top:.7rem}}
 </style>
 <link rel="stylesheet" href="integracion.css">
 <script src="integracion.js" defer></script>
@@ -231,8 +234,10 @@ figure{margin:0}
     <button type="button" class="ctrl" id="btnCC" aria-pressed="true" aria-label="Subtítulos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm3 8v2h7v-2zm9 0v2h3v-2zM6 9v2h3V9zm5 0v2h7V9z" fill-rule="evenodd"/></svg><span class="txt">Subtítulos</span></button>
   </div>
   <div class="tarjeta" id="poster">
-    <h1>¿Cómo sabemos de dónde venimos?</h1>
-    <p>Una introducción a la evolución humana en dos minutos: qué se estudia, con qué pruebas y por qué el punto de partida es África.</p>
+    <p class="marca-intro">PaleoBot · Atlas de paleoantropología</p>
+    <h1>La evolución humana en dos minutos</h1>
+    <p class="pregunta-intro">¿Cómo sabemos de dónde venimos?</p>
+    <p>Qué se estudia, con qué pruebas y por qué el punto de partida es África.</p>
     <button type="button" class="btn btn-primario" id="btnComenzar"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Comenzar</button>
     <p class="aparte" id="nota-voz">Lleva voz y subtítulos. Si no la oye, suba el volumen.</p>
   </div>
