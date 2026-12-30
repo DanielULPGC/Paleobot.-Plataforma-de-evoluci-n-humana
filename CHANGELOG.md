@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Título de la introducción · 30/12/2026
+
+- La introducción en vídeo se titula «La evolución humana en dos minutos», muestra el nombre del recurso y conserva la pregunta como subtítulo. La página de arranque pasa a llamarse «Atlas de paleoantropología», como la portada. Detalle en `docs/validacion/resultados/2026-12-30_titulo-introduccion.md`.
+
 ## Leer el movimiento, paso a paso · 29/12/2026
 
 - Cada pista de «Leer el movimiento en los huesos» sigue cuatro pasos: predecir, probar, comprobar y profundizar. La respuesta ya no se ve antes de predecir. No se elimina contenido.

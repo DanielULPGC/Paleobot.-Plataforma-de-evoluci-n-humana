@@ -5590,6 +5590,32 @@
       "evidence": "docs/validacion/resultados/2026-12-28_leer-movimiento.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/introduccion.html",
+      "import_sha256": "a52667e4e48e81ec0fa9bb92ef5039a1281b9fcf4cad0f34309abb24a9089c1a",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/introduccion.html.snapshot",
+      "previous_sha256": "8f93985bdf96e941d7a0eb58c3a2dfa7b3710d1557b0e591740517637cfb5d53",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzz/atlas/recorrido/introduccion.html.snapshot",
+      "corrected_sha256": "9f888230a006d2e47835e1cc54e001d055863dd8c2d53fb1d071270ef7c9630b",
+      "change": "Título de la introducción",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-30_titulo-introduccion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "index.html",
+      "import_sha256": "450d073a2b19c56af1b332ef24bb1718a5e8fc30d2fee51420ede3d45121c5a3",
+      "snapshot": "docs/historial/BASE_4D320EE/index.html.snapshot",
+      "previous_sha256": "d70a1df9c8aa06d084e73066cfcdf374e044fde92ea0d2f99c3706575dc8ea90",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzz/index.html.snapshot",
+      "corrected_sha256": "3f07cc79d12f082bc38900cd4156ac824c6528cdd51edac8a38caa4d7ad4ac1c",
+      "change": "Título de la introducción",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-30_titulo-introduccion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
