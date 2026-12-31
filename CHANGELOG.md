@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Lectura más fácil: clima, abreviaturas y cronología · 31/12/2026
+
+- Textos llanos con el detalle plegado en Clima, «hominino», «Ma» y «ka» explicados, y acceso directo a la gráfica de Cronología. Detalle en `docs/validacion/resultados/2026-12-31_lectura-mas-facil.md`.
+
 ## Sesgos del registro y volcanes del Rift · 31/12/2026
 
 - Pregunta «¿Por qué los fósiles más antiguos salen de tan pocos lugares?» e hipótesis «¿Influyeron los volcanes del Rift en nuestra evolución?». Detalle en `docs/validacion/resultados/2026-12-31_rift-y-sesgos.md`.

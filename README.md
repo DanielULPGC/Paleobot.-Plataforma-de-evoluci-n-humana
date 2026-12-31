@@ -35,7 +35,7 @@ Dirección: `…/Paleobot.-Plataforma-de-evoluci-n-humana/dea/`. Prototipo en re
 [![Atlas PaleoBot v1.0](docs/atlas-v1/img/portada.png)](atlas/index.html)
 
 Atlas interactivo de 52 entradas, 31 vistas de trabajo y 5 rutas didácticas, con
-recorrido guiado, glosario de 359 términos y bibliografía con DOI. Está en
+recorrido guiado, glosario de 362 términos y bibliografía con DOI. Está en
 [`atlas/`](atlas/index.html); sus 169 archivos importados conservan la huella del ZIP
 (`provenance/ATLAS_V1_IMPORT.json`) o una corrección documentada con el original archivado
 (`provenance/PB_GH_0*_CORRECCIONES.json`, `PB_GH_1*_CORRECCIONES.json`).

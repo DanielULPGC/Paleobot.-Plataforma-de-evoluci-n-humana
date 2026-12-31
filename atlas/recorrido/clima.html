@@ -96,12 +96,13 @@ a{color:var(--acento)}
   <header class="cabecera">
     <p class="k">Bloque 03 · Clima</p>
     <h1>En qué mundo vivieron</h1>
-    <p>El clima no es un simple telón de fondo de la evolución humana, sino uno de los factores que la contextualizan. La investigación reciente ha desplazado el foco de los paisajes fijos a la variabilidad ambiental como marco de la adaptación.</p>
+    <p>El clima formó parte del mundo en que vivieron nuestros antepasados, pero no explica por sí solo la evolución. Hoy interesa sobre todo cuánto cambiaba el ambiente, y no solo qué paisaje había.</p>
   </header>
 
   <div class="aviso">
     <div class="caja">
-      <strong>Nota epistemológica.</strong> La relación entre clima y evolución es de contexto y correlación, no de causa lineal. Ningún indicador apunta a un motor climático único ni a una tendencia simple, y el registro está sesgado por las condiciones de conservación. Otras hipótesis del debate, como el pulso de recambio de Vrba o la variabilidad climática pulsada de Maslin y Trauth, se mencionan sin transcribir aquí sus referencias primarias.
+<p><strong>Coincidir no es causar.</strong> Que un cambio del clima y una especie nueva coincidan en el tiempo no prueba que uno provocara la otra.</p>
+      <details class="pb-plegable pb-detalle"><summary>Nota epistemológica</summary><p>La relación entre clima y evolución es de contexto y correlación, no de causa lineal. Ningún indicador apunta a un motor climático único ni a una tendencia simple, y el registro está sesgado por las condiciones de conservación. Otras hipótesis del debate, como el pulso de recambio de Vrba o la variabilidad climática pulsada de Maslin y Trauth, se mencionan sin transcribir aquí sus referencias primarias.</p></details>
     </div>
   </div>
 
@@ -140,7 +141,8 @@ a{color:var(--acento)}
     art.innerHTML = `
       <div class="num">Idea ${String(i + 1).padStart(2, '0')}</div>
       <h2>${esc(c.titulo)}</h2>
-      <p>${esc(c.idea)}</p>
+      <p>${esc(c.llana)}</p>
+      <details class="pb-plegable pb-detalle"><summary>Con más detalle</summary><p>${esc(c.idea)}</p></details>
       <p class="fuentes">Fuente: ${citar(c)}</p>`;
     cont.appendChild(art);
   });

@@ -765,18 +765,21 @@
     {
       id: 'variabilidad',
       titulo: 'De un paisaje fijo a la variabilidad',
+      llana: 'Durante mucho tiempo se pensó que la sabana, o un clima cada vez más seco, explicaba nuestra evolución. Otra hipótesis propone algo distinto: lo importante habría sido que el ambiente cambiaba una y otra vez. Eso habría favorecido a quienes podían comer cosas variadas y desplazarse, y también el aumento del cerebro.',
       idea: 'Las hipótesis clásicas explicaban la evolución humana por un hábitat concreto, como la sabana o el bosque, o por una tendencia única, como el enfriamiento o la aridez. Frente a ellas, la hipótesis de la selección por variabilidad sostiene que fue la propia inestabilidad ambiental, y no un entorno fijo, la que favoreció rasgos de versatilidad adaptativa, como la flexibilidad de la dieta, la movilidad y el aumento del cerebro.',
       fuentes: ['potts1998ea', 'potts1998ajpa']
     },
     {
       id: 'pulsos',
       titulo: 'Variabilidad alternante y ciclos orbitales',
+      llana: 'El clima de África oriental no cambió siempre al mismo ritmo: hubo épocas de muchos altibajos y otras más estables. Lo sabemos por el polvo y los sedimentos del fondo del mar, los restos de antiguos lagos y los suelos fósiles. Muchas especies y técnicas parecen surgir en las épocas de más cambios. Coincidir, sin embargo, no demuestra que el clima fuera la causa.',
       idea: 'Los registros del clima de África oriental (el polvo terrígeno del mar Arábigo y los sapropeles del Mediterráneo oriental y, en el propio Rift, los sedimentos lacustres y los paleosuelos) muestran una alternancia de fases de alta y baja variabilidad, modulada por los ciclos orbitales de la insolación. Las apariciones y desapariciones de linajes y las innovaciones técnicas tienden a concentrarse en los intervalos de mayor variabilidad.',
       fuentes: ['pottsFaith2015']
     },
     {
       id: 'sesgo',
       titulo: 'El ambiente condiciona lo que se conserva',
+      llana: 'El ambiente también decide qué llega hasta nosotros. Junto a un lago, el barro puede cubrir pronto los huesos y conservarlos; en una ladera suelen perderse. Por eso, que no haya fósiles en un lugar no significa que nadie viviera allí.',
       idea: 'El contexto ecológico no solo influyó en la evolución: también determina qué restos se conservan. Ciertos ambientes favorecen la fosilización, lo que introduce un sesgo en el registro y obliga a la cautela tafonómica. Por eso el clima se estudia junto con los métodos de datación y de análisis del contexto.',
       fuentes: ['potts1998ajpa']
     }

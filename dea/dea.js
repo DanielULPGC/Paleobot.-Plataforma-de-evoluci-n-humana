@@ -320,6 +320,10 @@
 
   var SESIONES = [
     { n: 1, titulo: 'Seis millones de años en África', pregunta: '¿Dónde y cuándo vivieron los primeros homininos?',
+      contenido: '<p><strong>Tres palabras para empezar</strong></p><ul>' +
+        '<li><strong>Hominino:</strong> miembro de nuestro linaje desde que se separó del que llevó a los chimpancés. Lo somos nosotros y también especies ya extintas, como <i>Australopithecus afarensis</i>.</li>' +
+        '<li><strong>Ma:</strong> millones de años. «3,2 Ma» son 3,2 millones de años.</li>' +
+        '<li><strong>ka:</strong> miles de años. «300 ka» son 300 000 años, lo mismo que 0,3 Ma.</li></ul>',
       pasos: [
         'En ' + enlace('tiempo', 'Tiempo') + ', con «Solo África» marcado, busque la especie más antigua de la lista y anote su intervalo.',
         'En ' + enlace('mapa', 'Mapa') + ', localice las regiones del Chad, el Afar, Turkana y Sudáfrica. ¿Qué especies se documentan en cada una?' + ' En Sudáfrica, use la región de la Cuna de la Humanidad.',
@@ -1104,7 +1108,7 @@
     var cont = document.getElementById('lista-clima');
     ponerRecuento('clima', palabra((A.clima || []).length, true));
     (A.clima || []).forEach(function (c) {
-      cont.appendChild(el('article', { clase: 'tarjeta' }, [el('h2', { texto: c.titulo }), el('p', { texto: c.idea }), el('p', { clase: 'rotulo-dato rotulo-fuentes', texto: 'Fuentes' }), fuentesDe(c.fuentes)]));
+      cont.appendChild(el('article', { clase: 'tarjeta' }, [el('h2', { texto: c.titulo }), el('p', { texto: c.llana }), el('details', { clase: 'fuentes-plegadas' }, [el('summary', { texto: 'Con más detalle' }), el('p', { texto: c.idea })]), el('p', { clase: 'rotulo-dato rotulo-fuentes', texto: 'Fuentes' }), fuentesDe(c.fuentes)]));
     });
   }
 

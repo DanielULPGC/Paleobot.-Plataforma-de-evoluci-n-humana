@@ -425,7 +425,12 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-plegable[open] > summary::before { transform: rotate(45deg); }
 .pb-plegable[open] > summary { margin-bottom: var(--e-3); }
 .tabla-sec .pb-plegable > summary { padding: .5rem 1rem; border: 1px solid var(--borde-control); border-radius: 12px; }
-@media print { .pb-plegable > summary::before { display: none; } }
+.pb-detalle { margin-top: var(--e-2); }
+.pb-ir { margin-top: var(--e-4); }
+.pb-ir a { display: inline-flex; align-items: center; min-height: var(--control); padding: var(--e-2) var(--e-4); border: 1px solid var(--acento); border-radius: var(--r-control); color: var(--acento); font-weight: 600; text-decoration: none; }
+.pb-ir a:hover { background: var(--acento-suave); }
+#grafico { scroll-margin-top: 9rem; }
+@media print { .pb-plegable > summary::before, .pb-ir { display: none; } }
 @media (max-width: 22.4rem) { .pb-pasos { padding-inline: .5rem; } .pb-paso-enlace { font-size: .875rem; padding-inline: .15rem; } }
 
 /* 31-12-2026 · Regreso a la sesión del curso (solo si se llegó desde ella). */

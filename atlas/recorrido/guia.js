@@ -262,7 +262,7 @@
       ],
       tiempo: '15 minutos',
       tareas: [
-        'Lea las tres ideas y anote qué tipos de registro menciona la segunda para documentar la variabilidad del clima.',
+        'Lea las tres ideas y anote qué tipos de registro menciona la segunda para documentar la variabilidad del clima. Si quiere profundizar, abra «Con más detalle».',
         'Compare la explicación clásica (un hábitat fijo, como la sabana) con la de la variabilidad: ¿qué cambia en el razonamiento?',
         'Relacione la tercera idea con la tafonomía del bloque Métodos: ¿por qué el ambiente condiciona lo que hoy podemos estudiar?',
         'Observe las figuras 1 y 2: si en la mayoría de los yacimientos predominaba el paisaje abierto, ¿refuta eso la hipótesis de la variabilidad? Justifique la respuesta distinguiendo entre el paisaje medio y su estabilidad.'
@@ -283,7 +283,7 @@
           enunciado: 'Una especie aparece durante un intervalo de alta variabilidad climática. ¿Qué puede afirmarse?',
           opciones: [
             ['Que la variabilidad del clima causó directamente su aparición.', false,
-              'Es una correlación, no una causa demostrada. La nota epistemológica del bloque lo advierte.'],
+              'Es una correlación, no una causa demostrada. La nota «Coincidir no es causar», al principio de la página, lo advierte.'],
             ['Que hay una coincidencia temporal que conviene contrastar.', true,
               'Correcto. Además, las fechas de aparición tienen su propio margen de incertidumbre.'],
             ['Que la especie no habría surgido nunca con un clima estable.', false,

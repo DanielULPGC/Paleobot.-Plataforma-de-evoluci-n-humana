@@ -23,6 +23,9 @@
     'metodos.html': {
       zona: '#metodos, .cabecera, .aviso',
       lista: [
+        [/homininos?/, 'hominino'],
+        [/\bMa\b/, 'Ma (millones de años)'],
+        [/\bka\b/, 'ka (miles de años)'],
         [/potasio-argón \(K-Ar\)/, 'K-Ar'],
         [/argón-argón \(40Ar\/39Ar\)/, 'Ar-Ar'],
         [/resonancia de espín electrónico \(ESR\)/, 'ESR'],
@@ -38,6 +41,9 @@
     'clima.html': {
       zona: '#ideas, .cabecera, .aviso',
       lista: [
+        [/homininos?/, 'hominino'],
+        [/\bMa\b/, 'Ma (millones de años)'],
+        [/\bka\b/, 'ka (miles de años)'],
         [/sabana/, 'sabana'],
         [/sedimentos lacustres/, 'sedimento lacustre'],
         [/isótopos del carbono/, 'isótopos estables'],
@@ -48,6 +54,9 @@
     'territorio.html': {
       zona: '.cabecera, .aviso, .pb-figuras-suelta',
       lista: [
+        [/homininos?/, 'hominino'],
+        [/\bMa\b/, 'Ma (millones de años)'],
+        [/\bka\b/, 'ka (miles de años)'],
         [/dispersiones/, 'dispersal', 'dispersión'],
         [/tobas/, 'tobas volcánicas'],
         [/brechas/, 'brecha osifera', 'brecha osífera'],
@@ -57,6 +66,9 @@
     'parentesco.html': {
       zona: '.cabecera, .aviso, #relaciones, .pb-figuras-suelta',
       lista: [
+        [/homininos?/, 'hominino'],
+        [/\bMa\b/, 'Ma (millones de años)'],
+        [/\bka\b/, 'ka (miles de años)'],
         [/monofilia/, 'monofilia'],
         [/cladograma/, 'cladograma'],
         [/rasgo derivado(?= que solo)/, 'sinapomorfia', 'sinapomorfía'],
@@ -69,6 +81,7 @@
     'cronologia.html': {
       zona: '.criterio, .pb-figuras-suelta, #tabla > p',
       lista: [
+        [/homininos?/, 'hominino'],
         [/registro fósil/, 'registro fósil'],
         [/tax[oó]n(?:es)?/, 'taxon', 'taxón']
       ]
