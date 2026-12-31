@@ -1,0 +1,39 @@
+/* Cómo funciona la evolución (31-12-2026). Se apoya en huellas.css, preguntas.css y caso.css. */
+.ev-ideas{list-style:none;counter-reset:i;padding:0;display:grid;gap:var(--e-4);margin:var(--e-4) 0}
+@media (min-width:44rem){.ev-ideas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ev-ideas li{counter-increment:i;background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:var(--e-5)}
+.ev-ideas h3{font-size:var(--t-l);margin-bottom:var(--e-2)}
+.ev-ideas h3::before{content:counter(i) ' · ';color:var(--acento)}
+.ev-op{display:grid;gap:var(--e-2);max-width:44rem}
+.ev-op legend{max-width:60ch}
+.ev-res{max-width:44rem}
+.ev-fb{margin-top:var(--e-3);padding:var(--e-3) var(--e-4);border-left:4px solid var(--debatida);background:var(--superficie)}
+.ev-fb.bien{border-color:var(--acento)}
+.ev-lab{background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:var(--e-5);margin-top:var(--e-4)}
+.ev-mandos{display:flex;flex-wrap:wrap;gap:var(--e-4) var(--e-6,2rem)}
+.ev-mandos legend{float:none;width:100%;margin-bottom:var(--e-2)}
+.ev-campo{display:grid;gap:var(--e-5);margin-top:var(--e-4)}
+@media (min-width:44rem){.ev-campo{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
+.ev-campo h3,#ev-ensayos h3,.ev-tareas h3{font-size:1rem;margin-bottom:var(--e-2)}
+.ev-campo svg{display:block;width:100%;height:auto}
+.ev-c{fill:var(--tinta-3)}
+.ev-r{fill:var(--debatida)}
+.ev-eje{stroke:var(--borde-control);stroke-width:1}
+.ev-t{fill:var(--tinta);font-size:12px}
+.ev-l{fill:none;stroke:var(--tinta-3);stroke-width:1.4;opacity:.75}
+.ev-l.actual{stroke:var(--debatida);stroke-width:3;opacity:1}
+.ev-estado{margin-top:var(--e-3);font-weight:600;min-height:3em}
+.ev-botones{display:flex;flex-wrap:wrap;gap:var(--e-3);margin-top:var(--e-3)}
+.ev-botones button{font:inherit;font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);border:1px solid var(--borde-control);border-radius:var(--r-control);background:none;color:var(--tinta);cursor:pointer}
+.ev-botones button:hover:not([aria-disabled="true"]){border-color:var(--acento);color:var(--acento)}
+.ev-botones button[aria-disabled="true"]{opacity:.55;cursor:default}
+#ev-ensayos{margin-top:var(--e-4)}
+#ev-ensayos ol,.ev-tareas ol{padding-left:1.4rem;display:grid;gap:var(--e-1);max-width:68ch}
+.ev-tareas{margin-top:var(--e-5)}
+.ev-tareas details{margin-top:var(--e-4)}
+.ev-frases{display:grid;gap:var(--e-4);margin:var(--e-4) 0}
+.ev-frases>div{border-left:4px solid var(--borde-control);padding-left:var(--e-4)}
+.ev-frases dt{font-weight:600}
+.ev-frases dd{margin:var(--e-1) 0 0;max-width:68ch}
+.ev-seguir{display:flex;flex-wrap:wrap;gap:var(--e-3)}
+@media print{.ev-fb[hidden]{display:block!important}.ev-fb::before{content:'Opción ' attr(data-n) ': ';font-weight:600}.ev-lab{display:none}#ev-sin-js[hidden]{display:block!important}}

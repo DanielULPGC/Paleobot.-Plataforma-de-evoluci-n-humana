@@ -6106,6 +6106,84 @@
       "evidence": "docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "ba8fc4200834f55b731a98a9807f85bb7b93a0e211694930a96ad06f4596c0e2",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "507d1462dd898a4c37b0b8cae773a4cccec8add29c4d76d4874e1b5e0b6e7100",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "6c744fcb8ff3d4589acb289c2a8bb75f9e03d34a3700385787b3c0b9f363aa7f",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/index.html.snapshot",
+      "corrected_sha256": "15340ff2e4cae1adc5311a4661365d564dd7a1ff91005ea62eda8babeac5fb6e",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "743cef8502fd1b7d0b9c2efd551cabf1df611bb62715296c7c16bb547c8b3514",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "5faf45b49cdd29f3752ac56c4e0481cd59839da1e7804ef6e8311790e999a9bb",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/index.html",
+      "import_sha256": "69d4ba4b67dd6330ac26c432521ee9b346552ed921da2168d091b3ce81195f8b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/index.html.snapshot",
+      "previous_sha256": "cc86854a75bae46eaaffa22e8c5114a0dd616fc306b8714fbbdf00b1b6fca3a3",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/index.html.snapshot",
+      "corrected_sha256": "b25b01591f71773b494102c5401b2a5707762b9943bdb6efc337bc50f5980e75",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "d30a4b0f86206d3332ab6990931aa50ebb9226ed1e7dab8c680677bf07a66d21",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "6f1905f6b863488cfa7f44c4cb57de8ffdfc5e2f1e5ad242d48d5d7ef28fc653",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "507b22f8d995286a06b0516fc6e7f11e7a137dde9a7b06cc45884fd35148d658",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "03ae38b5661cb9cb8c537225ebc8b45a17de4672d6b96c336dbd2f76988b519e",
+      "change": "página «Cómo funciona la evolución»",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

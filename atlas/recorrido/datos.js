@@ -100,6 +100,10 @@
       cita: 'White, T. D., Asfaw, B., DeGusta, D., Gilbert, H., Richards, G. D., Suwa, G., y Howell, F. C. (2003). Pleistocene Homo sapiens from Middle Awash, Ethiopia. Nature, 423(6941), 742-747.',
       doi: '10.1038/nature01669'
     },
+    stringer2016: {
+      cita: 'Stringer, C. (2016). The origin and evolution of Homo sapiens. Philosophical Transactions of the Royal Society B, 371(1698), 20150237.',
+      doi: '10.1098/rstb.2015.0237'
+    },
     woodCollard1999: {
       cita: 'Wood, B., y Collard, M. (1999). The human genus. Science, 284(5411), 65-71.',
       doi: '10.1126/science.284.5411.65'
@@ -503,8 +507,8 @@
       nota:'Forma robusta más antigua, representada por el «cráneo negro» (KNM-WT 17000) del oeste de Turkana. En 2026 se describió en Mille-Logya (Afar, Etiopía) una mandíbula de Paranthropus de ~2,6 Ma, la primera de la región y 1000 km al norte de los hallazgos anteriores; las fuentes consultadas la asignan al género, no a una especie.',
       fuentes:['woodBoyle2016','alemseged2026'] },
     { id:'rudolfensis', n:'Homo rudolfensis', c:'homo', desde:2.4, hasta:1.8, debatido:true,
-      nota:'Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023). El límite de 2,4 Ma es dudoso: depende de una mandíbula de Malaui (UR 501) que podría tener solo 1,9 Ma (Kimbel y Villmoare, 2016).',
-      fuentes:['woodBoyle2016','phillips2023','kimbelVillmoare2016'] },
+      nota:'Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Wood y Collard (1999) propusieron incluir ambas en Australopithecus. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023). El límite de 2,4 Ma es dudoso: depende de una mandíbula de Malaui (UR 501) que podría tener solo 1,9 Ma (Kimbel y Villmoare, 2016).',
+      fuentes:['woodBoyle2016','phillips2023','kimbelVillmoare2016','woodCollard1999'] },
     { id:'ergaster', n:'Homo ergaster', c:'homo', desde:1.9, hasta:1.4, debatido:true,
       nota:'Homo temprano africano de piernas largas y proporciones próximas a las actuales; con frecuencia se considera la forma africana de H. erectus. Su comienzo depende de qué fósiles se incluyan: Wood y Boyle (2016) lo sitúan en 1,7 Ma, y llega a 1,9 Ma si se cuenta un occipital de Koobi Fora (KNM-ER 2598) que otros autores asignan a H. erectus.',
       fuentes:['woodBoyle2016','kimbelVillmoare2016'] },
@@ -551,8 +555,8 @@
       nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad del cráneo según las capas anterior y posterior (212-154 ka; Ecker et al., 2026). Antes se usaba la de un molar, 259 ± 35 ka: se discuten su cálculo y su relación con el cráneo.',
       fuentes:['woodBoyle2016','ecker2026','grun1996','berger_hawks2023'] },
     { id:'idaltu', n:'Homo sapiens idaltu', c:'homo', desde:0.16, hasta:0.154, debatido:true,
-      nota:'Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka. Sus descriptores la propusieron como probable antecesora inmediata de los humanos anatómicamente modernos; otros autores incluyen estos fósiles en Homo sapiens sin distinguir una subespecie.',
-      fuentes:['white2003idaltu'] },
+      nota:'Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka. Sus descriptores la propusieron como probable antecesora inmediata de los humanos anatómicamente modernos; otros autores los incluyen en Homo sapiens sin distinguir una subespecie (Stringer, 2016).',
+      fuentes:['white2003idaltu','stringer2016'] },
     { id:'jebel_irhoud', n:'H. sapiens (Jebel Irhoud)', c:'homo', desde:0.315, hasta:0.300,
       nota:'Serie fósil marroquí fundamental para investigar las fases tempranas de Homo sapiens. Es una entrada paleopoblacional y no una especie distinta.',
       fuentes:['hublin2017','richter2017'] },

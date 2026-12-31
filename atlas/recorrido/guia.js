@@ -82,7 +82,7 @@
       ],
       tiempo: '20-25 minutos',
       tareas: [
-        { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (posición especialmente debatida).', accion: { tipo: 'leyenda' } },
+        { t: 'Localice en la leyenda los dos signos de incertidumbre: el trazo discontinuo (relación hipotética) y el círculo discontinuo (clasificación debatida).', accion: { tipo: 'leyenda' } },
         'Elija dos entradas con círculo discontinuo y lea en su detalle por qué se discuten.',
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
         'Busque en el diagrama dos entradas de grupos distintos cuyas barras coincidan en el tiempo y explique por qué eso no prueba que se encontraran ni que una descienda de la otra.',

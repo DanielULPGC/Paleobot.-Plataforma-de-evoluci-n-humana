@@ -342,7 +342,7 @@
         'Compare después <i>Homo sapiens</i> y <i>Homo naledi</i>. ¿Qué dice el resultado sobre la idea de una «escalera» evolutiva?'
       ],
       trabajo: 'Argumente por qué se habla de un árbol, y no de una escalera, para explicar la evolución humana.',
-      mas: [['../atlas/recorrido/parentesco.html', 'Parentesco del recorrido'], ['../atlas/recorrido/caso-sapiens.html', 'Caso para decidir: ¿surgió Homo sapiens en un solo lugar de África? (20 minutos)']] },
+      mas: [['../atlas/recorrido/evolucion.html', 'Cómo funciona la evolución: variación, herencia, selección y azar (20 minutos)'], ['../atlas/recorrido/parentesco.html', 'Parentesco del recorrido'], ['../atlas/recorrido/caso-sapiens.html', 'Caso para decidir: ¿surgió Homo sapiens en un solo lugar de África? (20 minutos)']] },
     { n: 4, titulo: 'Paisajes y climas del origen', pregunta: '¿Influyó el ambiente en la evolución humana? ¿De qué manera?',
       pasos: [
         'En ' + enlace('clima', 'Clima') + ', lea las tres ideas y resuma cada una en una frase.',

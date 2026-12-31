@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Cómo funciona la evolución · 31/12/2026
+
+- Página nueva del recorrido con cuatro ideas, una población para experimentar y tres ejemplos. Detalle en `docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md`.
+
 ## Etiqueta «Debatida» en cinco especies de *Homo* · 31/12/2026
 
 - *H. heidelbergensis*, *H. habilis*, *H. rudolfensis*, *H. ergaster* y *H. s. idaltu* pasan a «Debatida» en todo el recurso. Detalle en `docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md`.

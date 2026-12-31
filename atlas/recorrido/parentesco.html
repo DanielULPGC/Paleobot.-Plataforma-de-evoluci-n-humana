@@ -140,7 +140,7 @@ a{color:var(--acento)}
 
 <div class="aviso" role="region" aria-label="Advertencia epistémica">
   <div class="caja">
-    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las posiciones especialmente controvertidas. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
+    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las entradas cuya clasificación se discute. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
   </div>
 </div>
 
@@ -209,7 +209,7 @@ a{color:var(--acento)}
   const rango = (t) => t.desde === t.hasta ? '≥' + fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
   const citar = (t) => t.fuentes.map(id => { const f = D.fuentes[id]; if (!f) return ''; return f.doi ? `${f.cita} DOI: <a href="https://doi.org/${f.doi}" target="_blank" rel="noopener">${f.doi}</a>` : f.cita; }).filter(Boolean).join('<br>');
   function mostrar(t) {
-    const deb = t.debatido ? '<p class="fuente"><span class="pb-etiqueta">Debatida</span>Posición filogenética especialmente controvertida.</p>' : '';
+    const deb = t.debatido ? '<p class="fuente"><span class="pb-etiqueta">Debatida</span>Se discute si es una especie distinta o cómo se clasifica.</p>' : '';
     panel.innerHTML = `<h2><em>${t.n}</em></h2><p class="meta">${D.clados[t.c].nombre} \u00b7 ${rango(t)}</p><p>${t.nota}</p>${deb}<p class="fuente">Fuente: ${citar(t)}</p><p><a href="ficha.html?id=${t.id}">Ver ficha completa</a></p>`;
     elegida = t.id;
     document.querySelectorAll('.nodo').forEach(g => { g.setAttribute('aria-pressed', String(g.dataset.id === t.id)); if (g.dataset.id !== t.id) g.classList.remove('destacado'); });
