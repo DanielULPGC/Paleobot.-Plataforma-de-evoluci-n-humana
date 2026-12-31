@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Debate sobre el cráneo de Petralona · 31/12/2026
+
+- Décima hipótesis en «Preguntas y dudas abiertas», edad mínima del cráneo en el atlas y postura de Zambia sobre el cráneo de Kabwe. Detalle en `docs/validacion/resultados/2026-12-31_debate-petralona.md`.
+
 ## Localización de Florisbad y pregunta sobre los restos humanos · 31/12/2026
 
 - Florisbad deja de figurar en la «Cuna de la Humanidad» y tiene su propio punto. «Preguntas y dudas abiertas» añade «¿De quién son los huesos que estudiamos?». Detalle en `docs/validacion/resultados/2026-12-31_florisbad-lugar-y-huesos.md`.
