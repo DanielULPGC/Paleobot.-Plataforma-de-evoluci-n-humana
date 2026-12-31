@@ -1063,13 +1063,15 @@ REFERENCIAS_ANADIDAS_2026_12_27 = {'prometheus': [{'a': 'Clarke y Kuman', 'y': 2
 # 31-12-2026 · Textos antiguos corregidos a la vez en el atlas (docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md).
 CORRECCIONES_2026_12_31 = {'ergaster': {'descripcion': [(' Probablemente fue el primer homínino con glándulas sudoríparas bien desarrolladas '
                                'para termorregulación en sabana abierta y sin pelo corporal abundante.',
-                               '')]},
+                               '')],
+              'paleoecologia': [(' Primer homínino con fisiología adaptada al calor extremo.', '')]},
  'flores': {'descripcion': [('fabricaba y usaba herramientas líticas para cazar Stegodon (elefante enano) y otros '
                              'animales de la fauna endémica insular.',
                              'se asocia a herramientas de piedra. Se pensó que cazaba Stegodon (un pariente enano de '
                              'los elefantes), pero un estudio de 2026 concluye que los dragones de Komodo solían '
                              'llegar antes a esos animales y que estos homininos aprovechaban los restos (Veatch et '
-                             'al., 2026).')],
+                             'al., 2026).'),
+                            ('sin grandes depredadores', 'sin grandes mamíferos depredadores')],
             'debate': [('zanjo en favor del enanismo insular.', 'llevó a descartar la microcefalia.')]},
  'neander': {'descripcion': [('divergiendo hace ~700 ka según los relojes moleculares',
                               'del que se separaron hace unos 520-630 ka según una estimación genética (Prüfer et '
@@ -1097,17 +1099,23 @@ CORRECCIONES_2026_12_31 = {'ergaster': {'descripcion': [(' Probablemente fue el 
  'idaltu': {'descripcion': [('Con 160 ka, los fósiles de Herto son consistentes con los modelos genéticos que sitúan '
                              'el origen de H. sapiens entre 200–150 ka en África subsahariana.',
                              'No son los más antiguos atribuidos a la especie: los de Jebel Irhoud (Marruecos) '
-                             'tienen unos 315 ka (Hublin et al., 2017; Richter et al., 2017).')]},
+                             'tienen unos 315 ka (Hublin et al., 2017; Richter et al., 2017).')],
+            'debate': [('La mayoría acepta su estatus como subespecie arcaica.',
+                        'Sus descriptores la propusieron como subespecie; otros autores incluyen estos fósiles en H. '
+                        'sapiens sin distinguirla.')]},
  'erectus': {'debate': [('combina rasgos de los primeros Homo y de H. erectus (Baab et al., 2025).',
                          'combina rasgos de los primeros Homo y de H. erectus (Baab et al., 2025). En 2026 se '
                          'obtuvieron proteínas del esmalte de seis dientes de China, de unos 400 ka: comparten dos '
-                         'variantes entre sí, y sus autores proponen que poblaciones de H. erectus se mezclaron con '
-                         'los antepasados de los denisovanos (Fu et al., 2026).')]},
+                         'variantes; una aparece también en denisovanos. Por eso sus autores proponen que H. erectus '
+                         'y los antepasados de los denisovanos se mezclaron (Fu et al., 2026).')]},
  'graecopithecus': {'debate': [('no bastan para separarlo de otros simios miocenos.',
                                 'no bastan para separarlo de otros simios miocenos. En 2026 se publicó un fémur de '
                                 'Azmaka (Bulgaria), atribuido con dudas a este género, que combina rasgos de '
                                 'cuadrúpedos terrestres y de bípedos; sus autores no hablan de una bipedia habitual '
-                                '(Spassov et al., 2026).')]}}
+                                '(Spassov et al., 2026).')]},
+ 'kadabba': {'descripcion': [('mientras que el resto del esqueleto postcraneal apunta a una vida predominantemente '
+                              'arbórea.',
+                              'pero los restos son muy pocos para saber cuánto tiempo pasaba en los árboles.')]}}
 REFERENCIAS_ANADIDAS_2026_12_31 = {'flores': [{'a': 'Veatch et al.',
              'y': 2026,
              't': 'Taphonomic analysis at Liang Bua reveals the behavioral and technological capabilities of Homo '

@@ -49,6 +49,17 @@ class Textos(unittest.TestCase):
             self.assertRegex(t, r"Fuss et al\.[^{]{0,20}2017[^{]{0,12}Potential hominin affinities")
             self.assertRegex(t, r"Böhme et al\.[^{]{0,20}2017[^{]{0,12}Messinian age")
 
+    @unittest.skipUnless(shutil.which("node"), "Node no disponible")
+    def test_el_glosario_no_marca_dentro_de_sus_atributos(self):
+        f = ATLAS.split("function aplicarGlosario(texto) {", 1)[1].split("\n}\n", 1)[0]
+        js = ("const glosario={'introgresión':'x','hibridación':'y'};"
+              "const getGlossaryDefinition=t=>t==='introgresión'?'genes tras hibridación':'cruce';"
+              "const escapeHtmlAttr=x=>x;const buildGlossRegex=t=>new RegExp('('+t+')','g');"
+              "function g(texto){" + f + "\n}"
+              "console.log(g('La introgresión y la hibridación <b title=\"hibridación\">z</b>').replace(/<[^>]*>/g,''))")
+        salida = subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout.strip()
+        self.assertEqual(salida, "La introgresión y la hibridación z")
+
 
 if __name__ == "__main__":
     unittest.main()
