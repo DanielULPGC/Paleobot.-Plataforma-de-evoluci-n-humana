@@ -179,6 +179,8 @@ a{color:var(--acento)}
 
     const im = (window.DEA_IMAGENES || {})[t.id];
 
+    // 31-12-2026 · Casos para decidir relacionados con la ficha.
+    const CASOS = { naledi: ['caso-naledi.html', 'Caso para decidir: ¿enterraba a sus muertos?'], sapiens: ['caso-sapiens.html', 'Caso para decidir: ¿surgió en un solo lugar?'] };
     main.innerHTML = `
       <article class="ficha">
         <div class="cabecera-f">
@@ -195,6 +197,7 @@ a{color:var(--acento)}
         <div class="bloque-texto"><h2>Descripción</h2><p>${esc(t.nota)}</p></div>
         ${t.etimologia ? `<div class="bloque-texto"><h2>Etimología del nombre</h2><p>${esc(t.etimologia)}</p></div>` : ''}
         <div class="enlaces-vistas">
+          ${CASOS[t.id] ? `<a href="${CASOS[t.id][0]}">${CASOS[t.id][1]}</a>` : ''}
           <a href="cronologia.html?taxon=${t.id}">Ver en la línea del tiempo</a>
           <a href="parentesco.html?taxon=${t.id}">Ver en el parentesco</a>
           <a href="territorio.html?taxon=${t.id}">Ver en el mapa</a>

@@ -678,6 +678,8 @@ i { font-family: var(--f-display); }
 /* 24-12-2026 · Respuesta inicial, cierre y «Tarea en curso» (rescate de la PR n.º 62). La tarea no es fija: no tapa contenido en el teléfono. */
 .fase-sesion { max-width: var(--medida); border-left: var(--linea-marca) solid var(--ocre); padding: var(--e-1) 0 var(--e-1) var(--e-4); margin: var(--e-4) 0; }
 .fase-sesion.cierre { border-left-color: var(--terracota); }
+.al-terminar { max-width: var(--medida); margin: var(--e-2) 0 var(--e-4); }
+.al-terminar .resumen { display: block; }
 .fase-sesion p { margin: 0 0 var(--e-2); }
 .tarea-rotulo { font-size: var(--t-m); margin: 0 0 var(--e-1); }
 .rotulo-fase, .tarea-rotulo { font-family: var(--f-titulo); font-weight: 600; color: var(--siena); }

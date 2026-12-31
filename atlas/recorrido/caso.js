@@ -27,6 +27,12 @@
     // Los rótulos se leen de la propia página: el guion sirve para cualquier caso con la misma estructura.
     const rot=v=>'«'+$('input[name="v1"][value="'+v+'"]').parentElement.textContent.trim()+'», '+c[v];
     if(n)parrafo('Así ha valorado las pruebas: '+rot('e')+'; '+rot('n')+'; '+rot('o')+'.');
+    // Si la conclusión no se apoya en las pruebas que ha valorado, se le pregunta en qué la apoya. Sin decir quién acierta.
+    const favor={s:'e',n:'o'}[d], contra={e:'o',o:'e'}[favor];
+    if(favor&&n>2&&(c[favor]===0||c[contra]>c[favor])){
+      const nom=v=>'«'+$('input[name="v1"][value="'+v+'"]').parentElement.textContent.trim()+'»';
+      parrafo('Ha concluido «'+texto('despues')+'», pero '+(c[favor]===0?'no ha marcado ninguna prueba como '+nom(favor):'ha marcado más pruebas como '+nom(contra)+' que como '+nom(favor))+'. ¿En qué apoya su conclusión? «No lo sé» también es una respuesta válida.');
+    }
     parrafo('¿Qué prueba ha pesado más en su respuesta? ¿Qué hallazgo le haría cambiarla?');
   }
   document.addEventListener('change',ev=>{

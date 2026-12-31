@@ -427,3 +427,10 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .tabla-sec .pb-plegable > summary { padding: .5rem 1rem; border: 1px solid var(--borde-control); border-radius: 12px; }
 @media print { .pb-plegable > summary::before { display: none; } }
 @media (max-width: 22.4rem) { .pb-pasos { padding-inline: .5rem; } .pb-paso-enlace { font-size: .875rem; padding-inline: .15rem; } }
+
+/* 31-12-2026 · Regreso a la sesión del curso (solo si se llegó desde ella). */
+.pb-curso { max-width: 1150px; margin: .75rem auto; padding: 0 var(--margen, 1rem); }
+.pb-curso-enlace { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; border: 1px solid var(--borde-control, currentColor); border-radius: 999px; color: var(--tinta); font-weight: 600; text-decoration: none; }
+.pb-curso-enlace:hover { border-color: var(--acento); color: var(--acento); }
+.pb-curso-enlace:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
+@media print { .pb-curso { display: none !important; } }

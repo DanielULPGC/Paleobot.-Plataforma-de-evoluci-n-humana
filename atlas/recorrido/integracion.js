@@ -32,7 +32,7 @@
     {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
     {f:'territorio.html',t:'Territorio'},
     {f:'clima.html',t:'Clima'},
-    {f:'metodos.html',t:'Métodos',sub:[{f:'metodos.html',t:'Cómo lo sabemos'},{f:'huellas.html',t:'Huellas del mundo'},{f:'huesos.html',t:'Leer el movimiento'},{f:'preguntas.html',t:'Preguntas y dudas'}]},
+    {f:'metodos.html',t:'Métodos',sub:[{f:'metodos.html',t:'Cómo lo sabemos'},{f:'huellas.html',t:'Huellas del mundo'},{f:'huesos.html',t:'Leer el movimiento'},{f:'preguntas.html',t:'Preguntas y dudas'},{f:'caso-naledi.html',t:'Caso: H. naledi'},{f:'caso-sapiens.html',t:'Caso: H. sapiens'}]},
     {f:'aula.html',t:'Aula'}
   ];
   const n=PASOS.findIndex(p=>p.f===page||(p.sub||[]).some(s=>s.f===page));
@@ -59,6 +59,24 @@
     a.setAttribute('aria-label','Volver a la página anterior');
     a.classList.add('pb-volver');
     a.addEventListener('click',ev=>{if(!ev.defaultPrevented&&vieneDelSitio()){ev.preventDefault();ev.stopImmediatePropagation();if(saltoInterno)location.href=document.referrer;else history.back();}},true);
+  }
+
+  /* 31-12-2026 · Si se llega desde una sesión del curso del DEA (?curso=N), se ofrece volver a ella mientras dure la visita
+     en esta pestaña. Se olvida al entrar de nuevo desde la portada. */
+  const CLAVE_CURSO='pb-curso';
+  let curso='';
+  try{
+    const q=new URLSearchParams(location.search).get('curso');
+    // La portada no carga este archivo: se reconoce porque la visita viene de ella.
+    if(!q&&/\/portada-estrato\.html(?:[?#]|$)/.test(document.referrer))sessionStorage.removeItem(CLAVE_CURSO);
+    if(/^[1-6]$/.test(q||''))sessionStorage.setItem(CLAVE_CURSO,q);
+    curso=sessionStorage.getItem(CLAVE_CURSO)||'';
+  }catch(e){const m=/[?&]curso=([1-6])(?:&|$)/.exec(location.search);curso=m?m[1]:'';}
+  if(!/^[1-6]$/.test(curso))curso='';
+  function regresoCurso(){
+    const c=crear('p','pb-curso');
+    c.appendChild(enlace('../../dea/index.html#inicio/'+curso,'pb-curso-enlace','← Volver a la sesión '+curso+' del curso'));
+    return c;
   }
 
   const barra=document.querySelector('.barra');
@@ -122,6 +140,7 @@
       }
       barra.insertAdjacentElement('afterend',tira);
     }
+    if(curso)(document.querySelector('.pb-pasos')||barra).insertAdjacentElement('afterend',regresoCurso());
   }
 
   /* 06-12-2026 · En las páginas con barra, este script se carga justo después de la barra (sin «defer») para que la
@@ -184,6 +203,7 @@
       pag.appendChild(bloque(sig,'sig'));
       const pie=document.querySelector('footer.pie');
       if(pie)pie.parentNode.insertBefore(pag,pie);else document.body.appendChild(pag);
+      if(curso)pag.insertAdjacentElement('beforebegin',regresoCurso());
     }
     // «Atlas completo» flotante solo donde no hay barra (portada e introducción).
     if(!barra){

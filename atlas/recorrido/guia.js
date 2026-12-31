@@ -216,7 +216,7 @@
         ['saber', 'Separar lo que se ve en una huella de lo que se deduce y de lo que no puede saberse.'],
         ['interpretar', 'Reconocer un caso en debate y explicar qué se discute.']
       ],
-      tiempo: '45-50 minutos con la actividad',
+      tiempo: '15-20 minutos; 45-50 con la actividad',
       tareas: [
         'Observe los mapas y la línea del tiempo. Con los botones «África» y «Fuera de África», anote qué grupo empieza antes, sin contar los casos en debate.',
         'Abra tres fichas: una africana, una de fuera de África y otra marcada «En debate».',
