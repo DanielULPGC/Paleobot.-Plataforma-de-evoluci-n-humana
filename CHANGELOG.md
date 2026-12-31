@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Edad de Florisbad en todo el atlas · 31/12/2026
+
+- El cráneo de Florisbad (*Homo helmei*) pasa de ~259 ka a 212-154 ka (Ecker et al., 2026) en la cronología, la ficha, la consulta ligera y el recorrido. Detalle en `docs/validacion/resultados/2026-12-31_florisbad-edad.md`.
+
 ## Caso de *Homo sapiens*, al día con 2026 · 31/12/2026
 
 - Nueva edad de Florisbad (Ecker et al., 2026), fósiles de Casablanca como prueba nueva (Hublin et al., 2026) y ADN antiguo del sur con los datos del artículo. Detalle en `docs/validacion/resultados/2026-12-31_caso-sapiens-actualizacion-2026.md`.

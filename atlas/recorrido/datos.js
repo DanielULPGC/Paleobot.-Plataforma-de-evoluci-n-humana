@@ -144,6 +144,10 @@
       cita: 'Grün, R., Brink, J. S., Spooner, N. A., et al. (1996). Direct dating of Florisbad hominid. Nature, 382, 500-501.',
       doi: '10.1038/382500a0'
     },
+    ecker2026: {
+      cita: 'Ecker, M., Richard, M., Andersen, N., et al. (2026). Non-analog environments supported early Homo sapiens in southern Africa 200 000 years ago. Communications Earth & Environment, 7, 829.',
+      doi: '10.1038/s43247-026-04116-4'
+    },
     berger_hawks2023: {
       cita: 'Berger, L. R., y Hawks, J. (2023). Revisiting the age of the Florisbad hominin material. HOMO, 74(1), 55-60.',
       doi: '10.1127/homo/2023/1541'
@@ -535,9 +539,9 @@
     { id:'cepranensis', n:'Homo cepranensis', c:'homo', desde:0.43, hasta:0.35, debatido:true,
       nota:'Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido. El intervalo reúne dos fechas del mismo cráneo que no coinciden: 430-385 ka (Manzi et al., 2010) y 353 ± 4 ka (Nomade et al., 2011).',
       fuentes:['woodBoyle2016','manzi2010','nomade2011'] },
-    { id:'helmei', n:'Homo helmei', c:'homo', desde:0.294, hasta:0.224, debatido:true,
-      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad de un molar fechado directamente (259 ± 35 ka), cuya asociación con el cráneo se discute.',
-      fuentes:['woodBoyle2016','grun1996','berger_hawks2023'] },
+    { id:'helmei', n:'Homo helmei', c:'homo', desde:0.212, hasta:0.154, debatido:true,
+      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad del cráneo según las capas anterior y posterior (212-154 ka; Ecker et al., 2026). Antes se usaba la de un molar, 259 ± 35 ka: se discuten su cálculo y su relación con el cráneo.',
+      fuentes:['woodBoyle2016','ecker2026','grun1996','berger_hawks2023'] },
     { id:'idaltu', n:'Homo sapiens idaltu', c:'homo', desde:0.16, hasta:0.154,
       nota:'Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka; considerada antecesora inmediata de los humanos anatómicamente modernos.',
       fuentes:['white2003idaltu'] },

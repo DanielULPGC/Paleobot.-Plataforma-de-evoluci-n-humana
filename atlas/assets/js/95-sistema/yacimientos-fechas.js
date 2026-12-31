@@ -714,12 +714,22 @@ window.PB_FECHAS_YACIMIENTOS = {
   ]
  },
  "florisbad": {
-  "orden": 0.259,
-  "corta": "259 ± 35 ka, con dudas",
+  "orden": 0.183,
+  "corta": "212-154 ka",
   "detalle": [
    {
+    "que": "Cráneo, por las capas anterior y posterior",
+    "edad": "212-154 ka (luminiscencia, 1σ)",
+    "fuentes": [
+     {
+      "cita": "Ecker et al. (2026)",
+      "doi": "10.1038/s43247-026-04116-4"
+     }
+    ]
+   },
+   {
     "que": "Molar datado directamente",
-    "edad": "259 ± 35 ka; se discute si pertenece al mismo individuo que el cráneo",
+    "edad": "259 ± 35 ka; se discuten su cálculo y si es del mismo individuo que el cráneo",
     "fuentes": [
      {
       "cita": "Grün et al. (1996)",
