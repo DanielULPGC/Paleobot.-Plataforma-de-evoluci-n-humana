@@ -6184,6 +6184,19 @@
       "evidence": "docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "f2c3c9e176020fbf5df260e946bebb99b991ea8bbb6e9bfc297919106b71ea2b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "cae5f3930963ec211380ba7c483a7a86d3006d39b1f9ef67150f09235e0b9639",
+      "change": "preguntas sobre símbolos y cuidados",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_simbolos-y-cuidados.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

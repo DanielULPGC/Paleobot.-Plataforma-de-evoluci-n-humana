@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Símbolos, arte y cuidados · 31/12/2026
+
+- Dos preguntas nuevas en «Preguntas y dudas abiertas»: «¿Desde cuándo hay símbolos y arte?», con línea de fechas, y «¿Se curaban nuestros antepasados?». Detalle en `docs/validacion/resultados/2026-12-31_simbolos-y-cuidados.md`.
+
 ## Cómo funciona la evolución · 31/12/2026
 
 - Página nueva del recorrido con cuatro ideas, una población para experimentar y tres ejemplos. Detalle en `docs/validacion/resultados/2026-12-31_como-funciona-la-evolucion.md`.
