@@ -6210,6 +6210,71 @@
       "evidence": "docs/validacion/resultados/2026-12-31_rift-y-sesgos.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "cae5f3930963ec211380ba7c483a7a86d3006d39b1f9ef67150f09235e0b9639",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "19ccd75a0a7494c11608dcbf762f1914f7f25865ab1b7360a6789340b74c3bd7",
+      "change": "lectura más fácil en clima, abreviaturas y cronología",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_lectura-mas-facil.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/clima.html",
+      "import_sha256": "e72d108e062bada515360eea2169e7f97253b1559d0ca34ab150659d6b114276",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/clima.html.snapshot",
+      "previous_sha256": "cbffd9f0f2abaf8e940135dbf7bd79367ea572a0de48b8712b0e4544b47ed488",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/clima.html.snapshot",
+      "corrected_sha256": "1108fdf44f9780b7ea99dd2ce050f53b484259f1183f0dea4836ac7b4036624f",
+      "change": "lectura más fácil en clima, abreviaturas y cronología",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_lectura-mas-facil.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "4ff895a9793e4e630a6216b7cf9262b1142187879eb8ab1e9e4579e2cea0fdfe",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "876b53ca527e9d856639fdf64906a86254bd591609ebda63215a853271b9999f",
+      "change": "lectura más fácil en clima, abreviaturas y cronología",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_lectura-mas-facil.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "5faf45b49cdd29f3752ac56c4e0481cd59839da1e7804ef6e8311790e999a9bb",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "6e8ba76442052b2f7d5af2400a80a681d454e908db176acd04b855a20feab2da",
+      "change": "lectura más fácil en clima, abreviaturas y cronología",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_lectura-mas-facil.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "a7fb168ab361346c44fa4f9120ab53d14f3ff2fcca0ef981350fd09a7d20fbf0",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "8ba23b25de15464cc02473e0bd86337a331599cd65b717b08fec72590c936c68",
+      "change": "lectura más fácil en clima, abreviaturas y cronología",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_lectura-mas-facil.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
