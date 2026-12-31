@@ -50,4 +50,10 @@
 .pr-lb .pto{width:12px;margin-left:-6px;transform:rotate(45deg);border-radius:0}
 .pr-lb .f{background:var(--debatida)}
 .pr-le{display:flex;justify-content:space-between;font-size:var(--t-s);color:var(--tinta-2);margin-bottom:var(--e-2)}
+.pr-barra{display:flex;gap:2px;height:18px;margin-bottom:var(--e-3)}
+.pr-barra i,.pr-reparto li>span{background:var(--acento);border:1px solid var(--acento);border-radius:3px;min-width:0}
+.pr-barra .b2,.pr-reparto .m2{background:repeating-linear-gradient(90deg,var(--acento) 0 4px,transparent 4px 8px)}
+.pr-barra .b3,.pr-reparto .m3{background:none}
+.pr-reparto ul{list-style:none;padding:0;margin:0;display:grid;gap:var(--e-1)}
+.pr-reparto li>span{display:inline-block;width:14px;height:14px;margin-right:var(--e-2);vertical-align:-2px}
 @media print{.pr-abrir,.pr-saltos{display:none}.pr-hip{break-inside:avoid}}

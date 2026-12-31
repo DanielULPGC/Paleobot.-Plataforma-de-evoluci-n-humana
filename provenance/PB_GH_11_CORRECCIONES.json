@@ -6197,6 +6197,19 @@
       "evidence": "docs/validacion/resultados/2026-12-31_simbolos-y-cuidados.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/clima.html",
+      "import_sha256": "e72d108e062bada515360eea2169e7f97253b1559d0ca34ab150659d6b114276",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/clima.html.snapshot",
+      "previous_sha256": "55ac358cd60796ab1f668acb184340076e02d7c1f13362c38981ace953bd47d7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/clima.html.snapshot",
+      "corrected_sha256": "cbffd9f0f2abaf8e940135dbf7bd79367ea572a0de48b8712b0e4544b47ed488",
+      "change": "sesgos del registro y volcanes del Rift",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_rift-y-sesgos.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
