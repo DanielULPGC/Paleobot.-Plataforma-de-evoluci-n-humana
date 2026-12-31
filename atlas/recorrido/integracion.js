@@ -9,6 +9,7 @@
     'metodos.html':'datacion',
     'huellas.html':'map',
     'preguntas.html':'debates',
+    'caso-naledi.html':'debates',
     'huesos.html':'phylo',
     'aula.html':'aula',
     'ficha.html':'timeline'
