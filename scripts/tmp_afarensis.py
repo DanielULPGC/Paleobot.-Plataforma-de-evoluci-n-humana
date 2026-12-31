@@ -5,7 +5,7 @@ UA = {'User-Agent': 'PaleoBot (ULPGC)'}
 def pedir(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120)
 r = json.load(pedir('https://zenodo.org/api/records/6658313'))
 lic = (r['metadata'].get('license') or {}).get('id', '')
-f = [x for x in r['files'] if x['key'].startswith('AL4442') and x['key'].endswith('.txt')]
+f = [x for x in r['files'] if x['key'] == 'AL4442_M2.txt']
 info = {'doi': r['metadata'].get('doi'), 'titulo': r['metadata']['title'], 'autoria': [c['name'] for c in r['metadata']['creators']], 'licencia': lic,
         'descripcion': r['metadata'].get('description', '')[:6000], 'archivos': [(x['key'], x['size'], x['checksum']) for x in r['files']]}
 json.dump(info, open('candidatas/registro.json', 'w'), ensure_ascii=False, indent=1)
