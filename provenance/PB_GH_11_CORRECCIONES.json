@@ -5642,6 +5642,58 @@
       "evidence": "docs/validacion/resultados/2026-12-31_caso-sapiens.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "c01c82c3bdb2904340442b61ffd6f9c2cb8e8ed92494ed45ed5d9c202e03cac7",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "90dd2fcc82a7a3972ae6a3337631c4640a9baec3930ee59c1069ca4aa80d0c68",
+      "change": "Caso para decidir: edad de Florisbad",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-edad.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "a67a551f79782fe87df8131a9506b88912025578ef5492c4df627cf1fa877ce5",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "2eb5d6dbd5b72e52633ea473d33385ebdf54659762fe59eae7e7b343197bcb01",
+      "change": "Caso para decidir: edad de Florisbad",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-edad.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "2bca67c2409119d9cc66cea768db3a6aefa2ea1882523e973e1167c2e738ff76",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "70d2f0d3d6203fa05df99c03f9dd9fc249b9151410964d50e1e913240317bc46",
+      "change": "Caso para decidir: edad de Florisbad",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-edad.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "46b24eab8fe950458e73a257e175ca5e3f13284f15741852be038b26e685d336",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzz/ligera/index.html.snapshot",
+      "corrected_sha256": "557b6af8fb4c73d850702a31fc6f135e0edeca37865808712b4f3f72b7022b67",
+      "change": "Caso para decidir: edad de Florisbad",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-edad.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

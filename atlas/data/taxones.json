@@ -1041,8 +1041,8 @@
       "nombre": "Homo helmei",
       "clado": "homo",
       "rangoMa": {
-        "desde": 0.294,
-        "hasta": 0.224
+        "desde": 0.212,
+        "hasta": 0.154
       },
       "region": "sudafrica",
       "regionNombre": "Cuna de la Humanidad, Sudáfrica",
@@ -1050,14 +1050,15 @@
       "debatido": true,
       "nivelEvidencia": "media",
       "gradoConsenso": "bajo",
-      "fechaActualizacion": "2026-12-11",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
+        "ecker2026",
         "grun1996",
         "berger_hawks2023"
       ],
-      "notasIncertidumbre": "Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad de un molar fechado directamente (259 ± 35 ka), cuya asociación con el cráneo se discute.",
+      "notasIncertidumbre": "Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad del cráneo según las capas anterior y posterior (212-154 ka; Ecker et al., 2026). Antes se usaba la de un molar, 259 ± 35 ka, cuya asociación con el cráneo se discute.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
