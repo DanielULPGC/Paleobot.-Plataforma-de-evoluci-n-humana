@@ -5629,6 +5629,19 @@
       "evidence": "docs/validacion/resultados/2026-12-31_caso-naledi.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "bd811f9ab8803c4becdd7b86015493899827f0f816dbb79a6741bbf986a895d9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "0d9ba1a2d193cd5c531571a1722d741615394d28f09fbe7ad2939dcbcff57ae3",
+      "change": "Caso para decidir: origen de Homo sapiens",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_caso-sapiens.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

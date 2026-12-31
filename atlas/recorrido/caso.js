@@ -23,7 +23,9 @@
     for(let i=1;i<=total;i++){const v=voto('v'+i);if(v)c[v]++;}
     const n=c.e+c.n+c.o;
     if(a)parrafo(a===d?'Mantiene su opinión: «'+texto('despues')+'».':'Ha cambiado de opinión: de «'+texto('antes')+'» a «'+texto('despues')+'».');
-    if(n)parrafo('Así ha valorado las pruebas: apoyan el entierro, '+c.e+'; no permiten decidir, '+c.n+'; apoyan otra explicación, '+c.o+'.');
+    // Los rótulos se leen de la propia página: el guion sirve para cualquier caso con la misma estructura.
+    const rot=v=>'«'+$('input[name="v1"][value="'+v+'"]').parentElement.textContent.trim()+'», '+c[v];
+    if(n)parrafo('Así ha valorado las pruebas: '+rot('e')+'; '+rot('n')+'; '+rot('o')+'.');
     parrafo('¿Qué prueba ha pesado más en su respuesta? ¿Qué hallazgo le haría cambiarla?');
   }
   document.addEventListener('change',ev=>{
