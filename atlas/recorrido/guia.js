@@ -135,12 +135,12 @@
       ],
       preguntas: [
         {
-          enunciado: 'Según sus fichas, <em>Homo naledi</em> (335-236 ka) y <em>Homo sapiens</em> (300 ka-presente)…',
+          enunciado: 'Según sus fichas, <em>Homo naledi</em> (335-236 ka) y <em>Homo sapiens</em> (315 ka-presente)…',
           opciones: [
             ['coincidieron en el tiempo, aunque no hay pruebas de que llegaran a encontrarse.', true,
-              'Correcto. Los rangos se solapan entre unos 300 y 236 ka; coincidir en el tiempo no demuestra contacto.'],
+              'Correcto. Los rangos se solapan entre unos 315 y 236 ka; coincidir en el tiempo no demuestra contacto.'],
             ['no coincidieron, porque <em>H. naledi</em> desapareció antes de que surgiera <em>H. sapiens</em>.', false,
-              'Los dos rangos se solapan entre unos 300 y 236 ka.'],
+              'Los dos rangos se solapan entre unos 315 y 236 ka.'],
             ['coincidieron en el tiempo y se hallaron juntos en el mismo yacimiento de Sudáfrica.', false,
               '<em>H. naledi</em> procede de la cámara de Dinaledi (Sudáfrica); los fósiles de <em>H. sapiens</em> más antiguos del atlas, de Jebel Irhoud (Marruecos) y del Omo (Etiopía).']
           ]

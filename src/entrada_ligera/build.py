@@ -1060,6 +1060,102 @@ REFERENCIAS_ANADIDAS_2026_12_27 = {'prometheus': [{'a': 'Clarke y Kuman', 'y': 2
             {'a': 'Lukova et al.', 'y': 2026, 't': 'Insights into foot loading in Homo naledi from trabecular and cortical bone architecture', 'j': 'Scientific Reports', 'd': '10.1038/s41598-026-82518-2'}],
  'africanus': [{'a': 'Macho et al.', 'y': 2026, 't': 'The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity', 'j': 'npj Palaeoecosystems', 'd': '10.1038/s44513-026-00008-2'}]}
 
+# 31-12-2026 · Textos antiguos corregidos a la vez en el atlas (docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md).
+CORRECCIONES_2026_12_31 = {'ergaster': {'descripcion': [(' Probablemente fue el primer homínino con glándulas sudoríparas bien desarrolladas '
+                               'para termorregulación en sabana abierta y sin pelo corporal abundante.',
+                               '')],
+              'paleoecologia': [(' Primer homínino con fisiología adaptada al calor extremo.', '')]},
+ 'flores': {'descripcion': [('fabricaba y usaba herramientas líticas para cazar Stegodon (elefante enano) y otros '
+                             'animales de la fauna endémica insular.',
+                             'se asocia a herramientas de piedra. Se pensó que cazaba Stegodon (un pariente enano de '
+                             'los elefantes), pero un estudio de 2026 concluye que los dragones de Komodo solían '
+                             'llegar antes a esos animales y que estos homininos aprovechaban los restos (Veatch et '
+                             'al., 2026).'),
+                            ('sin grandes depredadores', 'sin grandes mamíferos depredadores')],
+            'debate': [('zanjo en favor del enanismo insular.', 'llevó a descartar la microcefalia.')]},
+ 'neander': {'descripcion': [('divergiendo hace ~700 ka según los relojes moleculares',
+                              'del que se separaron hace unos 520-630 ka según una estimación genética (Prüfer et '
+                              'al., 2017)'),
+                             ('llevan entre 1–4% de ADN neandertal, resultado de hibridación en el Próximo Oriente o '
+                              'en Europa, sobre todo hace ~50,5-43,5 ka (Iasi et al., 2024)',
+                              'llevan en torno al 2 % de ADN neandertal. La mezcla principal ocurrió hace unos '
+                              '50,5-43,5 ka (Iasi et al., 2024) o 49-45 ka (Sümer et al., 2024), dos estimaciones '
+                              'compatibles; el lugar no se conoce con seguridad')],
+             'debate': [('La presencia de 1–4% de ADN neandertal en',
+                         'La presencia de en torno al 2 % de ADN neandertal en')]},
+ 'sapiens': {'debate': [('(1–4% neandertal,', '(en torno al 2 % neandertal,')]},
+ 'afarensis': {'descripcion': [('es la especie australopitecina más longeva y geográficamente distribuida.',
+                                'es una de las especies de australopitecos mejor documentadas en el tiempo y en el '
+                                'espacio.')]},
+ 'boisei': {'descripcion': [('Con más de un millón de años de persistencia, fue el homínino más longevo del '
+                             'Pleistoceno Inferior africano.',
+                             'Persistió más de un millón de años.')]},
+ 'africanus': {'paleoecologia': [('Bosque y sabana del Transvaal sudafricano.',
+                                  'Bosque y sabana del nordeste de Sudáfrica.')]},
+ 'prometheus': {'paleoecologia': [('entorno boscoso húmedo del Transvaal sudafricano',
+                                   'entorno boscoso húmedo del nordeste de Sudáfrica')]},
+ 'robustus': {'paleoecologia': [('Sabana y bosque abierto del Transvaal.',
+                                 'Sabana y bosque abierto del nordeste de Sudáfrica.')]},
+ 'idaltu': {'descripcion': [('Con 160 ka, los fósiles de Herto son consistentes con los modelos genéticos que sitúan '
+                             'el origen de H. sapiens entre 200–150 ka en África subsahariana.',
+                             'No son los más antiguos atribuidos a la especie: los de Jebel Irhoud (Marruecos) '
+                             'tienen unos 315 ka (Hublin et al., 2017; Richter et al., 2017).')],
+            'debate': [('La mayoría acepta su estatus como subespecie arcaica.',
+                        'Sus descriptores la propusieron como subespecie; otros autores incluyen estos fósiles en H. '
+                        'sapiens sin distinguirla.')]},
+ 'erectus': {'debate': [('combina rasgos de los primeros Homo y de H. erectus (Baab et al., 2025).',
+                         'combina rasgos de los primeros Homo y de H. erectus (Baab et al., 2025). En 2026 se '
+                         'obtuvieron proteínas del esmalte de seis dientes de China, de unos 400 ka: comparten dos '
+                         'variantes; una aparece también en denisovanos. Por eso sus autores proponen que H. erectus '
+                         'y los antepasados de los denisovanos se mezclaron (Fu et al., 2026).')]},
+ 'graecopithecus': {'debate': [('no bastan para separarlo de otros simios miocenos.',
+                                'no bastan para separarlo de otros simios miocenos. En 2026 se publicó un fémur de '
+                                'Azmaka (Bulgaria), atribuido con dudas a este género, que combina rasgos de '
+                                'cuadrúpedos terrestres y de bípedos; sus autores no hablan de una bipedia habitual '
+                                '(Spassov et al., 2026).')]},
+ 'kadabba': {'descripcion': [('mientras que el resto del esqueleto postcraneal apunta a una vida predominantemente '
+                              'arbórea.',
+                              'pero los restos son muy pocos para saber cuánto tiempo pasaba en los árboles.')]}}
+REFERENCIAS_ANADIDAS_2026_12_31 = {'flores': [{'a': 'Veatch et al.',
+             'y': 2026,
+             't': 'Taphonomic analysis at Liang Bua reveals the behavioral and technological capabilities of Homo '
+                  'floresiensis',
+             'j': 'Science Advances',
+             'd': '10.1126/sciadv.aeb7219'}],
+ 'neander': [{'a': 'Prüfer et al.',
+              'y': 2017,
+              't': 'A high-coverage Neandertal genome from Vindija Cave in Croatia',
+              'j': 'Science',
+              'd': '10.1126/science.aao1887'},
+             {'a': 'Sümer et al.',
+              'y': 2024,
+              't': 'Earliest modern human genomes constrain timing of Neanderthal admixture',
+              'j': 'Nature',
+              'd': '10.1038/s41586-024-08420-x'}],
+ 'erectus': [{'a': 'Fu et al.',
+              'y': 2026,
+              't': 'Enamel proteins from six Homo erectus specimens across China',
+              'j': 'Nature',
+              'd': '10.1038/s41586-026-10478-8'}],
+ 'graecopithecus': [{'a': 'Spassov et al.',
+                     'y': 2026,
+                     't': 'An early form of terrestrial hominine bipedalism in the Late Miocene of Bulgaria',
+                     'j': 'Palaeobiodiversity and Palaeoenvironments',
+                     'd': '10.1007/s12549-025-00691-0'}],
+ 'idaltu': [{'a': 'Hublin et al.',
+             'y': 2017,
+             't': 'New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens',
+             'j': 'Nature',
+             'd': '10.1038/nature22336'},
+            {'a': 'Richter et al.',
+             'y': 2017,
+             't': 'The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone '
+                  'Age',
+             'j': 'Nature',
+             'd': '10.1038/nature22335'}]}
+# Autores intercambiados en el catálogo: 0177127 es de Fuss et al.; 0177347, de Böhme et al.
+AUTORES_CORREGIDOS = {'10.1371/journal.pone.0177127': 'Fuss et al.', '10.1371/journal.pone.0177347': 'Böhme et al.'}
+
 CORRECCIONES_TECNICAS = {
     # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).
     "orrorin": [
@@ -1270,7 +1366,7 @@ def corregir(clave: str, campo: str, texto: str, tabla: dict) -> str:
 
 
 def bibliography(species: dict) -> str:
-    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_27.get(species.get("id"), [])
+    refs = list(species.get("experto", {}).get("referencias") or []) + REFERENCIAS_ANADIDAS_2026_12_23.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_25.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_27.get(species.get("id"), []) + REFERENCIAS_ANADIDAS_2026_12_31.get(species.get("id"), [])
     refs = [r for r in refs if not (isinstance(r, dict) and (r.get("t"), r.get("y")) in REFERENCIAS_RETIRADAS)]
     if not refs:
         return "<p>No hay referencias detalladas en esta ficha del catálogo.</p>"
@@ -1278,7 +1374,7 @@ def bibliography(species: dict) -> str:
     for ref in refs:
         if not isinstance(ref, dict):
             continue
-        desc = ". ".join(filter(None, [str(ref.get("a") or ""), str(ref.get("y") or ""), TITULOS_CORREGIDOS.get(str(ref.get("d") or ""), str(ref.get("t") or "")), str(ref.get("j") or "")]))
+        desc = ". ".join(filter(None, [AUTORES_CORREGIDOS.get(str(ref.get("d") or ""), str(ref.get("a") or "")), str(ref.get("y") or ""), TITULOS_CORREGIDOS.get(str(ref.get("d") or ""), str(ref.get("t") or "")), str(ref.get("j") or "")]))
         doi = str(ref.get("d") or "").strip()
         link = (
             f' <a href="https://doi.org/{e(doi)}" target="_blank" rel="noopener noreferrer">DOI: {e(doi)}</a>'
@@ -1372,6 +1468,8 @@ def build() -> None:
         texto_descripcion = corregir(key, "descripcion", texto_descripcion, novedades)
         titular = CORRECCIONES_2026_12_27.get(key, {})
         texto_descripcion = corregir(key, "descripcion", texto_descripcion, titular)
+        textos31 = CORRECCIONES_2026_12_31.get(key, {})
+        texto_descripcion = corregir(key, "descripcion", texto_descripcion, textos31)
         description = prosa(texto_descripcion)
         detail = dict(sp.get("experto") or {})
         for antes, despues in CORRECCIONES_TECNICAS.get(key, []):
@@ -1387,6 +1485,9 @@ def build() -> None:
         for campo in titular:
             if campo != "descripcion":
                 detail[campo] = corregir(key, campo, detail.get(campo) or "", titular)
+        for campo in textos31:
+            if campo != "descripcion":
+                detail[campo] = corregir(key, campo, detail.get(campo) or "", textos31)
         specialist = "".join(
             f"<p><strong>{label}:</strong> {prosa(detail.get(field))}</p>"
             for field, label in (("descripcion_tecnica", "Características"), ("anatomia_craneal", "Anatomía craneal"), ("anatomia_postcraneal", "Anatomía poscraneal"), ("paleoecologia", "Paleoecología"), ("debate", "Debate"))

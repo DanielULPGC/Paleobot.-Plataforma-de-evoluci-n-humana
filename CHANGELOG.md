@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Textos antiguos del atlas y etiqueta única · 31/12/2026
+
+- «Debatida» coincide en el atlas, el recorrido y el curso, y se corrigen textos del atlas y de la consulta ligera. Detalle en `docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md`.
+
 ## Mejoras didácticas del curso del DEA · 31/12/2026
 
 - Repaso de diez preguntas sobre las seis sesiones, regreso a la sesión desde el recorrido y acceso a los dos casos. Detalle en `docs/validacion/resultados/2026-12-31_curso-dea.md`.

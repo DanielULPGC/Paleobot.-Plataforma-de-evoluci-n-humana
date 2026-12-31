@@ -4,7 +4,7 @@
 
   const GENERIC_RE = /(No_image_available|fallback|Australopithecus_africanus_%28Sts_5_cast%29|Proconsul_heseloni_Tubingen|Paranthropus_boisei_skull|Olduvai_Gorge_or_Oldupai_Gorge|Homo_sapiens_skull_-_Skhul_5|data:image\/svg)/i;
   const INTRO = {
-    nea_to_eur_asia: ['Neandertal -> Eurasia', 'ADN antiguo', 'Europa occidental', 'señal 1-2%'],
+    nea_to_eur_asia: ['Neandertal -> Eurasia', 'ADN antiguo', 'Europa occidental', 'señal ≈2 %'],
     den_to_melanesia: ['Denisova -> Oceanía', 'genomas comparados', 'Altai / Melanesia', 'señal elevada'],
     den_to_tibet: ['EPAS1 tibetano', 'adaptacion', 'meseta tibetana', 'hipoxia'],
     nea_to_africa: ['Retorno a África', 'inferencia poblacional', 'norte de África', 'cautela'],

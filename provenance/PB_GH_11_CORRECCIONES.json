@@ -6002,6 +6002,71 @@
       "evidence": "docs/validacion/resultados/2026-12-31_curso-dea.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "fe0e8f819e25446af3417c2f71ece577aed1679254025b2dcee0028fbc900d28",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "6c6267d8e2dff1d8e370d919c0edf7b17f4917ea37d95bfde1c68a27467ef247",
+      "change": "textos antiguos del atlas y etiqueta única",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js",
+      "import_sha256": "cb1dcdfd825972df56706e79ac240355cb35d457085970509b449e245bf2efd5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "previous_sha256": "fe2ce0f39c9289624f569c52d4c4b0c430455636b9d42916ef2178fc42000a8e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "corrected_sha256": "bc346ca52936dc3abaef204264a2f444aad798b5dda995addff0e47cff3bcc27",
+      "change": "textos antiguos del atlas y etiqueta única",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js",
+      "import_sha256": "6f0217b796f25ef750d36b0d1fb23c6561cc4c039344ff407e2c870733c99273",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js.snapshot",
+      "previous_sha256": "bd2724a1c95bc9e5b879d0a3d2767eb731169813712ce9a35a182889fef42d02",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/40-media/075-paleobot-v92-scientific-images.js.snapshot",
+      "corrected_sha256": "29097fbf65bcf0c293c6cb4c5f2ba733ddd8bc034c4dd5e82a7a74241b2f8e93",
+      "change": "textos antiguos del atlas y etiqueta única",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/80-features/040-script.js",
+      "import_sha256": "e4af0837a37d4143f1d7f877adb8e2492e29e54ebadb387d76f0bead41ac07c5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/040-script.js.snapshot",
+      "previous_sha256": "2b46261ed42a96c9eea506623b601b65e395c217719dfe8b617969063f6d8fb9",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/80-features/040-script.js.snapshot",
+      "corrected_sha256": "e9e688f644e1ddcf2838a4482f4a85aab4acb6b11944d70766accc0330991d33",
+      "change": "textos antiguos del atlas y etiqueta única",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "48d228715d34e555794f69216f5a648e87781abc10771408ea63fa0f653ca893",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzz/ligera/index.html.snapshot",
+      "corrected_sha256": "8cb5eb3d2f3c80502918469877961100194dfbc02ad808d80439db8ef963423d",
+      "change": "textos antiguos del atlas y etiqueta única",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
