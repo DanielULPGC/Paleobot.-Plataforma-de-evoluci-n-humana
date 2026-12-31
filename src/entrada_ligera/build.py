@@ -1024,7 +1024,7 @@ CORRECCIONES_2026_12_27 = {'naledi': {'descripcion': [('presenta un cerebro dimi
                                       '(bípedos eficientes).',
                                       'dedos de la mano muy curvados; pierna y pie en gran parte parecidos a los '
                                       'actuales, con diferencias en el arco y en las falanges. Bípeda, pero sin una '
-                                      'locomoción plenamente moderna. El hueso interior del pie indica una marcha erguida habitual, con el tobillo y el mediopié más móviles que los actuales y sin adaptaciones a la carrera de larga distancia (Lukova et al., 2026).')]},
+                                      'locomoción plenamente moderna. La estructura interna de los huesos del pie indica una marcha erguida habitual, con el tobillo y el mediopié más móviles que los actuales y sin adaptaciones a la carrera de larga distancia (Lukova et al., 2026).')]},
  # 31-12-2026 · Macho et al. (2026): alcance de la especie.
  'africanus': {'debate': [('otros prefieren afarensis como último ancestro común de ambos géneros.',
                           'otros prefieren afarensis como último ancestro común de ambos géneros. También se discute qué fósiles reúne: para Macho et al. (2026), el único asignado con seguridad es el de Taung, aunque la clasificación habitual incluye los de Sterkfontein y Makapansgat.')]},
