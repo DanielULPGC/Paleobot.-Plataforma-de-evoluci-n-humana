@@ -15,7 +15,7 @@
 **Aviso sobre Chinenere et al.:** el texto cuenta seis colecciones en África oriental y la tabla 2 enumera siete; el total de 17 corresponde a la tabla. Solo respondió un tercio de las personas consultadas.
 
 ## Verificación independiente (Datador)
-Sin errores que bloqueen el cambio. Confirmó las coordenadas, las cifras de Chinenere et al. y el caso de Sutherland. Se aplicaron sus correcciones: hallazgo de Taung (no se sabe con seguridad quién lo encontró), Florisbad «junto a un manantial», dos actividades del DEA que ahora nombran la Cuna de la Humanidad, y redacción más clara y respetuosa del caso de Sutherland.
+Sin errores que bloqueen el cambio. Confirmó las coordenadas, las cifras de Chinenere et al. y el caso de Sutherland. Se aplicaron sus correcciones: hallazgo de Taung (no se sabe con seguridad quién lo encontró), Florisbad «junto a un manantial», dos actividades del DEA, que conservan su texto y añaden que se use la Cuna de la Humanidad, y redacción más clara y respetuosa del caso de Sutherland.
 
 **Decisión propia:** propuso añadir que el Reino Unido considera legal la adquisición del cráneo de Kabwe, con una fuente secundaria. Se indica en su lugar que lo donó la empresa minera, dato que recoge el propio museo (nhm.ac.uk, 2020).
 
