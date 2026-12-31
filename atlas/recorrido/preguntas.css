@@ -38,4 +38,16 @@
 .pr-caso{margin-top:var(--e-3)}
 .pr-caso a{display:inline-flex;align-items:center;min-height:44px;padding:var(--e-2) var(--e-4);border:1px solid var(--acento);border-radius:var(--r-control);color:var(--acento);font-weight:600;text-decoration:none}
 .pr-caso a:hover{background:var(--acento-suave)}
+.pr-grupo details>div>p+p{margin-top:var(--e-3)}
+.pr-linea{margin:var(--e-4) 0;padding:var(--e-4);border:1px solid var(--borde);border-radius:var(--r-contenedor);background:var(--superficie)}
+.pr-linea figcaption{font-weight:600;margin-bottom:var(--e-3)}
+.pr-linea ol{list-style:none;padding:0;margin:0;display:grid;gap:var(--e-3)}
+.pr-ln{display:block}
+.pr-ln small{font-size:var(--t-s);color:var(--tinta-2)}
+.pr-lb{display:block;position:relative;height:14px;margin-top:var(--e-1);background:linear-gradient(var(--borde),var(--borde)) center/100% 1px no-repeat}
+.pr-lb i{position:absolute;top:1px;height:12px;border-radius:3px;background:var(--acento)}
+.pr-lb .o1{background:none;border:2px dashed var(--acento)}.pr-lb .o2{background:repeating-linear-gradient(90deg,var(--acento) 0 4px,transparent 4px 8px);border:1px solid var(--acento)}
+.pr-lb .pto{width:12px;margin-left:-6px;transform:rotate(45deg);border-radius:0}
+.pr-lb .f{background:var(--debatida)}
+.pr-le{display:flex;justify-content:space-between;font-size:var(--t-s);color:var(--tinta-2);margin-bottom:var(--e-2)}
 @media print{.pr-abrir,.pr-saltos{display:none}.pr-hip{break-inside:avoid}}
