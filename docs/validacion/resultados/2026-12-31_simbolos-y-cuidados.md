@@ -17,3 +17,7 @@ Acuerdo parcial.
 - El Sidrón: Hardy et al. (2012), 10.1007/s00114-012-0942-0, y objeciones recogidas en Hardy, Buckley y Huffman (2016), 10.15184/aqy.2016.134, en resumen.
 - Borneo: Maloney et al. (2022), 10.1038/s41586-022-05160-8, en resumen.
 - Hipótesis sobre la carne y las infecciones: Hagen et al. (2023), 10.1002/ajpa.24718.
+- Shanidar 1: Trinkaus y Villotte (2017), 10.1371/journal.pone.0186684, en resumen.
+
+## Verificación independiente
+Un verificador ajeno a la edición cotejó cifras y barras con los artículos y no halló errores graves. Se aplicaron sus observaciones: autoría y margen de las dos manos pintadas, porcentaje de yacimientos con ocre en cada fase (7, 9 y 31 %), enterramientos y pigmentos fuera de África (Hoffmann et al., 2018, 10.1126/sciadv.aar5255, comprobado solo por el título), y matices en El Sidrón y en el uso de plantas.
