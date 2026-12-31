@@ -20,8 +20,8 @@
 .pr-grupo details:last-child{border-bottom:1px solid var(--borde)}
 .pr-grupo summary{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e-2) var(--e-4);min-height:52px;padding:var(--e-3) 0;cursor:pointer;font-weight:600;list-style:none}
 .pr-grupo summary::-webkit-details-marker{display:none}
-.pr-grupo summary>span:first-child{flex:1 1 16rem;display:flex;gap:.6rem}
-.pr-grupo summary>span:first-child::before{content:'+';flex:none;width:1rem;color:var(--acento)}
+.pr-grupo summary>span:first-child{flex:1 1 16rem;position:relative;padding-left:1.6rem}
+.pr-grupo summary>span:first-child::before{content:'+';position:absolute;left:0;width:1rem;color:var(--acento)}
 .pr-grupo details[open] summary>span:first-child::before{content:'−'}
 .pr-grupo summary:hover>span:first-child{color:var(--acento)}
 .pr-grupo details>div{padding:0 0 var(--e-4) 1.6rem;max-width:70ch}

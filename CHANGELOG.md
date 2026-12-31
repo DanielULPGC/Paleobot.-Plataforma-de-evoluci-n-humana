@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Mejoras didácticas del curso del DEA · 31/12/2026
+
+- Repaso de diez preguntas sobre las seis sesiones, regreso a la sesión desde el recorrido y acceso a los dos casos. Detalle en `docs/validacion/resultados/2026-12-31_curso-dea.md`.
+
 ## Errores de la auditoría y series climáticas originales · 31/12/2026
 
 - El atlas usa las series LR04 y EPICA originales y se corrigen siete errores del curso, la guía, el atlas y la consulta ligera. Detalle en `docs/validacion/resultados/2026-12-31_errores-y-clima.md`.

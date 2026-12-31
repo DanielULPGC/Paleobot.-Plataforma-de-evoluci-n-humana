@@ -5950,6 +5950,58 @@
       "evidence": "docs/validacion/resultados/2026-12-31_errores-y-clima.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "70f6d06e4f7e75fb0fc5c1b9f35a6a702f2a516893575ca23e54f22338332ed4",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "e3f122a47673a385e4e66c8741749c656567a483d8f3c72302d2489b53fc5b5e",
+      "change": "mejoras didácticas del curso del DEA",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_curso-dea.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/index.html",
+      "import_sha256": "69d4ba4b67dd6330ac26c432521ee9b346552ed921da2168d091b3ce81195f8b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/index.html.snapshot",
+      "previous_sha256": "96d5dd2b00e5ac02b6ece5ef53a89e999ddb85a6975379061b76c274abd1c31e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/index.html.snapshot",
+      "corrected_sha256": "cc86854a75bae46eaaffa22e8c5114a0dd616fc306b8714fbbdf00b1b6fca3a3",
+      "change": "mejoras didácticas del curso del DEA",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_curso-dea.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "166b73c0c316a87916555abe34275485fb17152c6a94134084ab625c16c5a5fd",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "a7fb168ab361346c44fa4f9120ab53d14f3ff2fcca0ef981350fd09a7d20fbf0",
+      "change": "mejoras didácticas del curso del DEA",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_curso-dea.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.js",
+      "import_sha256": "502148b662bdcda9b5b26b378b07e25613fc581bdb27703fccbdc30fd6f73d49",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.js.snapshot",
+      "previous_sha256": "0d9ba1a2d193cd5c531571a1722d741615394d28f09fbe7ad2939dcbcff57ae3",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.js.snapshot",
+      "corrected_sha256": "d30a4b0f86206d3332ab6990931aa50ebb9226ed1e7dab8c680677bf07a66d21",
+      "change": "mejoras didácticas del curso del DEA",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_curso-dea.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
