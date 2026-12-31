@@ -16,23 +16,22 @@ concurrency:
 jobs:
   obtener:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90 # 48 descargas con 20 s de pausa y las esperas que pida Wikimedia
+    timeout-minutes: 30
     steps:
-      - name: Obtener el código
+      - name: Obtener el código (sin guardar credenciales)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Descargar las copias y escribir el manifiesto
-        run: python3 scripts/obtener_imagenes.py
-        continue-on-error: true
-      - name: Comprobar las copias contra el manifiesto
-        run: python3 scripts/obtener_imagenes.py --check
-      - name: Guardar las copias en la rama
+        with:
+          persist-credentials: false
+      - name: Modelos óseos (rama temporal)
+        run: python3 -I scripts/tmp_afarensis.py
+      - name: Guardar en la rama temporal
+        env:
+          TOKEN: ${{ github.token }}
+          RAMA: ${{ github.ref_name }}
         run: |
+          test "$RAMA" = tmp-afarensis
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add img/taxones
-          if git diff --cached --quiet; then
-            echo "Sin cambios en img/taxones"
-          else
-            git commit -m "PB-GH-08: copias de las imágenes verificadas (descarga automática)"
-            git push origin HEAD:${{ github.ref_name }}
-          fi
+          git add candidatas
+          git commit -m "Modelo A.L. 444-2 (temporal)"
+          git push "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" "HEAD:$RAMA"
