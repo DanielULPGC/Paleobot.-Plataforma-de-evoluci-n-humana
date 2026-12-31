@@ -218,7 +218,7 @@ def fuentes_datacion(entry: dict) -> str:
     if not items:
         return ""
     return ('<details class="pb-crono-fuentes"><summary>Fuentes de la datación</summary><ul>' + "".join(items) + "</ul></details>"
-            f'<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el {FECHA_REVISION_CRONOLOGIA}. Una datación posterior puede cambiarlo.</p>')
+            f'<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el {FECHAS_REVISION_PROPIAS.get(entry.get("id"), FECHA_REVISION_CRONOLOGIA)}. Una datación posterior puede cambiarlo.</p>')
 
 
 def fmt_ma(ma: float) -> str:
@@ -444,8 +444,8 @@ CORRECCIONES_CRONOLOGIA_2026_12_11: dict = {
         "_fuente": "Ferring et al. (2011)"},
     "helmei": {
         "kind": "closed_interval", "intervals_ka": [[154, 212]], "dating_relation": "indirect",
-        "display": "Cráneo de Florisbad: 212-154 ka (1σ), por luminiscencia de una capa anterior (198 ± 14 ka) y otra posterior (168 ± 14 ka). La fecha antigua, 259 ± 35 ka, es de un molar cuya asociación con el cráneo se discute",
-        "method": "Luminiscencia (OSL) en cuarzo de las unidades N y M; el cráneo es más reciente que la primera y más antiguo que la segunda, según la descripción del excavador. No fecha el hueso",
+        "display": "Cráneo de Florisbad: 212-154 ka (1σ), por luminiscencia de una capa anterior (198 ± 14 ka) y otra posterior (168 ± 14 ka). La fecha antigua, 259 ± 35 ka, es de un molar: se discuten su cálculo y su relación con el cráneo",
+        "method": "Luminiscencia (OSL) en granos de cuarzo de dos capas: la N, anterior al cráneo, y la M, posterior. Se fecha el sedimento, no el hueso. La posición del cráneo respecto a esas capas es la que describió T. F. Dreyer, que excavó el yacimiento en los años treinta",
         "source_ids": ["ecker2026", "berger_hawks2023", "grun1996"],
         "_fuente": "Ecker et al. (2026); Berger y Hawks (2023); Grün et al. (1996)"},
     "denisova": {
@@ -466,6 +466,8 @@ for _k, _v in CORRECCIONES_CRONOLOGIA_2026_12_11.items():
     CORRECCIONES_CRONOLOGIA.setdefault(_k, {}).update(_v)
 
 FECHA_REVISION_CRONOLOGIA = "10-12-2026"
+# Registros revisados después de esa fecha.
+FECHAS_REVISION_PROPIAS = {"helmei": "31-12-2026"}
 
 
 def cronologia_revisada(records: dict) -> dict:
@@ -663,13 +665,14 @@ CORRECCIONES_AUDITORIA_2026_12_23 = {'dryopithecus': {'descripcion': [('europeo,
                                    'robustus y en Homo temprano (Towle et al., 2021)')],
                   'descripcion_tecnica': [(', sin atribuirles aquí un récord cronológico no contrastado',
                                            '; no son las más antiguas conocidas (Towle et al., 2021)')]},
- 'helmei': {'descripcion': [('La datación por ESR del esmalte dental ofrece una edad de ~259 ka, situándolo en el Pleistoceno Medio tardío.',
-                             'En 2026, la luminiscencia de dos capas de sedimento, una anterior al cráneo y otra posterior, lo situó entre 212 y 154 ka (Ecker et al., 2026). Antes se le atribuían ~259 ka, a partir de un molar cuya asociación con el cráneo se discute. Es del Pleistoceno medio tardío.'),
+ 'helmei': {'descripcion': [('Morfológicamente es un homínino de transición: frente más elevada',
+                             'Combina rasgos antiguos y modernos: frente más elevada'),
+                            ('La datación por ESR del esmalte dental ofrece una edad de ~259 ka, situándolo en el Pleistoceno Medio tardío.',
+                             'En 2026, la luminiscencia de dos capas de sedimento, una anterior al cráneo y otra posterior, lo situó entre 212 y 154 ka (Ecker et al., 2026): es más reciente que los primeros fósiles atribuidos a Homo sapiens. Antes se le atribuían ~259 ka, a partir de un molar: se discuten su cálculo y su relación con el cráneo. Es del Pleistoceno medio tardío.'),
                             ('La industria lítica de Fauresmith asociada al yacimiento es un MSA temprano '
                              'caracterizado por bifaces más delgados que los achelenses, precursor de las industrias '
                              'simbólicas del LSA.',
-                             'El yacimiento conserva un conjunto lítico del MSA temprano, fechado en 279 ± 47 ka '
-                             '(Kuman et al., 1999).')]},
+                             'El yacimiento conserva herramientas del MSA temprano en sus tres capas inferiores. La más profunda se fechó en 279 ± 47 ka (Kuman et al., 1999), cifra que hoy se toma con cautela; las dos siguientes rondan los 200 ka (Ecker et al., 2026).')]},
  'juluensis': {'debate': [('Debe enseñarse como propuesta activa, no como consenso cerrado.',
                            'En 2026, el análisis de proteínas de dos fósiles de Xujiayao los vinculó al linaje '
                            'denisovano (Xing et al., 2026). Debe enseñarse como propuesta activa, no como consenso '

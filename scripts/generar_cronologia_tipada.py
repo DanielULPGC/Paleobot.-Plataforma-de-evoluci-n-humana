@@ -44,6 +44,8 @@ def generar() -> str:
             "rel": r.get("dating_relation") or "",
             "clase": r.get("kind") or "",
         }
+        if clave in b.FECHAS_REVISION_PROPIAS:
+            datos[clave]["revisado"] = b.FECHAS_REVISION_PROPIAS[clave]
     # Identificadores del recorrido y del DEA (datos.js) que difieren de los del catálogo y del atlas.
     alias = {"sahelanthropus": "sahel", "ardipithecus": "ramidus", "platyops": "kenyanthropus", "neanderthalensis": "neander",
              "floresiensis": "flores", "luzonensis": "luzon", "denisovanos": "denisova", "erectus_soloensis": "soloensis"}
@@ -91,7 +93,7 @@ PLANTILLA = r"""/* PaleoBot · cronología tipada común (GENERADO: no editar a 
       '<p><strong>Tipo de evidencia:</strong> ' + e(r.tipo) + '; ' + e(r.entidad) + '. <strong>Método:</strong> ' + e(r.metodo) +
       '. <strong>Relación de la datación:</strong> ' + e(r.relacion) + '.</p>';
     if (r.fuentes.length) s += '<details class="pb-crono-fuentes"><summary>Fuentes de la datación</summary><ul>' + r.fuentes.map(cita).join('') + '</ul></details>';
-    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(D.fecha) + '. Una datación posterior puede cambiarlo.' + (vencida() ? ' <strong>' + vencida() + '</strong>' : '') + ' «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
+    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(r.revisado || D.fecha) + '. Una datación posterior puede cambiarlo.' + (vencida() ? ' <strong>' + vencida() + '</strong>' : '') + ' «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
     return s;
   }
   window.PBCronologia = { registro: registro, html: html, vigencia: vigencia, datos: D };

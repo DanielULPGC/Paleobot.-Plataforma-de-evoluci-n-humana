@@ -729,7 +729,7 @@ window.PB_FECHAS_YACIMIENTOS = {
    },
    {
     "que": "Molar datado directamente",
-    "edad": "259 ± 35 ka; se discute si pertenece al mismo individuo que el cráneo",
+    "edad": "259 ± 35 ka; se discuten su cálculo y si es del mismo individuo que el cráneo",
     "fuentes": [
      {
       "cita": "Grün et al. (1996)",

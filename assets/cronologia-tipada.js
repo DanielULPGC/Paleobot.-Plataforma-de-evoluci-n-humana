@@ -551,7 +551,7 @@
   },
   "helmei": {
    "clase": "closed_interval",
-   "dato": "Cráneo de Florisbad: 212-154 ka (1σ), por luminiscencia de una capa anterior (198 ± 14 ka) y otra posterior (168 ± 14 ka). La fecha antigua, 259 ± 35 ka, es de un molar cuya asociación con el cráneo se discute",
+   "dato": "Cráneo de Florisbad: 212-154 ka (1σ), por luminiscencia de una capa anterior (198 ± 14 ka) y otra posterior (168 ± 14 ka). La fecha antigua, 259 ± 35 ka, es de un molar: se discuten su cálculo y su relación con el cráneo",
    "entidad": "espécimen",
    "fuentes": [
     {
@@ -568,10 +568,11 @@
     }
    ],
    "incierta": false,
-   "metodo": "Luminiscencia (OSL) en cuarzo de las unidades N y M; el cráneo es más reciente que la primera y más antiguo que la segunda, según la descripción del excavador. No fecha el hueso",
+   "metodo": "Luminiscencia (OSL) en granos de cuarzo de dos capas: la N, anterior al cráneo, y la M, posterior. Se fecha el sedimento, no el hueso. La posición del cráneo respecto a esas capas es la que describió T. F. Dreyer, que excavó el yacimiento en los años treinta",
    "orientativo": "",
    "rel": "indirect",
    "relacion": "indirecta",
+   "revisado": "31-12-2026",
    "tipo": "Ventana publicada"
   },
   "idaltu": {
@@ -1127,7 +1128,7 @@
       '<p><strong>Tipo de evidencia:</strong> ' + e(r.tipo) + '; ' + e(r.entidad) + '. <strong>Método:</strong> ' + e(r.metodo) +
       '. <strong>Relación de la datación:</strong> ' + e(r.relacion) + '.</p>';
     if (r.fuentes.length) s += '<details class="pb-crono-fuentes"><summary>Fuentes de la datación</summary><ul>' + r.fuentes.map(cita).join('') + '</ul></details>';
-    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(D.fecha) + '. Una datación posterior puede cambiarlo.' + (vencida() ? ' <strong>' + vencida() + '</strong>' : '') + ' «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
+    s += '<p class="pb-crono-nota">Registro revisado uno a uno con la bibliografía el ' + e(r.revisado || D.fecha) + '. Una datación posterior puede cambiarlo.' + (vencida() ? ' <strong>' + vencida() + '</strong>' : '') + ' «Directa» significa que se fechó el propio resto; «indirecta», los sedimentos o materiales asociados.</p></section>';
     return s;
   }
   window.PBCronologia = { registro: registro, html: html, vigencia: vigencia, datos: D };

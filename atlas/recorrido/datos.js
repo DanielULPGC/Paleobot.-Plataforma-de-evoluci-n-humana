@@ -540,7 +540,7 @@
       nota:'Nombre aplicado a un calvario del Pleistoceno medio de Ceprano (Italia); su estatus específico es discutido. El intervalo reúne dos fechas del mismo cráneo que no coinciden: 430-385 ka (Manzi et al., 2010) y 353 ± 4 ka (Nomade et al., 2011).',
       fuentes:['woodBoyle2016','manzi2010','nomade2011'] },
     { id:'helmei', n:'Homo helmei', c:'homo', desde:0.212, hasta:0.154, debatido:true,
-      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad del cráneo según las capas anterior y posterior (212-154 ka; Ecker et al., 2026). Antes se usaba la de un molar, 259 ± 35 ka, cuya asociación con el cráneo se discute.',
+      nota:'Nombre asociado al cráneo de Florisbad (Sudáfrica), a veces vinculado al origen de H. sapiens; su validez es debatida. La barra es la edad del cráneo según las capas anterior y posterior (212-154 ka; Ecker et al., 2026). Antes se usaba la de un molar, 259 ± 35 ka: se discuten su cálculo y su relación con el cráneo.',
       fuentes:['woodBoyle2016','ecker2026','grun1996','berger_hawks2023'] },
     { id:'idaltu', n:'Homo sapiens idaltu', c:'homo', desde:0.16, hasta:0.154,
       nota:'Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka; considerada antecesora inmediata de los humanos anatómicamente modernos.',
