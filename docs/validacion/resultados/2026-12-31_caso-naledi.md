@@ -19,5 +19,14 @@
 La lectura en línea se hizo con una herramienta que resume las páginas: conviene cotejar con los artículos antes de citar una cifra.
 
 ## Límites
-- Los tres esquemas son propios, simplificados y sin escala.
+- Los cuatro esquemas son propios, simplificados y sin escala.
 - La actividad no se ha probado con estudiantes.
+
+## Verificación independiente (31-12-2026): apto con cambios, incorporados
+- **Prueba 3:** faltaba que en 2025 el equipo cambió de argumento: la tierra se parece a la de alrededor, lo que interpreta como un hoyo tapado con la misma tierra.
+- **Prueba 4:** se explica el acceso propuesto por Robbins et al. (2021) y se cita su errata; la dificultad de acceso se refiere a hoy.
+- **Prueba 5:** quienes firman el estudio ven poco probable la pérdida del marcador; no afirman que se eligieran los cuerpos.
+- **Esquemas:** se añade el hundimiento natural, que también corta las capas, y se avisa de que son casos ideales.
+- **Ficha:** «A favor» recoge ahora el hoyo. Se mantienen dos fechas, porque solo se ha revisado esta ficha.
+
+No se pudo verificar: la versión de 2023 de Berger et al. en su texto original; Foecke et al. y Robbins et al. completos; el contenido de la errata; el valor de 465 cm³ en Berger et al. (2015), que procede de los datos previos del atlas. No se encontraron críticas publicadas a la versión de 2025, en una búsqueda no exhaustiva.

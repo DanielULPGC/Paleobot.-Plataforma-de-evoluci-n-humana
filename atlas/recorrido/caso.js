@@ -34,7 +34,7 @@
       const i=+m[1], sig=pruebas[i];
       if(sig.classList.contains('ca-espera')){mostrar(sig);avisar(i<total?'Ya puede ver la prueba '+(i+1)+' de '+total+', más abajo.':'Ya ha visto las cinco pruebas. Queda la última pregunta, más abajo.');}
     }
-    if(n==='despues')mostrar(balance);
+    if(n==='despues'){mostrar(balance);todo.hidden=true;}
     resumen();
   });
   todo.addEventListener('click',()=>{

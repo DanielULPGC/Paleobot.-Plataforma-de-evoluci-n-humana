@@ -7,7 +7,8 @@
 .ca-ficha p+p{margin-top:var(--e-3)}
 .ca-cred{font-size:var(--t-s);color:var(--tinta-2);margin-top:var(--e-3)}
 .ca-tres{display:grid;gap:var(--e-4);margin-top:var(--e-4)}
-@media (min-width:44rem){.ca-tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:36rem){.ca-tres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:64rem){.ca-tres{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .ca-tres figure{margin:0;background:var(--superficie);border:1px solid var(--borde);border-radius:var(--r-contenedor);padding:var(--e-4)}
 .ca-tres svg{width:100%;height:auto;display:block}
 .ca-tres figcaption{margin-top:var(--e-3);font-size:var(--t-s)}
