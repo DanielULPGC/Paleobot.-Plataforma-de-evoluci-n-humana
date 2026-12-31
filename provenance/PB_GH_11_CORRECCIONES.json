@@ -5694,6 +5694,32 @@
       "evidence": "docs/validacion/resultados/2026-12-31_florisbad-edad.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "911a05f288e30e245d78e12e84a18788ee61475d2fd641c3729d2b7051825383",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "ac5b3eb1ebe13441b688308a54ea9ca22eac2173adeaa634f9d5e39b5ca14d3e",
+      "change": "Caso para decidir: localización de Florisbad y pregunta sobre los huesos",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-lugar-y-huesos.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "cabc8b0d8dc81ebb6ab2ce79365a5d5d69f7cbef6bf5ba1c68f265baeedf8732",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "da723383b35d050aa3b1eb55f74d9e281fd7de731877055f84e9933e3dac764d",
+      "change": "Caso para decidir: localización de Florisbad y pregunta sobre los huesos",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_florisbad-lugar-y-huesos.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

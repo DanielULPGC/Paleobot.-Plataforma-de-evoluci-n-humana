@@ -14,7 +14,7 @@
     return;
   }
 
-  var REGIONES_AFRICA = ['victoria', 'uganda', 'nakali', 'chorora', 'chad', 'tugen', 'turkana', 'afar', 'sudafrica', 'africa', 'magreb', 'omo'];
+  var REGIONES_AFRICA = ['victoria', 'uganda', 'nakali', 'chorora', 'chad', 'tugen', 'turkana', 'afar', 'sudafrica', 'florisbad', 'africa', 'magreb', 'omo'];
   var LIMITE_MIOCENO = 7.5; // Ma: por encima solo hay primates del Mioceno, no homininos
   var ESCALAS = [1, 1.15, 1.3, 1.5, 1.75];
 
@@ -743,7 +743,7 @@
     ['África septentrional', ['magreb']],
     ['África central', ['chad']],
     ['Varios lugares del continente', ['africa']],
-    ['África austral', ['sudafrica']],
+    ['África austral', ['sudafrica', 'florisbad']],
     ['África oriental (Rift)', ['afar', 'chorora', 'omo', 'uganda', 'tugen', 'turkana', 'nakali', 'victoria']]
   ];
   var RIFT = ZONAS[4][1];
@@ -758,7 +758,8 @@
       nota: 'Tiene dos puntos: Kabwe (Zambia), por Homo rhodesiensis, y Bodo (Etiopía), por Homo bodoensis. Homo sapiens no tiene punto propio: sus fósiles antiguos aparecen en lugares muy alejados, como Jebel Irhoud y el valle del Omo.' }
   };
   LUGARES.victoria = { nota: 'Posición orientativa. Los fósiles de la isla de Rusinga se asignan hoy a Ekembo; Proconsul, en sentido estricto, procede de la zona de Tinderet, al este del lago, y de Uganda.' };
-  LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. Dos fósiles proceden de otros lugares del país: el de Taung (Australopithecus africanus) y el de Florisbad (Homo helmei).' };
+  LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. El primer fósil de Australopithecus africanus procede de otro lugar del país, Taung.' };
+  LUGARES.florisbad = { nota: 'Florisbad es un antiguo manantial de la provincia del Estado Libre, al norte de Bloemfontein, lejos de la Cuna de la Humanidad.' };
   function puntosDe(clave) { var r = A.regiones[clave]; return LUGARES[clave] && LUGARES[clave].puntos ? LUGARES[clave].puntos : [{ lat: r.lat, lon: r.lon }]; }
   function enRecuadro(q) { var x = q.lon + 20, y = 38 - q.lat; return x > RECUADRO.x0 && x < RECUADRO.x0 + RECUADRO.ancho && y > RECUADRO.y0 && y < RECUADRO.y0 + RECUADRO.alto; }
   var regionActiva = null, numeroDe = {};

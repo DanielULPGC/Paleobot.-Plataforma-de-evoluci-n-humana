@@ -16,6 +16,7 @@ class MapaCurso(unittest.TestCase):
                 self.assertEqual(tuple(re.findall(r"lugar: '(\w+)'", parte)), lugares)
         self.assertIn("Homo sapiens no tiene punto propio", bloque)
         self.assertIn("Florisbad", bloque)
+        self.assertIn("['sudafrica', 'florisbad']", JS)
         self.assertIn("puntosDe(clave).forEach", JS)
 
     def test_nakali_al_norte_de_tugen(self):
