@@ -34,7 +34,7 @@ class CasoSapiens(unittest.TestCase):
         self.assertNotIn("entierro", leer("atlas/recorrido/caso.js"))
 
     def test_recoge_lo_publicado_en_2026(self):
-        for doi in ("10.1038/s41586-025-09914-y", "10.1038/s43247-026-04116-4", "10.1038/s41586-025-09811-4"):
+        for doi in ("10.1038/s41586-025-09914-y", "10.1038/s43247-026-04116-4", "10.1038/s41586-025-09811-4", "10.1126/science.aef8874"):
             self.assertIn(doi, H)
 
     def test_mapa_y_fotos_con_procedencia(self):

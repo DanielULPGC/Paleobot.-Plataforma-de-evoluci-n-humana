@@ -20,3 +20,12 @@
 
 ## Pendiente
 La edad anterior de Florisbad (259 000 años, ya con la advertencia de que la asociación del diente es discutida) sigue en la ficha de *Homo helmei*, la cronología y la consulta ligera. Conviene actualizarla en una propuesta aparte.
+
+## Verificación independiente: apto con correcciones, incorporadas
+- **Mapa:** Casablanca caía en el mar; los dos puntos de Marruecos están ahora en sus coordenadas.
+- **Florisbad:** el intervalo está a 1 sigma; el artículo admite que la edad nueva y la antigua se solapan a 2 sigmas. La página dice «parece más reciente» y avisa de los márgenes. El verificador leyó el artículo (PMC13722590).
+- **ADN del sur:** el modelo «combinatorio» se presenta como propuesta y se da el intervalo de la separación (310 000-240 000 años).
+- **Estudio que faltaba:** Zhang et al. (2026, 10.1126/science.aef8874). DOI y resumen comprobados en Crossref; la mezcla en África y su reparto, en notas de divulgación. No se ha leído el artículo.
+- **Casablanca:** se añade que pueden ser parientes cercanos del antepasado, no el antepasado mismo (comentario de A. Rosas en *Nature*).
+
+No se pudo leer: 10.1007/s12371-026-01371-x, sobre los fósiles marroquíes. La búsqueda de estudios de 2026 fue amplia, no exhaustiva.
