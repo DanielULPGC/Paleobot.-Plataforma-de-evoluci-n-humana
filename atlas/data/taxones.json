@@ -333,7 +333,7 @@
         "madupe2025sajs",
         "ludecke2025"
       ],
-      "notasIncertidumbre": "Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos.",
+      "notasIncertidumbre": "Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos. El mismo equipo que fechó Taung sostiene que es el único fósil asignado con seguridad a la especie; la clasificación habitual incluye también los de Sterkfontein y Makapansgat.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -474,9 +474,10 @@
       "fuentes": [
         "dirks2017",
         "martinonTorres2023",
-        "madupe2026"
+        "madupe2026",
+          "lukova2026"
       ],
-      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón: puede que todos fueran mujeres o que los varones carecieran del marcador.",
+      "notasIncertidumbre": "Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón: puede que todos fueran mujeres o que los varones carecieran del marcador. En 2026, el interior de los huesos del pie indicó que caminaba erguido de forma habitual, pero con el tobillo y la parte media del pie más móviles que los nuestros. No muestra las adaptaciones a la carrera de larga distancia.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

@@ -385,6 +385,10 @@
       cita: 'Suwa, G., et al. (2025). A normal magnetostratigraphic polarity interval in the Main Ethiopian Rift at 1.6 Ma: Implications for Acheulean and Homo erectus chronology. Journal of Human Evolution, 207, 103748.',
       doi: '10.1016/j.jhevol.2025.103748'
     },
+    lukova2026: {
+      cita: 'Lukova, A., Cazenave, M., Bachmann, S., et al. (2026). Insights into foot loading in Homo naledi from trabecular and cortical bone architecture. Scientific Reports, 16, 40396.',
+      doi: '10.1038/s41598-026-82518-2'
+    },
     madupe2026: {
       cita: 'Madupe, P. P., et al. (2026). Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers. Cell, 189(14), 4415-4424.',
       doi: '10.1016/j.cell.2026.05.044'
@@ -447,7 +451,7 @@
       nota:'Especie de Lucy. Bipedismo consolidado con capacidades arbóreas.',
       fuentes:['woodBoyle2016'] },
     { id:'africanus', n:'Australopithecus africanus', c:'austra', desde:3.4, hasta:2.0, debatido:true,
-      nota:'Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos.',
+      nota:'Primer australopiteco descrito. Taung, el holotipo, tiene entre 2,96 y 3,03 Ma. La edad del Miembro 4 de Sterkfontein, de donde procede la mayoría de los fósiles, se discute según el método: unos 3,4 Ma por nucleidos cosmogénicos o unos 2,6-2,0 Ma por biocronología. Los isótopos del esmalte de Sterkfontein indican una dieta basada en plantas, sin consumo regular de carne de mamíferos. El mismo equipo que fechó Taung sostiene que es el único fósil asignado con seguridad a la especie; la clasificación habitual incluye también los de Sterkfontein y Makapansgat.',
       fuentes:['woodBoyle2016','macho2026','granger2022','frost2022','madupe2025sajs','ludecke2025'] },
     { id:'boisei', n:'Paranthropus boisei', c:'paran', desde:2.3, hasta:1.2,
       nota:'Robusto, con gran aparato masticatorio adaptado a dietas duras. En 2025 se describieron la mano y el pie asociados a un cráneo de esta especie (KNM-ER 101000, Koobi Fora, Kenia, ~1,52 Ma): su capacidad manipuladora era comparable a la de Homo, lo que muestra que pudo usar herramientas, no que las fabricara.',
@@ -465,8 +469,8 @@
       nota:'Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.',
       fuentes:['woodBoyle2016'] },
     { id:'naledi', n:'Homo naledi', c:'homo', desde:0.335, hasta:0.236, debatido:true,
-      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón: puede que todos fueran mujeres o que los varones carecieran del marcador.',
-      fuentes:['dirks2017','martinonTorres2023','madupe2026'] },
+      nota:'Hallado en la cámara de Dinaledi (Sudáfrica); mosaico de rasgos primitivos y derivados. Su datación en 335-236 ka revela que un hominino de morfología primitiva persistió hasta la segunda mitad del Pleistoceno medio. El equipo de Rising Star le ha atribuido enterramientos deliberados y grabados, afirmaciones fuertemente contestadas en la literatura revisada por pares. En 2026, las proteínas del esmalte de al menos 20 individuos no permitieron identificar con seguridad ningún varón: puede que todos fueran mujeres o que los varones carecieran del marcador. En 2026, el interior de los huesos del pie indicó que caminaba erguido de forma habitual, pero con el tobillo y la parte media del pie más móviles que los nuestros. No muestra las adaptaciones a la carrera de larga distancia.',
+      fuentes:['dirks2017','martinonTorres2023','madupe2026','lukova2026'] },
     { id:'neanderthalensis', n:'Homo neanderthalensis', c:'homo', desde:0.43, hasta:0.04,
       nota:'Neandertales. El intervalo va de la Sima de los Huesos (unos 430 ka), que documenta el linaje neandertal temprano, a las últimas fechas directas de huesos neandertales (unos 40 ka). El ADN antiguo documenta flujo génico con poblaciones de sapiens no africanas.',
       fuentes:['green2010','arsuaga2014','deviese2021'] },

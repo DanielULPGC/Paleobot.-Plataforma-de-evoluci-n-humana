@@ -1024,7 +1024,10 @@ CORRECCIONES_2026_12_27 = {'naledi': {'descripcion': [('presenta un cerebro dimi
                                       '(bípedos eficientes).',
                                       'dedos de la mano muy curvados; pierna y pie en gran parte parecidos a los '
                                       'actuales, con diferencias en el arco y en las falanges. Bípeda, pero sin una '
-                                      'locomoción plenamente moderna.')]},
+                                      'locomoción plenamente moderna. El hueso interior del pie indica una marcha erguida habitual, con el tobillo y el mediopié más móviles que los actuales y sin adaptaciones a la carrera de larga distancia (Lukova et al., 2026).')]},
+ # 31-12-2026 · Macho et al. (2026): alcance de la especie.
+ 'africanus': {'debate': [('otros prefieren afarensis como último ancestro común de ambos géneros.',
+                          'otros prefieren afarensis como último ancestro común de ambos géneros. También se discute qué fósiles reúne: para Macho et al. (2026), el único asignado con seguridad es el de Taung, aunque la clasificación habitual incluye los de Sterkfontein y Makapansgat.')]},
  'morotopithecus': {'paleoecologia': [('Bosque húmedo del Mioceno inferior del África oriental.',
                                        'Arbolado abierto y estacionalmente seco, con abundantes gramíneas C4 '
                                        '(hierbas de ambientes cálidos), en Moroto II, hace unos 21 Ma (MacLatchy et '
@@ -1044,7 +1047,9 @@ REFERENCIAS_ANADIDAS_2026_12_27 = {'morotopithecus': [{'a': 'MacLatchy et al.',
              'y': 2015,
              't': 'The foot of Homo naledi',
              'j': 'Nature Communications',
-             'd': '10.1038/ncomms9432'}]}
+             'd': '10.1038/ncomms9432'},
+            {'a': 'Lukova et al.', 'y': 2026, 't': 'Insights into foot loading in Homo naledi from trabecular and cortical bone architecture', 'j': 'Scientific Reports', 'd': '10.1038/s41598-026-82518-2'}],
+ 'africanus': [{'a': 'Macho et al.', 'y': 2026, 't': 'The Taung child and the biogeographic and palaeoclimatic drivers of southern African hominin diversity', 'j': 'npj Palaeoecosystems', 'd': '10.1038/s44513-026-00008-2'}]}
 
 CORRECCIONES_TECNICAS = {
     # BAR 1004'00 es un húmero, no un fémur (Senut et al.; verificación del 22-12-2026).

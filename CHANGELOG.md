@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Pie de Homo naledi, genes y cerebro, y alcance de Au. africanus · 31/12/2026
+
+- Tres ampliaciones con estudios de 2026 y undécima hipótesis: «¿Cómo surgió la consciencia humana?». Detalle en `docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md`.
+
 ## Debate sobre el cráneo de Petralona · 31/12/2026
 
 - Décima hipótesis en «Preguntas y dudas abiertas», edad mínima del cráneo en el atlas y postura de Zambia sobre el cráneo de Kabwe. Detalle en `docs/validacion/resultados/2026-12-31_debate-petralona.md`.

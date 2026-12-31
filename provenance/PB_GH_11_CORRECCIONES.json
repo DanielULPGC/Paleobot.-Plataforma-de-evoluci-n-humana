@@ -5733,6 +5733,58 @@
       "evidence": "docs/validacion/resultados/2026-12-31_debate-petralona.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "98a2ed00b97528ff8053cd4852a93a24c70b0b820f3a3a4104f2e8770bed2778",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "9335e780abc239572425fb730421c8ec45fe1d7daf560ce88d825e5626db668e",
+      "change": "Caso para decidir: pie de H. naledi, genes y cerebro, y alcance de Au. africanus",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "ac5b3eb1ebe13441b688308a54ea9ca22eac2173adeaa634f9d5e39b5ca14d3e",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "77492fb0bda9214ac4c80f92da552ec5be041927527cb0e6a372cdde7acf3f36",
+      "change": "Caso para decidir: pie de H. naledi, genes y cerebro, y alcance de Au. africanus",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "da723383b35d050aa3b1eb55f74d9e281fd7de731877055f84e9933e3dac764d",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "35e40b30cb89a0d5e9efc6ae7dfa6c7878b0a5a05040af3289348e539fc1a696",
+      "change": "Caso para decidir: pie de H. naledi, genes y cerebro, y alcance de Au. africanus",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "ligera/index.html",
+      "import_sha256": "9eeb09389f74b7fa1a6ad545c4051d3757c0ebb64c188e389667bd3d6255e0b5",
+      "snapshot": "docs/historial/BASE_4D320EE/ligera/index.html.snapshot",
+      "previous_sha256": "9c69cd2eaf2a565baf832bcae3086e880871be04b0d67c9cb5affc8b01162770",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzz/ligera/index.html.snapshot",
+      "corrected_sha256": "0ba81fe5f8fe1cf815beb071fca3d7f70724605f45b76f32d1b787ae2a584f44",
+      "change": "Caso para decidir: pie de H. naledi, genes y cerebro, y alcance de Au. africanus",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -12,7 +12,7 @@ class Preguntas(unittest.TestCase):
     def test_cada_entrada_tiene_etiqueta_y_fuentes(self):
         faq = re.findall(r"<details id=.*?</details>", H, re.S)
         hip = re.findall(r'<article class="pr-hip".*?</article>', H, re.S)
-        self.assertEqual((len(faq), len(hip)), (18, 10))
+        self.assertEqual((len(faq), len(hip)), (18, 11))
         for e in faq + hip:
             self.assertEqual(len(re.findall(r'class="pr-et (?:amplio|parcial|abierto)"', e)), 1, e[:80])
             self.assertIn('href="https://doi.org/10.', e, e[:80])
