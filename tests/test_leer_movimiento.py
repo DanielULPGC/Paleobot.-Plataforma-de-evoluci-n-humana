@@ -90,10 +90,10 @@ class LeerMovimiento(unittest.TestCase):
     def test_huesos_reales(self):
         cr = leer("img/huesos/CREDITOS.md")
         im = re.findall(r'<image href="\.\./\.\./(img/huesos/[^"]+)"', H)
-        self.assertEqual(len(im), 4)
+        self.assertEqual(len(im), 5)
         for i in im:
             self.assertIn(hashlib.sha256((ROOT / i).read_bytes()).hexdigest(), cr, i)
-        for x in ("USNM 84655", "USNM 220063", "The Database Center for Life Science", "publicdomain/zero/1.0"):
+        for x in ("USNM 84655", "USNM 220063", "A.L. 444-2", "10.5061/dryad.4b8gthtd7", "no todo lo que se ve es hueso conservado", "The Database Center for Life Science", "publicdomain/zero/1.0"):
             self.assertIn(x, H)
         # Solo imágenes: el sitio no distribuye los modelos 3D.
         self.assertEqual([p for p in (ROOT / "img/huesos").iterdir() if p.suffix not in (".webp", ".md")], [])
