@@ -393,17 +393,18 @@
       "region": "turkana",
       "regionNombre": "Rift oriental (Turkana y Olduvai)",
       "notaGeografica": "",
-      "debatido": false,
+      "debatido": true,
       "nivelEvidencia": "media",
-      "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-12-11",
+      "gradoConsenso": "bajo",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
         "spoor2007",
-        "spoor2015"
+        "spoor2015",
+        "woodCollard1999"
       ],
-      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma).",
+      "notasIncertidumbre": "Asociado a las primeras industrias líticas olduvayenses. Su intervalo va del maxilar A.L. 666-1 (Hadar, unos 2,3 Ma), atribuido a Homo aff. habilis, al maxilar KNM-ER 42703 (Ileret, unos 1,44 Ma). Se discute si pertenece al género Homo: Wood y Collard (1999) propusieron incluirlo en Australopithecus.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -444,15 +445,16 @@
       "region": "europa",
       "regionNombre": "Europa",
       "notaGeografica": "Registrado tanto en Europa como en África, según distintas interpretaciones.",
-      "debatido": false,
+      "debatido": true,
       "nivelEvidencia": "media",
-      "gradoConsenso": "medio",
-      "fechaActualizacion": "2026-07-08",
+      "gradoConsenso": "bajo",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
-        "woodBoyle2016"
+        "woodBoyle2016",
+        "roksandic2022"
       ],
-      "notasIncertidumbre": "Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis.",
+      "notasIncertidumbre": "Forma del Pleistoceno medio, vinculada al origen de neandertales y sapiens según distintas hipótesis. Se discute qué fósiles reúne y si el nombre sirve para los africanos: hay autores que proponen abandonarlo (Roksandic et al., 2022).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -696,10 +698,10 @@
       "region": "turkana",
       "regionNombre": "Rift oriental (Turkana y Olduvai)",
       "notaGeografica": "",
-      "debatido": false,
+      "debatido": true,
       "nivelEvidencia": "media",
-      "gradoConsenso": "medio",
-      "fechaActualizacion": "2026-12-26",
+      "gradoConsenso": "bajo",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
@@ -720,10 +722,10 @@
       "region": "turkana",
       "regionNombre": "Rift oriental (Turkana y Olduvai)",
       "notaGeografica": "Representado también por fósiles del Rift oriental, como el niño de Turkana.",
-      "debatido": false,
+      "debatido": true,
       "nivelEvidencia": "media",
-      "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-12-26",
+      "gradoConsenso": "bajo",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "woodBoyle2016",
       "fuentes": [
         "woodBoyle2016",
@@ -1073,15 +1075,15 @@
       "region": "afar",
       "regionNombre": "Afar, Etiopía",
       "notaGeografica": "",
-      "debatido": false,
+      "debatido": true,
       "nivelEvidencia": "media",
-      "gradoConsenso": "alto",
-      "fechaActualizacion": "2026-07-08",
+      "gradoConsenso": "bajo",
+      "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "white2003idaltu",
       "fuentes": [
         "white2003idaltu"
       ],
-      "notasIncertidumbre": "Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka; considerada antecesora inmediata de los humanos anatómicamente modernos.",
+      "notasIncertidumbre": "Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka. Sus descriptores la propusieron como probable antecesora inmediata de los humanos anatómicamente modernos; otros autores incluyen estos fósiles en Homo sapiens sin distinguir una subespecie.",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

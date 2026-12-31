@@ -6067,6 +6067,45 @@
       "evidence": "docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "6c6267d8e2dff1d8e370d919c0edf7b17f4917ea37d95bfde1c68a27467ef247",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "f2c3c9e176020fbf5df260e946bebb99b991ea8bbb6e9bfc297919106b71ea2b",
+      "change": "etiqueta «Debatida» en cinco especies de Homo",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "05d945ea4d8f8c3f56bfa7fb588799014fa8383294afe049a8d460cdcd499ded",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "ba8fc4200834f55b731a98a9807f85bb7b93a0e211694930a96ad06f4596c0e2",
+      "change": "etiqueta «Debatida» en cinco especies de Homo",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "fac558caa257a22f16fae68cc00cbd41d3b050ed499333b917f3744459c9e3da",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "743cef8502fd1b7d0b9c2efd551cabf1df611bb62715296c7c16bb547c8b3514",
+      "change": "etiqueta «Debatida» en cinco especies de Homo",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

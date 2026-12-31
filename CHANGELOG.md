@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Etiqueta «Debatida» en cinco especies de *Homo* · 31/12/2026
+
+- *H. heidelbergensis*, *H. habilis*, *H. rudolfensis*, *H. ergaster* y *H. s. idaltu* pasan a «Debatida» en todo el recurso. Detalle en `docs/validacion/resultados/2026-12-31_etiqueta-cinco-especies.md`.
+
 ## Textos antiguos del atlas y etiqueta única · 31/12/2026
 
 - «Debatida» coincide en el atlas, el recorrido y el curso, y se corrigen textos del atlas y de la consulta ligera. Detalle en `docs/validacion/resultados/2026-12-31_atlas-textos-etiqueta.md`.

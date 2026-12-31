@@ -704,7 +704,7 @@
     marcasSinPisar(marcas);
     var eje = el('li', { clase: 'fila-eje', 'aria-hidden': 'true' }, [el('span', { clase: 'unidad-eje', texto: 'Millones de años' }), marcas]);
     ol.insertBefore(eje, ol.firstChild);
-    document.getElementById('tiempo-resumen').textContent = lista.length + ' especies o poblaciones, de la más antigua a la más reciente (Ma: millones de años). Las barras rayadas y la etiqueta «Debatida» indican validez debatida.';
+    document.getElementById('tiempo-resumen').textContent = lista.length + ' especies o poblaciones, de la más antigua a la más reciente (Ma: millones de años). Las barras rayadas y la etiqueta «Debatida» indican validez debatida: se discute si es una especie distinta o cómo se clasifica.';
   }
 
   // Al llegar desde una ficha (#tiempo/<id>): se muestra su barra resaltada, centrada y con el foco en su nombre.
@@ -1256,7 +1256,7 @@
         ['Que carece de interés científico', 'Al contrario: los especialistas la estudian y discuten su validez o su lugar en el árbol.']
       ]).slice(0, 2);
       var v8 = azar(3), dato8 = ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. '];
-      if (v8 === 1 && !/^(rhodesiensis|bodoensis)$/.test(t.id)) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Qué ayudaría más a resolver el debate?']), explica: ['Los debates avanzan con pruebas nuevas que otros equipos puedan examinar.'], ficha: t.id, breve: true },
+      if (v8 === 1 && !/^(rhodesiensis|bodoensis|heidelbergensis|ergaster|idaltu)$/.test(t.id)) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Qué ayudaría más a resolver el debate?']), explica: ['Los debates avanzan con pruebas nuevas que otros equipos puedan examinar.'], ficha: t.id, breve: true },
         'Nuevos fósiles o análisis que se puedan comparar', [['Una votación entre los principales especialistas', 'Un acuerdo por votación no aporta pruebas.'], ['Usar el nombre que se haya propuesto primero', 'La prioridad decide cómo se llama una especie, no si es distinta de otra.']]);
       if (v8 === 2) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Cómo conviene citarla en un trabajo?']), explica: ['Indicar que se discute informa mejor que callarlo.'], ficha: t.id, breve: true },
         'Con su nombre, indicando que se discute', [['Con su nombre, sin más aclaraciones', 'Quien lea el trabajo creería que hay acuerdo.'], ['Sin nombrarla, hasta que haya acuerdo', 'Ocultar el debate priva al lector de una parte de la información.']]);
