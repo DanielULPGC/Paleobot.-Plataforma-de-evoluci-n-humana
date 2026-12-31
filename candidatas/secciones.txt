@@ -1,0 +1,426 @@
+0: / ______________________________________________________________________________
+4: 
+6: / ______________________________________________________________________________
+8: 
+9:    FileFormat           Strand7.3.1.1
+10:    ModelName            "AL4442_M2"
+11:    Title                ""
+12:    Project              ""
+13:    Author               ""
+14:    Reference            ""
+15:    Comments             ""
+16: 
+18: / ______________________________________________________________________________
+20: 
+21:    LengthUnit           mm
+22:    MassUnit             t
+23:    EnergyUnit           J
+24:    PressureUnit         MPa
+25:    ForceUnit            N
+26:    TemperatureUnit      K
+27: 
+29: / ______________________________________________________________________________
+31: 
+32:    InitCableDroopDir    -Y
+33: 
+35: / ______________________________________________________________________________
+37: 
+38:    Group                    1    16711680   FALSE  FALSE  TRUE  "\\Model"
+43: 
+45: / ______________________________________________________________________________
+47: 
+48:    FreedomCase              1       0       1   "Freedom Case 1"
+49: 
+51: / ______________________________________________________________________________
+53: 
+54:    LoadCase                 1       2   "NASTRAN Load Case 1"
+55:      RefTemp                      0.00000000000000E+0
+56:      LCInclude                      3
+57: 
+59: / ______________________________________________________________________________
+61: 
+62:    HarmonicTimeHistoryCombination       1
+63:      HarmonicBaseCaseFactors            1     1.00000000000000E+0
+64: 
+66: / ______________________________________________________________________________
+68: 
+69:    CoordSys                 1   "Global XYZ"  GlobalXYZ
+70: 
+71:    CoordSys                 2   "Triangle UCS"  RectUCS
+75: 
+77: / ______________________________________________________________________________
+79: 
+80:    Node                     1       1     6.61604000000000E+1      1.68942000000000E+1     -3.12676000000000E+1
+372281: 
+372283: / ______________________________________________________________________________
+372285: 
+372286:    Tri3                     1       1       5       2   18066  114461  114462
+388165: 
+388167: / ______________________________________________________________________________
+388169: 
+388170:    PlAngle                  1       0    -7.54970193383997E-6
+404049: 
+404051: / ______________________________________________________________________________
+404053: 
+404054:    PlThickness              1       0     1.00000000000000E-4      1.00000000000000E-4
+419933: 
+419935: / ______________________________________________________________________________
+419937: 
+419938:    Tetra4                   1       1       3       2       1       2       3       4
+2193949: 
+2193951: / ______________________________________________________________________________
+2193954: 
+2193955:    NdFreedom                1   79905       0       1           DY  DZ
+2193958: 
+2193960: / ______________________________________________________________________________
+2193963: 
+2193964:    NdTemp                   1       1       0      Fixed        0     3.31304388081644E+2
+2566165: 
+2566167: / ______________________________________________________________________________
+2566170: 
+2566171:    PlGlobalLoad             1       1       0   NegZ    9.81298612617166E-2     -2.37604628110234E-2     -1.02225602323071E-1
+2582050: 
+2582052: / ______________________________________________________________________________
+2582054: 
+2582056:      MaterialName                 "MAT 1"
+2582057:      Modulus                        1.39826900000000E+4
+2582058:      Poisson                        3.18000000000000E-1
+2582059:      ThermalCond                    1.00000000000000E+0
+2582060:      PropRayleighType             Frequency
+2582061:      InstantAlpha                 TRUE
+2582062:      MemThick                       1.00000000000000E-4
+2582063:      TimeDependentMod             Elastic
+2582064:      NonLinType                   Elasticplastic
+2582065:      YieldCriterion               VonMises
+2582066: 
+2582068:      MaterialName                 "MAT 1 - Modified"
+2582069:      Modulus                        1.39826900000000E+4
+2582070:      Poisson                        3.18000000000000E-1
+2582071:      ThermalCond                    1.00000000000000E+0
+2582072:      PropRayleighType             Frequency
+2582073:      InstantAlpha                 TRUE
+2582074:      MemThick                       1.00000000000000E-4
+2582075:      TimeDependentMod             Elastic
+2582076:      NonLinType                   Elasticplastic
+2582077:      YieldCriterion               VonMises
+2582078: 
+2582080:      MaterialName                 "MAT 1 - Modified"
+2582081:      Modulus                        1.39826900000000E+4
+2582082:      Poisson                        3.18000000000000E-1
+2582083:      ThermalCond                    1.00000000000000E+0
+2582084:      PropRayleighType             Frequency
+2582085:      InstantAlpha                 TRUE
+2582086:      MemThick                       1.00000000000000E-4
+2582087:      TimeDependentMod             Elastic
+2582088:      NonLinType                   Elasticplastic
+2582089:      YieldCriterion               VonMises
+2582090: 
+2582092:      MaterialName                 "MAT 1 - Modified"
+2582093:      Modulus                        1.39826900000000E+4
+2582094:      Poisson                        3.18000000000000E-1
+2582095:      ThermalCond                    1.00000000000000E+0
+2582096:      PropRayleighType             Frequency
+2582097:      InstantAlpha                 TRUE
+2582098:      MemThick                       1.00000000000000E-4
+2582099:      TimeDependentMod             Elastic
+2582100:      NonLinType                   Elasticplastic
+2582101:      YieldCriterion               VonMises
+2582102: 
+2582104:      MaterialName                 "MAT 1 - Modified"
+2582105:      Modulus                        1.39826900000000E+4
+2582106:      Poisson                        3.18000000000000E-1
+2582107:      ThermalCond                    1.00000000000000E+0
+2582108:      PropRayleighType             Frequency
+2582109:      InstantAlpha                 TRUE
+2582110:      MemThick                       1.00000000000000E-4
+2582111:      TimeDependentMod             Elastic
+2582112:      NonLinType                   Elasticplastic
+2582113:      YieldCriterion               VonMises
+2582114: 
+2582116:      MaterialName                 "MAT 1 - Modified"
+2582117:      Modulus                        1.39826900000000E+4
+2582118:      Poisson                        3.18000000000000E-1
+2582119:      ThermalCond                    1.00000000000000E+0
+2582120:      PropRayleighType             Frequency
+2582121:      InstantAlpha                 TRUE
+2582122:      MemThick                       1.00000000000000E-4
+2582123:      TimeDependentMod             Elastic
+2582124:      NonLinType                   Elasticplastic
+2582125:      YieldCriterion               VonMises
+2582126: 
+2582128:      MaterialName                 "MAT 1 - Modified"
+2582129:      Modulus                        1.39826900000000E+4
+2582130:      Poisson                        3.18000000000000E-1
+2582131:      ThermalCond                    1.00000000000000E+0
+2582132:      PropRayleighType             Frequency
+2582133:      InstantAlpha                 TRUE
+2582134:      MemThick                       1.00000000000000E-4
+2582135:      TimeDependentMod             Elastic
+2582136:      NonLinType                   Elasticplastic
+2582137:      YieldCriterion               VonMises
+2582138: 
+2582140:      MaterialName                 "MAT 1 - Modified"
+2582141:      Modulus                        1.39826900000000E+4
+2582142:      Poisson                        3.18000000000000E-1
+2582143:      ThermalCond                    1.00000000000000E+0
+2582144:      PropRayleighType             Frequency
+2582145:      InstantAlpha                 TRUE
+2582146:      MemThick                       1.00000000000000E-4
+2582147:      TimeDependentMod             Elastic
+2582148:      NonLinType                   Elasticplastic
+2582149:      YieldCriterion               VonMises
+2582150: 
+2582152: / ______________________________________________________________________________
+2582154: 
+2582155:    BrickProp                1    16711680   "Cortical" TRUE  TRUE
+2582156:      MaterialName                 "Unknown Material - Modified"
+2582157:      Modulus                        1.39826900000000E+4
+2582158:      Poisson                        3.18000000000000E-1
+2582159:      ThermalCond                    1.00000000000000E+0
+2582160:      PropRayleighType             Frequency
+2582161:      ModVsTempTbl                     1
+2582162:      InstantAlpha                 TRUE
+2582163:      TimeDependentMod             Elastic
+2582164:      UseBubbleFunction            TRUE
+2582165:      NonLinType                   Elasticplastic
+2582166:      YieldCriterion               VonMises
+2582167: 
+2582168:    BrickProp                2     3375359   "Trabecular" TRUE  TRUE
+2582169:      MaterialName                 "Unknown Material - Modified"
+2582170:      Modulus                        6.37000000000000E+2
+2582171:      Poisson                        3.18000000000000E-1
+2582172:      ThermalCond                    1.00000000000000E+0
+2582173:      PropRayleighType             Frequency
+2582174:      InstantAlpha                 TRUE
+2582175:      TimeDependentMod             Elastic
+2582176:      UseBubbleFunction            TRUE
+2582177:      NonLinType                   Elasticplastic
+2582178:      YieldCriterion               VonMises
+2582179: 
+2582180:    BrickProp                3    16777215   "Enamel" TRUE  TRUE
+2582181:      MaterialName                 "Unknown Material - Modified"
+2582182:      Modulus                        8.00000000000000E+4
+2582183:      Poisson                        1.40000000000000E-1
+2582184:      ThermalCond                    1.00000000000000E+0
+2582185:      PropRayleighType             Frequency
+2582186:      InstantAlpha                 TRUE
+2582187:      TimeDependentMod             Elastic
+2582188:      UseBubbleFunction            TRUE
+2582189:      NonLinType                   Elasticplastic
+2582190:      YieldCriterion               VonMises
+2582191: 
+2582193: / ______________________________________________________________________________
+2582195: 
+2582196:    TemperatureTbl           1   "Factor vs Temperature Table 1"
+2582212: 
+2582214: / ______________________________________________________________________________
+2582216: 
+2582217:    LoadFreedomSetLSA                            1   ON
+2582219: 
+2582221: / ______________________________________________________________________________
+2582223: 
+2582224:    BuckNumModes                                 4
+2582225: 
+2582226:    BuckShift                                  0.00000000000000E+0
+2582227: 
+2582229: / ______________________________________________________________________________
+2582231: 
+2582232:    LoadFreedomSetLIA                            1   ON
+2582233: 
+2582235: / ______________________________________________________________________________
+2582237: 
+2582238:    FreqNumModes                                 4
+2582239: 
+2582240:    FreqShift                                  0.00000000000000E+0
+2582241: 
+2582242:    FreqModeParticipation                    FALSE
+2582246: 
+2582248: / ______________________________________________________________________________
+2582250: 
+2582251:    LoadSetHeat                                  1
+2582252: 
+2582253:    HeatNonlinear                            FALSE
+2582254: 
+2582256: / ______________________________________________________________________________
+2582258: 
+2582259:    SolverTempDependence                     None
+2582260: 
+2582261:    SolverLoadCaseTempDependence                 1
+2582262: 
+2582263:    CableInertiaCase                             0
+2582264: 
+2582265:    SolverActiveStage                            0
+2582266: 
+2582267:    SolverIncludeFollowerLoad                FALSE
+2582268: 
+2582269:    SturmCheck                               FALSE
+2582270: 
+2582271:    SolverFreedomCase                            1
+2582272: 
+2582273:    DampingType                              Rayleigh
+2582274: 
+2582275:    RayleighFactors                          Frequency
+2582277: 
+2582278:    NonLinearGeometry                        TRUE
+2582279: 
+2582280:    NonLinearMaterial                        TRUE
+2582281: 
+2582282:    IncludeCreep                             FALSE
+2582283: 
+2582284:    SolverSaveRestartFile                    FALSE
+2582285: 
+2582286:    SolverSingleShotRestartFile              FALSE
+2582287: 
+2582288:    SolverRestartAppendRemainingTime         FALSE
+2582289: 
+2582290:    Calculate
+2582291:      SolCalcNdReaction                      TRUE
+2582292:      SolCalcElemNdForce                     TRUE
+2582293:      SolCalcNdInertiaForce                  FALSE
+2582294:      SolCalcNdVel                           TRUE
+2582295:      SolCalcNdAcc                           TRUE
+2582296:      SolCalcBeamStress                      TRUE
+2582297:      SolCalcBeamStrain                      FALSE
+2582298:      SolCalcBeamMNLFibre                    TRUE
+2582299:      SolCalcPlateStress                     TRUE
+2582300:      SolCalcPlateStrain                     FALSE
+2582301:      SolCalcBrickStress                     TRUE
+2582302:      SolCalcBrickStrain                     TRUE
+2582303:      SolCalcLinkNdForce                     FALSE
+2582304:      SolCalcBeamForcePattern                FALSE
+2582305:      SolCalcBeamStrainPattern               FALSE
+2582306:      SolCalcPlateStressPattern              FALSE
+2582307:      SolCalcPlateStrainPattern              FALSE
+2582308:      SolCalcBrickStressPattern              FALSE
+2582309:      SolCalcBrickStrainPattern              FALSE
+2582310:      SolCalcNdFlux                          FALSE
+2582311:      SolCalcBeamFlux                        TRUE
+2582312:      SolCalcPlateFlux                       TRUE
+2582313:      SolCalcBrickFlux                       TRUE
+2582314:      SolCalcLinkNdFlux                      FALSE
+2582315: 
+2582316:    SolverDefaultsGeneral
+2582317:      SolDefMatrixZeroDiag                     1.00000000000000E-20
+2582318:      SolDefConstraintMatrixZeroDiag           1.00000000000000E-6
+2582319:      SolDefInertiaReliefSupportFactor         1.00000000000000E-13
+2582320:      SolDefAutoSetMaxConjGradIter           TRUE
+2582321:      SolDefConjGradTol                        1.00000000000000E-5
+2582322:      SolDefMaxConjGradIter                   5000
+2582323:      SolDefMaxNumWarnings                      10
+2582324:      SolDefWindowState                         11
+2582325:      SolDefReducedLogFile                   TRUE
+2582326:      SolDefDoResidualsCheck                 FALSE
+2582327:      SolDefSuppressAllSingularities         FALSE
+2582328: 
+2582329:    SolverDefaultsElements
+2582330:      SolDefMinDimension                       1.00000000000000E-6
+2582331:      SolDefMinInternalAngle                   1.50000000000000E+1
+2582332:      SolDefZeroDiagonal                       1.00000000000000E-20
+2582333:      SolDefBeamMass                         Lumped
+2582334:      SolDefPlateMass                        Lumped
+2582335:      SolDefBrickMass                        Lumped
+2582336:      SolDefBeamLoads                        Consistent
+2582337:      SolDefPlateLoads                       Consistent
+2582338:      SolDefBeamSlices                           5
+2582339:      SolDefIncludeLinkReactions             TRUE
+2582340:      SolDefIncludeInertiaReliefReactions    TRUE
+2582341:      SolDefLSACableLoadCaseKMatrix          FALSE
+2582342: 
+2582343:    SolverDefaultsDrilling
+2582344:      SolDefZeroTrans                          1.00000000000000E-8
+2582345:      SolDefZeroRot                            1.00000000000000E-4
+2582346:      SolDrillStiffMultQ4                      1.00000000000000E-8
+2582347:      SolDrillStiffMultQ8                      1.00000000000000E-4
+2582348:      SolDrillStiffMultT3                      1.00000000000000E-4
+2582349:      SolDefMaxNormalsAngle                    5.00000000000000E+0
+2582350:      SolDefForceDrillingCheck               FALSE
+2582351: 
+2582352:    SolverDefaultsIteration
+2582353:      SolDefZeroDisp                           1.00000000000000E-5
+2582354:      SolDefZeroPointForce                     1.00000000000000E-3
+2582355:      SolDefDispNormTol                        1.00000000000000E-4
+2582356:      SolDefResidualsNormTol                   1.00000000000000E-3
+2582357:      SolDefNonlinIterLimit                     20
+2582358:      SolDefAddIterations                    TRUE
+2582359:      SolDefMaxUpdateInterval                    5
+2582360:      SolDefMaxDispChange                      1.00000000000000E+0
+2582361:      SolDefMaxResidualChange                  1.00000000000000E-1
+2582362:      SolDefFormStiffnessMatrix                  0
+2582363:      SolDefFormHeatStiffnessMatrix              0
+2582364:      SolDefHeatConvergenceTol                 1.00000000000000E-6
+2582365:      SolDefHeatRelaxationFactor               6.66670000000000E-1
+2582366:      SolDefNonlinHeatIterLimit                 20
+2582367: 
+2582368:    SolverDefaultsSubSteps
+2582369:      SolDefSubStepping                      None
+2582370:      SolDefMinLoadReductionFactor             1.00000000000000E-1
+2582371:      SolDefMaxRot                             3.00000000000000E+1
+2582372:      SolDefMaxDispRatio                       1.00000000000000E-1
+2582373:      SolDefMinArcLength                       1.00000000000000E-3
+2582374:      SolDefMaxFibreInc                        1.00000000000000E-2
+2582375:      SolDefMaxDispLimitToggle               FALSE
+2582376:      SolDefMaxDispValue                       0.00000000000000E+0
+2582377:      SolDefMaxRotLimitToggle                FALSE
+2582378:      SolDefMaxRotValue                        0.00000000000000E+0
+2582379:      SolDefSaveSubIncrements                FALSE
+2582380:      SolDefSaveFinalSubIncrements           FALSE
+2582381:      SolDefDynamicAutoSteppingMode          None
+2582382:      SolDefMinTimeStep                        1.00000000000000E-3
+2582383:      SolDefDynamicPredictContact            FALSE
+2582384: 
+2582385:    SolverDefaultsNonlinear
+2582386:      SolDefIncludeKG                        TRUE
+2582387:      SolDefAutoScaleKg                      TRUE
+2582388:      SolDefIgnoreCompressiveBeamKg          FALSE
+2582389:      SolDefBeamKgType                       Simplified
+2582390:      SolDefFiniteStrainDefinition           Nominal
+2582391:      SolDefBeamLength                       Initial
+2582392:      SolDefRatioMNL                           5.00000000000000E-1
+2582393:      SolDefRatioFrictionMod                   5.00000000000000E-1
+2582394:      SolDefUpdateDirCheckPoint                1.50000000000000E-1
+2582395:      SolDefZeroContactFactor                  1.00000000000000E-6
+2582396:      SolDefMaxDynamicContactStiffness         1.00000000000000E+15
+2582397:      SolDefSmallGapPoint                      1.50000000000000E-1
+2582398:      SolDefCavityVolumeAveraging              0.00000000000000E+0
+2582399:      SolDefScaleSupports                    TRUE
+2582400: 
+2582401:    SolverDefaultsCreep
+2582402:      SolDefTimeStepParam                      5.00000000000000E-1
+2582403:      SolDefMinViscoUnits                        3
+2582404:      SolDefMaxViscoUnits                        6
+2582405:      SolDefCurveFitTime                       1.00000000000000E+4
+2582406:      SolDefCurveFitTimeUnit                 d
+2582407:      SolDefSpacingBias                        5.00000000000000E-1
+2582408:      SolDefDoInstantNTA                     TRUE
+2582409: 
+2582410:    SolverDefaultsEigenvalue
+2582411:      SolDefZeroFreq                           1.00000000000000E-6
+2582412:      SolDefZeroBuckEigenvalue                 1.00000000000000E-10
+2582413:      SolDefAutoExpandWorkingSet             FALSE
+2582414:      SolDefExpandWorkingSetBy                   6
+2582415:      SolDefEigIterLimit                        20
+2582416:      SolDefEigIterTol                         1.00000000000000E-5
+2582417:      SolDefEigCheckEigenvectorConv          FALSE
+2582418:      SolDefEigAutoShift                     FALSE
+2582419: 
+2582420:    SolverDefaultsDynamics
+2582421:      SolDefWilsonTheta                        1.37000000000000E+0
+2582422:      SolDefNewmarkBeta                        5.00000000000000E-1
+2582423:      SolDefNewmarkAlpha                       2.50000000000000E-1
+2582424:      SolDefNewmarkAutoSetAlpha              TRUE
+2582425:      SolDefTransientMethod                  Newmark
+2582426:      SolDefExcludeMassComponents
+2582427:      SolDefIncludeRotMass                   TRUE
+2582428:      SolDefIncludeDampingReactions          TRUE
+2582429:      SolDefIncludeInertiaReactions          TRUE
+2582430: 
+2582432: / ______________________________________________________________________________
+2582434: 
+2582435:    ResultOptions
+2582436:      ResOptsRotationUnit                    Degrees
+2582437:      ResOptsStrainUnit                      Unit
+2582438:      ResOptsTransientDisplacement           Relative
+2582439:      ResOptsTransientVelocity               Total
+2582440:      ResOptsTransientAcceleration           Total
+2582441:      ResOptsLimitEnvAverageMethod           AverageFirst
+2582442:      ResOptsLimitEnvInsertBeamStations      TRUE
