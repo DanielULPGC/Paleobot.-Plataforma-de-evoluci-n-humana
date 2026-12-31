@@ -13,4 +13,7 @@ Cuestión abierta.
 - Que *Au. afarensis* perdurara tras la primera etapa es una observación propia, a partir de las fechas del atlas.
 - Toba: Kappelman et al. (2024), 10.1038/s41586-024-07208-3, en resumen, y Smith et al. (2018), 10.1038/nature25967, ya citado en el atlas.
 
+## Verificación independiente
+Un verificador ajeno a la edición cotejó las dos entradas nuevas y «¿Se curaban nuestros antepasados?», que estaba pendiente. No halló errores graves. Se aplicaron sus correcciones: los 246 artículos restantes son una resta propia; los 10 000 km² corresponden al conjunto de las erupciones; *Au. afarensis* siguió en Afar, no en la zona estudiada; bonobos, gorilas y chimpancés tragan hojas ásperas; en Arabia se detectaron sustancias tóxicas de un árbol, no su jugo. No pudo leer completos Barr y Wood, Kappelman ni Smith.
+
 Hay enlaces desde la página del clima y desde la sesión 5 del curso.
