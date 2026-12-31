@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Sesgos del registro y volcanes del Rift · 31/12/2026
+
+- Pregunta «¿Por qué los fósiles más antiguos salen de tan pocos lugares?» e hipótesis «¿Influyeron los volcanes del Rift en nuestra evolución?». Detalle en `docs/validacion/resultados/2026-12-31_rift-y-sesgos.md`.
+
 ## Símbolos, arte y cuidados · 31/12/2026
 
 - Dos preguntas nuevas en «Preguntas y dudas abiertas»: «¿Desde cuándo hay símbolos y arte?», con línea de fechas, y «¿Se curaban nuestros antepasados?». Detalle en `docs/validacion/resultados/2026-12-31_simbolos-y-cuidados.md`.
