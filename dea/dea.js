@@ -1160,7 +1160,7 @@
       var candidatos = africanos.filter(function (t) { return t.region !== 'africa'; });
       var t = candidatos[azar(candidatos.length)];
       // 31-12-2026 · Regiones donde también consta la especie: nunca se ofrecen como respuesta falsa.
-      var tambien = { erectus: ['sudafrica', 'afar', 'omo'], habilis: ['sudafrica', 'afar', 'omo'], ergaster: ['sudafrica'], anamensis: ['afar', 'omo'], afarensis: ['turkana', 'omo'], boisei: ['omo'], aethiopicus: ['omo'] }[t.id] || [];
+      var tambien = { erectus: ['sudafrica', 'afar', 'omo', 'magreb'], habilis: ['sudafrica', 'afar', 'omo', 'tugen'], ergaster: ['sudafrica', 'afar', 'omo'], anamensis: ['afar', 'omo'], afarensis: ['turkana', 'omo', 'chad'], boisei: ['omo', 'tugen'], aethiopicus: ['omo', 'afar'], rudolfensis: ['tugen'], ardipithecus: ['tugen'] }[t.id] || [];
       var otras = barajar(REGIONES_AFRICA.filter(function (r) { return r !== t.region && tambien.indexOf(r) < 0 && r !== 'africa' && A.regiones[r]; })).slice(0, 2);
       return { objetivo: 'situar', texto: ['¿En cuál de estas regiones se documenta ', cursiva(t.n), '?'], opciones: barajar([t.region].concat(otras)).map(function (r) { return { nodo: A.regiones[r].nombre, bien: r === t.region }; }),
         explica: [cursiva(t.n), ' se documenta en ' + region(t) + '.' + (t.geoNota ? ' ' + t.geoNota : '')], ficha: t.id };

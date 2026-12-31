@@ -295,7 +295,7 @@ const MIS_STAGES = [
   // Cuaternario principal (MIS 1-22)
   { stage:1,  warm:true,  start:14,    end:0,    label:'MIS 1 — Holoceno' },
   { stage:2,  warm:false, start:29,    end:14,   label:'MIS 2 — Último glacial máximo' },
-  { stage:3,  warm:true,  start:57,    end:29,   label:'MIS 3 — Interstadial' },
+  { stage:3,  warm:true,  start:57,    end:29,   label:'MIS 3 — Interestadio' },
   { stage:4,  warm:false, start:71,    end:57,   label:'MIS 4' },
   { stage:5,  warm:true,  start:130,   end:71,   label:'MIS 5 — incluye el Eemiense' },
   { stage:6,  warm:false, start:191,   end:130,  label:'MIS 6 — Penúltimo glacial' },
@@ -325,23 +325,23 @@ const CLIMA_EVENTS = [
   // [ka BP, etiqueta, color, y_offset_hint]
   { ka: 0.000,   label: 'Hoy',               color: '#1c2b3a', type: 'reference' },
   { ka: 11.7,    label: 'Inicio Holoceno',    color: '#16a34a', type: 'warm' },
-  { ka: 20,      label: 'LGM',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 ka BP' },
+  { ka: 20,      label: 'Último máx. glacial',               color: '#2563eb', type: 'cold', note: 'Último Máximo Glacial — ~20 ka BP' },
   { ka: 74,      label: 'Toba',              color: '#dc2626', type: 'event', note: 'Erupción del supervolcán Toba (Sumatra). Se propuso que diezmó a H. sapiens, pero en Pinnacle Point (Sudáfrica) la ocupación continuó (Smith et al., 2018, 10.1038/nature25967)' },
   { ka: 125,     label: 'MIS 5e',            color: '#16a34a', type: 'warm', note: 'Último interglaciar (Eemiense)' },
   { ka: 315,     label: 'Jebel Irhoud',      color: '#0a6b49', type: 'hominin', note: 'H. sapiens más antiguos conocidos (Marruecos, ~315 ka)' },
-  { ka: 424,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Interglaciar largo; el nivel del mar llegó a estar entre 6 y 13 m por encima del actual (Raymo y Mitrovica, 2012, 10.1038/nature10891)' },
+  { ka: 405,     label: 'MIS 11',            color: '#16a34a', type: 'warm', note: 'Interglaciar largo; el nivel del mar llegó a estar entre 6 y 13 m por encima del actual (Raymo y Mitrovica, 2012, 10.1038/nature10891)' },
   { ka: 600,     label: 'Bodo / H. heidelb.', color: '#0e7f65', type: 'hominin', note: 'Cráneo de Bodo (Etiopía), atribuido a H. bodoensis o a H. heidelbergensis' },
   { ka: 700,     label: 'MPT final',         color: '#7c3aed', type: 'event', note: 'Fin de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 700 ka: dominan los ciclos glaciales de ~100 ka. Los límites son convencionales y varían según el autor y el indicador; dentro de la transición destaca el evento de ~900 ka (Clark et al., 2006)' },
   { ka: 772.9,   label: 'Brunhes-Matuyama', color: '#9333ea', type: 'event', note: 'Inversión del campo magnético terrestre: su punto medio tiene una edad astronómica de 772,9 ka y se sitúa 1,1 m por encima del GSSP del Chibaniense (774,1 ± 5,0 ka), según la Comisión Internacional de Estratigrafía (Suganuma et al., 2021) — referencia estratigráfica global' },
   { ka: 1250,    label: 'MPT inicio',        color: '#7c3aed', type: 'event', note: 'Inicio de la transición del Pleistoceno medio (MPT, por sus siglas en inglés), hacia 1250 ka: los ciclos glaciales pasan de ~41 ka a ~100 ka (Clark et al., 2006)' },
-  { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Subcrón Olduvai — coincide con primeros Homo fuera de África' },
+  { ka: 1800,    label: 'Olduvai',           color: '#0a6b49', type: 'hominin', note: 'Inversión magnética de Olduvai: sirve para fechar yacimientos. Muy próxima a los fósiles de Dmanisi (1,78-1,76 Ma)' },
   { ka: 2580,    label: 'Inicio glaciaciones NH', color: '#2563eb', type: 'cold', note: 'Instauración ciclos glaciales en hemisferio norte — ~2,58 Ma' },
   { ka: 2800,    label: 'Cierre istmo Panamá', color: '#8b5a2b', type: 'tectonica', note: 'Cierre del istmo de Panamá, hacia 2,8 Ma; la fecha se discute (O’Dea et al., 2016, 10.1126/sciadv.1600883)' },
   { ka: 3660,    label: 'Laetoli',   color: '#0a6b49', type: 'hominin', note: 'Huellas de Laetoli (Tanzania), unos 3,66 Ma' },
   { ka: 5330,    label: 'Messiniense',        color: '#b98b3f', type: 'tectonica', note: 'Final de la crisis de salinidad messiniense: el Mediterráneo se había secado en parte' },
   { ka: 7000,    label: 'Expansión C4',       color: '#6f8f3a', type: 'vegetal', note: 'Expansión global de gramíneas C4 — sabanización progresiva de África' },
   { ka: 20000,   label: 'Proconsul',          color: '#c07800', type: 'hominin', note: 'Proconsul, un hominoideo del Mioceno inferior de África oriental (unos 22,5-19 Ma)' },
-  { ka: 23000,   label: 'Neógeno inicio',     color: '#8b5a2b', type: 'tectonica', note: 'Inicio del Neógeno — clima global más frío que Eoceno/Oligoceno' },
+  { ka: 23000,   label: 'Neógeno inicio',     color: '#8b5a2b', type: 'tectonica', note: 'Inicio del Neógeno — clima global más frío que el del Eoceno' },
 ];
 
 // ════════════════════════════════════════════════════════════════════════
@@ -361,7 +361,7 @@ const HEINRICH_EVENTS = [
   { name:'H1', ka:17,  note:'~17 ka BP — último evento Heinrich antes del Holoceno; colapso Laurentide' },
   { name:'H2', ka:24,  note:'~24 ka BP — durante LGM; reducción AMOC documentada' },
   { name:'H3', ka:31,  note:'~31 ka BP — enfriamiento súbito en el Atlántico Norte' },
-  { name:'H4', ka:38,  note:'~38 ka BP — coincide con pico de erupción Campano-Flegreana' },
+  { name:'H4', ka:38,  note:'~38 ka. Poco después de la gran erupción de la Ignimbrita Campaniense (Italia), hace unos 39 850 años' },
   { name:'H5', ka:45,  note:'~45 ka BP — enfriamiento en el Atlántico Norte' },
   { name:'H5a',ka:52,  note:'~52 ka BP — evento frío menor; estadio MIS 3' },
   { name:'H6', ka:60,  note:'~60 ka BP — período de expansión de H. sapiens fuera de África' },
@@ -379,22 +379,22 @@ const HEINRICH_EVENTS = [
 // ────────────────────────────────────────────────────────────────────────
 const DO_EVENTS = [
   { id:1,  ka: 14.7, note:'DO-1 / Bølling-Allerød — calentamiento abrupto +10°C en Groenlandia' },
-  { id:3,  ka: 27.8, note:'DO-3 — interstadio breve en pleno LGM' },
+  { id:3,  ka: 27.8, note:'DO-3 — interestadio breve, cerca del último máximo glacial' },
   { id:4,  ka: 29.0, note:'DO-4' },
   { id:5,  ka: 32.5, note:'DO-5' },
   { id:6,  ka: 33.7, note:'DO-6' },
   { id:7,  ka: 35.5, note:'DO-7' },
   { id:8,  ka: 38.3, note:'DO-8' },
   { id:9,  ka: 40.2, note:'DO-9' },
-  { id:10, ka: 41.8, note:'DO-10' },
+  { id:10, ka: 41.5, note:'DO-10' },
   { id:11, ka: 43.5, note:'DO-11' },
   { id:12, ka: 46.9, note:'DO-12' },
-  { id:14, ka: 55.0, note:'DO-14' },
-  { id:17, ka: 59.4, note:'DO-17 — interstadio notable en MIS 3' },
+  { id:14, ka: 54.2, note:'DO-14' },
+  { id:17, ka: 59.4, note:'DO-17 — interestadio en torno al comienzo de MIS 3' },
   { id:19, ka: 72.0, note:'DO-19 — inicio del período de Groenlandia GI-19' },
   { id:20, ka: 76.0, note:'DO-20 — complejo MIS 4/5 temprano' },
   { id:21, ka: 85.0, note:'DO-21' },
-  { id:24, ka:107.0, note:'DO-24 — Eemiense tardío' },
+  { id:24, ka:108.0, note:'DO-24 — interestadio del comienzo del último ciclo glacial' },
 ];
 
 /** Rangos de cada escala temporal [max_Ka, min_Ka] */
@@ -591,7 +591,7 @@ function renderClimaView() {
     if (ka > sc.maxKa || ka < sc.minKa) return;
     const x = xKa(ka);
     html += `<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${TOTAL_H-PAD_B}" stroke="#ddd8d0" stroke-width="0.8" stroke-dasharray="3 4"/>`;
-    const label = ka === 0 ? 'Hoy' : ka >= 1000 ? `${(ka/1000).toFixed(ka%1000===0?0:1)} Ma` : `${ka} ka`;
+    const label = ka === 0 ? 'Hoy' : ka >= 1000 ? `${(ka/1000).toFixed(ka%1000===0?0:1).replace('.', ',')} Ma` : `${ka} ka`;
     html += `<text x="${x}" y="${TOTAL_H - PAD_B + 16}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="#9aa0ab">${label}</text>`;
   });
 
@@ -613,7 +613,7 @@ function renderClimaView() {
       html += `<rect x="${x1}" y="${yMIS+2}" width="${Math.max(x2-x1,2)}" height="${H_MIS-4}" rx="3"
                fill="${fill}" stroke="${stroke}" stroke-width="0.7"
                style="cursor:pointer"
-               ${climaTooltipAttrs(`Estadio Isotópico Marino ${mis.stage}`, mis.warm?'🌿 Interglaciar cálido':'❄ Glaciar frío', mis.label || '')}/>`;
+               ${climaTooltipAttrs(`Estadio Isotópico Marino ${mis.stage}`, mis.warm?'🌿 Fase más cálida':'❄ Fase más fría', mis.label || '')}/>`;
       if (x2 - x1 > 28) {
         html += `<text x="${(x1+x2)/2}" y="${yMIS+16}" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="${mis.warm?'#15803d':'#6d28d9'}" font-weight="800">${mis.stage}</text>`;
       }
@@ -671,7 +671,7 @@ function renderClimaView() {
         const px = xKa(ma * 1000);
         const py = yD18oVal(v);
         const ka = ma * 1000;
-        const label = ka >= 1000 ? `${(ka/1000).toFixed(1)} Ma` : `${Math.round(ka)} ka`;
+        const label = ka >= 1000 ? `${(ka/1000).toFixed(1).replace('.', ',')} Ma` : `${Math.round(ka)} ka`;
         html += `<circle cx="${px}" cy="${py}" r="3.5" fill="white" stroke="#2563eb" stroke-width="1.5"
                  style="cursor:crosshair"
                  ${climaTooltipAttrs(`δ¹⁸O LR04 · ${label}`, `${v.toFixed(2).replace('.', ',')} ‰`, 'Más alto: más hielo o aguas más frías')}/>`;
@@ -731,10 +731,11 @@ function renderClimaView() {
         const desc  = t >  1.5 ? '🌡 Período significativamente cálido'
                     : t < -6   ? '❄ Glacial intenso'
                     : t < -3   ? '❄ Período glacial'
-                    : '~ Temperatura cercana al nivel actual';
+                    : t < -1   ? '~ Algo más frío que hoy'
+                    : '~ Temperatura cercana a la actual';
         html += `<circle cx="${xKa(ka)}" cy="${yTempVal(t)}" r="3" fill="white" stroke="${t>=0?'#c0392b':'#2563eb'}" stroke-width="1.4"
                  style="cursor:crosshair"
-                 ${climaTooltipAttrs(`Antártida, EPICA · ${label}`, `${t>0?'+':''}${t.toFixed(1)} °C`, desc)}/>`;
+                 ${climaTooltipAttrs(`Antártida, EPICA · ${label}`, `${t>0?'+':''}${t.toFixed(1).replace('.', ',')} °C`, desc)}/>`;
       });
 
       // Etiquetas de escala eje Y

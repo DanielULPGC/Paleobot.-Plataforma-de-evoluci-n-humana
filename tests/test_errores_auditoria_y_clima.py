@@ -32,6 +32,13 @@ class Clima(unittest.TestCase):
         self.assertLess(s[20.5], -7)     # último máximo glacial
         self.assertNotIn("PAGES2K", S6)
 
+    def test_el_pie_cita_las_series_que_se_usan(self):
+        pie = leer("atlas/index.html").split('class="clima-footer"', 1)[1].split("</footer>", 1)[0]
+        self.assertIn("10.1029/2004PA001071", pie)
+        self.assertIn("10.1126/science.1141038", pie)
+        self.assertNotIn("Westerhold", pie)
+        self.assertNotIn("PAGES", pie)
+
 
 class Errores(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "Node no disponible")

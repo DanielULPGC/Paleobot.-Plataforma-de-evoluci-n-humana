@@ -18,3 +18,14 @@ Primer bloque de correcciones de la auditoría del conjunto.
 - Consulta ligera: textos de *Au. prometheus* y *H. georgicus*, como en el atlas.
 - Dmanisi: «una de las salidas más tempranas» (ʿUbeidiya, 10.1016/j.quascirev.2026.109871, leído en resumen).
 - Denisovanos: separación hace unos 390-440 ka (Prüfer et al., 2017, 10.1126/science.aao1887).
+
+## Verificación independiente
+Un segundo verificador, sin acceso al proceso de edición, cotejó 40 edades de LR04 con la NOAA y las 5788 filas de EPICA con otra copia pública, sin diferencias. Se aplicaron sus observaciones:
+- ʿUbeidiya: «probablemente más de 1,9 Ma», con el intervalo alternativo de 1,77-1,19 Ma que los autores no descartan.
+- Pie de fuentes de la vista de clima: citaba las series retiradas; ahora cita LR04, EPICA y Rasmussen et al. (2014), 10.1016/j.quascirev.2014.09.007.
+- Las fichas avisan cuando la especie es anterior al registro de estadios o a LR04.
+- MIS 11 se sitúa en su valor más cálido (405 ka); se corrigen DO-10, DO-14, DO-17, DO-24 y Heinrich 4.
+- Se retiran las menciones de CENOGRID y dos frases que daban el clima como causa.
+- Repaso: más regiones en las que también consta, o pudo constar, la especie dejan de ofrecerse como respuesta falsa.
+
+Quedan sin resolver: la separación entre neandertales y sapiens figura con ~700 ka, y Prüfer et al. (2017) dan 520-630 ka; Matmon et al. (2026) se leyó solo en resumen.

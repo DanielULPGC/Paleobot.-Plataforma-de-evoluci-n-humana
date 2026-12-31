@@ -214,7 +214,7 @@
 
     clima: {
       preguntaActivacion: '¿Qué evento climático del Plio-Pleistoceno coincide con el mayor número de extinciones de homininos? ¿Es una coincidencia o hay mecanismo documentado?',
-      objetivoCognitivo: 'Interpretar proxies climáticos (δ¹⁸O, series EPICA/CENOGRID) relacionando eventos con cambios en la diversidad hominina',
+      objetivoCognitivo: 'Interpretar proxies climáticos (δ¹⁸O, series EPICA y LR04) relacionando eventos con cambios en la diversidad hominina',
       nivelBloom: 4, // Analizar
       prerequisitos: ['timeline', 'africa', 'contexto'],
       productoEsperado: 'Una interpretación de un cambio climático y su posible relación con un taxón o coexistencia, con el nivel de certeza de la inferencia.',
