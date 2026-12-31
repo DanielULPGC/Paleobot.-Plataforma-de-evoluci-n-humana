@@ -5720,6 +5720,19 @@
       "evidence": "docs/validacion/resultados/2026-12-31_florisbad-lugar-y-huesos.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "6d633a4f93c5c739147a7af1bfccf4ac6eaec186767fdd82287a884361c4529b",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "98a2ed00b97528ff8053cd4852a93a24c70b0b820f3a3a4104f2e8770bed2778",
+      "change": "Caso para decidir: debate sobre el cráneo de Petralona",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2026-12-31_debate-petralona.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
