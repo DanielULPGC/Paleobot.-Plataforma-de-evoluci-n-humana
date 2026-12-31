@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Correcciones de artículos citados y mejoras técnicas · 31/12/2026
+
+- Seis correcciones publicadas leídas, sin efecto en el recurso; política de seguridad en el recorrido, botones de opción de 24 px y aviso en las copias antiguas. Detalle en `docs/validacion/resultados/2026-12-31_correcciones-y-tecnica.md`.
+
 ## Comprobación de los pasos y orden de «Siguiente» · 31/12/2026
 
 - «Compruebe su observación» en los 18 pasos del curso, y «Siguiente» recorre todas las vistas y termina en el Repaso. Detalle en `docs/validacion/resultados/2026-12-31_pasos-y-siguiente.md`.

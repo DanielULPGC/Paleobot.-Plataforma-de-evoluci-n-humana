@@ -439,3 +439,6 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-curso-enlace:hover { border-color: var(--acento); color: var(--acento); }
 .pb-curso-enlace:focus-visible { outline: var(--foco-ancho, 3px) solid var(--foco, #f2b04a); outline-offset: 2px; }
 @media print { .pb-curso { display: none !important; } }
+
+/* 31-12-2026 (T-3) · Botones de opción y casillas de 24 px, como en el curso: antes medían 13 px. La etiqueta entera ya era pulsable. */
+html.pb-recorrido :is(input[type="radio"], input[type="checkbox"]) { width: 1.5rem; height: 1.5rem; margin: 0; flex: 0 0 auto; accent-color: var(--acento); }
