@@ -10,7 +10,7 @@
 
 ## Hasta dónde se ha leído
 - **Hublin et al. (2026):** artículo abierto, mediante herramienta que resume (dos tercios).
-- **Ecker et al. (2026):** resumen oficial y fragmentos del artículo mostrados por el buscador; la página no se abrió.
+- **Ecker et al. (2026):** artículo completo, facilitado por la titular. El cráneo apareció en un conducto de manantial que corta la turba I (unidades N y O; N: 198 ± 14 ka) y que sella la arena verde (unidad M: 168 ± 14 ka). El intervalo, 212-154 ka, es a 1 σ y depende de la descripción del excavador original. Cuestionan los 259 ± 35 ka del diente por la dosis de radiación supuesta.
 - **Jakobsson et al. (2026):** resumen oficial y fragmentos.
 
 ## Encontrado y no incluido
