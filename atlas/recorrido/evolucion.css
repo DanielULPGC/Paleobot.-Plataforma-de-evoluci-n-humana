@@ -36,4 +36,4 @@
 .ev-frases dt{font-weight:600}
 .ev-frases dd{margin:var(--e-1) 0 0;max-width:68ch}
 .ev-seguir{display:flex;flex-wrap:wrap;gap:var(--e-3)}
-@media print{.ev-lab{display:none}#ev-sin-js[hidden]{display:block!important}}
+@media print{.ev-fb[hidden]{display:block!important}.ev-fb::before{content:'Opción ' attr(data-n) ': ';font-weight:600}.ev-lab{display:none}#ev-sin-js[hidden]{display:block!important}}

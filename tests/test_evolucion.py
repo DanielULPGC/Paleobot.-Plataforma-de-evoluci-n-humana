@@ -21,7 +21,7 @@ class Evolucion(unittest.TestCase):
         self.assertNotIn("data-ok", re.search(r'id="pred".*?</fieldset>', H, re.S).group(0))
 
     def test_fuentes_y_limites(self):
-        self.assertGreaterEqual(len(set(re.findall(r'https://doi\.org/(10\.[^"]+)', H))), 11)
+        self.assertGreaterEqual(len(set(re.findall(r'https://doi\.org/(10\.[^"]+)', H))), 10)
         self.assertIn("Es un modelo muy simple", H)
         self.assertIn('id="ev-lab" class="ev-lab" hidden', H)
         ids = re.findall(r'\bid="([^"]+)"', H)

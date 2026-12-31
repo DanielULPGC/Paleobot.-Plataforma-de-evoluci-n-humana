@@ -5,13 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cómo funciona la evolución · Atlas de paleoantropología</title>
-<meta name="description" content="Variación, herencia, selección y azar en veinte minutos, con dos ejemplos africanos y una población para experimentar.">
+<meta name="description" content="Variación, herencia, selección y azar en veinte minutos, con tres ejemplos y una población para experimentar.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%233d4d3c'/%3E%3Cpath d='M6 19V9M10 19V5M14 19V12M18 19V7' stroke='%23f2f3ef' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="PaleoBot · Atlas de paleoantropología (FCEDU-ULPGC)">
 <meta property="og:title" content="Cómo funciona la evolución · Atlas de paleoantropología">
-<meta property="og:description" content="Variación, herencia, selección y azar en veinte minutos, con dos ejemplos africanos y una población para experimentar.">
+<meta property="og:description" content="Variación, herencia, selección y azar en veinte minutos, con tres ejemplos y una población para experimentar.">
 <meta property="og:url" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/recorrido/evolucion.html">
 <meta property="og:image" content="https://danielulpgc.github.io/Paleobot.-Plataforma-de-evoluci-n-humana/atlas/assets/media/landing/hero-800.jpg">
 <meta property="og:image:width" content="800">
@@ -59,9 +59,9 @@
     <h2 id="t-ideas">Cuatro ideas</h2>
     <p>Evolucionar es que cambie, de una generación a otra, la proporción de rasgos heredados de una población. Cambian las poblaciones, no cada individuo.</p>
     <ol class="ev-ideas">
-      <li><h3>Variación</h3><p>No hay dos individuos iguales. Una parte de las diferencias está en el ADN y surge por mutaciones, que son cambios al copiarlo. Cada persona nace con unas 70 mutaciones nuevas. No aparecen porque hagan falta, y la mayoría no se nota.</p></li>
+      <li><h3>Variación</h3><p>No hay dos individuos iguales. Una parte de las diferencias está en el ADN y surge por mutaciones: cambios en el ADN, muchos de ellos al copiarlo. Cada persona nace con unas 70 mutaciones nuevas. No aparecen porque hagan falta, y la mayoría no se nota.</p></li>
       <li><h3>Herencia</h3><p>Lo que está en el ADN puede pasar a los hijos. Lo que se gana en vida, como un músculo entrenado o una lengua aprendida, no se transmite por el ADN. La cultura también se transmite, pero por otro camino: el aprendizaje.</p></li>
-      <li><h3>Selección natural</h3><p>Si un rasgo heredado ayuda a dejar más descendencia en un ambiente concreto, será más frecuente en la generación siguiente. «Ventaja» depende del lugar y del momento: lo útil en un sitio puede ser perjudicial en otro.</p></li>
+      <li><h3>Selección natural</h3><p>Si un rasgo heredado ayuda a dejar más descendencia en un ambiente concreto, tenderá a hacerse más frecuente con las generaciones. «Ventaja» depende del lugar y del momento: lo útil en un sitio puede ser perjudicial en otro.</p></li>
       <li><h3>Azar</h3><p>No todo cambio es una mejora. Quién deja descendencia depende también de la suerte. Este efecto, llamado <strong>deriva genética</strong>, pesa más en los grupos pequeños, como debieron de ser muchos de los que estudia este atlas.</p></li>
     </ol>
     <p>Hay una quinta pieza: la <strong>mezcla</strong>. Cuando dos poblaciones se encuentran y tienen descendencia, los rasgos pasan de una a otra. Así llegó ADN neandertal a nuestra especie.</p>
@@ -75,9 +75,9 @@
     <div id="ev-lab" class="ev-lab" hidden>
       <div class="ev-mandos">
         <fieldset class="hu-filtro"><legend>Tamaño de la población</legend><button type="button" data-n="10" aria-pressed="true">10</button><button type="button" data-n="40" aria-pressed="false">40</button><button type="button" data-n="200" aria-pressed="false">200</button></fieldset>
-        <fieldset class="hu-filtro"><legend>Ventaja de los rombos</legend><button type="button" data-s="0" aria-pressed="true">Ninguna</button><button type="button" data-s="0.1" aria-pressed="false">Pequeña</button></fieldset>
+        <fieldset class="hu-filtro"><legend>Ventaja de los rombos</legend><button type="button" data-s="0" aria-pressed="true">Ninguna</button><button type="button" data-s="0.1" aria-pressed="false">Sí</button></fieldset>
       </div>
-      <p class="hu-nota">«Pequeña» significa que, por cada 100 descendientes de un círculo, un rombo deja de media 110.</p>
+      <p class="hu-nota">Con ventaja, cada rombo entra en el sorteo con 110 papeletas por cada 100 de un círculo. En la naturaleza, las ventajas suelen ser menores.</p>
       <div class="ev-campo">
         <div><h3>La población</h3><svg id="ev-pob" viewBox="0 0 200 100" role="img" aria-label="Población"></svg></div>
         <div><h3>Proporción de rombos</h3><svg id="ev-graf" viewBox="0 0 320 170" role="img" aria-label="Gráfica"></svg></div>
@@ -90,11 +90,11 @@
       <h3>Qué probar</h3>
       <ol>
         <li>Con 10 individuos y sin ventaja, haga cinco ensayos. ¿Termina siempre igual?</li>
-        <li>Repita con 200 individuos. ¿Qué cambia?</li>
-        <li>Dé una pequeña ventaja a los rombos y compare 10 individuos con 200.</li>
+        <li>Repita con 200 individuos (solo en pantalla). ¿Qué cambia?</li>
+        <li>Dé ventaja a los rombos y compare 10 individuos con 200 (solo en pantalla).</li>
       </ol>
       <details class="hu-docente"><summary>Qué suele verse</summary>
-        <p>En grupos de 10, una variante suele desaparecer pronto, aunque ninguna sea mejor: es el azar. En grupos de 200, las proporciones oscilan mucho menos. Con ventaja, en el grupo grande los rombos avanzan casi siempre. En el pequeño se pierden por mala suerte alrededor de una de cada cuatro veces.</p>
+        <p>En grupos de 10, una variante suele desaparecer pronto, aunque ninguna sea mejor: es el azar. En grupos de 200, el cambio es más lento: tras 60 generaciones casi siempre siguen las dos, aunque una puede haber avanzado bastante. Con ventaja, en el grupo grande los rombos avanzan casi siempre. En el pequeño se pierden por mala suerte alrededor de una de cada cuatro veces.</p>
         <p>Por eso, cuando dos fósiles son distintos, no se puede suponer que cada diferencia sirviera para algo.</p>
       </details>
       <p class="hu-nota">Es un modelo muy simple: el tamaño no cambia, no hay mutaciones ni mezcla, y cada individuo hereda de un solo progenitor. Sirve para entender la idea, no para calcular un caso real.</p>
@@ -104,13 +104,13 @@
   <section class="hu-seccion" aria-labelledby="t-ej">
     <h2 id="t-ej">Tres ejemplos</h2>
     <article class="ca-prueba"><h3>La leche y los pueblos ganaderos</h3>
-      <p>En Tanzania, Kenia y Sudán se hallaron tres variantes genéticas asociadas a digerir la leche en la edad adulta. Son distintas de la europea. La más común en Kenia y Tanzania se extendió con rapidez en los últimos 7000 años, aproximadamente, cuando ya había ganado. La costumbre de criar animales y beber leche cambió qué rasgo resultaba ventajoso: cultura y biología se influyen.</p>
+      <p>En Tanzania, Kenia y Sudán se hallaron tres variantes genéticas asociadas a digerir la leche en la edad adulta. Son distintas de la europea. La más común en Kenia y Tanzania empezó a extenderse hace unos 3000-7000 años, con mucho margen de error. Esas fechas son compatibles con la llegada del ganado. La costumbre de criar animales y beber leche cambió qué rasgo resultaba ventajoso: cultura y biología se influyen.</p>
       <p class="pr-fuentes">Fuente: <a href="https://doi.org/10.1038/ng1946">Tishkoff et al. (2007)</a>.</p></article>
     <article class="ca-prueba"><h3>La malaria y una ventaja con coste</h3>
-      <p>Una variante de la hemoglobina, la proteína que transporta el oxígeno en la sangre, protege mucho frente a la malaria grave a quien la hereda de uno solo de sus progenitores. Quien la hereda de los dos suele padecer anemia falciforme, una enfermedad seria. En las zonas con mucha malaria, la variante se mantuvo. No es «buena» ni «mala»: depende del ambiente. Tampoco define a ningún grupo humano: aparece también en Arabia, la India y el Mediterráneo.</p>
+      <p>Una variante de la hemoglobina, la proteína que transporta el oxígeno en la sangre, protege mucho frente a la malaria grave a quien la hereda de uno solo de sus progenitores. Quien la hereda de los dos padece anemia falciforme, una enfermedad seria, de gravedad variable. En muchas zonas de África con malaria, la variante se mantuvo. No es «buena» ni «mala»: depende del ambiente. Tampoco define a ningún grupo humano: aparece también en Arabia, la India y el Mediterráneo.</p>
       <p class="pr-fuentes">Fuentes: <a href="https://doi.org/10.1136/bmj.1.4857.290">Allison (1954)</a>; <a href="https://doi.org/10.1038/ncomms1104">Piel et al. (2010)</a>; <a href="https://doi.org/10.1016/S1473-3099(12)70055-5">Taylor et al. (2012)</a>.</p></article>
     <article class="ca-prueba"><h3>Los cráneos de los primeros <i>Homo</i></h3>
-      <p>Un estudio comparó cráneos de australopitecos y de los primeros <i>Homo</i>. Concluyó que buena parte de las diferencias en la cara de los primeros <i>Homo</i> puede explicarse por azar, sin que cada rasgo fuera una adaptación. Otro llegó a algo parecido con las diferencias entre los cráneos de neandertales y los nuestros. Con pocos fósiles, separar selección y azar es difícil.</p>
+      <p>Un estudio comparó cráneos de australopitecos y de los primeros <i>Homo</i>. Concluyó que buena parte de las diferencias en la cara de los primeros <i>Homo</i> puede explicarse por azar, sin que cada rasgo fuera una adaptación. Solo pudo usar tres cráneos de <i>Homo</i>. Otro llegó a algo parecido con las diferencias entre los cráneos de neandertales y los nuestros. Con pocos fósiles, separar selección y azar es difícil.</p>
       <p class="pr-fuentes">Fuentes: <a href="https://doi.org/10.1073/pnas.0405919102">Ackermann y Cheverud (2004)</a>; <a href="https://doi.org/10.1016/j.jhevol.2007.03.001">Weaver et al. (2007)</a>.</p></article>
   </section>
 
@@ -135,8 +135,9 @@
     <h2 id="t-vuelta">Vuelva a su respuesta</h2>
     <p>¿Por qué tantos adultos digieren la leche en esos pueblos ganaderos?</p>
     <p id="ev-antes" class="ca-aviso"></p>
-    <fieldset class="ca-voto ev-op" id="post" data-ok="1"><legend>¿Qué responde ahora?</legend><label><input type="radio" name="post" value="0"><span>Beberla fue acostumbrando el cuerpo, y cada generación heredó ese cambio.</span></label><label><input type="radio" name="post" value="1"><span>Algunas personas ya podían digerirla, por azar, y dejaron más descendencia.</span></label><label><input type="radio" name="post" value="2"><span>Necesitaban ese alimento, y la especie cambió para poder aprovecharlo.</span></label></fieldset><div class="ev-res" role="status"><p class="ev-fb" data-v="0" hidden>El uso no cambia el ADN que se hereda. Beber leche no crea la variante: solo la favorece si ya existe.</p><p class="ev-fb" data-v="1" hidden>Sí. La variante surgió sin buscar nada. Donde había ganado, quienes la tenían dejaron más descendencia y se extendió.</p><p class="ev-fb" data-v="2" hidden>Una necesidad no produce mutaciones. Si nadie hubiera tenido la variante, no se habría extendido.</p></div>
-    <fieldset class="ca-voto ev-op" id="p2" data-ok="0"><legend>En una isla pequeña, casi todos los animales tienen una mancha blanca que no parece servir para nada. ¿Qué explicación es posible?</legend><label><input type="radio" name="p2" value="0"><span>El azar, sobre todo si llegaron pocos animales.</span></label><label><input type="radio" name="p2" value="1"><span>Ninguna: todo rasgo frecuente tiene que ser útil.</span></label><label><input type="radio" name="p2" value="2"><span>Que la mancha está a medio evolucionar.</span></label></fieldset><div class="ev-res" role="status"><p class="ev-fb" data-v="0" hidden>Sí. En grupos pequeños, un rasgo sin ventaja puede extenderse por suerte.</p><p class="ev-fb" data-v="1" hidden>No. Un rasgo puede ser frecuente por azar, o por ir unido a otro que sí es útil.</p><p class="ev-fb" data-v="2" hidden>No. La evolución no tiene una meta que quede a medias.</p></div>
+    <fieldset class="ca-voto ev-op" id="post" data-ok="1"><legend>¿Qué responde ahora?</legend><label><input type="radio" name="post" value="0"><span>Beberla fue acostumbrando el cuerpo, y cada generación heredó ese cambio.</span></label><label><input type="radio" name="post" value="1"><span>Algunas personas ya podían digerirla, por azar, y dejaron más descendencia.</span></label><label><input type="radio" name="post" value="2"><span>Necesitaban ese alimento, y la especie cambió para poder aprovecharlo.</span></label></fieldset><div class="ev-res" role="status"><p class="ev-fb" data-n="1" data-v="0" hidden>El uso no cambia el ADN que se hereda. Beber leche no crea la variante: solo la favorece si ya existe.</p><p class="ev-fb" data-n="2" data-v="1" hidden>Sí. La variante surgió sin buscar nada. Donde había ganado, quienes la tenían dejaron más descendencia y se extendió.</p><p class="ev-fb" data-n="3" data-v="2" hidden>Una necesidad no produce mutaciones. Si nadie hubiera tenido la variante, no se habría extendido.</p></div>
+    <fieldset class="ca-voto ev-op" id="p2" data-ok="0"><legend>En una isla pequeña, casi todos los animales tienen una mancha blanca que no parece servir para nada. ¿Qué explicación es posible?</legend><label><input type="radio" name="p2" value="0"><span>El azar, sobre todo si llegaron pocos animales.</span></label><label><input type="radio" name="p2" value="1"><span>Que es útil, aunque no se sepa cómo: si no, no sería frecuente.</span></label><label><input type="radio" name="p2" value="2"><span>Que apareció porque la vida en la isla la hacía necesaria.</span></label></fieldset><div class="ev-res" role="status"><p class="ev-fb" data-n="1" data-v="0" hidden>Sí. En grupos pequeños, un rasgo sin ventaja puede extenderse por suerte.</p><p class="ev-fb" data-n="2" data-v="1" hidden>Podría ser útil, pero la frecuencia no lo demuestra: también puede deberse al azar o ir unida a otro rasgo que sí lo sea.</p><p class="ev-fb" data-n="3" data-v="2" hidden>No. Una necesidad no hace aparecer un rasgo; solo puede extenderse lo que ya existe.</p></div>
+    <noscript><details class="hu-docente"><summary>Ver las explicaciones</summary><p><strong>Pregunta 1</strong></p><ul><li>«Beberla fue acostumbrando el cuerpo, y cada generación heredó ese cambio.» El uso no cambia el ADN que se hereda. Beber leche no crea la variante: solo la favorece si ya existe.</li><li>«Algunas personas ya podían digerirla, por azar, y dejaron más descendencia.» Sí. La variante surgió sin buscar nada. Donde había ganado, quienes la tenían dejaron más descendencia y se extendió.</li><li>«Necesitaban ese alimento, y la especie cambió para poder aprovecharlo.» Una necesidad no produce mutaciones. Si nadie hubiera tenido la variante, no se habría extendido.</li></ul><p><strong>Pregunta 2</strong></p><ul><li>«El azar, sobre todo si llegaron pocos animales.» Sí. En grupos pequeños, un rasgo sin ventaja puede extenderse por suerte.</li><li>«Que es útil, aunque no se sepa cómo: si no, no sería frecuente.» Podría ser útil, pero la frecuencia no lo demuestra: también puede deberse al azar o ir unida a otro rasgo que sí lo sea.</li><li>«Que apareció porque la vida en la isla la hacía necesaria.» No. Una necesidad no hace aparecer un rasgo; solo puede extenderse lo que ya existe.</li></ul></details></noscript>
   </section>
 
   <section class="hu-seccion" aria-labelledby="t-seguir">

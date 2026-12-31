@@ -29,7 +29,7 @@
     pob = pob.map(() => (Math.random() < p ? 1 : 0));
     serie.push(rombos() / N);
     if (acabado()) {
-      hechos.push(N + ' individuos, ' + (s ? 'con pequeña ventaja' : 'sin ventaja') + ': ' + desenlace() + '.');
+      hechos.push(N + ' individuos, ' + (s ? 'con ventaja' : 'sin ventaja') + ': ' + desenlace() + '.');
       const ol = $('#ev-ensayos ol'); ol.textContent = '';
       hechos.slice(-10).forEach(t => { const li = document.createElement('li'); li.textContent = t; ol.appendChild(li); });
       ol.start = Math.max(1, hechos.length - 9);
@@ -61,7 +61,7 @@
     g.appendChild(svg('path', { class: 'ev-l actual', d: linea(serie) }));
     const u = serie[serie.length - 1];
     g.appendChild(svg('circle', { class: 'ev-r', cx: 40 + (serie.length - 1) * 270 / FIN, cy: 140 - u * 125, r: 4.5 }));
-    g.setAttribute('aria-label', 'Gráfica del ensayo: en la generación ' + (serie.length - 1) + ' hay un ' + pct(u) + ' de rombos' + (previas.length ? '. En gris, ' + previas.length + ' ensayos anteriores' : ''));
+    g.setAttribute('aria-label', 'Gráfica del ensayo: en la generación ' + (serie.length - 1) + ' hay un ' + pct(u) + ' de rombos' + (previas.length ? '. En gris, ' + previas.length + (previas.length === 1 ? ' ensayo anterior' : ' ensayos anteriores') : ''));
     const fin = acabado(), d = desenlace();
     $('#ev-estado').textContent = fin ? 'Fin del ensayo: ' + d + '. Pulse «Nuevo ensayo» para repetir.' : 'Generación ' + (serie.length - 1) + ': ' + k + ' rombos y ' + (N - k) + ' círculos.';
     ['#ev-una', '#ev-todo'].forEach(x => $(x).setAttribute('aria-disabled', String(fin)));

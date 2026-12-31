@@ -706,9 +706,10 @@
       "fuentes": [
         "woodBoyle2016",
         "phillips2023",
-        "kimbelVillmoare2016"
+        "kimbelVillmoare2016",
+        "woodCollard1999"
       ],
-      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023). El límite de 2,4 Ma es dudoso: depende de una mandíbula de Malaui (UR 501) que podría tener solo 1,9 Ma (Kimbel y Villmoare, 2016).",
+      "notasIncertidumbre": "Homo temprano de rostro ancho (KNM-ER 1470); su distinción respecto de H. habilis es objeto de debate. Wood y Collard (1999) propusieron incluir ambas en Australopithecus. Fósiles atribuidos a ambas especies coinciden en la cuenca del lago Turkana hacia 1,9 Ma (Phillips et al., 2023). El límite de 2,4 Ma es dudoso: depende de una mandíbula de Malaui (UR 501) que podría tener solo 1,9 Ma (Kimbel y Villmoare, 2016).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {
@@ -1081,9 +1082,10 @@
       "fechaActualizacion": "2026-12-31",
       "fuentePrincipal": "white2003idaltu",
       "fuentes": [
-        "white2003idaltu"
+        "white2003idaltu",
+        "stringer2016"
       ],
-      "notasIncertidumbre": "Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka. Sus descriptores la propusieron como probable antecesora inmediata de los humanos anatómicamente modernos; otros autores incluyen estos fósiles en Homo sapiens sin distinguir una subespecie.",
+      "notasIncertidumbre": "Subespecie descrita en 2003 sobre cráneos de Herto (Afar, Etiopía), datados en 160-154 ka. Sus descriptores la propusieron como probable antecesora inmediata de los humanos anatómicamente modernos; otros autores los incluyen en Homo sapiens sin distinguir una subespecie (Stringer, 2016).",
       "estadoMigracion": "piloto_compatible_no_runtime"
     },
     {

@@ -22,3 +22,8 @@ Es el modelo de Wright y Fisher con herencia de un solo progenitor: tamaño cons
 ## Límites
 - La mayoría de los artículos se leyó en resumen.
 - La actividad y el tiempo no se han probado con estudiantes.
+
+## Verificación independiente
+Un verificador ajeno a la edición no halló errores graves de ciencia; repitió el modelo 40 000 veces y probó la página en el navegador. Se aplicaron sus observaciones: la selección se formula como tendencia, fechas de la lactasa con su margen, alcance geográfico de la relación entre hemoglobina S y malaria, tamaño real de la ventaja, explicaciones disponibles sin JavaScript y al imprimir, y mejores distractores.
+
+También revisó las cinco etiquetas «Debatida»: Parentesco dejaba de explicar bien el signo, y las notas de *H. rudolfensis* (Wood y Collard, 1999) y *H. s. idaltu* (Stringer, 2016, 10.1098/rstb.2015.0237, cuyo resumen cuenta los fósiles de Herto entre los de *H. sapiens*) citan ahora su fuente.
