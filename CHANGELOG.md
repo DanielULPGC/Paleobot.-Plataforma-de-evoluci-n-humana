@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Cráneo de *Australopithecus afarensis* · 31/12/2026
+
+- «Los huesos, de cerca» compara ahora tres cráneos: chimpancé, *Australopithecus afarensis* (A.L. 444-2, reconstrucción digital, CC0) y persona. Detalle en `docs/validacion/resultados/2026-12-31_craneo-afarensis.md`.
+
 ## Caso para decidir: *Homo naledi* · 31/12/2026
 
 - «Preguntas y dudas abiertas» estrena un caso en cinco pruebas sobre si *Homo naledi* enterraba a sus muertos: el alumnado opina, ve cada prueba con su objeción y comprueba si cambia de idea. La ficha añade el estudio de proteínas de 2026. Detalle en `docs/validacion/resultados/2026-12-31_caso-naledi.md`.
