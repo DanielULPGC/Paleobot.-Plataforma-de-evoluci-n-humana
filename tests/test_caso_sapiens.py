@@ -9,9 +9,9 @@ H = leer("atlas/recorrido/caso-sapiens.html")
 
 
 class CasoSapiens(unittest.TestCase):
-    def test_cinco_pruebas_con_objecion_y_fuente(self):
+    def test_seis_pruebas_con_objecion_y_fuente(self):
         pruebas = re.findall(r'<article class="ca-prueba".*?</article>', H, re.S)
-        self.assertEqual(len(pruebas), 5)
+        self.assertEqual(len(pruebas), 6)
         for p in pruebas:
             self.assertIn("Qué se encontró", p)
             self.assertIn("Qué se objeta", p)
@@ -32,6 +32,10 @@ class CasoSapiens(unittest.TestCase):
 
     def test_guion_lee_los_rotulos_de_la_pagina(self):
         self.assertNotIn("entierro", leer("atlas/recorrido/caso.js"))
+
+    def test_recoge_lo_publicado_en_2026(self):
+        for doi in ("10.1038/s41586-025-09914-y", "10.1038/s43247-026-04116-4", "10.1038/s41586-025-09811-4"):
+            self.assertIn(doi, H)
 
     def test_mapa_y_fotos_con_procedencia(self):
         self.assertIn("Natural Earth", H)

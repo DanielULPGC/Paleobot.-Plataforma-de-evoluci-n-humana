@@ -3,8 +3,9 @@
 (function(){
   'use strict';
   const $=s=>document.querySelector(s);
-  const pruebas=[...document.querySelectorAll('.ca-prueba')]; // cinco pruebas y la pregunta final
+  const pruebas=[...document.querySelectorAll('.ca-prueba')]; // las pruebas y la pregunta final
   const total=pruebas.length-1, balance=$('#balance'), paso=$('#ca-paso'), res=$('#ca-res'), todo=$('#ca-todo');
+  const NUM=['','una','dos','tres','cuatro','cinco','seis','siete','ocho'][total]||total;
   const voto=n=>{const e=$('input[name="'+n+'"]:checked');return e?e.value:'';};
   const texto=n=>{const e=$('input[name="'+n+'"]:checked');return e?e.parentElement.textContent.trim():'';};
   const mostrar=e=>e.classList.remove('ca-espera');
@@ -34,14 +35,14 @@
     const m=/^v(\d)$/.exec(n);
     if(m){
       const i=+m[1], sig=pruebas[i];
-      if(sig.classList.contains('ca-espera')){mostrar(sig);avisar(i<total?'Ya puede ver la prueba '+(i+1)+' de '+total+', más abajo.':'Ya ha visto las cinco pruebas. Queda la última pregunta, más abajo.');}
+      if(sig.classList.contains('ca-espera')){mostrar(sig);avisar(i<total?'Ya puede ver la prueba '+(i+1)+' de '+total+', más abajo.':'Ya ha visto las '+NUM+' pruebas. Queda la última pregunta, más abajo.');}
     }
     if(n==='despues'){mostrar(balance);todo.hidden=true;}
     resumen();
   });
   todo.addEventListener('click',()=>{
     pruebas.forEach(mostrar);mostrar(balance);
-    avisar('Se muestran las cinco pruebas y el estado de la discusión.');
+    avisar('Se muestran las '+NUM+' pruebas y el estado de la discusión.');
     todo.hidden=true;paso.tabIndex=-1;paso.focus();
   });
 })();

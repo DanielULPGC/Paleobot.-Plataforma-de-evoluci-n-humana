@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Caso de *Homo sapiens*, al día con 2026 · 31/12/2026
+
+- Nueva edad de Florisbad (Ecker et al., 2026), fósiles de Casablanca como prueba nueva (Hublin et al., 2026) y ADN antiguo del sur con los datos del artículo. Detalle en `docs/validacion/resultados/2026-12-31_caso-sapiens-actualizacion-2026.md`.
+
 ## Caso para decidir: origen de *Homo sapiens* · 31/12/2026
 
 - Segundo caso en cinco pruebas: ¿surgió nuestra especie en un solo lugar de África? Con mapa y tres esquemas propios. Detalle en `docs/validacion/resultados/2026-12-31_caso-sapiens.md`.
