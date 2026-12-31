@@ -366,7 +366,7 @@
       ],
       trabajo: 'Elija uno de los cinco sitios y elabore una ficha: país, año de inscripción, qué se encontró allí y por qué es patrimonio de toda la humanidad. Consulte su página oficial en la web de la UNESCO.',
       fuentes: [['Lista del Patrimonio Mundial de la UNESCO', 'https://whc.unesco.org/es/list/'], ['Lower Valley of the Awash (worldheritagesite.org)', 'https://www.worldheritagesite.org/list/id/10'], ['Lower Valley of the Omo (worldheritagesite.org)', 'https://www.worldheritagesite.org/list/id/17'], ['Lake Turkana National Parks (worldheritagesite.org)', 'https://www.worldheritagesite.org/list/id/801'], ['Ngorongoro Conservation Area (worldheritagesite.org)', 'https://www.worldheritagesite.org/list/id/39'], ['Fossil Hominid Sites of South Africa (worldheritagesite.org)', 'https://www.worldheritagesite.org/list/id/915']],
-      mas: [['../atlas/recorrido/territorio.html', 'Territorio del recorrido']] },
+      mas: [['../atlas/recorrido/territorio.html', 'Territorio del recorrido'], ['../atlas/recorrido/preguntas.html#de-quien-son-los-huesos-que-estudiamos', '¿De quién son los huesos que estudiamos?']] },
     { n: 6, titulo: 'Imágenes de nuestros orígenes', pregunta: '¿Cómo se ha representado el origen humano y qué imagen de África ha transmitido?',
       contenido: '<p><strong>Tres casos para pensar</strong></p><ul>' +
         '<li><strong>Piltdown (Inglaterra).</strong> Presentado en 1912 como el «eslabón perdido», en 1953 se demostró que era una falsificación: un cráneo humano combinado con la mandíbula de un simio moderno, probablemente un orangután.</li>' +
@@ -393,7 +393,7 @@
     2: ['explicar cómo se fecha un fósil y separar un dato de una interpretación.', 'saber'],
     3: ['argumentar por qué la evolución humana se parece a un árbol y no a una escalera.', 'interpretar'],
     4: ['explicar cómo influye el ambiente en la evolución y en lo que se conserva, sin confundir coincidencia y causa.', 'interpretar'],
-    5: ['relacionar los hallazgos con sus sitios y opinar con argumentos sobre quién los conserva y estudia.', 'situar'],
+    5: ['relacionar los hallazgos con sus sitios y opinar con argumentos sobre quién los conserva y estudia.', 'situar', 'interpretar'],
     6: ['reconocer ideas equivocadas en las imágenes del origen humano y de África.', 'interpretar']
   };
   // Los enlaces al recorrido llevan el número de sesión: allí se muestra «Volver a la sesión» (integracion.js).
@@ -545,7 +545,7 @@
       antes.appendChild(el('p', { texto: '¿Qué respondería ahora a la pregunta de la sesión? No hace falta acertar: al final podrá comparar esta respuesta con lo que haya aprendido.' }));
       antes.appendChild(campoNota(s.n + '-antes', 'Mi respuesta inicial', 'Mi respuesta inicial a la pregunta de la sesión ' + s.n, 2));
       art.appendChild(antes);
-      art.insertBefore(el('p', { clase: 'al-terminar' }, [el('strong', { texto: 'Al terminar podrá ' }), AL_TERMINAR[s.n][0], ' ', el('span', { clase: 'resumen', texto: OBJETIVOS[AL_TERMINAR[s.n][1]] + '.' })]), antes);
+      art.insertBefore(el('p', { clase: 'al-terminar' }, [el('strong', { texto: 'Al terminar podrá ' }), AL_TERMINAR[s.n][0], ' ', el('span', { clase: 'resumen', texto: AL_TERMINAR[s.n].slice(1).map(function (o) { return OBJETIVOS[o]; }).join('; ') + '.' })]), antes);
       if (s.contenido) { var bloque = el('div', { clase: 'contenido' }); bloque.innerHTML = s.contenido; art.appendChild(bloque); }
       var ol = el('ol');
       s.pasos.forEach(function (p, i) {
@@ -1205,7 +1205,7 @@
       if (v5 === 1) return terna({ objetivo: 'interpretar', texto: dato5.concat(['¿Qué hallazgo permitiría afirmar que se encontraron?']), explica: ['Hace falta una prueba del mismo lugar y del mismo momento.'], ficha: par[0].id, breve: true },
         'Huellas de ambas en un mismo suelo', [['Fechas más precisas de las dos especies', 'Unas fechas mejores confirmarían la coincidencia en el tiempo, no el encuentro.'], ['Más fósiles de cada una en lugares alejados', 'Los hallazgos alejados entre sí no acercan a las dos especies.']]);
       if (v5 === 2) return terna({ objetivo: 'interpretar', texto: dato5.concat(['¿Qué conclusión sería precipitada?']), explica: ['Competir exige compartir lugar y recursos, y las fechas no informan de ninguna de las dos cosas.'], ficha: par[0].id, breve: true },
-        'Que compitieron por los mismos recursos', [['Que sus intervalos se solapan', 'Esta sí se sostiene: es justo lo que muestran las fechas.'], ['Que pudieron cruzarse si vivían cerca', 'Es prudente: habla de una posibilidad y pone una condición.']]);
+        'Que compitieron por los mismos recursos', [['Que sus intervalos se solapan', 'Esta sí se sostiene: es justo lo que muestran las fechas.'], ['Que pudieron encontrarse si vivían cerca', 'Es prudente: habla de una posibilidad y pone una condición.']]);
       return { objetivo: 'interpretar', texto: ['Interpretación. Según este recurso, ', cursiva(par[0].n), ' y ', cursiva(par[1].n), ' coincidieron en el tiempo. ¿Qué afirmación se sostiene con esa evidencia?'],
         opciones: barajar([{ nodo: 'Que sus intervalos se solapan', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
         explica: [cursiva(par[0].n), ': ' + intervalo(par[0]).toLowerCase() + '. ', cursiva(par[1].n), ': ' + intervalo(par[1]).toLowerCase() + '. Un solapamiento de intervalos no prueba convivencia, encuentro ni parentesco: para afirmarlo harían falta fósiles del mismo lugar y momento, o evidencia genética.'], ficha: par[0].id };
@@ -1223,7 +1223,7 @@
       if (v6 === 1) return terna({ objetivo: 'interpretar', texto: dato6.concat(['¿Qué ayudaría más a saber si la segunda desciende de la primera?']), explica: ['El parentesco se propone comparando rasgos heredados, ADN o proteínas de muchas especies.'], ficha: vieja.id, breve: true },
         'Comparar rasgos heredados de varias especies', [['Hallar la primera en capas más profundas', 'Eso haría a la primera más antigua, no más pariente.'], ['Medir cuál de las dos tenía más cerebro', 'Un solo rasgo no basta, y tener más cerebro no indica descendencia.']]);
       if (v6 === 2) return terna({ objetivo: 'interpretar', texto: dato6.concat(['¿Qué hallazgo cambiaría ese orden?']), explica: ['El orden depende de los fósiles conocidos: un solo hallazgo puede cambiarlo.'], ficha: vieja.id, breve: true },
-        'Un fósil de la segunda, anterior a los de la primera', [['Un fósil de la primera, más completo que los demás', 'Informaría sobre su cuerpo, pero no cambiaría las fechas.'], ['Un fósil de la segunda, de la misma edad que los suyos', 'Confirmaría su intervalo, sin cambiar el orden.']]);
+        'Un fósil de la segunda, anterior a los de la primera', [['Un fósil de la primera, más completo que los demás', 'Informaría sobre su cuerpo, pero no cambiaría las fechas.'], ['Un fósil de la segunda, de la misma edad que los ya conocidos', 'Confirmaría su intervalo, sin cambiar el orden.']]);
       return { objetivo: 'interpretar', texto: ['Interpretación. ', cursiva(vieja.n), ' aparece antes que ', cursiva(otra.n), ' en el registro fósil. ¿Qué afirmación se sostiene con esa evidencia?'],
         opciones: barajar([{ nodo: 'Que sus fósiles conocidos son más antiguos', bien: true }].concat(malas.map(function (m) { return { nodo: m[0], bien: false, por: m[1] }; }))),
         explica: ['El orden de aparición en el registro no establece ascendencia: dos especies pueden ser ramas contemporáneas o parientes lejanas. Y ser más reciente no equivale a ser más «avanzada»: la evolución no tiene dirección ni meta.'], ficha: vieja.id, breve: true };
@@ -1239,7 +1239,7 @@
       ]).slice(0, 2);
       var v7 = azar(3), dato7 = ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. '];
       if (v7 === 1) return terna({ objetivo: 'interpretar', texto: dato7.concat(['Si se hallara un fósil suyo más reciente, ¿qué habría que corregir?']), explica: ['El último registro es el límite de lo que se conoce hoy.'], ficha: t.id, breve: true },
-        'La fecha de su último registro', [['La fecha de su aparición', 'Esa depende de los fósiles más antiguos, no de los más recientes.'], ['El nombre de la especie', 'El nombre no depende de cuánto duró.']]);
+        'Hasta cuándo se sabe que vivió', [['Desde cuándo se sabe que vivió', 'Esa depende de los fósiles más antiguos, no de los más recientes.'], ['Cómo se llama la especie', 'El nombre no depende de cuánto duró.']]);
       if (v7 === 2) return terna({ objetivo: 'interpretar', texto: dato7.concat(['¿Por qué pudo extinguirse después de esa fecha?']), explica: ['Muy pocos individuos llegan a fosilizar, y aún menos se encuentran.'], ficha: t.id, breve: true },
         'Porque los últimos individuos pudieron no dejar fósiles', [['Porque los métodos dan siempre fechas demasiado antiguas', 'Los métodos tienen un margen de error, pero no fallan siempre en el mismo sentido.'], ['Porque todas las especies tardan mucho en desaparecer', 'No hay una duración fija: cada extinción es distinta.']]);
       return { objetivo: 'interpretar', texto: ['Interpretación. El recurso sitúa el último registro de ', cursiva(t.n), ' ' + hace(t.hasta) + '. ¿Qué puede concluirse?'],
@@ -1256,7 +1256,7 @@
         ['Que carece de interés científico', 'Al contrario: los especialistas la estudian y discuten su validez o su lugar en el árbol.']
       ]).slice(0, 2);
       var v8 = azar(3), dato8 = ['Interpretación. ', cursiva(t.n), ' figura en este recurso como especie debatida. '];
-      if (v8 === 1) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Qué ayudaría más a resolver el debate?']), explica: ['Los debates avanzan con pruebas nuevas que otros equipos puedan examinar.'], ficha: t.id, breve: true },
+      if (v8 === 1 && !/^(rhodesiensis|bodoensis)$/.test(t.id)) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Qué ayudaría más a resolver el debate?']), explica: ['Los debates avanzan con pruebas nuevas que otros equipos puedan examinar.'], ficha: t.id, breve: true },
         'Nuevos fósiles o análisis que se puedan comparar', [['Una votación entre los principales especialistas', 'Un acuerdo por votación no aporta pruebas.'], ['Usar el nombre que se haya propuesto primero', 'La prioridad decide cómo se llama una especie, no si es distinta de otra.']]);
       if (v8 === 2) return terna({ objetivo: 'interpretar', texto: dato8.concat(['¿Cómo conviene citarla en un trabajo?']), explica: ['Indicar que se discute informa mejor que callarlo.'], ficha: t.id, breve: true },
         'Con su nombre, indicando que se discute', [['Con su nombre, sin más aclaraciones', 'Quien lea el trabajo creería que hay acuerdo.'], ['Sin nombrarla, hasta que haya acuerdo', 'Ocultar el debate priva al lector de una parte de la información.']]);
@@ -1272,17 +1272,17 @@
       ['saber', 'Un fósil aparece entre dos capas volcánicas: la de abajo tiene 2,1 millones de años y la de arriba, 1,9. ¿Qué edad tiene?', 'Entre 2,1 y 1,9 millones de años', [['Exactamente 2 millones de años', 'La media no es una medida: solo se sabe que está entre las dos capas.'], ['La de la capa de arriba, 1,9 millones', 'Esa capa se formó después: el fósil es más antiguo que ella.']]],
       ['saber', '¿Cuál de estas frases sobre Homo naledi es un dato?', 'Sus restos aparecieron en la cámara de Dinaledi', [['Enterraba a sus muertos de forma deliberada', 'Es una interpretación, y muy discutida.'], ['Vivía en grupos familiares muy unidos', 'Es una suposición: los huesos no lo muestran.']]],
       ['saber', '¿Por qué no se ha recuperado ADN de homininos africanos de hace dos millones de años?', 'Porque se degrada con el tiempo y el calor', [['Porque eran demasiado distintos de nosotros', 'Todos los seres vivos tienen ADN; el problema es que no se conserva.'], ['Porque nadie ha analizado aún sus fósiles', 'Sí se han estudiado: en dientes de Paranthropus robustus se han recuperado proteínas, pero no ADN.']]],
-      ['interpretar', 'Unos huesos de animal tienen marcas de corte, pero no hay fósiles de homininos cerca. ¿Qué puede afirmarse?', 'Que alguien usó allí un filo sobre esos huesos', [['Que quien los cortó había cazado al animal', 'También pudo aprovechar un animal ya muerto.'], ['Que los cortó Homo habilis con sus herramientas', 'Sin fósiles asociados no se sabe qué especie lo hizo.']]]
+      ['interpretar', 'Unos huesos de animal tienen marcas de corte, pero no hay fósiles de homininos cerca. ¿Qué puede afirmarse?', 'Que alguien usó un filo sobre esos huesos', [['Que quien los cortó había cazado al animal', 'También pudo aprovechar un animal ya muerto.'], ['Que los cortó Homo habilis con sus herramientas', 'Sin fósiles asociados no se sabe qué especie lo hizo.']]]
     ],
     4: [
       ['interpretar', 'El clima se vuelve más cambiante y, a la vez, aparecen especies nuevas. ¿Qué apoyaría mejor una relación de causa?', 'Que ocurra igual en otros lugares y épocas', [['Que las dos fechas se conozcan con más detalle', 'Una coincidencia más exacta sigue siendo una coincidencia.'], ['Que se hallen más fósiles de una sola especie', 'Eso informa de esa especie, no de la relación con el clima.']]],
-      ['interpretar', 'En las selvas de África central se conocen muy pocos fósiles de homininos. ¿Cuál es la explicación más prudente?', 'Que allí los huesos se conservan peor', [['Que los homininos nunca vivieron allí', 'La falta de fósiles no prueba que no vivieran.'], ['Que esas selvas son muy recientes', 'El recurso no ofrece ninguna prueba de eso.']]],
-      ['saber', '¿De dónde se obtiene información sobre el clima antiguo de África oriental?', 'De sedimentos de lagos y del fondo del mar', [['De los relatos conservados por sus habitantes', 'Ningún relato abarca millones de años.'], ['De la forma de los cráneos de cada época', 'La forma del cráneo no permite medir el clima.']]]
+      ['interpretar', 'En las selvas de África central se conocen muy pocos fósiles de homininos. ¿Cuál es la explicación más prudente?', 'Que allí se conservan peor y se han buscado menos', [['Que los homininos nunca llegaron a vivir en esas selvas', 'La falta de fósiles no prueba que no vivieran.'], ['Que esas selvas son muy recientes', 'La edad de la selva no explicaría por sí sola la falta de fósiles.']]],
+      ['saber', '¿De dónde se obtiene información sobre el clima antiguo de África oriental?', 'De sedimentos de lagos y del fondo del mar', [['De los registros de temperatura del último siglo', 'Solo abarcan unas décadas, no millones de años.'], ['De la forma de los cráneos de cada época', 'La forma del cráneo no permite medir el clima.']]]
     ],
     5: [
       ['situar', '¿Qué comparten el bajo valle del Awash y el del Omo?', 'Están en Etiopía y se inscribieron en 1980', [['Están en Kenia y se inscribieron en 1997', 'Esos datos son los de los parques del lago Turkana.'], ['Están en Tanzania y se inscribieron en 1979', 'Esos datos son los del Ngorongoro.']]],
       ['situar', '¿En qué sitio del Patrimonio Mundial están las huellas de Laetoli?', 'En el Ngorongoro (Tanzania)', [['En el valle del Awash (Etiopía)', 'Allí apareció «Lucy», en 1974.'], ['En el lago Turkana (Kenia)', 'Allí están los depósitos de Koobi Fora.']]],
-      ['interpretar', 'El cráneo de Kabwe se halló en 1921 en la actual Zambia. ¿Cuál era su situación en 2026?', 'Estaba en Londres y Zambia lo reclamaba', [['Estaba en Zambia y lo prestaba a Londres', 'Salió de allí en la época colonial y no ha vuelto.'], ['Estaba en Londres sin que nadie lo reclamara', 'Zambia lo reclama desde los años setenta.']], '../atlas/recorrido/preguntas.html#de-quien-son-los-huesos-que-estudiamos']
+      ['interpretar', 'El cráneo de Kabwe se halló en 1921 en la actual Zambia. ¿Cuál era su situación en 2026?', 'Estaba en Londres y Zambia lo reclamaba', [['Estaba en Zambia y lo prestaba a Londres', 'Salió de allí en la época colonial y no ha vuelto.'], ['Estaba en Londres sin que nadie lo reclamara', 'Zambia lo reclama desde los años setenta.']], '../atlas/recorrido/preguntas.html#de-quien-son-los-huesos-que-estudiamos', 'Preguntas y dudas']
     ],
     6: [
       ['interpretar', '¿Por qué muchos colegas rechazaron la propuesta de Dart sobre el niño de Taung?', 'Porque buscaban ese origen fuera de África', [['Porque se demostró que el cráneo era falso', 'La falsificación fue la de Piltdown.'], ['Porque tardó décadas en darla a conocer', 'La publicó en 1925, poco después de recibir el fósil.']]],
@@ -1293,7 +1293,7 @@
   };
   function deSesion(n) {
     var x = BANCO[n][azar(BANCO[n].length)];
-    return terna({ objetivo: x[0], texto: [x[1]], explica: ['Lo trata la sesión ' + n + '.'], breve: false, sesion: n, enlace: x[4] || null }, x[2], x[3]);
+    return terna({ objetivo: x[0], texto: [x[1]], explica: [x[4] ? 'Lo trata «' + x[5] + '».' : 'Lo trata la sesión ' + n + '.'], breve: false, sesion: n, enlace: x[4] ? alRecorrido(x[4], n) : null }, x[2], x[3]);
   }
   var repaso = { total: 0, respondidas: 0, aciertos: 0, falladas: [] };
   function marcadorRepaso() {
@@ -1354,7 +1354,7 @@
         if (!elegida.bien) { veredicto.appendChild(document.createTextNode('La respuesta es: ')); veredicto.appendChild(typeof correcta.nodo === 'string' ? document.createTextNode(correcta.nodo) : correcta.nodo.cloneNode(true)); veredicto.appendChild(document.createTextNode('.')); }
         salida.appendChild(veredicto);
         if (elegida.por) salida.appendChild(el('p', null, [el('strong', { texto: 'Sobre su respuesta: ' }), elegida.por]));
-        salida.appendChild(el('p', null, (elegida.por && q.breve ? [] : q.explica.concat([' '])).concat([ el('a', { href: q.enlace || (q.sesion ? '#inicio/' + q.sesion : '#especies/' + q.ficha), texto: q.enlace ? 'Leer más' : q.sesion ? 'Volver a la sesión ' + q.sesion : 'Ver la ficha' }), '.'])));
+        salida.appendChild(el('p', null, (elegida.por && q.breve ? [] : q.explica.concat([' '])).concat([ el('a', q.enlace ? { href: q.enlace, target: '_blank', rel: 'noopener', texto: 'Leer más (se abre en otra pestaña)' } : { href: q.sesion ? '#inicio/' + q.sesion : '#especies/' + q.ficha, texto: q.sesion ? 'Volver a la sesión ' + q.sesion : 'Ver la ficha' }), '.'])));
         marcadorRepaso();
         if (repaso.respondidas === repaso.total) resultadoRepaso();
       });
