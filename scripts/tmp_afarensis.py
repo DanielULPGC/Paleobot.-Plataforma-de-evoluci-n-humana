@@ -19,12 +19,26 @@ with pedir(f[0]['links']['self']) as e, open('/tmp/m.txt', 'wb') as s:
     while b := e.read(1 << 20):
         n += len(b); assert n < 300_000_000; h.update(b); s.write(b)
 assert 'md5:' + h.hexdigest() == f[0]['checksum']
-sec = []; cab = []; forma = collections.Counter(); ant = None
-for i, l in enumerate(open('/tmp/m.txt', errors='replace')):
-    if i < 150: cab.append(l[:300])
-    k = (l.split() or [''])[0]
-    if not k[:1].isdigit() and k[:1] != '-':
-        if k != ant and len(sec) < 1500: sec.append(f'{i}: {l[:160].rstrip()}\n')
-    ant = k; forma[k if not k[:1].isdigit() else 'num'] += 1
-open('candidatas/cabecera.txt', 'w').writelines(cab); open('candidatas/secciones.txt', 'w').writelines(sec)
-json.dump({'md5': h.hexdigest(), 'bytes': n, 'lineas': i + 1, 'formas': forma.most_common(60)}, open('candidatas/resumen.json', 'w'), indent=1)
+
+import array, gzip
+nod = {}; caras = []; grupos = collections.Counter()
+for l in open('/tmp/m.txt', errors='replace'):
+    c = l.split()
+    if not c: continue
+    if c[0] == 'Node': nod[int(c[1])] = tuple(float(v) for v in c[-3:])
+    elif c[0] == 'Tetra4':
+        a = sorted(int(v) for v in c[-4:]); grupos[tuple(c[2:-4])] += 1
+        for q in ((a[0],a[1],a[2]),(a[0],a[1],a[3]),(a[0],a[2],a[3]),(a[1],a[2],a[3])): caras.append((q[0] << 40) | (q[1] << 20) | q[2])
+caras.sort(); borde = []; i = 0
+while i < len(caras):
+    j = i + 1
+    while j < len(caras) and caras[j] == caras[i]: j += 1
+    if j - i == 1: borde.append(caras[i])
+    i = j
+del caras
+M = (1 << 20) - 1
+borde = [(k >> 40, (k >> 20) & M, k & M) for k in borde]
+usados = sorted({v for t in borde for v in t}); idx = {v: i for i, v in enumerate(usados)}
+P = array.array('f', [x for v in usados for x in nod[v]]); T = array.array('I', [idx[v] for t in borde for v in t])
+with gzip.open('candidatas/superficie.bin.gz', 'wb') as s: s.write(P.tobytes()); s.write(T.tobytes())
+json.dump({'vertices': len(usados), 'triangulos': len(borde), 'grupos': [[list(k), v] for k, v in grupos.items()], 'md5_origen': h.hexdigest()}, open('candidatas/superficie.json', 'w'), indent=1)
