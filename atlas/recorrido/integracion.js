@@ -186,14 +186,20 @@
     anotarVisita();
     pintarIndice();
     abrirDestino();
-    // Pie de página: anterior y siguiente (por bloques; las vistas del bloque 01 enlazan con su vista principal).
+    /* Pie de página: anterior y siguiente. 31-12-2026 (D-8) · Antes se avanzaba por bloques: se saltaban Parentesco, Huellas,
+       Huesos, Preguntas y los casos, y se acababa en Aula, que es para el profesorado. Ahora se recorren todas las vistas en el
+       orden de la tira y se termina en el Repaso del curso. Las fichas y Aula quedan fuera de la secuencia. */
     if(barra&&n>=0){
       const pag=crear('nav','pb-pager');
-      pag.setAttribute('aria-label','Bloque anterior y siguiente');
+      pag.setAttribute('aria-label','Página anterior y siguiente');
       const indice={f:'index.html',t:'Índice del recorrido'};
-      const esVista=PASOS[n].f!==page;
-      const ant=esVista?{f:PASOS[n].f,t:PASOS[n].t}:(n>0?PASOS[n-1]:indice);
-      const sig=n<PASOS.length-1?PASOS[n+1]:indice;
+      const camino=[];
+      PASOS.slice(0,4).forEach(p=>(p.sub||[p]).forEach(v=>{if(v.f!=='ficha.html')camino.push(v);}));
+      const k=camino.findIndex(v=>v.f===page);
+      const repaso={f:'../../dea/index.html#repaso',t:'Repaso: diez preguntas'};
+      let ant=indice,sig=indice;
+      if(k>=0){ant=k?camino[k-1]:indice;sig=camino[k+1]||repaso;}
+      else if(page==='ficha.html'){ant=camino[0];sig={f:'territorio.html',t:'Territorio'};}
       const bloque=(p,dir)=>{
         const a=enlace(p.f,'pb-pager-'+dir);
         a.appendChild(crear('span','pb-pager-rotulo',dir==='ant'?'Anterior':'Siguiente'));

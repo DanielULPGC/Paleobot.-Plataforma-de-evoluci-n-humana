@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Comprobación de los pasos y orden de «Siguiente» · 31/12/2026
+
+- «Compruebe su observación» en los 18 pasos del curso, y «Siguiente» recorre todas las vistas y termina en el Repaso. Detalle en `docs/validacion/resultados/2026-12-31_pasos-y-siguiente.md`.
+
 ## Lectura más fácil: clima, abreviaturas y cronología · 31/12/2026
 
 - Textos llanos con el detalle plegado en Clima, «hominino», «Ma» y «ka» explicados, y acceso directo a la gráfica de Cronología. Detalle en `docs/validacion/resultados/2026-12-31_lectura-mas-facil.md`.

@@ -400,6 +400,41 @@
     5: ['relacionar los hallazgos con sus sitios y opinar con argumentos sobre quién los conserva y estudia.', 'situar', 'interpretar'],
     6: ['reconocer ideas equivocadas en las imágenes del origen humano y de África.', 'interpretar']
   };
+  /* 31-12-2026 · «Compruebe su observación»: qué debería haber visto en cada paso. Se despliega en la sesión y en la tarea
+     en curso. Las listas de especies y las fechas salen de los datos del recurso, para que no puedan contradecirlo. */
+  function especie(id) { return A.taxones.filter(function (t) { return t.id === id; })[0]; }
+  function enCursiva(ts) {
+    var n = ts.map(function (t) { return t.id === 'omo_i' || t.id === 'jebel_irhoud' ? t.n : '<i>' + t.n + '</i>'; });
+    return n.length > 1 ? n.slice(0, -1).join(', ') + ' y ' + n[n.length - 1] : n.join('');
+  }
+  function deRegion(id) { return enCursiva(A.taxones.filter(function (t) { return t.region === id; })); }
+  function entreFechas(antes, despues) { return A.taxones.filter(function (t) { return esAfrica(t) && t.desde > despues && t.hasta < antes && t.desde < LIMITE_MIOCENO; }); }
+  var SIN_UNICA = 'No hay una única respuesta. ';
+  var COMPROBAR = {
+    '1-0': function () { var t = especie('sahelanthropus'); return '<i>' + t.n + '</i>, de Chad: ' + corto(t) + '. Lleva la etiqueta «Debatida» porque se discute si era un hominino. Si activa los primates del Mioceno, verá otros más antiguos, que no son homininos.'; },
+    '1-1': function () { return '<ul><li><strong>Chad:</strong> ' + deRegion('chad') + '.</li><li><strong>Afar:</strong> ' + deRegion('afar') + '.</li><li><strong>Turkana y Olduvai:</strong> ' + deRegion('turkana') + '.</li><li><strong>Cuna de la Humanidad (Sudáfrica):</strong> ' + deRegion('sudafrica') + '.</li></ul>Cada especie aparece en una sola región, la principal; algunas se han hallado también en otras.'; },
+    '1-2': function () { var a = especie('afarensis'), n = especie('naledi'); return SIN_UNICA + 'Sus notas deberían parecerse a estas: «<i>' + a.n + '</i>: ' + region(a) + '; ' + corto(a) + '; sin la etiqueta de debatida»; «<i>' + n.n + '</i>: ' + region(n) + '; ' + corto(n) + '; debatida».'; },
+    '2-0': function () { return '<ul><li><strong>Datación:</strong> aporta fechas y permite comparar lugares; necesita materiales que se puedan fechar y tiene margen de error.</li><li><strong>Tafonomía:</strong> explica qué le pasó al resto desde la muerte; a veces, causas distintas dejan marcas parecidas.</li><li><strong>ADN antiguo:</strong> muestra parentescos y mezclas; se degrada con el tiempo y el calor, y puede contaminarse.</li></ul>'; },
+    '2-1': function () { return SIN_UNICA + 'Por ejemplo, <i>Homo habilis</i> es una ficha debatida porque algunos autores proponen incluirlo en <i>Australopithecus</i>. Los fósiles son los mismos; lo que se discute es cómo clasificarlos.'; },
+    '2-2': function () { var t = especie('sahelanthropus'); return SIN_UNICA + 'En <i>' + t.n + '</i>, son datos que el cráneo se halló en Chad y que su edad estimada es de ' + corto(t) + '. Que caminara erguido es una interpretación, y se discute. También las fechas pueden revisarse: un dato no es una verdad definitiva.'; },
+    '3-0': function () { var l = entreFechas(2.5, 1.5); return 'En ese periodo hay ' + num(l.length, 0) + ' especies africanas: ' + enCursiva(l) + '. No vivieron todas a la vez: hacia hace 1,9 millones de años coincidían seis. Algunas son debatidas, así que el número depende de cómo se clasifiquen los fósiles.'; },
+    '3-1': function () { var b = especie('boisei'), e = especie('erectus'); return 'Sí. Coincidieron, aproximadamente, entre hace ' + num(Math.min(b.desde, e.desde), 2) + ' y ' + num(Math.max(b.hasta, e.hasta), 2) + ' millones de años, y ambas se documentan en Turkana y Olduvai. Eso hace posible que se encontraran, pero no lo demuestra.'; },
+    '3-2': function () { var s = especie('sapiens'), n = especie('naledi'); return 'También coincidieron, aproximadamente, ' + 'entre ' + hace(Math.min(s.desde, n.desde)) + ' y ' + hace(Math.max(s.hasta, n.hasta)) + '. <i>H. naledi</i> tenía un cerebro pequeño y vivió cuando ya existía nuestra especie. En una escalera, cada especie sustituiría a la anterior; aquí hay ramas distintas al mismo tiempo.'; },
+    '4-0': function () { return 'Por ejemplo:<ul><li><strong>Primera:</strong> quizá importó más que el ambiente cambiara que un paisaje concreto.</li><li><strong>Segunda:</strong> hubo épocas de clima muy cambiante, y muchas especies parecen surgir o desaparecer en ellas; eso no prueba que el clima fuera la causa.</li><li><strong>Tercera:</strong> el ambiente también decide qué restos se conservan.</li></ul>'; },
+    '4-1': function () { return 'Sobre todo en el este, a lo largo del Rift, y en Sudáfrica. En el norte y en el centro hay muy pocos puntos, y en el oeste, ninguno.'; },
+    '4-2': function () { return 'En el Rift, los sedimentos cubrieron los restos y la erosión los ha dejado a la vista; en Sudáfrica se conservaron en cuevas. Además, en esas zonas se ha buscado más. Un espacio vacío en el mapa no significa que nadie viviera allí. <a href="' + alRecorrido('../atlas/recorrido/preguntas.html#por-que-los-fosiles-salen-de-pocos-lugares', 4) + '">¿Por qué los fósiles más antiguos salen de tan pocos lugares?</a>'; },
+    '5-0': function () { return '<ul><li><strong>Afar:</strong> bajo valle del Awash.</li><li><strong>Omo (Kibish):</strong> bajo valle del Omo.</li><li><strong>Turkana y Olduvai:</strong> dos sitios, los parques del lago Turkana y el Ngorongoro.</li><li><strong>Cuna de la Humanidad:</strong> sitios de homínidos fósiles de Sudáfrica. Taung y Makapan pertenecen a este sitio, pero están en otras zonas del país.</li></ul>'; },
+    '5-1': function () { return SIN_UNICA + 'Por ejemplo:<ul><li><strong>Afar:</strong> ' + deRegion('afar') + '.</li><li><strong>Cuna de la Humanidad:</strong> ' + deRegion('sudafrica') + '.</li></ul>'; },
+    '5-2': function () { return SIN_UNICA + 'Revise si su respuesta nombra a las instituciones y los equipos africanos, distingue entre conservar, estudiar y contar, y tiene en cuenta a las comunidades locales.'; },
+    '6-0': function () { var a = especie('africanus'), e = especie('erectus'); return '<ul><li><i>' + a.n + '</i>: ' + corto(a) + ', Sudáfrica. Fue el primer australopiteco descrito, a partir del cráneo de Taung. Se discuten su edad y qué fósiles incluye.</li><li><i>' + e.n + '</i>: ' + corto(e) + '. Duró mucho tiempo y se extendió por África y Asia.</li></ul>'; },
+    '6-1': function () { return 'En la línea del tiempo, varias barras coinciden y muchas terminan sin continuidad conocida. La «marcha del progreso» pone una sola fila, como si cada especie se transformara en la siguiente y todas avanzaran hacia nosotros.'; },
+    '6-2': function () { return SIN_UNICA + 'Puede preguntarse: ¿África aparece solo como lugar de origen, sin historia posterior? ¿Quién investiga y quién excava en la imagen? ¿Qué aspecto tienen los antepasados y en qué pruebas se basa? ¿Hay mujeres y niños?'; }
+  };
+  function comprobacion(clave) {
+    if (!COMPROBAR[clave]) return null;
+    var cuerpo = el('div'); cuerpo.innerHTML = COMPROBAR[clave]();
+    return el('details', { clase: 'fuentes-plegadas comprobar-paso' }, [el('summary', { texto: 'Compruebe su observación' }), cuerpo]);
+  }
   // Los enlaces al recorrido llevan el número de sesión: allí se muestra «Volver a la sesión» (integracion.js).
   function alRecorrido(href, n) { var p = href.split('#'); return p[0] + '?curso=' + n + (p[1] ? '#' + p[1] : ''); }
   var GUIA_RECORRIDO = { 1: ['territorio.html', 'Territorio'], 2: ['metodos.html', 'Métodos'], 3: ['cronologia.html', 'Línea del tiempo'], 4: ['clima.html', 'Clima'], 5: ['territorio.html', 'Territorio'] };
@@ -508,6 +543,7 @@
     area.addEventListener('input', function () { anotar(clave, area); });
     caja.appendChild(el('details', { clase: 'tarea-notas' }, [el('summary'), area]));
     rotularNotas();
+    caja.appendChild(comprobacion(clave));
     var acciones = el('div', { clase: 'tarea-acciones' });
     acciones.appendChild(el('a', { clase: 'boton', href: '#inicio/' + s.n + '/' + i, texto: '← Volver a la sesión' }));
     if (i + 1 < s.pasos.length) {
@@ -556,6 +592,7 @@
         var li = el('li', { id: 'paso-' + s.n + '-' + i, tabindex: '-1' }); li.innerHTML = p;
         li.querySelectorAll('a[href^="#"]').forEach(function (a) { a.addEventListener('click', function () { fijarTarea(s.n, i); }); });
         li.appendChild(campoNota(s.n + '-' + i, 'Mis notas', 'Mis notas del paso ' + (i + 1) + ' de la sesión ' + s.n));
+        li.appendChild(comprobacion(s.n + '-' + i));
         ol.appendChild(li);
       });
       art.appendChild(ol);
