@@ -322,7 +322,7 @@
     { n: 1, titulo: 'Seis millones de años en África', pregunta: '¿Dónde y cuándo vivieron los primeros homininos?',
       pasos: [
         'En ' + enlace('tiempo', 'Tiempo') + ', con «Solo África» marcado, busque la especie más antigua de la lista y anote su intervalo.',
-        'En ' + enlace('mapa', 'Mapa') + ', localice las regiones del Chad, el Afar, Turkana y Sudáfrica. ¿Qué especies se documentan en cada una?',
+        'En ' + enlace('mapa', 'Mapa') + ', localice las regiones del Chad, el Afar, Turkana y la Cuna de la Humanidad (Sudáfrica). ¿Qué especies se documentan en cada una?',
         'En ' + enlace('especies', 'Especies') + ', abra dos fichas y anote su región, sus fechas y si su validez está debatida.'
       ],
       trabajo: 'Elabore una línea del tiempo con cinco especies africanas, con el lugar de hallazgo y las fechas aproximadas.',
@@ -360,7 +360,7 @@
         '<li><strong>Sitios de homínidos fósiles de Sudáfrica</strong>, inscritos en 1999 (Sterkfontein, Swartkrans, Kromdraai y alrededores) y ampliados en 2005 con el valle de Makapan y el yacimiento del cráneo de Taung.</li></ul>' +
         '<p>Los nombres en español son traducciones; los oficiales están en inglés y en francés.</p>',
       pasos: [
-        'En ' + enlace('mapa', 'Mapa') + ', localice las regiones del Afar, el Omo, Turkana y Sudáfrica. ¿Qué sitio de la lista corresponde a cada una?',
+        'En ' + enlace('mapa', 'Mapa') + ', localice las regiones del Afar, el Omo, Turkana y la Cuna de la Humanidad (Sudáfrica). ¿Qué sitio de la lista corresponde a cada una?',
         'En ' + enlace('especies', 'Especies') + ', anote qué especies del recurso se documentan en dos de esas regiones.',
         'Piense quién estudia, conserva y explica hoy estos fósiles: museos, universidades, investigadores africanos y extranjeros, comunidades locales. ¿Qué papel debería tener cada uno?'
       ],
@@ -759,7 +759,7 @@
   };
   LUGARES.victoria = { nota: 'Posición orientativa. Los fósiles de la isla de Rusinga se asignan hoy a Ekembo; Proconsul, en sentido estricto, procede de la zona de Tinderet, al este del lago, y de Uganda.' };
   LUGARES.sudafrica = { nota: 'El punto señala la Cuna de la Humanidad. El primer fósil de Australopithecus africanus procede de otro lugar del país, Taung.' };
-  LUGARES.florisbad = { nota: 'Florisbad es un antiguo manantial de la provincia del Estado Libre, al norte de Bloemfontein, lejos de la Cuna de la Humanidad.' };
+  LUGARES.florisbad = { nota: 'Florisbad es un yacimiento junto a un manantial, en la provincia del Estado Libre, al norte de Bloemfontein, lejos de la Cuna de la Humanidad.' };
   function puntosDe(clave) { var r = A.regiones[clave]; return LUGARES[clave] && LUGARES[clave].puntos ? LUGARES[clave].puntos : [{ lat: r.lat, lon: r.lon }]; }
   function enRecuadro(q) { var x = q.lon + 20, y = 38 - q.lat; return x > RECUADRO.x0 && x < RECUADRO.x0 + RECUADRO.ancho && y > RECUADRO.y0 && y < RECUADRO.y0 + RECUADRO.alto; }
   var regionActiva = null, numeroDe = {};
