@@ -35,4 +35,7 @@
 .pr-ets{display:flex;flex-wrap:wrap;gap:var(--e-2)}
 .pr-hip dl{margin-top:var(--e-3);display:grid;gap:var(--e-1)}
 .pr-hip dt{font-weight:600;color:var(--acento);margin-top:var(--e-2)}
+.pr-caso{margin-top:var(--e-3)}
+.pr-caso a{display:inline-flex;align-items:center;min-height:44px;padding:var(--e-2) var(--e-4);border:1px solid var(--acento);border-radius:var(--r-control);color:var(--acento);font-weight:600;text-decoration:none}
+.pr-caso a:hover{background:var(--acento-suave)}
 @media print{.pr-abrir,.pr-saltos{display:none}.pr-hip{break-inside:avoid}}

@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Caso para decidir: *Homo naledi* · 31/12/2026
+
+- «Preguntas y dudas abiertas» estrena un caso en cinco pruebas sobre si *Homo naledi* enterraba a sus muertos: el alumnado opina, ve cada prueba con su objeción y comprueba si cambia de idea. La ficha añade el estudio de proteínas de 2026. Detalle en `docs/validacion/resultados/2026-12-31_caso-naledi.md`.
+
 ## Título de la introducción · 30/12/2026
 
 - La introducción en vídeo se titula «La evolución humana en dos minutos», muestra el nombre del recurso y conserva la pregunta como subtítulo. La página de arranque pasa a llamarse «Atlas de paleoantropología», como la portada. Detalle en `docs/validacion/resultados/2026-12-30_titulo-introduccion.md`.
