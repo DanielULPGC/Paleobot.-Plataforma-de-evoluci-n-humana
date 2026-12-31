@@ -1008,7 +1008,15 @@ REFERENCIAS_ANADIDAS_2026_12_25 = {'sahel': [{'a': 'Brunet et al.',
 
 
 # 27-12-2026 · Correcciones científicas señaladas por la titular (docs/validacion/resultados/2026-12-27_correcciones-titular.md).
-CORRECCIONES_2026_12_27 = {'naledi': {'descripcion': [('presenta un cerebro diminuto de ~465 cc (comparable al de Au. africanus), extremidades '
+CORRECCIONES_2026_12_27 = {
+ # 31-12-2026 · Textos ya corregidos en el atlas (auditoría del conjunto).
+ 'prometheus': {'descripcion': [('fue redatado en 2022 mediante U-Pb en ~3.67 Ma —mucho más antiguo de lo estimado previamente— por Granger et al., situándolo como contemporáneo de Au. afarensis. Berger et al. (2020) propusieron que los especímenes de Sterkfontein Member 4 representan una especie distinta de Au. africanus, reviviendo el nombre prometheus propuesto por Dart en 1948. ',
+  'se fechó en ~3.67 Ma mediante nucleidos cosmogénicos (26Al/10Be) (Granger et al., 2015), lo que lo situaría como contemporáneo de Au. afarensis; las espeleotemas que lo rodean habían dado ~2.2 Ma por U-Pb (Walker et al., 2006), y la edad sigue discutiéndose. Clarke y Kuman (2019) atribuyen StW 573 a Australopithecus prometheus, nombre propuesto por Dart en 1948 para fósiles de Makapansgat; Berger y Hawks (2019) consideran ese nombre un nomen nudum, y Martin et al. (2025) sostienen que StW 573 no debe atribuirse a esa especie. ')],
+  'debate': [('Disputa entre dos bandos: Clarke (africanus avanzado) vs. Berger (especie propia). La datación U-Pb de 3.67 Ma fue cuestionada metodológicamente por Sutton et al. (2023). La controversia sobre la validez de prometheus permanece abierta.',
+  'La atribución es la cuestión central: Clarke y Kuman (2019) defienden Au. prometheus; Berger y Hawks (2019) y Martin et al. (2025) lo rechazan. La edad de 3.67 Ma (nucleidos cosmogénicos; Granger et al., 2015) se discute: una reinterpretación de los mismos datos admite como máximo unos 2.8 Ma (Kramers y Dirks, 2017), y las espeleotemas fechadas por U-Pb dan ~2.2 Ma (Walker et al., 2006). La controversia permanece abierta.')]},
+ 'georgicus': {'descripcion': [('Homo georgicus de Dmanisi (Georgia) es el homínino más antiguo conocido fuera de África, datado en ~1.85 Ma.',
+  'Homo georgicus de Dmanisi (Georgia) es uno de los homininos más antiguos conocidos fuera de África: sus fósiles tienen unos 1,78-1,76 Ma, y las primeras herramientas del yacimiento, unos 1,85 Ma. En 2026 se propuso que el yacimiento de ʿUbeidiya (Israel) tiene al menos 1,9 Ma (10.1016/j.quascirev.2026.109871).')]},
+ 'naledi': {'descripcion': [('presenta un cerebro diminuto de ~465 cc (comparable al de Au. africanus), extremidades '
                              'superiores curvadas para el trepado, y pies y piernas plenamente modernos y bípedos.',
                              'presenta un cerebro pequeño, de 465 a 610 cc según el cráneo (560 en el holotipo, '
                              'DH1), dedos de la mano curvados, aptos para trepar, y piernas y pies parecidos en '
@@ -1032,7 +1040,8 @@ CORRECCIONES_2026_12_27 = {'naledi': {'descripcion': [('presenta un cerebro dimi
                                        'Arbolado abierto y estacionalmente seco, con abundantes gramíneas C4 '
                                        '(hierbas de ambientes cálidos), en Moroto II, hace unos 21 Ma (MacLatchy et '
                                        'al., 2023). No era un bosque húmedo cerrado.')]}}
-REFERENCIAS_ANADIDAS_2026_12_27 = {'morotopithecus': [{'a': 'MacLatchy et al.',
+REFERENCIAS_ANADIDAS_2026_12_27 = {'prometheus': [{'a': 'Clarke y Kuman', 'y': 2019, 't': 'The skull of StW 573, a 3.67 Ma Australopithecus prometheus skeleton from Sterkfontein Caves, South Africa', 'j': 'J Hum Evol', 'd': '10.1016/j.jhevol.2019.06.005'}, {'a': 'Granger et al.', 'y': 2015, 't': 'New cosmogenic burial ages for Sterkfontein Member 2 Australopithecus and Member 5 Oldowan', 'j': 'Nature', 'd': '10.1038/nature14268'}, {'a': 'Kramers y Dirks', 'y': 2017, 't': "The age of fossil StW573 ('Little Foot'): An alternative interpretation of 26Al/10Be burial data", 'j': 'S Afr J Sci', 'd': '10.17159/sajs.2017/20160085'}, {'a': 'Berger y Hawks', 'y': 2019, 't': 'Australopithecus prometheus is a nomen nudum', 'j': 'Am J Phys Anthropol', 'd': '10.1002/ajpa.23743'}, {'a': 'Martin et al.', 'y': 2025, 't': 'The StW 573 Little Foot fossil should not be attributed to Australopithecus prometheus', 'j': 'Am J Biol Anthropol', 'd': '10.1002/ajpa.70177'}],
+ 'morotopithecus': [{'a': 'MacLatchy et al.',
                      'y': 2023,
                      't': 'The evolution of hominoid locomotor versatility: Evidence from Moroto, a 21 Ma site in '
                           'Uganda',

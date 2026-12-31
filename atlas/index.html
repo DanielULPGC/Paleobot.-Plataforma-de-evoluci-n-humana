@@ -862,7 +862,7 @@
         <button type="button" class="view-btn" data-view="yacimientos"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg></span> Yacimientos</button>
         <button type="button" class="view-btn" data-view="biogeo"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 7h12l3-3-3-3H3v6z"/><path d="M21 17H9l-3 3 3 3h12v-6z"/><line x1="12" y1="2" x2="12" y2="22"/></svg></span> Biogeografía</button>
         <button type="button" class="view-btn" data-view="contexto"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span> Contexto</button>
-        <button type="button" class="view-btn" data-view="clima"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><line x1="12" y1="22" x2="12" y2="12"/><path d="M5 9.5v5"/><path d="M19 9.5v5"/></svg></span> Clima PAGES2k</button>
+        <button type="button" class="view-btn" data-view="clima"><span class="ico" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/><line x1="12" y1="22" x2="12" y2="12"/><path d="M5 9.5v5"/><path d="M19 9.5v5"/></svg></span> Clima comparado</button>
         <!-- SEPARADOR -->
         <span class="nav-sep" aria-hidden="true"></span>
         <!-- GRUPO 3: ANÁLISIS CIENTÍFICO -->
@@ -1088,7 +1088,7 @@
       <div class="context-header">
         <div>
           <h2>Línea de tiempo comparada Homo / contexto geológico</h2>
-          <p>Superposición de rangos taxonómicos con eventos climáticos, vegetacionales y tectónicos para leer la evolución como respuesta adaptativa a cambios ambientales de larga duración.</p>
+          <p>Superposición de rangos taxonómicos con cambios climáticos, vegetacionales y tectónicos de larga duración. La coincidencia en el tiempo no prueba que uno causara el otro.</p>
         </div>
         <div class="context-legend">
             <span class="context-legend-item"><span class="context-legend-swatch vegetation"></span> Vegetación / C4</span>
@@ -1133,7 +1133,7 @@
 
 
   <!-- ═══════════════════════════════════════════════════════════════════
-       VISTA: CLIMA PAGES2K / NOAA / LR04
+       VISTA: CLIMA (LR04 Y EPICA)
        Línea de tiempo climática comparada con rangos de homininos.
        Datos: LR04 δ¹⁸O (Lisiecki & Raymo 2005), EPICA Dome C
               (Jouzel et al. 2007), PAGES 2k (2013, 2019),
@@ -1145,31 +1145,26 @@
       <!-- ── Cabecera ─────────────────────────────────────────────── -->
       <header class="clima-header">
         <div>
-          <h2>🌡 Línea de tiempo climática comparada — PAGES2k / NOAA / LR04</h2>
-          <p>Superposición de proxies paleoclimáticos actualizados (2019-2023): δ¹⁸O del stack CENOGRID
-             (Westerhold et al. 2020 <em>Science</em>), temperatura PAGES 2k (Consortium 2019 <em>Nature Geoscience</em>),
-             eventos D-O (Menviel et al. 2020 <em>Nature Reviews Earth & Environment</em>) y estadios isotópicos marinos (Railsback et al. 2015) sobre la tabla cronoestratigráfica ICS v2023/09,
-             con los rangos cronológicos de los homininos. Permite leer la evolución humana como
-             respuesta adaptativa a cambios climáticos documentados instrumentalmente y por proxies.</p>
+          <h2>🌡 Línea de tiempo climática comparada</h2>
+          <p>Compara dos registros del clima con las fechas de los homininos: el oxígeno de los sedimentos marinos
+             (LR04, últimos 5,3 millones de años) y la temperatura en la Antártida (EPICA, últimos 800 000 años).
+             Que un cambio climático y una especie coincidan en el tiempo no prueba que uno causara la otra.</p>
         </div>
         <div class="clima-source-pills">
-          <a class="clima-source-pill doi" href="https://doi.org/10.1126/science.aba6853" target="_blank" rel="noopener">
-            📄 CENOGRID δ¹⁸O · Westerhold et al. 2020
+          <a class="clima-source-pill doi" href="https://doi.org/10.1029/2004PA001071" target="_blank" rel="noopener">
+            📄 LR04 · Lisiecki y Raymo, 2005
           </a>
-          <a class="clima-source-pill doi" href="https://doi.org/10.1038/s41561-019-0400-0" target="_blank" rel="noopener">
-            📄 PAGES 2k · Consortium 2019
+          <a class="clima-source-pill doi" href="https://doi.org/10.1126/science.1141038" target="_blank" rel="noopener">
+            📄 EPICA Dome C · Jouzel et al., 2007
           </a>
-          <a class="clima-source-pill doi" href="https://doi.org/10.1038/s43017-020-00106-y" target="_blank" rel="noopener">
-            📄 Eventos D-O · Menviel et al. 2020
+          <a class="clima-source-pill doi" href="https://doi.org/10.1016/j.quascirev.2014.09.007" target="_blank" rel="noopener">
+            📄 Eventos D-O · Rasmussen et al., 2014
           </a>
           <a class="clima-source-pill doi" href="https://doi.org/10.1126/sciadv.abc8975" target="_blank" rel="noopener">
-            📄 Homininos-Clima · Potts et al. 2020
-          </a>
-          <a class="clima-source-pill" href="https://stratigraphy.org/ICSchart/Cohen2013_Episodes.pdf" target="_blank" rel="noopener">
-            📄 ICS Chart · Cohen et al. 2013 (act.)
+            📄 Homininos y clima · Potts et al., 2020
           </a>
           <a class="clima-source-pill" href="https://www.ncei.noaa.gov/products/paleoclimatology" target="_blank" rel="noopener">
-            🌐 NOAA NCEI Paleoclimatology
+            🌐 Datos: NOAA NCEI
           </a>
         </div>
       </header>
@@ -1177,24 +1172,19 @@
       <!-- ── KPIs ─────────────────────────────────────────────────── -->
       <div class="clima-kpi-strip" id="climaKpiStrip" aria-live="polite" aria-atomic="false">
         <div class="clima-kpi">
-          <strong>CENOGRID <span class="pb-sin-mayus">δ¹⁸O</span> · 2020</strong>
-          <span class="kpi-val">66 Ma de registro</span>
-          <p>Stack CENOGRID (Westerhold et al. 2020 <em>Science</em>). Proxy astronómicamente datado de volumen de hielo y temperatura profunda oceánica.</p>
+          <strong>LR04 · <span class="pb-sin-mayus">δ¹⁸O</span> marino</strong>
+          <span class="kpi-val">5,3 Ma de registro</span>
+          <p>Media de 57 sondeos del fondo oceánico. Los valores altos indican más hielo o aguas profundas más frías.</p>
         </div>
         <div class="clima-kpi">
-          <strong>Stack EPICA / NOAA 2022</strong>
-          <span class="kpi-val">800 ka hacia atrás</span>
-          <p>Núcleo de hielo antártico (NOAA NCEI 2022) — temperatura relativa y CO₂ atmosférico. Base: Extier et al. 2018.</p>
+          <strong>EPICA Dome C</strong>
+          <span class="kpi-val">800 000 años</span>
+          <p>Temperatura en un punto de la Antártida, deducida del hielo. No es la de África ni la media del planeta.</p>
         </div>
         <div class="clima-kpi">
-          <strong>PAGES 2k 2019 — Era Común</strong>
-          <span class="kpi-val">7 regiones · 692 proxies</span>
-          <p>Consortium (2019) <em>Nature Geoscience</em>. Reconstrucción multidecadal CE 1-2000. Referencia: CE 1961-1990. Neukom et al. 2019 <em>Nature</em>.</p>
-        </div>
-        <div class="clima-kpi">
-          <strong>Estadios Isotópicos (MIS)</strong>
-          <span class="kpi-val" id="climaMisCount">103 MIS visibles</span>
-          <p>Impares = interglaciares cálidos · Pares = glaciares fríos. Resolución variable por escala.</p>
+          <strong>Estadios isotópicos (MIS)</strong>
+          <span class="kpi-val" id="climaMisCount">22 MIS en rango</span>
+          <p>Impares, más cálidos; pares, más fríos. Se muestran los de los últimos 900 000 años.</p>
         </div>
       </div>
 
@@ -1213,7 +1203,7 @@
                 aria-pressed="false">12 ka — Holoceno</button>
         <div class="clima-toggle-group" role="group" aria-label="Capas visibles">
           <button type="button" class="clima-toggle on" data-layer="d18o"   data-clima-layer="d18o" aria-pressed="true">🔵 δ¹⁸O LR04</button>
-          <button type="button" class="clima-toggle on" data-layer="temp"   data-clima-layer="temp" aria-pressed="true">🔴 Temp EPICA</button>
+          <button type="button" class="clima-toggle on" data-layer="temp"   data-clima-layer="temp" aria-pressed="true">🔴 Temperatura EPICA</button>
           <button type="button" class="clima-toggle on" data-layer="mis"    data-clima-layer="mis" aria-pressed="true">🟣 MIS</button>
           <button type="button" class="clima-toggle on" data-layer="events" data-clima-layer="events" aria-pressed="true">🟠 Eventos</button>
           <button type="button" class="clima-toggle on" data-layer="taxa"   data-clima-layer="taxa" aria-pressed="true">🟢 Homininos</button>
@@ -1225,7 +1215,7 @@
         <svg id="climaSvg" class="clima-svg"
              role="group"
              aria-label="Gráfico de cambios climáticos comparado con distribución temporal de homininos">
-          <title>Línea de tiempo climática PAGES2k / LR04 con homininos</title>
+          <title>Línea de tiempo climática con homininos</title>
         </svg>
       </div>
 
@@ -1237,7 +1227,7 @@
         </span>
         <span class="clima-legend-item">
           <span class="clima-legend-swatch temperature"></span>
-          ΔT EPICA Dome C (relativa a media reciente)
+          Temperatura en la Antártida, EPICA (°C respecto a los últimos 1000 años)
         </span>
         <span class="clima-legend-item">
           <span class="clima-legend-swatch mis"></span>

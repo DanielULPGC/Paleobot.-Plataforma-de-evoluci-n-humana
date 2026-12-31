@@ -2852,7 +2852,7 @@ const DB = [
     experto: { descripcion_tecnica: "Cc 750-900 cc. Piernas largas. Torus supraorbitario marcado. Tórax ancho y profundo (Bastir et al., 2020). Nariz proyectada externamente (primera evidencia). Niño del Turkana: estatura adulta discutida, de ~1,63 a ~1,85 m.", debate: "La distinción entre ergaster y erectus es debatida: Tattersall y Wood abogan por mantener ergaster como especie separada ('ergaster africano' vs. 'erectus asiático'); otros los unifican bajo H. erectus.", anatomia_craneal: "Cc 750-900 cc. Torus supraorbitario marcado. Bóveda más alta que en erectus asiático.", anatomia_postcraneal: "Piernas largas; tórax ancho y profundo, distinto del de H. sapiens (Bastir et al., 2020). Niño del Turkana (KNM-WT 15000) es el esqueleto más completo de la especie.", paleoecologia: "Sabana abierta y ribera de ríos en África ecuatorial. Primer hominino con fisiología adaptada al calor extremo.", cultura: "Industria Achelense (Modo 2): bifaces simétricos, hendedores, picos. Mayor planificación y simetría que el Olduvayense.", referencias: [{a:"Brown et al.", y:1985, t:"Early Homo erectus skeleton from west Lake Turkana, Kenya", j:"Nature", d:"10.1038/316788a0"}, {a:"Antón", y:2003, t:"Natural history of Homo erectus", j:"Am J Phys Anthropol", d:"10.1002/ajpa.10399"}, {a:"Graves et al.", y:2010, t:"Just how strapping was KNM-WT 15000?", j:"Journal of Human Evolution", d:"10.1016/j.jhevol.2010.06.007"}, {a:"Bastir et al.", y:2020, t:"Rib cage anatomy in Homo erectus suggests a recent evolutionary origin of modern human body shape", j:"Nature Ecology & Evolution", d:"10.1038/s41559-020-1240-4"}] }, val_time: 1.8 },
 
   { id: "georgicus", clado: "homo", nombre: "Homo georgicus", anos: "1.78-1.76 Ma", ubicacion: "Georgia", holo: "D2600", datacion: "Ar-Ar", cc: 600, dieta: "Omnívora", herramientas: "Olduvayense", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Homo_georgicus-MGL_95212-P5030043-white.jpg/800px-Homo_georgicus-MGL_95212-P5030043-white.jpg", mapa: MAPS.georgia, 
-    descripcion: "Homo georgicus de Dmanisi (Georgia) es el hominino más antiguo conocido fuera de África: sus fósiles tienen unos 1,78-1,76 Ma, y las primeras herramientas del yacimiento, unos 1,85 Ma. Lo más sorprendente de los cinco cráneos hallados es su variabilidad morfológica interna: el espectro de variación craneal y facial es tan amplio como el que se observa históricamente entre 'especies' distintas del Pleistoceno inferior, lo que llevó a Lordkipanidze et al. (2013) a proponer que muchos de los taxones africanos coetáneos son en realidad variantes intraespecíficas de una única especie globalmente variable. Uno de los individuos (D3444) sobrevivió durante años sin dientes funcionales, lo que implica que recibía apoyo del grupo —evidencia de comportamiento social cooperativo en etapas muy tempranas del género Homo. La fauna de Dmanisi incluye carnívoros de grandes dimensiones (tigres de dientes de sable), lo que hace de la supervivencia de estos homininos fuera de África un logro adaptativo notable.",
+    descripcion: "Homo georgicus de Dmanisi (Georgia) es uno de los homininos más antiguos conocidos fuera de África: sus fósiles tienen unos 1,78-1,76 Ma, y las primeras herramientas del yacimiento, unos 1,85 Ma. En 2026 se propuso que el yacimiento de ʿUbeidiya (Israel) tiene al menos 1,9 Ma (10.1016/j.quascirev.2026.109871). Lo más sorprendente de los cinco cráneos hallados es su variabilidad morfológica interna: el espectro de variación craneal y facial es tan amplio como el que se observa históricamente entre 'especies' distintas del Pleistoceno inferior, lo que llevó a Lordkipanidze et al. (2013) a proponer que muchos de los taxones africanos coetáneos son en realidad variantes intraespecíficas de una única especie globalmente variable. Uno de los individuos (D3444) sobrevivió durante años sin dientes funcionales, lo que implica que recibía apoyo del grupo —evidencia de comportamiento social cooperativo en etapas muy tempranas del género Homo. La fauna de Dmanisi incluye carnívoros de grandes dimensiones (tigres de dientes de sable), lo que hace de la supervivencia de estos homininos fuera de África un logro adaptativo notable.",
     experto: { descripcion_tecnica: "Cinco cráneos con Cc 546-730 cc (extraordinaria variabilidad intragrupo). Cuerpo pequeño (~150 cm). Cara alargada con prognatismo notable en algunos individuos. Cráneo D3444 edéntulo: evidencia de cuidado social.", debate: "¿Es la diversidad morfológica de Dmanisi evidencia de una única especie globalmente variable (reduciendo las múltiples 'especies' africanas a una sola)? Esta interpretación de Lordkipanidze et al. (2013) fue recibida con escepticismo por muchos especialistas.", anatomia_craneal: "Cc 546-730 cc. Alta variabilidad. Cara alargada. Sin cresta sagital.", anatomia_postcraneal: "Cuerpo pequeño (~150 cm). Piernas modernas. Brazos intermedios entre australopitecos y H. sapiens.", paleoecologia: "Estepa subtropical del Cáucaso con carnívoros de grandes dimensiones. Latitudes altas para un Homo temprano.", cultura: "Industria Olduvayense simple (Modo 1), sin bifaces achelenses.", referencias: [{a:"Lordkipanidze et al.", y:2013, t:"A Complete Skull from Dmanisi, Georgia, and the Evolutionary Biology of Early Homo", j:"Science", d:"10.1126/science.1238484"}, {a:"Ferring et al.", y:2011, t:"Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85-1.78 Ma", j:"PNAS", d:"10.1073/pnas.1106638108"}] }, val_time: 1.8 },
 
   { id: "erectus", clado: "homo", nombre: "Homo erectus", anos: "~2.0 Ma-108 ka", ubicacion: "África y Eurasia", holo: "Trinil", datacion: "Múltiples (según yacimiento)", cc: 1000, dieta: "Caza", herramientas: "Achelense", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Homo_erectus_new.JPG/800px-Homo_erectus_new.JPG", mapa: MAPS.asia, 
@@ -2927,7 +2927,7 @@ const DB = [
 
   { id: "denisova", clado: "homo", nombre: "Linaje denisovano", anos: "200-32 ka (estimado)", ubicacion: "Siberia y Asia", holo: "ADN", datacion: "Reloj", cc: null, dieta: "Omnívora", herramientas: "Atribución de objetos en revisión", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Denisova_Phalanx_distalis.jpg/800px-Denisova_Phalanx_distalis.jpg", mapa: MAPS.eurasia, 
     descripcion: "Los denisovanos [denominación informal; sin nombre binomial formalmente válido según el ICZN al carecer de holotipo morfológico] son conocidos casi exclusivamente por su ADN: el material fósil disponible se limita a algunos dientes, una falange distal del dedo meñique, un fragmento de cráneo y la mandíbula parcial de Baishiya (Tibet, ~160 ka). Fueron identificados en 2010 por el equipo de Svante Pääbo cuando la secuenciación del genoma de Denisova 3 reveló una especie desconocida, hermana de los neandertales. Los denisovanos se hibridaron con H. sapiens en el sudeste asiático: las poblaciones melanesias y aborígenes australianas llevan hasta 4-6% de ADN denisovano, y los tibetanos llevan el gen EPAS1 de origen denisovano que les permite vivir en alta altitud con eficiencia. El espécimen 'Xiahe' del Tibet —una mandíbula parcial con molares enormes hallada en una cueva a 3280 m de altitud— amplió dramáticamente la distribución geográfica conocida. En 2025 se atribuyó a este linaje el cráneo de Harbin (Fu et al., 2025); el nombre formal de la especie sigue en discusión.",
-    experto: { descripcion_tecnica: "Material fósil mínimo. Molares extraordinariamente grandes (Xiahe). ADN genoma completo a alta cobertura. Genéticamente distintos de neandertales y sapiens. Linaje divergente hace ~700 ka desde el ancestro común con neandertales.", debate: "Sin cráneo conocido, no había diagnóstico morfológico formal. AVANCE DE 2025: la paleoproteómica identificó como denisovanos el cráneo de Harbin ('Homo longi', Fu et al. 2025) y la mandíbula de Penghu (Tsutaya et al. 2025), aportando por primera vez un rostro y ampliando su distribución asiática. Sigue abierto si 'Homo longi' debería ser el nombre formal de los denisovanos.", anatomia_craneal: "La morfología del cráneo de Harbin, biomolecularmente vinculado a una población denisovana en 2025, ofrece un referente craneal casi completo. Presenta una bóveda grande y robusta y una cara ancha. La variación morfológica del linaje sigue insuficientemente conocida y las reconstrucciones basadas en metilación no equivalen a observaciones fósiles directas. Bianfu aporta también dos fragmentos parietales identificados por proteómica.", anatomia_postcraneal: "Falange del meñique pequeña y robusta. Sin datos adicionales del postcráneo.", paleoecologia: "Cueva de Denisova (Siberia altaica). Mandíbula del Tibet a 3280 m. Posiblemente distribuidos por todo el este y sudeste de Asia durante el Pleistoceno medio y superior.", cultura: "En la cueva de Denisova se hallaron colgantes de diente y puntas de hueso de hace 49-43 ka. No está demostrado quién los hizo: denisovanos o humanos modernos (Douka et al., 2019).", referencias: [{a:"Krause et al.", y:2010, t:"The complete mitochondrial DNA genome of an unknown hominin from southern Siberia", j:"Nature", d:"10.1038/nature08976"}, {a:"Reich et al.", y:2010, t:"Genetic history of an archaic hominin group from Denisova Cave in Siberia", j:"Nature", d:"10.1038/nature09710"}, {a:"Chen et al.", y:2019, t:"A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau", j:"Nature", d:"10.1038/s41586-019-1139-x"}, {a:"Fu et al.", y:2025, t:"The proteome of the late Middle Pleistocene Harbin individual", j:"Science", d:"10.1126/science.adu9677"}, {a:"Douka et al.", y:2019, t:"Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave", j:"Nature", d:"10.1038/s41586-018-0870-z"}] }, val_time: 0.1 },
+    experto: { descripcion_tecnica: "Material fósil mínimo. Molares extraordinariamente grandes (Xiahe). ADN genoma completo a alta cobertura. Genéticamente distintos de neandertales y sapiens. Su linaje se separó del neandertal hace unos 390-440 ka (Prüfer et al., 2017, 10.1126/science.aao1887).", debate: "Sin cráneo conocido, no había diagnóstico morfológico formal. AVANCE DE 2025: la paleoproteómica identificó como denisovanos el cráneo de Harbin ('Homo longi', Fu et al. 2025) y la mandíbula de Penghu (Tsutaya et al. 2025), aportando por primera vez un rostro y ampliando su distribución asiática. Sigue abierto si 'Homo longi' debería ser el nombre formal de los denisovanos.", anatomia_craneal: "La morfología del cráneo de Harbin, biomolecularmente vinculado a una población denisovana en 2025, ofrece un referente craneal casi completo. Presenta una bóveda grande y robusta y una cara ancha. La variación morfológica del linaje sigue insuficientemente conocida y las reconstrucciones basadas en metilación no equivalen a observaciones fósiles directas. Bianfu aporta también dos fragmentos parietales identificados por proteómica.", anatomia_postcraneal: "Falange del meñique pequeña y robusta. Sin datos adicionales del postcráneo.", paleoecologia: "Cueva de Denisova (Siberia altaica). Mandíbula del Tibet a 3280 m. Posiblemente distribuidos por todo el este y sudeste de Asia durante el Pleistoceno medio y superior.", cultura: "En la cueva de Denisova se hallaron colgantes de diente y puntas de hueso de hace 49-43 ka. No está demostrado quién los hizo: denisovanos o humanos modernos (Douka et al., 2019).", referencias: [{a:"Krause et al.", y:2010, t:"The complete mitochondrial DNA genome of an unknown hominin from southern Siberia", j:"Nature", d:"10.1038/nature08976"}, {a:"Reich et al.", y:2010, t:"Genetic history of an archaic hominin group from Denisova Cave in Siberia", j:"Nature", d:"10.1038/nature09710"}, {a:"Chen et al.", y:2019, t:"A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau", j:"Nature", d:"10.1038/s41586-019-1139-x"}, {a:"Fu et al.", y:2025, t:"The proteome of the late Middle Pleistocene Harbin individual", j:"Science", d:"10.1126/science.adu9677"}, {a:"Douka et al.", y:2019, t:"Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave", j:"Nature", d:"10.1038/s41586-018-0870-z"}] }, val_time: 0.1 },
 
   { id: "flores", clado: "homo", nombre: "Homo floresiensis", anos: "~100-60 ka", ubicacion: "Indonesia", holo: "LB1", datacion: "Múltiples (U-series, luminiscencia, ESR, 14C)", cc: 417, dieta: "Caza", herramientas: "Líticas", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG/800px-Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG", mapa: MAPS.indonesia, 
     descripcion: "Homo floresiensis, el 'Hobbit', fue hallado en 2003 en la cueva Liang Bua (isla de Flores, Indonesia) y su publicación en 2004 provocó una de las mayores controversias de la paleoantropología del siglo XXI. Con solo ~1 m de altura y un cerebro de 417 cc —tamaño comparable al de Au. africanus— fabricaba y usaba herramientas líticas para cazar Stegodon (elefante enano) y otros animales de la fauna endémica insular. La hipótesis más aceptada es el enanismo insular a partir de H. erectus llegado a la isla: en entornos insulares con recursos limitados y sin grandes depredadores, la reducción corporal es una ventaja evolutiva bien documentada en otros mamíferos. La hipótesis alternativa de que LB1 era un H. sapiens con microcefalia patológica fue descartada por el análisis de LB6 (un segundo individuo de tamaño igualmente reducido). La morfología de la muñeca y del pie sugieren a algunos investigadores un ancestro más primitivo que H. erectus, posiblemente una especie que salió de África antes del propio erectus.",
@@ -6655,16 +6655,15 @@ function buildClimateContext(sp) {
   const startKa = tr.start * 1000;
   const endKa   = tr.end   * 1000;
 
-  // Calcular δ¹⁸O medio en el rango de la especie
+  // Valores extremos de LR04 en el rango de la especie (serie completa desde el 31-12-2026)
   const lr04InRange = LR04.filter(([ma]) => {
     const ka = ma * 1000;
     return ka >= endKa && ka <= startKa;
   });
-  const d18oMean = lr04InRange.length
-    ? (lr04InRange.reduce((s,[,v]) => s + v, 0) / lr04InRange.length).toFixed(2)
+  const conComa = v => v.toFixed(2).replace('.', ',');
+  const d18oRango = lr04InRange.length
+    ? `${conComa(Math.min(...lr04InRange.map(d=>d[1])))}-${conComa(Math.max(...lr04InRange.map(d=>d[1])))} ‰`
     : null;
-  const d18oMin = lr04InRange.length ? Math.min(...lr04InRange.map(d=>d[1])).toFixed(2) : null;
-  const d18oMax = lr04InRange.length ? Math.max(...lr04InRange.map(d=>d[1])).toFixed(2) : null;
 
   // MIS que solapan con el rango de la especie
   const overlappingMIS = MIS_STAGES.filter(mis => {
@@ -6678,36 +6677,14 @@ function buildClimateContext(sp) {
     ev.ka >= endKa && ev.ka <= startKa && ev.type !== 'reference'
   );
 
-  // δ¹⁸O interpretación
-  let climaInterpret = '';
-  if (d18oMean !== null) {
-    const mean = parseFloat(d18oMean);
-    if (mean > 4.5)      climaInterpret = '❄ Período predominantemente glacial — alta acumulación de hielo continental.';
-    else if (mean > 4.0) climaInterpret = '🌨 Clima frío-templado con ciclos glaciares frecuentes.';
-    else if (mean > 3.5) climaInterpret = '🌿 Clima transicional — coexistencia de períodos cálidos y frescos.';
-    else                 climaInterpret = '🌡 Período relativamente cálido — baja acumulación de hielo global.';
-  }
-
-  // Mini-gráfico SVG del δ¹⁸O en el rango de la especie
-  let sparkPath = '';
-  let sparkDots = '';
-  if (lr04InRange.length > 1) {
-    const vals  = lr04InRange.map(d=>d[1]);
-    const minV  = Math.min(...vals), maxV = Math.max(...vals);
-    const rng   = maxV - minV || 0.1;
-    const sparW = 220, sparH = 38;
-    const sparX = (i) => (i / (lr04InRange.length - 1)) * sparW;
-    const sparY = (v)  => sparH - 4 - ((v - minV) / rng) * (sparH - 8);
-    lr04InRange.forEach(([,v],i) => {
-      sparkPath += (i===0?'M':'L') + ` ${sparX(i).toFixed(1)} ${sparY(v).toFixed(1)} `;
-    });
-  }
+  const climaInterpret = lr04InRange.length < 2 ? ''
+    : 'El valor más bajo corresponde al momento más cálido; el más alto, al de más hielo.';
 
   const misListHtml = overlappingMIS.length > 0
     ? overlappingMIS.slice(0,8).map(m =>
         `<span class="detail-mis-chip ${m.warm ? 'warm' : 'cold'}">${m.warm?'🌿':'❄'} MIS ${m.stage}</span>`
       ).join(' ')
-    : '<span class="detail-climate-empty">Sin datos MIS para este rango</span>';
+    : '<span class="detail-climate-empty">Los estadios recogidos aquí abarcan los últimos 900 000 años</span>';
 
   const eventsHtml = overlappingEvents.length > 0
     ? overlappingEvents.slice(0,5).map(ev =>
@@ -6721,7 +6698,7 @@ function buildClimateContext(sp) {
   <div class="detail-climate-card">
     <div class="detail-climate-head">
       <h4>
-        🌡 Contexto Climático · LR04 / PAGES2k
+        🌡 Contexto climático global · LR04
       </h4>
       <a class="detail-climate-link" href="#view-clima" data-climate-link>
         Ver gráfico completo →
@@ -6731,16 +6708,16 @@ function buildClimateContext(sp) {
     <!-- KPIs climáticos -->
     <div class="detail-climate-kpis">
       <div class="detail-climate-kpi">
-        <span>δ¹⁸O medio</span>
-        <span>${d18oMean !== null ? d18oMean + ' ‰' : 'N/D'}</span>
+        <span>δ¹⁸O, mínimo y máximo</span>
+        <span>${d18oRango || 'Sin dato'}</span>
       </div>
       <div class="detail-climate-kpi warm">
         <span>MIS cálidos</span>
-        <span>${warmMIS}</span>
+        <span>${overlappingMIS.length ? warmMIS : 'Sin dato'}</span>
       </div>
       <div class="detail-climate-kpi cold">
         <span>MIS glaciares</span>
-        <span>${coldMIS}</span>
+        <span>${overlappingMIS.length ? coldMIS : 'Sin dato'}</span>
       </div>
     </div>
 
@@ -6760,8 +6737,7 @@ function buildClimateContext(sp) {
     </div>
 
     <p class="detail-climate-source">
-      Fuente: LR04 Stack — Lisiecki &amp; Raymo (2005) Paleoceanography 20:PA1003 ·
-      PAGES 2k Consortium (2013) Nature Geoscience 6:339
+      Fuente: Lisiecki y Raymo (2005), Paleoceanography, 20, PA1003. Es un registro global: no describe el clima local de cada yacimiento.
     </p>
   </div>`;
 }
@@ -9074,7 +9050,7 @@ const VIEW_META = {
   phylo:         { family: 'interpretar', title: 'Filogenia',     audience: 'Recomendada para nivel universitario',                goal: 'Pregunta principal: qué hipótesis relacionales compiten',       description: 'Visualiza linajes y conexiones con mayor detalle para leer afinidades, incertidumbres y continuidad evolutiva entre taxones.' },
   biogeo:        { family: 'interpretar', title: 'Biogeografía',  audience: 'Útil para análisis espacial comparado',               goal: 'Pregunta principal: cómo se distribuyen los hallazgos en el tiempo', description: 'Relaciona especies, regiones y secuencias para interpretar la expansión de los homininos como proceso geográfico e histórico.' },
   contexto:      { family: 'interpretar', title: 'Contexto',      audience: 'Recomendada para comprensión sistémica',              goal: 'Pregunta principal: qué relación existe entre ambiente y evolución', description: 'Superpone eventos geológicos, climáticos y ecológicos para mostrar la evolución como respuesta a presiones ambientales concretas.' },
-  clima:         { family: 'interpretar', title: 'Clima PAGES2k', audience: 'Útil para lectura paleoambiental guiada',             goal: 'Pregunta principal: qué cambios climáticos enmarcan el registro', description: 'Sincroniza proxies climáticos, eventos y taxones visibles para entender coexistencias y cambios de fondo en escalas largas.' },
+  clima:         { family: 'interpretar', title: 'Clima comparado', audience: 'Útil para lectura paleoambiental guiada',             goal: 'Pregunta principal: qué cambios climáticos enmarcan el registro', description: 'Sincroniza proxies climáticos, eventos y taxones visibles para entender coexistencias y cambios de fondo en escalas largas.' },
   coexistencias: { family: 'interpretar', title: 'Coexistencias', audience: 'Especialmente útil para resolver dudas frecuentes',   goal: 'Pregunta principal: cuántas especies convivieron a la vez',     description: 'Cruza intervalos temporales y taxones para visualizar simultaneidad, solapamiento y convivencia potencial entre especies humanas.' },
   revisiones:    { family: 'investigar',  title: 'Revisiones',    audience: 'Pensada para investigación y discusión académica',    goal: 'Pregunta principal: cómo cambia la taxonomía con el tiempo',    description: 'Recoge cambios de clasificación, propuestas y revisiones para mostrar que la taxonomía es una historia crítica y no una lista cerrada.' },
   genomica:      { family: 'investigar',  title: 'Paleogenómica', audience: 'Útil desde introducción guiada hasta seminario avanzado', goal: 'Pregunta principal: qué aporta el ADN antiguo a la filogenia', description: 'Integra ADN antiguo, introgresión, distancias genéticas y genes funcionales para conectar fósiles, linajes y evolución molecular sin confundir inferencia con evidencia directa.' },
@@ -17865,14 +17841,14 @@ function shareRegion(a, b) {
 //    6. Filtros de interacción
 //  Fuentes:
 //    MIS_STAGES: dataset integrado (Lisiecki & Raymo 2005, doi:10.1029/2004PA001071)
-//    Biomas: basado en deMenocal 2004 (doi:10.1016/j.epsl.2004.01.036)
+//    Biomas: deMenocal 2004 (doi:10.1016/S0012-821X(04)00003-2) y Cerling et al. 2011 (doi:10.1038/nature10306)
 //    Nicho: inferido de sp.dieta + sp.herramientas (dieta isótópica)
 // ══════════════════════════════════════════════════════════════════════════
 
 /**
  * Biomas dominantes por rango temporal (Ma BP).
  * Simplificación didáctica — solo Africa oriental + zona mediterránea.
- * Ref: deMenocal 2004; Potts 1998 (doi:10.1016/S0047-2484(98)00055-2)
+ * Ref: deMenocal 2004; Cerling et al. 2011
  * @type {Array<{from:number, to:number, biome:string, color:string}>}
  */
 const COEX_BIOMES = [
@@ -17882,8 +17858,8 @@ const COEX_BIOMES = [
   { from: 0.130,to: 0.780, biome: 'Pleistoceno medio variable', color: '#8a7a3a' },
   { from: 0.780,to: 1.800, biome: 'Sabana pulsada (ciclos 41k)', color: '#c07800' },
   { from: 1.800,to: 2.600, biome: 'Expansión sabana-bosque',    color: '#7a9a3a' },
-  { from: 2.600,to: 3.600, biome: 'Bosque / selva africana',    color: '#1a7a4a' },
-  { from: 3.600,to: 7.000, biome: 'Bosque cerrado / woodland',  color: '#2a6a2a' },
+  { from: 2.600,to: 3.600, biome: 'Mosaico, más abierto que cerrado',   color: '#1a7a4a' },
+  { from: 3.600,to: 7.000, biome: 'Mosaico de bosque y pastizal', color: '#2a6a2a' },
   { from: 7.000,to:30.000, biome: 'Mioceno – bosque tropical',  color: '#0a4a2a' },
 ];
 
@@ -19324,7 +19300,7 @@ const DATING_SITES = {
   olduvai: { label: 'Olduvai Gorge', age: 1.85, site: 'Tanzania', raw: ['Toba/cenizas volcánicas intercaladas', 'Fauna africana de Pleistoceno inferior', 'Industria olduvayense y niveles achelenses'], allowed: ['arar','esr','bio'] },
   hadar: { label: 'Hadar', age: 3.18, site: 'Etiopía', raw: ['Tufos volcánicos regionales', 'Estratigrafía de la Formación Hadar', 'Fauna de mosaico boscoso-abierto'], allowed: ['arar','bio'] },
   atapuerca: { label: 'Atapuerca Gran Dolina', age: 0.85, site: 'España', raw: ['Rellenos kársticos estratificados', 'ESR en dientes y en cuarzo del sedimento, y paleomagnetismo', 'Fauna europea del Pleistoceno inferior'], allowed: ['esr','bio'] },
-  sterkfontein: { label: 'Sterkfontein', age: 2.2, age_max: 3.67, site: 'Sudáfrica', raw: ['Brechas calcificadas', 'Fauna de cueva', 'U-Pb (Granger et al. 2022: ~3.67 Ma) vs. biocronología clásica (~2.2 Ma): debate activo. Ver ficha de Au. prometheus.'], allowed: ['bio','esr'] },
+  sterkfontein: { label: 'Sterkfontein', age: 2.2, age_max: 3.67, site: 'Sudáfrica', raw: ['Brechas calcificadas', 'Fauna de cueva', 'Nucleidos cosmogénicos (Granger et al., 2015: ~3.67 Ma) frente a U-Pb de las coladas (Walker et al., 2006: ~2.2 Ma): debate activo. Ver ficha de Au. prometheus.'], allowed: ['bio','esr'] },
   denisova: { label: 'Cueva de Denisova', age: 0.10, site: 'Siberia', raw: ['Sedimentos con ADN antiguo', 'Carbones puntuales en niveles superiores', 'OSL/14C según unidad'], allowed: ['c14','useries','esr','bio'] },
   jebel: { label: 'Jebel Irhoud', age: 0.315, site: 'Marruecos', raw: ['Sílex calentado', 'ESR/TL en contexto arqueológico', 'Fauna norteafricana del Pleistoceno medio'], allowed: ['esr','useries','bio'] }
 };

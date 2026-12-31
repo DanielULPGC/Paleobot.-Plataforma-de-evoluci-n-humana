@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Errores de la auditoría y series climáticas originales · 31/12/2026
+
+- El atlas usa las series LR04 y EPICA originales y se corrigen siete errores del curso, la guía, el atlas y la consulta ligera. Detalle en `docs/validacion/resultados/2026-12-31_errores-y-clima.md`.
+
 ## Pie de Homo naledi, genes y cerebro, y alcance de Au. africanus · 31/12/2026
 
 - Tres ampliaciones con estudios de 2026 y undécima hipótesis: «¿Cómo surgió la consciencia humana?». Detalle en `docs/validacion/resultados/2026-12-31_naledi-cerebro-taung.md`.
