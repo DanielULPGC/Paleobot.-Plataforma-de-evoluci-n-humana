@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Localización de Florisbad y pregunta sobre los restos humanos · 31/12/2026
+
+- Florisbad deja de figurar en la «Cuna de la Humanidad» y tiene su propio punto. «Preguntas y dudas abiertas» añade «¿De quién son los huesos que estudiamos?». Detalle en `docs/validacion/resultados/2026-12-31_florisbad-lugar-y-huesos.md`.
+
 ## Edad de Florisbad en todo el atlas · 31/12/2026
 
 - El cráneo de Florisbad (*Homo helmei*) pasa de ~259 ka a 212-154 ka (Ecker et al., 2026) en la cronología, la ficha, la consulta ligera y el recorrido. Detalle en `docs/validacion/resultados/2026-12-31_florisbad-edad.md`.

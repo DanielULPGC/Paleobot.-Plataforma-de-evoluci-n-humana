@@ -585,6 +585,7 @@
     turkana:   { nombre: 'Rift oriental (Turkana y Olduvai)', lat: -1, lon: 36 },
     afar:      { nombre: 'Afar, Etiopía', lat: 11, lon: 40 },
     sudafrica: { nombre: 'Cuna de la Humanidad, Sudáfrica', lat: -26, lon: 28 },
+    florisbad: { nombre: 'Florisbad, Estado Libre, Sudáfrica', lat: -28.8, lon: 26.1 },
     europa:    { nombre: 'Europa', lat: 47, lon: 8 },
     flores:    { nombre: 'Flores, Indonesia', lat: -8.6, lon: 121 },
     filipinas: { nombre: 'Luzón, Filipinas', lat: 17.7, lon: 121.8 },
@@ -612,7 +613,7 @@
     luzonensis:'filipinas', longi:'china', daliensis:'shaanxi', juluensis:'xujiayao',
     penghu:'taiwan', jebel_irhoud:'magreb', omo_i:'omo', denisovanos:'altai',
     deyiremeda:'afar', prometheus:'sudafrica', gautengensis:'sudafrica', georgicus:'caucaso',
-    rhodesiensis:'africa', bodoensis:'africa', cepranensis:'europa', helmei:'sudafrica',
+    rhodesiensis:'africa', bodoensis:'africa', cepranensis:'europa', helmei:'florisbad',
     idaltu:'afar', erectus_erectus:'java', erectus_pekinensis:'china', erectus_soloensis:'java'
   };
   var geoNota = {
@@ -623,6 +624,7 @@
     penghu:'La mandíbula fue recuperada del fondo marino; la coordenada es aproximada.',
     denisovanos:'Linaje documentado genéticamente en Siberia y relacionado con fósiles de otras regiones de Asia.',
     afarensis:'Documentado también en Laetoli (Tanzania).',
+    africanus:'El primer fósil, el niño de Taung, procede de otro lugar de Sudáfrica.',
     erectus:'De origen africano, se dispersó por Eurasia (por ejemplo, Dmanisi, en el Cáucaso, y Java).',
     heidelbergensis:'Registrado tanto en Europa como en África, según distintas interpretaciones.',
     neanderthalensis:'Presente también en Asia occidental.',

@@ -331,7 +331,7 @@
   function svgCorpusContinentes(id) {
     var D = window.AtlasPaleo || {}, T = D.taxones || [];
     var CONT = {
-      'África': ['victoria', 'uganda', 'nakali', 'chorora', 'chad', 'tugen', 'turkana', 'afar', 'sudafrica', 'africa', 'magreb', 'omo'],
+      'África': ['victoria', 'uganda', 'nakali', 'chorora', 'chad', 'tugen', 'turkana', 'afar', 'sudafrica', 'florisbad', 'africa', 'magreb', 'omo'],
       'Europa': ['europa', 'cataluna', 'balcanes'],
       'Asia': ['caucaso', 'altai', 'china', 'shaanxi', 'xujiayao', 'taiwan', 'java', 'flores', 'filipinas']
     };
