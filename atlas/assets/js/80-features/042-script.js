@@ -27,7 +27,7 @@
     'view-map':           { fn: 'renderMapView',         label: 'Mapa Leaflet'      },
     'view-phylo':         { fn: 'renderPhyloView',       label: 'Filogenia D3'      },
     'view-tree':          { fn: 'renderTreeView',        label: 'Cladograma D3'     },
-    'view-clima':         { fn: 'renderClimaView',       label: 'Clima PAGES2k'     },
+    'view-clima':         { fn: 'renderClimaView',       label: 'Clima comparado'     },
     'view-coexistencias': { fn: 'renderCoexistenciaView',label: 'Coexistencias'     },
     'view-dispersal':     { fn: 'renderDispersalView',   label: 'Simulador'         },
     'view-estratigrafia': { fn: 'renderEstratigrafiaView',label: 'Estratigrafía'    },

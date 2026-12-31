@@ -764,7 +764,8 @@
       "git_blob_sha1": "7ba43b8ba70ee895ac55110c2b9692f9245f54ad",
       "sha256": "07341e68c25ab54bdf3714143971e1747b0e2d641afef06e016c9e430370259c",
       "retained_paths": [
-        "atlas/assets/js/10-legacy-ui/031-paleobot-v59-block-panel-sync.js"
+        "atlas/assets/js/10-legacy-ui/031-paleobot-v59-block-panel-sync.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/031-paleobot-v59-block-panel-sync.js.snapshot"
       ]
     },
     {
@@ -1075,7 +1076,8 @@
       "git_blob_sha1": "679ab1f23004556e32959580bd61e41a5542cddd",
       "sha256": "672352c0e678f548ef04a23a858cb2d83870058853115430b3f574e8b5dd98a9",
       "retained_paths": [
-        "atlas/assets/js/80-features/042-script.js"
+        "atlas/assets/js/80-features/042-script.js",
+        "docs/historial/BASE_4D320EE/atlas/assets/js/80-features/042-script.js.snapshot"
       ]
     },
     {

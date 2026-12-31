@@ -182,12 +182,12 @@
         {
           enunciado: 'En este atlas, ¿cuál es la entrada del género <em>Homo</em> más antigua documentada fuera de África?',
           opciones: [
-            ['<em>Homo georgicus</em>, en Dmanisi (Cáucaso), hacia 1,85-1,77 Ma.', true,
-              'Correcto. Su ficha la presenta como la salida de África más temprana documentada; con frecuencia se incluye en un <em>Homo erectus</em> de sentido amplio.'],
-            ['<em>Homo antecessor</em>, en Europa occidental, hacia 1,2-0,8 Ma.', false,
-              'Es posterior: Dmanisi es unos 0,6 Ma más antiguo.'],
-            ['<em>Homo erectus erectus</em>, en Java (Indonesia), hacia 1-0,5 Ma.', false,
-              'Es posterior: Dmanisi es casi 0,9 Ma más antiguo.']
+            ['<em>Homo georgicus</em>, en Dmanisi (Cáucaso), hacia 1,78-1,76 Ma.', true,
+              'Correcto. Su ficha la presenta como una de las salidas de África más tempranas; con frecuencia se incluye en un <em>Homo erectus</em> de sentido amplio.'],
+            ['<em>Homo antecessor</em>, en Europa occidental, hacia 0,95-0,77 Ma.', false,
+              'Es posterior: Dmanisi es unos 0,8 Ma más antiguo.'],
+            ['<em>Homo erectus erectus</em>, en Java (Indonesia), hacia 1,3-0,43 Ma.', false,
+              'Es posterior: Dmanisi es unos 0,5 Ma más antiguo.']
           ]
         },
         {

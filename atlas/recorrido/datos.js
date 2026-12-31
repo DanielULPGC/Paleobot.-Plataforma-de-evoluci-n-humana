@@ -532,7 +532,7 @@
       nota:'Propuesto en 2010 para restos sudafricanos atribuidos antes a Homo habilis; su validez está discutida. La barra es la edad del relleno de Sterkfontein que contiene el holotipo, StW 53.',
       fuentes:['curnoe2010','herries2011'] },
     { id:'georgicus', n:'Homo georgicus', c:'homo', desde:1.78, hasta:1.76, debatido:true,
-      nota:'Nombre aplicado a los fósiles de Dmanisi (Georgia), la salida más temprana de África documentada. Los fósiles tienen unos 1,78-1,76 Ma; las primeras herramientas del yacimiento, 1,85-1,78 Ma. Con frecuencia se incluyen en un Homo erectus de sentido amplio.',
+      nota:'Nombre aplicado a los fósiles de Dmanisi (Georgia), una de las salidas de África más tempranas documentadas. En 2026 se propuso que ʿUbeidiya (Israel) es probablemente más antigua. Los fósiles tienen unos 1,78-1,76 Ma; las primeras herramientas del yacimiento, 1,85-1,78 Ma. Con frecuencia se incluyen en un Homo erectus de sentido amplio.',
       fuentes:['woodBoyle2016','ferring2011'] },
     { id:'rhodesiensis', n:'Homo rhodesiensis', c:'homo', desde:0.324, hasta:0.274, debatido:true,
       nota:'Nombre del cráneo de Kabwe (Zambia). Su uso está en revisión: se ha propuesto abandonarlo, en parte por su asociación colonial, en favor de otras denominaciones. El intervalo es el margen de la fecha del cráneo, 299 ± 25 ka, no la duración de una especie.',

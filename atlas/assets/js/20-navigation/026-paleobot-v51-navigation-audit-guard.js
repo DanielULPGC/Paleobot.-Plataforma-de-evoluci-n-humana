@@ -28,7 +28,7 @@
   const LABELS = {
     timeline:'Cronología', map:'Mapa', continentes:'Continentes', africa:'África', asia:'Asia', europe:'Europa', america:'América',
     yacimientos:'Yacimientos', biogeo:'Biogeografía', contexto:'Contexto', paleoecologia:'Paleoecología', tree:'Árbol consenso',
-    phylo:'Filogenia', clima:'Clima PAGES2k', coexistencias:'Coexistencias', primatologia:'Primatología', constructor:'Constructor',
+    phylo:'Filogenia', clima:'Clima comparado', coexistencias:'Coexistencias', primatologia:'Primatología', constructor:'Constructor',
     revisiones:'Revisiones', genomica:'Biomoléculas', paleoproteomica:'Paleoproteómica', datacion:'Datación', debates:'Debates', socratico:'Socrático',
     estratigrafia:'Estratigrafía', tafonomia:'Tafonomía', introgresion:'Introgresión', holotipos:'Holotipos',
     dispersal:'Dispersión', aula:'Aula', recursos:'Recursos', itinerarios:'Itinerarios'
