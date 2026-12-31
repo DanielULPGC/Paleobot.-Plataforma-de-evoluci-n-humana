@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Caso para decidir: origen de *Homo sapiens* · 31/12/2026
+
+- Segundo caso en cinco pruebas: ¿surgió nuestra especie en un solo lugar de África? Con mapa y tres esquemas propios. Detalle en `docs/validacion/resultados/2026-12-31_caso-sapiens.md`.
+
 ## Cráneo de *Australopithecus afarensis* · 31/12/2026
 
 - «Los huesos, de cerca» compara ahora tres cráneos: chimpancé, *Australopithecus afarensis* (A.L. 444-2, reconstrucción digital, CC0) y persona. Detalle en `docs/validacion/resultados/2026-12-31_craneo-afarensis.md`.
