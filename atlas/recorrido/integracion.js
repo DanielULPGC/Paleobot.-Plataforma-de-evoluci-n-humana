@@ -4,6 +4,7 @@
   const routes={
     'cronologia.html':'timeline',
     'parentesco.html':'phylo',
+    'evolucion.html':'phylo',
     'territorio.html':'map',
     'clima.html':'clima',
     'metodos.html':'datacion',
@@ -29,7 +30,7 @@
      siguen en el documento, ocultos (integracion.css); ningún texto de contenido cambia. */
   // Los cinco bloques del índice (index.html); Parentesco y Fichas son vistas del bloque 01, como en el índice.
   const PASOS=[
-    {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
+    {f:'cronologia.html',t:'Cronología',sub:[{f:'cronologia.html',t:'Línea del tiempo'},{f:'evolucion.html',t:'Cómo funciona la evolución'},{f:'parentesco.html',t:'Parentesco'},{f:'ficha.html',t:'Fichas'}]},
     {f:'territorio.html',t:'Territorio'},
     {f:'clima.html',t:'Clima'},
     {f:'metodos.html',t:'Métodos',sub:[{f:'metodos.html',t:'Cómo lo sabemos'},{f:'huellas.html',t:'Huellas del mundo'},{f:'huesos.html',t:'Leer el movimiento'},{f:'preguntas.html',t:'Preguntas y dudas'},{f:'caso-naledi.html',t:'Caso: H. naledi'},{f:'caso-sapiens.html',t:'Caso: H. sapiens'}]},
