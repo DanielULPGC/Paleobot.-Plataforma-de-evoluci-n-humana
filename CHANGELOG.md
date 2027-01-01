@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## «¿Por qué nos duelen las rodillas y la espalda?» · 01/01/2027
+
+- Pregunta nueva y un párrafo sobre la regulación de los genes en «Cómo funciona la evolución». Detalle en `docs/validacion/resultados/2027-01-01_rodillas-y-espalda.md`.
+
 ## Correcciones de artículos citados y mejoras técnicas · 31/12/2026
 
 - Seis correcciones publicadas leídas, sin efecto en el recurso; política de seguridad en el recorrido, botones de opción de 24 px y aviso en las copias antiguas. Detalle en `docs/validacion/resultados/2026-12-31_correcciones-y-tecnica.md`.
