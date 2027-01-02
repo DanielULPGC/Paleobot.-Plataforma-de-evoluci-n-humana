@@ -25,7 +25,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N+dby1Lqe1uFpLxcvzma+PfRhZdHnHY8slDRE6yBh8E=' 'sha256-X/uNTuaFQPIUn3iAuOkiiqkdOMYQtRyYvpTzqPNwwpY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N+dby1Lqe1uFpLxcvzma+PfRhZdHnHY8slDRE6yBh8E=' 'sha256-EWaFQzijWjKMDOSh4D67/xSWlBeqQw4Ty2p2X8mD8fE='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cronología · Atlas de paleoantropología</title>
 <meta name="description" content="Bloque 01 del recorrido: las especies del atlas situadas en el tiempo, con el tipo de datación y sus cautelas.">
@@ -44,7 +44,7 @@
 <link rel="stylesheet" href="../../assets/paleobot-base.css">
 <style>
 :root{--fondo:var(--papel);--fondo-alt:var(--superficie);--tinta-suave:var(--tinta-2);--radio:var(--r-contenedor);
-  --c-basales:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;
+  --c-mioceno:#a79a92;--c-primeros:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;
   --ft:var(--f-titulo);--fc:var(--f-lectura)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -73,17 +73,40 @@ a{color:var(--acento)}
 .leyenda i{width:16px;height:16px;border-radius:4px;display:inline-block}
 
 .grafico{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
-.eje{position:relative;height:26px;margin-left:180px;border-bottom:1px solid rgba(243,239,231,.25)}
-.eje .tick{position:absolute;top:0;transform:translateX(-50%);font-size:var(--t-xs);color:var(--tinta-suave)}
-.eje .tick::after{content:'';position:absolute;left:50%;top:20px;width:1px;height:6px;background:rgba(243,239,231,.25)}
-.eje-titulo{margin-left:180px;font-size:var(--t-xs);color:var(--tinta-suave);margin-top:var(--e-1);letter-spacing:.04em}
+/* 02-01-2027 · Tres escalas. Con una sola, de 23 Ma a hoy, siete simios del Mioceno ocupaban dos tercios del ancho y
+   veintiuna entradas de Homo se apretaban en el 4 % final. El nombre va completo a la izquierda y las fechas, a la derecha. */
+.grafico{--col-n:270px;--col-f:150px}
+/* El eje acompaña al desplazarse. «overflow-x:hidden» en html y body (integracion.css) lo impedía; «clip» evita igual el
+   desbordamiento. Las dos barras de navegación siguen sin fijarse, como hasta ahora, para no quitar sitio a la gráfica. */
+html>body{overflow-x:clip}
+body .barra,body .pb-pasos{position:static}
+.escalas{border:0;margin:0 0 var(--e-2);min-width:0}
+.escalas legend{font-weight:600;font-size:var(--t-s);margin-bottom:var(--e-2)}
+.escalas div{display:flex;gap:var(--e-2);flex-wrap:wrap}
+.escalas button{font:inherit;font-size:var(--t-s);font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);background:var(--superficie);color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
+.escalas button[aria-pressed="true"]{background:var(--acento);color:var(--sobre-acento)}
+.escalas button:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
+.escala-nota{color:var(--tinta-suave);font-size:var(--t-s);max-width:70ch;margin-bottom:var(--e-3);min-height:3.2em}
+.eje-titulo{margin:0 var(--col-f) 0 var(--col-n);font-size:var(--t-xs);color:var(--tinta-suave);letter-spacing:.04em}
+.eje{position:sticky;top:0;z-index:3;height:30px;padding:0 var(--col-f) 0 var(--col-n);background:var(--papel);border-bottom:1px solid var(--borde)}
+.eje div{position:relative;height:100%}
+.eje .tick{position:absolute;top:5px;transform:translateX(-50%);font-size:var(--t-xs);color:var(--tinta-suave);white-space:nowrap}
+.eje .tick::after{content:'';position:absolute;left:50%;top:20px;width:1px;height:5px;background:var(--tinta-suave)}
 
 .grupo{margin-top:var(--e-5)}
-.grupo h2{font-family:var(--ft);font-weight:700;font-size:var(--t-m);color:var(--tinta);margin-bottom:var(--e-2);padding-left:2px}
-.fila{position:relative;height:34px;margin-bottom:6px;display:flex;align-items:center}
-.fila .etq{width:180px;flex:0 0 180px;font-size:var(--t-xs);font-style:italic;color:var(--tinta-suave);padding-right:10px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pista{position:relative;flex:1;height:100%}
-.barra-taxon{position:absolute;top:6px;height:22px;border-radius:var(--r-control);border:none;cursor:pointer;color:var(--sobre-acento);font-family:var(--fc);font-weight:600;font-size:var(--t-xs);display:flex;align-items:center;padding:0 8px;overflow:hidden;white-space:nowrap;transition:filter .15s,transform .15s}
+.grupo h2{font-family:var(--ft);font-weight:700;font-size:var(--t-m);color:var(--tinta);margin-bottom:var(--e-2);display:flex;align-items:center;gap:var(--e-2)}
+.grupo h2 i{width:14px;height:14px;border-radius:4px;flex:none}
+.fila{display:grid;grid-template-columns:var(--col-n) 1fr var(--col-f);align-items:center;cursor:pointer}
+.fila:hover{background:var(--acento-suave)}
+.fila .etq{font-size:var(--t-s);line-height:1.25;color:var(--tinta);padding-right:var(--e-3);text-align:right}
+.fila .fechas{font-size:var(--t-xs);color:var(--tinta-suave);padding-left:var(--e-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* Cuadrícula: una línea en cada marca del eje, contada desde hoy (derecha). */
+.pista{position:relative;height:36px;background-image:linear-gradient(to left,var(--borde) 1px,transparent 1px);background-size:var(--reja,20%) 100%;background-position:right top;background-repeat:repeat-x}
+.barra-taxon{position:absolute;border-radius:var(--r-control);border:none;padding:0;min-width:6px;cursor:pointer;overflow:hidden;transition:filter .15s,transform .15s}
+/* La entrada empieza antes de lo que cabe en la escala: el borde izquierdo se difumina. */
+.barra-taxon.sigue{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000 34px);mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000 34px);border-top-left-radius:0;border-bottom-left-radius:0}
+.flecha{position:absolute;top:50%;transform:translate(-100%,-50%);padding-right:2px;font-size:var(--t-s);line-height:1;color:var(--tinta);pointer-events:none}
+.volver-fila{font:inherit;font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);background:none;color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
 .barra-taxon:hover{filter:brightness(1.12)}
 .barra-taxon:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
 .barra-taxon[aria-pressed="true"]{outline:3px solid var(--tinta);outline-offset:2px}
@@ -120,34 +143,38 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 .barra-taxon.rel-direct::after,.leyenda-datacion i.m-direct::after{background:rgba(0,0,0,.55)}
 .barra-taxon.rel-indirect::after,.leyenda-datacion i.m-indirect::after{background:repeating-linear-gradient(135deg,rgba(0,0,0,.7) 0 3px,transparent 3px 7px)}
 .barra-taxon.rel-mixed::after,.leyenda-datacion i.m-mixed::after{background:radial-gradient(rgba(0,0,0,.75) 1.3px,transparent 1.8px) 0 0/6px 6px}
-.barra-taxon.minima::before{content:'◂';margin-right:3px}
 .barra-taxon.rel-none,.leyenda-datacion .m-none{background:var(--papel)!important;color:var(--tinta);border:2px dotted var(--tinta-suave)}
 .barra-taxon.alternativas,.leyenda-datacion .m-alt{box-shadow:inset 0 0 0 2px var(--papel);border:2px dashed var(--tinta)}
 .leyenda-datacion{max-width:1150px;margin:var(--e-3) auto 0;padding:0 var(--margen);display:flex;gap:var(--e-2) var(--e-4);flex-wrap:wrap;align-items:center;font-size:var(--t-s);color:var(--tinta-suave)}
 .leyenda-datacion strong{color:var(--tinta)}
 .leyenda-datacion span{display:inline-flex;align-items:center;gap:var(--e-2)}
 .leyenda-datacion i{position:relative;overflow:hidden;width:28px;height:18px;border-radius:4px;display:inline-block;background-color:var(--acento);flex:0 0 auto}
+.leyenda-datacion .m-sigue{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000);mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000)}
 .leyenda-datacion .m-min{background:none;width:auto;height:auto;font-style:normal;font-weight:700;color:var(--tinta)}
 .criterio{max-width:1150px;margin:var(--e-3) auto 0;padding:0 var(--margen);color:var(--tinta-suave);font-size:var(--t-s)}
 .criterio p{max-width:70ch}
 @media (max-width:720px){
-  .eje,.eje-titulo{margin-left:0}
-  .fila{flex-direction:column;align-items:stretch;height:auto;margin-bottom:14px}
-  .fila .etq{width:auto;flex:none;text-align:left;margin-bottom:3px}
-  .pista{height:26px}
+  .grafico{--col-n:0px;--col-f:0px}
+  .escalas div{display:grid;grid-template-columns:repeat(3,1fr)}
+  .escalas button{padding:var(--e-2) var(--e-1);line-height:1.25}
+  .escala-nota{min-height:5.6em}
+  .eje .tick:first-child{transform:none}
+  .eje .tick:first-child::after{left:0}
+  .eje .tick:last-child{transform:translateX(-100%)}
+  .eje .tick:last-child::after{left:100%}
+  .fila{grid-template-columns:1fr auto;padding-top:var(--e-2)}
+  .fila .etq{text-align:left}
+  .pista{grid-column:1/-1;grid-row:2}
 }
 /* PB-GH-10 · piso de corrección
-   - Barras de 24 px de alto; en pantallas estrechas, sin el epíteto truncado dentro de la barra (el nombre
-     completo ya está encima y en su aria-label) y con pista de 32 px: ni la barra ni su anillo de foco
-     invaden la fila siguiente.
+   - Barras de 24 px de alto, sin texto dentro (el nombre completo está al lado o encima y en su aria-label), en una
+     pista de 36 px: ni la barra ni su anillo de foco invaden la fila siguiente.
    - Reserva de altura para lo que pinta el script (CLS de carga): la leyenda y la rejilla de barras. */
-.barra-taxon{top:5px;height:24px}
+.barra-taxon{top:6px;height:24px}
 .leyenda{min-height:1.6rem}
 #grupos{min-height:100vh}
 @media (max-width:720px){
   .leyenda{min-height:3.4rem}
-  .pista{flex:none;height:32px} /* con flex:1 la pista medía 0 px en columna y la barra invadía la fila siguiente */
-  .barra-taxon{top:4px;font-size:0;padding:0}
 }
 .barra-taxon.destacado{animation:destello 1.6s ease 2}
 @keyframes destello{50%{filter:brightness(1.35)}}
@@ -196,6 +223,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   <span><i class="m-mixed" aria-hidden="true"></i>ambas (mixta)</span>
   <span><i class="m-min" aria-hidden="true">◂</i>edad mínima: puede ser más antiguo</span>
   <span><i class="m-alt" aria-hidden="true"></i>hay otra edad publicada</span>
+  <span><i class="m-sigue" aria-hidden="true"></i>empieza antes del inicio de la escala</span>
   <span><i class="m-none" aria-hidden="true"></i>sin datación revisada</span>
 </div>
 <div class="criterio">
@@ -205,8 +233,14 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 
 <main id="grafico" class="grafico" aria-label="Línea del tiempo del atlas">
   <p class="pb-alternativa">Los mismos datos, en texto: <a href="#tabla">tabla de rangos y fuentes</a>.</p>
-  <div class="eje" id="eje"></div>
-  <div class="eje-titulo">Millones de años antes del presente (Ma)</div>
+  <fieldset class="escalas" id="escalas"><legend>Elija el periodo que quiere ver</legend><div>
+    <button type="button" data-escala="siete" aria-pressed="true">Últimos 7,5 millones</button>
+    <button type="button" data-escala="millon" aria-pressed="false">Último millón</button>
+    <button type="button" data-escala="todo" aria-pressed="false">Todo: 23 millones</button>
+  </div></fieldset>
+  <p class="escala-nota" id="escala-nota" aria-live="polite"></p>
+  <div class="eje-titulo" id="eje-titulo"></div>
+  <div class="eje" aria-hidden="true"><div id="eje"></div></div>
   <div id="grupos"></div>
 </main>
 
@@ -214,7 +248,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="panel" id="panel">
     <h3>Seleccione una entrada</h3>
     <p class="meta">Explore la línea del tiempo</p>
-    <p>Pulse cualquier barra (o navegue con el tabulador y pulse Intro) para ver el rango temporal, el clado y la fuente de cada entrada.</p>
+    <p>Pulse cualquier entrada (o navegue con el tabulador y pulse Intro) para ver el rango temporal, el grupo y la fuente de cada una.</p>
   </div>
 </section>
 
@@ -227,7 +261,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="pb-tabla-desplazable" tabindex="0" role="region" aria-label="Tabla de datos (desplazable)">
   <table>
     <caption>Entradas taxonómicas y paleopoblacionales con su rango temporal aproximado (Ma). Fuentes: síntesis y estudios primarios citados.</caption>
-    <thead><tr><th scope="col">Taxón</th><th scope="col">Clado</th><th scope="col">Rango aproximado (Ma)</th><th scope="col">Qué se fechó</th><th scope="col">Fuente</th></tr></thead>
+    <thead><tr><th scope="col">Taxón</th><th scope="col">Grupo</th><th scope="col">Rango aproximado (Ma)</th><th scope="col">Qué se fechó</th><th scope="col">Fuente</th></tr></thead>
     <tbody id="cuerpo-tabla"></tbody>
   </table>
   </div>
@@ -253,14 +287,20 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 (() => {
   'use strict';
 
-  // Escala del eje: 23 Ma (izquierda) a 0 (derecha, presente).
+  /* 02-01-2027 · Tres escalas lineales, todas con hoy a la derecha. «siete» llega a 7,5 Ma porque la entrada más antigua
+     de los posibles homininos (Sahelanthropus) empieza en 7,2 Ma. */
   const DATOS = window.AtlasPaleo;
   if (!DATOS) {
     document.getElementById('panel').innerHTML = '<h3>Error de datos</h3><p>No se pudo cargar datos.js. Verifique que el fichero acompaña a esta página.</p>';
     return;
   }
-  const MAX = DATOS.meta.ejeMaxMa;               // escala del eje (Ma)
-  const maX = (ma) => (1 - ma / MAX) * 100;      // % desde la izquierda
+  const ESCALAS = {
+    siete: { max: 7.5, paso: 1, titulo: 'Millones de años antes del presente (Ma)' },
+    millon: { max: 1, paso: .2, titulo: 'Miles de años antes del presente (ka): 1000 ka son 1 millón de años' },
+    todo: { max: DATOS.meta.ejeMaxMa, paso: 5, titulo: 'Millones de años antes del presente (Ma)' }
+  };
+  let escala = 'siete';
+  const maX = (ma) => (1 - ma / ESCALAS[escala].max) * 100;      // % desde la izquierda
   const CLADOS = DATOS.clados;
   const FUENTES = DATOS.fuentes;
   const TAXONES = DATOS.taxones;
@@ -281,20 +321,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   // 23-12-2026 · Las entradas puntuales (desde = hasta: Omo I y H. luzonensis) son edades mínimas: «≥».
   const rango = (t) => t.desde === t.hasta ? '≥' + fmt(t.desde) : `${fmt(t.desde)} a ${t.hasta === 0 ? 'presente' : fmt(t.hasta)}`;
 
-  // Marcas legibles para cualquier amplitud temporal del corpus.
-  const eje = document.getElementById('eje');
-  const paso = MAX > 15 ? 5 : 1;
-  const marcas = [MAX];
-  for (let ma = Math.floor(MAX / paso) * paso; ma >= 0; ma -= paso) {
-    if (ma !== MAX) marcas.push(ma);
-  }
-  marcas.forEach((ma) => {
-    const d = document.createElement('div');
-    d.className = 'tick'; d.style.left = maX(ma) + '%'; d.textContent = ma;
-    eje.appendChild(d);
-  });
-
-  // Leyenda de clados
+  // Leyenda de grupos
   const ley = document.getElementById('leyenda');
   Object.values(CLADOS).forEach(cl => {
     const s = document.createElement('span');
@@ -336,33 +363,99 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
     document.querySelectorAll('.barra-taxon').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === t.id)));
   }
 
-  // Barras agrupadas por clado
-  const cont = document.getElementById('grupos');
-  Object.keys(CLADOS).forEach(ck => {
-    const grupo = document.createElement('div');
-    grupo.className = 'grupo';
-    const h = document.createElement('h2'); h.textContent = CLADOS[ck].nombre; grupo.appendChild(h);
-    TAXONES.filter(t => t.c === ck).forEach(t => {
-      const fila = document.createElement('div'); fila.className = 'fila';
-      const etq = document.createElement('div'); etq.className = 'etq'; etq.innerHTML = `<em>${t.n}</em>`;
-      const pista = document.createElement('div'); pista.className = 'pista';
-      const b = document.createElement('button');
-      b.className = 'barra-taxon'; b.type = 'button'; b.dataset.id = t.id;
-      const izq = maX(t.desde), der = maX(t.hasta);
-      let ancho = der - izq; if (ancho < 1.5) ancho = 1.5; // ancho mínimo usable
-      b.style.left = izq + '%'; b.style.width = ancho + '%';
-      b.style.backgroundColor = CLADOS[ck].color; // backgroundColor, no background: el atajo borraría el patrón de la datación
-      b.setAttribute('aria-pressed', 'false');
-      const dt = datacion(t);
-      dt.clase.forEach((c) => b.classList.add(c));
-      b.setAttribute('aria-label', `${t.n}. ${CLADOS[t.c].nombre}. Rango aproximado ${rango(t)}.${dt.texto ? ' ' + dt.texto + '.' : ''}`);
-      b.textContent = t.n.split(' ')[1] || t.n; // epíteto, para no saturar
-      b.addEventListener('click', () => mostrar(t));
-      pista.appendChild(b);
-      fila.appendChild(etq); fila.appendChild(pista); grupo.appendChild(fila);
+  // El detalle queda bajo un gráfico largo: se lleva la vista hasta él y se ofrece volver a la fila (como en Parentesco).
+  const suave = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  const barraDe = (id) => document.querySelector('.barra-taxon[data-id="' + id + '"]');
+  function abrir(t) {
+    mostrar(t);
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'volver-fila'; b.textContent = 'Volver a la gráfica';
+    b.addEventListener('click', () => {
+      if (!barraDe(t.id)) ver(menorQueContiene(t.desde));
+      const x = barraDe(t.id);
+      x.scrollIntoView({ block: 'center', behavior: suave() }); x.focus({ preventScroll: true });
     });
-    cont.appendChild(grupo);
-  });
+    panel.appendChild(b);
+    panel.tabIndex = -1; panel.focus({ preventScroll: true });   // con el teclado, el foco acompaña a la vista
+    panel.scrollIntoView({ block: 'center', behavior: suave() });
+  }
+
+  // Barras por grupo y, dentro de cada uno, de la entrada más antigua a la más reciente
+  const cont = document.getElementById('grupos'), eje = document.getElementById('eje');
+  const ORDENADOS = Object.keys(CLADOS).map(ck => [ck, TAXONES.filter(t => t.c === ck).sort((a, b) => b.desde - a.desde || b.hasta - a.hasta)]);
+  const fuera = (t) => t.hasta >= ESCALAS[escala].max;   // acabó antes de que empiece la escala
+  const plural = (n, uno, varios) => n + ' ' + (n === 1 ? uno : varios);
+
+  function nota() {
+    const o = TAXONES.filter(fuera), n = TAXONES.length;
+    if (escala === 'siete') return `Desde los posibles primeros homininos y el simio <em>Graecopithecus</em>, de la misma época, hasta hoy. Faltan ${plural(o.length, 'entrada más antigua', 'entradas más antiguas')}, todas simios del Mioceno: están en «Todo».`;
+    if (escala === 'millon') return `Aquí solo quedan entradas de <em>Homo</em>: ${n - o.length} de las ${n} del atlas. Sirve para ver quiénes coincidieron en la etapa más reciente. <em>Paranthropus robustus</em> se extinguió hacia el comienzo de esta escala, hace alrededor de 1 millón de años.`;
+    return `Las ${n} entradas del atlas a la misma escala. Las más recientes quedan muy juntas a la derecha y algunas barras parecen llegar a hoy: lea las fechas o elija otro periodo.`;
+  }
+
+  function ver(cual) {
+    escala = cual;
+    const E = ESCALAS[escala], elegida = document.querySelector('.barra-taxon[aria-pressed="true"]');
+    const id = elegida && elegida.dataset.id;
+    document.querySelectorAll('#escalas button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.escala === escala)));
+    document.getElementById('escala-nota').innerHTML = nota();
+    document.getElementById('eje-titulo').textContent = E.titulo;
+    cont.style.setProperty('--reja', (E.paso / E.max * 100) + '%');
+    eje.textContent = ''; cont.textContent = '';
+    const marcas = [];
+    for (let k = Math.floor(E.max / E.paso + 1e-9); k >= 0; k--) marcas.push(k * E.paso);
+    marcas.forEach((ma) => {
+      const d = document.createElement('div');
+      d.className = 'tick'; d.style.left = maX(ma) + '%'; d.textContent = ma === 0 ? 'hoy' : escala === 'millon' ? Math.round(ma * 1000) : ma;
+      eje.appendChild(d);
+    });
+    ORDENADOS.forEach(([ck, lista]) => {
+      const visibles = lista.filter(t => !fuera(t));
+      if (!visibles.length) return;
+      const grupo = document.createElement('div'); grupo.className = 'grupo';
+      const h = document.createElement('h2'), c = document.createElement('i');
+      c.style.backgroundColor = CLADOS[ck].color; c.setAttribute('aria-hidden', 'true');
+      h.appendChild(c);
+      // Los géneros van en cursiva; los dos primeros grupos no son nombres científicos.
+      const r = document.createElement(ck === 'mioceno' || ck === 'primeros' ? 'span' : 'em'); r.textContent = CLADOS[ck].nombre; h.appendChild(r);
+      grupo.appendChild(h);
+      visibles.forEach(t => grupo.appendChild(fila(t, ck, E)));
+      cont.appendChild(grupo);
+    });
+    if (id && barraDe(id)) barraDe(id).setAttribute('aria-pressed', 'true');
+    document.dispatchEvent(new CustomEvent('pb-escala'));
+  }
+
+  function fila(t, ck, E) {
+    const f = document.createElement('div'); f.className = 'fila';
+    const etq = document.createElement('div'); etq.className = 'etq'; etq.innerHTML = `<em>${t.n}</em>`;
+    const fechas = document.createElement('div'); fechas.className = 'fechas'; fechas.textContent = rango(t).replace(/ (Ma|ka) a (.+ \1)$/, ' a $2');
+    const pista = document.createElement('div'); pista.className = 'pista';
+    const b = document.createElement('button');
+    b.className = 'barra-taxon'; b.type = 'button'; b.dataset.id = t.id;
+    // Ancho proporcional, con un mínimo de 6 px para que se vea (toda la fila responde, así que no hace falta más).
+    const izq = Math.max(0, maX(t.desde));
+    b.style.left = 'min(' + izq + '%, calc(100% - 6px))'; b.style.width = (maX(t.hasta) - izq) + '%';
+    b.style.backgroundColor = CLADOS[ck].color; // backgroundColor, no background: el atajo borraría el patrón de la datación
+    b.setAttribute('aria-pressed', 'false');
+    const dt = datacion(t);
+    dt.clase.forEach((c) => b.classList.add(c));
+    if (t.desde > E.max) b.classList.add('sigue');
+    b.setAttribute('aria-label', `${t.n}. ${CLADOS[t.c].nombre}. Rango aproximado ${rango(t)}.${dt.texto ? ' ' + dt.texto + '.' : ''}`);
+    pista.appendChild(b);
+    if (dt.clase.includes('minima')) {
+      const m = document.createElement('span'); m.className = 'flecha'; m.textContent = '◂'; m.setAttribute('aria-hidden', 'true');
+      m.style.left = b.style.left; pista.appendChild(m);
+    }
+    f.addEventListener('click', () => abrir(t));   // toda la fila responde: algunas barras son muy estrechas
+    f.appendChild(etq); f.appendChild(pista); f.appendChild(fechas);
+    return f;
+  }
+
+  const menorQueContiene = (ma) => ma <= ESCALAS.millon.max ? 'millon' : ma <= ESCALAS.siete.max ? 'siete' : 'todo';
+  window.PBEscala = { para: (ma) => ver(menorQueContiene(ma)), x: maX };   // la usa «Muéstremelo» (guia.js)
+  document.getElementById('escalas').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) ver(b.dataset.escala); });
+  ver('siete');
 
   // Tabla de datos (alternativa textual)
   const cuerpo = document.getElementById('cuerpo-tabla');
@@ -374,14 +467,15 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   });
   // Resaltado por identidad: cronologia.html?taxon=<id>
   (function () {
-    const rd = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const pid = new URLSearchParams(location.search).get('taxon');
     if (!pid) return;
     const t = TAXONES.find(x => x.id === pid);
     if (!t) return;
+    ver(menorQueContiene(t.desde));
     mostrar(t);
-    const b = document.querySelector('.barra-taxon[data-id="' + pid + '"]');
-    if (b) { b.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); b.classList.add('destacado'); try { b.focus({ preventScroll: true }); } catch (e) { b.focus(); } }
+    barraDe(pid).classList.add('destacado');
+    // Al terminar la carga: la guía y las figuras se añaden después y desplazan la gráfica; antes, la vista no llegaba a la barra.
+    window.addEventListener('load', () => { const b = barraDe(pid); if (b) { b.scrollIntoView({ block: 'center', behavior: suave() }); b.focus({ preventScroll: true }); } });
   })();
 
 })();

@@ -360,6 +360,8 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-corte { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px solid var(--foco); pointer-events: none; z-index: 2; }
 .pb-corte[data-rotulo]::before { content: attr(data-rotulo); position: absolute; bottom: 100%; left: 4px; padding: 0 .3rem; border-radius: 4px;
   font-size: var(--t-xs, .75rem); background: var(--foco); color: var(--papel); white-space: nowrap; }
+/* En la línea del tiempo, el rótulo va bajo el eje, que acompaña al desplazarse. */
+.eje .pb-corte[data-rotulo]::before { bottom: auto; top: 100%; left: 0; transform: translateX(-50%); }
 .barra-taxon.pb-atenua { opacity: .28; }
 .barra-taxon.pb-resalta { outline: 2px solid var(--foco); outline-offset: 1px; }
 .barra-taxon.pb-debatida { outline: 2px dashed var(--debatida); outline-offset: 2px; }
@@ -429,7 +431,7 @@ svg:has(g[tabindex]:focus-visible) g[tabindex]:not(:focus-visible) :is(.etq,.rlb
 .pb-ir { margin-top: var(--e-4); }
 .pb-ir a { display: inline-flex; align-items: center; min-height: var(--control); padding: var(--e-2) var(--e-4); border: 1px solid var(--acento); border-radius: var(--r-control); color: var(--acento); font-weight: 600; text-decoration: none; }
 .pb-ir a:hover { background: var(--acento-suave); }
-#grafico { scroll-margin-top: 9rem; }
+#grafico, #lienzo { scroll-margin-top: 9rem; }
 @media print { .pb-plegable > summary::before, .pb-ir { display: none; } }
 @media (max-width: 22.4rem) { .pb-pasos { padding-inline: .5rem; } .pb-paso-enlace { font-size: .875rem; padding-inline: .15rem; } }
 

@@ -319,7 +319,7 @@
   }
 
   var SESIONES = [
-    { n: 1, titulo: 'Seis millones de años en África', pregunta: '¿Dónde y cuándo vivieron los primeros homininos?',
+    { n: 1, titulo: 'Siete millones de años en África', pregunta: '¿Dónde y cuándo vivieron los primeros homininos?',
       contenido: '<p><strong>Tres palabras para empezar</strong></p><ul>' +
         '<li><strong>Hominino:</strong> miembro de nuestro linaje desde que se separó del que llevó a los chimpancés. Lo somos nosotros y también especies ya extintas, como <i>Australopithecus afarensis</i>.</li>' +
         '<li><strong>Ma:</strong> millones de años. «3,2 Ma» son 3,2 millones de años.</li>' +

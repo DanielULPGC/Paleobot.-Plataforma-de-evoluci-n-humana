@@ -336,19 +336,20 @@
       'Asia': ['caucaso', 'altai', 'china', 'shaanxi', 'xujiayao', 'taiwan', 'java', 'flores', 'filipinas']
     };
     var it = function (s) { return '<tspan font-style="italic">' + s + '</tspan>'; };
-    var grupos = [['basales', 'Hominoideos miocenos y formas basales', 'f-g1'], ['pre', it('Australopithecus') + ', ' + it('Kenyanthropus') + ' y ' + it('Paranthropus'), 'f-g2'], ['homo', it('Homo'), 'f-g3']];
-    var grupo = function (c) { return c === 'basales' ? 'basales' : c === 'homo' ? 'homo' : (c === 'austra' || c === 'kenya' || c === 'paran') ? 'pre' : null; };
+    var grupos = [['mioceno', 'Simios del Mioceno', 'f-g1'], ['primeros', 'Posibles primeros homininos', 'f-g0'], ['pre', it('Australopithecus') + ', ' + it('Kenyanthropus') + ' y ' + it('Paranthropus'), 'f-g2'], ['homo', it('Homo'), 'f-g3']];
+    var grupo = function (c) { return c === 'mioceno' || c === 'primeros' || c === 'homo' ? c : (c === 'austra' || c === 'kenya' || c === 'paran') ? 'pre' : null; };
     var filas = Object.keys(CONT).map(function (k) {
-      var n = { basales: 0, pre: 0, homo: 0 };
+      var n = { mioceno: 0, primeros: 0, pre: 0, homo: 0 };
       T.forEach(function (t) { var g = grupo(t.c); if (g && CONT[k].indexOf(t.region) >= 0) n[g]++; });
       return [k, n];
     });
-    var total = filas.reduce(function (s, f) { return s + f[1].basales + f[1].pre + f[1].homo; }, 0);
+    var suma = function (n) { return n.mioceno + n.primeros + n.pre + n.homo; };
+    var total = filas.reduce(function (s, f) { return s + suma(f[1]); }, 0);
     if (total !== T.length && window.console) console.warn('Figura de continentes: ' + (T.length - total) + ' entradas sin continente o grupo asignado');
-    var max = Math.max.apply(null, filas.map(function (f) { return f[1].basales + f[1].pre + f[1].homo; })) || 1;
+    var max = Math.max.apply(null, filas.map(function (f) { return suma(f[1]); })) || 1;
     var escala = 330 / max, barras = '', desc = [];
     filas.forEach(function (f, i) {
-      var y = 34 + i * 58, x = 96, s = f[1].basales + f[1].pre + f[1].homo;
+      var y = 34 + i * 58, x = 96, s = suma(f[1]);
       barras += '<text x="86" y="' + (y + 25) + '" text-anchor="end" class="f-rot f-neg">' + f[0] + '</text>';
       grupos.forEach(function (g) {
         var w = f[1][g[0]] * escala;
@@ -359,18 +360,18 @@
         x += w;
       });
       barras += '<text x="' + (x + 8) + '" y="' + (y + 24) + '" class="f-peq f-suave">' + s + '</text>';
-      desc.push(f[0] + ': ' + s + ' (' + f[1].basales + ' de hominoideos miocenos o formas basales, ' + f[1].pre + ' de Australopithecus, Kenyanthropus o Paranthropus, ' + f[1].homo + ' de Homo)');
+      desc.push(f[0] + ': ' + s + ' (' + f[1].mioceno + ' de simios del Mioceno, ' + f[1].primeros + ' de posibles primeros homininos, ' + f[1].pre + ' de Australopithecus, Kenyanthropus o Paranthropus, ' + f[1].homo + ' de Homo)');
     });
     var ley = '';
     grupos.forEach(function (g, i) {
       ley += '<rect x="96" y="' + (212 + i * 20) + '" width="14" height="14" class="' + g[2] + '"/><text x="116" y="' + (224 + i * 20) + '" class="f-peq">' + g[1] + '</text>';
     });
     return '' +
-      '<svg viewBox="0 0 520 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<svg viewBox="0 0 520 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
       '<title id="' + id + '-t">Entradas del atlas por continente y grupo</title>' +
       '<desc id="' + id + '-d">Barras horizontales con las ' + total + ' entradas contabilizadas del atlas, según el continente de su región principal. ' + desc.join('. ') + '.</desc>' +
       barras + ley +
-      '<text x="14" y="282" class="f-peq f-suave">Recuento de las entradas de este Atlas, no de todos los fósiles conocidos</text>' +
+      '<text x="14" y="302" class="f-peq f-suave">Recuento de las entradas de este Atlas, no de todos los fósiles conocidos</text>' +
       '</svg>';
   }
 
@@ -715,9 +716,9 @@
       {
         id: 'fig-corpus-continentes', ancla: '.detalle', posicion: 'despues', suelta: true, svg: svgCorpusContinentes,
         titulo: 'Cuántas entradas del Atlas hay en cada continente',
-        lectura: 'Cada barra suma las entradas del atlas cuya región principal está en ese continente; los colores separan tres grupos. Fíjese en qué grupo aparece en un solo continente y en cuáles se reparten.',
-        muestra: 'El peso de África en el atlas y un dato que el mapa no deja ver de un vistazo: <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> solo tienen entradas en África. En Europa figuran hominoideos miocenos y entradas de <em>Homo</em>; en Asia, solo entradas de <em>Homo</em>.',
-        noMuestra: 'Todos los fósiles conocidos: es el recuento de las entradas de este Atlas, que es una selección; por ejemplo, no incluye los hominoideos miocenos de Asia. Tampoco muestra la distribución más amplia de algunas especies, que el mapa indica en el detalle. Dmanisi (Georgia), en el Cáucaso meridional, se cuenta en Asia.',
+        lectura: 'Cada barra suma las entradas del atlas cuya región principal está en ese continente; los colores separan cuatro grupos. Fíjese en qué grupos aparecen en un solo continente y en cuáles se reparten.',
+        muestra: 'El peso de África en el atlas y un dato que el mapa no deja ver de un vistazo: los posibles primeros homininos, <em>Australopithecus</em>, <em>Kenyanthropus</em> y <em>Paranthropus</em> solo tienen entradas en África. En Europa figuran simios del Mioceno y entradas de <em>Homo</em>; en Asia, solo entradas de <em>Homo</em>.',
+        noMuestra: 'Todos los fósiles conocidos: es el recuento de las entradas de este Atlas, que es una selección; por ejemplo, no incluye los simios del Mioceno de Asia. Tampoco muestra la distribución más amplia de algunas especies, que el mapa indica en el detalle. Dmanisi (Georgia), en el Cáucaso meridional, se cuenta en Asia.',
         nota: 'Recuento calculado a partir de los datos del propio Atlas (datos.js), que siguen la compilación de Wood y Boyle (2016) y los estudios primarios de la línea del tiempo.',
         fuentes: ['woodBoyle2016']
       },
@@ -893,14 +894,14 @@
         '<path d="M0 104 C 55 98, 105 122, 154 154 H320 V240 H0 Z" class="f-suelo"/><path d="M154 154 C 185 174, 290 174, 320 164 V154 Z" class="f-agua"/><path d="M154 154 C 197 184, 283 190, 320 183 V206 C 270 210, 197 206, 154 176 Z" class="f-lodo"/>' +
         huesoLargo(70, 116, 32, 16, .8) + '<path d="M88 126 c 10 6 20 12 30 22" class="f-eje" marker-end="url(#' + id + '-fl)"/>' + huesoLargo(240, 192, 32, -4, .8) + T(4, 256, 'Esquema ilustrativo', S);
     }],
-    'fig-corpus-continentes': [336, function (id, ancho) {
+    'fig-corpus-continentes': [358, function (id, ancho) {
       // Mismo recuento que la versión ancha: se leen sus barras y se reescalan (330 unidades pasan a 230).
       var o = '', k = 230 / 330, y;
       ancho.replace(/<rect x="([\d.]+)" y="(\d+)" width="([\d.]+)" height="36" class="([^"]+)"\/>/g, function (_, x, y0, w, c) { o += '<rect x="' + (62 + (x - 96) * k) + '" y="' + y0 + '" width="' + w * k + '" height="36" class="' + c + '"/>'; return ''; });
       ancho.replace(/<text x="([\d.]+)" y="(\d+)" (?:text-anchor="(\w+)" )?class="([^"]+)">(África|Europa|Asia|\d+)<\/text>/g, function (_, x, y0, an, c, s) { o += /\d/.test(s) ? T(62 + (x - 96) * k + (an ? 0 : 2), y0, s, c, an) : T(56, y0, s, 'f-peq f-neg', 'end'); return ''; });
       y = 212;
-      return o + '<rect x="6" y="212" width="14" height="14" class="f-g1"/>' + T(28, 224, 'Hominoideos miocenos y formas basales') + '<rect x="6" y="234" width="14" height="14" class="f-g2"/><g font-style="italic">' + T(28, 246, 'Australopithecus, Kenyanthropus') + '</g><text x="28" y="263" class="f-peq">y <tspan font-style="italic">Paranthropus</tspan></text>' +
-        '<rect x="6" y="272" width="14" height="14" class="f-g3"/><g font-style="italic">' + T(28, 284, 'Homo') + '</g>' + lineas(6, 310, ['Recuento de las entradas de este Atlas,', 'no de todos los fósiles conocidos'], S);
+      return o + '<rect x="6" y="212" width="14" height="14" class="f-g1"/>' + T(28, 224, 'Simios del Mioceno') + '<rect x="6" y="234" width="14" height="14" class="f-g0"/>' + T(28, 246, 'Posibles primeros homininos') + '<rect x="6" y="256" width="14" height="14" class="f-g2"/><g font-style="italic">' + T(28, 268, 'Australopithecus, Kenyanthropus') + '</g><text x="28" y="285" class="f-peq">y <tspan font-style="italic">Paranthropus</tspan></text>' +
+        '<rect x="6" y="294" width="14" height="14" class="f-g3"/><g font-style="italic">' + T(28, 306, 'Homo') + '</g>' + lineas(6, 332, ['Recuento de las entradas de este Atlas,', 'no de todos los fósiles conocidos'], S);
     }],
     'fig-rift': [356, function (id, ancho) {
       // El corte se toma de la versión ancha, reducido; números y textos conservan su tamaño.

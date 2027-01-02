@@ -12,7 +12,7 @@
     {
       "id": "proconsul",
       "nombre": "Proconsul",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 22.5,
         "hasta": 19
@@ -34,7 +34,7 @@
     {
       "id": "morotopithecus",
       "nombre": "Morotopithecus bishopi",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 21,
         "hasta": 20.95
@@ -58,7 +58,7 @@
     {
       "id": "dryopithecus",
       "nombre": "Dryopithecus",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 12.5,
         "hasta": 11.1
@@ -81,7 +81,7 @@
     {
       "id": "pierolapithecus",
       "nombre": "Pierolapithecus catalaunicus",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 12,
         "hasta": 11.9
@@ -105,7 +105,7 @@
     {
       "id": "anoiapithecus",
       "nombre": "Anoiapithecus brevirostris",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 12,
         "hasta": 11.9
@@ -129,7 +129,7 @@
     {
       "id": "nakalipithecus",
       "nombre": "Nakalipithecus nakayamai",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 9.9,
         "hasta": 9.8
@@ -151,7 +151,7 @@
     {
       "id": "chororapithecus",
       "nombre": "Chororapithecus abyssinicus",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 8,
         "hasta": 7.8
@@ -174,7 +174,7 @@
     {
       "id": "graecopithecus",
       "nombre": "Graecopithecus freybergi",
-      "clado": "basales",
+      "clado": "mioceno",
       "rangoMa": {
         "desde": 7.24,
         "hasta": 7.17
@@ -197,7 +197,7 @@
     {
       "id": "sahelanthropus",
       "nombre": "Sahelanthropus tchadensis",
-      "clado": "basales",
+      "clado": "primeros",
       "rangoMa": {
         "desde": 7.2,
         "hasta": 6.8
@@ -223,7 +223,7 @@
     {
       "id": "orrorin",
       "nombre": "Orrorin tugenensis",
-      "clado": "basales",
+      "clado": "primeros",
       "rangoMa": {
         "desde": 6.1,
         "hasta": 5.7
@@ -245,7 +245,7 @@
     {
       "id": "ardipithecus",
       "nombre": "Ardipithecus ramidus",
-      "clado": "basales",
+      "clado": "primeros",
       "rangoMa": {
         "desde": 4.5,
         "hasta": 4.3
@@ -556,7 +556,7 @@
     {
       "id": "kadabba",
       "nombre": "Ardipithecus kadabba",
-      "clado": "basales",
+      "clado": "primeros",
       "rangoMa": {
         "desde": 5.8,
         "hasta": 5.2

@@ -37,7 +37,7 @@
       ],
       tiempo: '15-20 minutos',
       tareas: [
-        'Recorra la escala de izquierda (23 Ma) a derecha (presente) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>.',
+        'Con la escala «Últimos 7,5 millones», recorra la gráfica de izquierda (lo más antiguo) a derecha (hoy) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>. Después pulse «Todo: 23 millones» y fíjese en la parte de ese tiempo que ocupa <em>Homo</em>.',
         'Lea las figuras «Cómo leer una barra» y «Un corte en el tiempo, resuelto», bajo la nota de criterio: le servirán de modelo para los dos cortes siguientes.',
         { t: 'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?', accion: { tipo: 'corte', ma: 1.9, rotulo: '1,9 Ma' } },
         { t: 'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?', accion: { tipo: 'corte', ma: 0.06, rotulo: '60 ka' } },
@@ -87,7 +87,7 @@
         'Lea «Relaciones establecidas y cuestiones abiertas» y anote una relación establecida y una cuestión abierta.',
         'Busque en el diagrama dos entradas de grupos distintos cuyas barras coincidan en el tiempo y explique por qué eso no prueba que se encontraran ni que una descienda de la otra.',
         'Con la figura 2 (debajo de «Relaciones establecidas y cuestiones abiertas»), explique por qué dos puntas de un cladograma son parientes y no antepasado y descendiente.',
-        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, pulse en el diagrama la entrada <em>Orrorin tugenensis</em> (en el primer grupo): ¿qué dice de su bipedismo?'
+        'Con la figura 3, explique por qué un solo fémur puede bastar para plantear si una especie caminaba erguida. Después, pulse en el diagrama la entrada <em>Orrorin tugenensis</em> (en «Posibles primeros homininos»): ¿qué dice de su bipedismo?'
       ],
       preguntas: [
         {
@@ -175,8 +175,8 @@
         { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
         'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este atlas.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
-        'Relea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
-        'Observe las figuras 1 y 2 bajo el mapa: ¿qué grupo aparece en este atlas solo en África? ¿Basta ese dato para afirmar que nunca salió de allí? Piense en qué indica la ausencia de fósiles y en dónde se conservan y se buscan.'
+        'Abra y lea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
+        'Observe las figuras 1 y 2 bajo el mapa: ¿qué grupos aparecen en este atlas solo en África? ¿Basta ese dato para afirmar que nunca salieron de allí? Piense en qué indica la ausencia de fósiles y en dónde se conservan y se buscan.'
       ],
       preguntas: [
         {
@@ -423,8 +423,10 @@
   function aplicar(a) {
     var D = window.AtlasPaleo;
     if (a.tipo === 'corte' && D) {
-      var MAX = D.meta.ejeMaxMa, x = (1 - a.ma / MAX) * 100, n = 0;
-      Array.prototype.forEach.call(document.querySelectorAll('.pista'), function (p) {
+      // La línea del tiempo tiene tres escalas: se elige la menor en la que cabe el momento pedido.
+      window.PBEscala.para(a.ma);
+      var x = window.PBEscala.x(a.ma), n = 0;
+      Array.prototype.forEach.call(document.querySelectorAll('.pista, #eje'), function (p) {
         var l = el('div', 'pb-corte'); l.style.left = x + '%'; l.setAttribute('aria-hidden', 'true'); p.appendChild(l);
       });
       var primera = null;
@@ -434,7 +436,7 @@
         b.classList.add(dentro ? 'pb-resalta' : 'pb-atenua');
         if (dentro) { n++; if (!primera) primera = b; }
       });
-      var p0 = document.querySelector('.pista .pb-corte');
+      var p0 = document.querySelector('#eje .pb-corte');
       if (p0) p0.setAttribute('data-rotulo', a.rotulo);
       if (primera) { var rd = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; primera.scrollIntoView({ block: 'center', behavior: rd ? 'auto' : 'smooth' }); }
       avisar('Se ha trazado una línea en ' + a.rotulo + ' y se han resaltado las entradas cuyo rango incluye ese momento; las demás quedan atenuadas, aunque alguna barra corta parezca tocar la línea. Cuéntelas y fíjese en su grupo.');
@@ -445,7 +447,8 @@
         if (t && t.debatido) { b.classList.add('pb-debatida'); k++; }
       });
       llevarA('#grafico');
-      avisar('Las ' + k + ' entradas debatidas llevan ahora un borde discontinuo. Pulse una para leer su nota.');
+      var tot = D.taxones.filter(function (t) { return t.debatido; }).length;
+      avisar((k < tot ? 'En la escala elegida se ven ' + k + ' de las ' + tot + ' entradas debatidas: llevan' : 'Las ' + tot + ' entradas debatidas llevan') + ' ahora un borde discontinuo. Pulse una para leer su nota.');
     } else if (a.tipo === 'leyenda') {
       var ley = document.getElementById('leyenda');
       if (ley) { ley.classList.add('pb-resalta'); llevarA('#leyenda'); }
@@ -459,6 +462,9 @@
       avisar('Quedan resaltadas Afar, el Rift oriental (Turkana y Olduvai) y la Cuna de la Humanidad. Púlselas una a una.');
     }
   }
+
+  // Si se cambia de escala a mano, la línea y los resaltes ya no corresponden: se retiran.
+  document.addEventListener('click', function (e) { if (activo && e.target.closest && e.target.closest('#escalas button')) limpiar(); });
 
   function botonMostrar(a) {
     var btn = el('button', 'pb-mostrar', 'Muéstremelo');

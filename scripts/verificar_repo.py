@@ -363,7 +363,9 @@ def verify(include_syntax=True):
     if snap_sesiones.is_file():
         previo=snap_sesiones.read_text(encoding='utf-8');i=previo.find('var SESIONES = [');j=previo.find('\n  ];',i)
         if i!=-1 and j!=-1:textos_sesion=re.findall(r"'((?:[^'\\]|\\.)*)'",previo[i:j])
-    perdidos=[t[:40] for t in textos_sesion if "'"+t+"'" not in dea_js]
+    # Un texto de las sesiones solo puede cambiar si la titular lo autoriza y consta, con su redacción nueva, en el registro.
+    sustituidos=pb10.get('textos_sesion_sustituidos',{})
+    perdidos=[t[:40] for t in textos_sesion if "'"+t+"'" not in dea_js and "'"+sustituidos.get(t,{}).get('nuevo','\0')+"'" not in dea_js]
     # Textos de dea/index.html (guía «Su trabajo», entradillas, leyendas, rótulos): cada bloque de texto del <main> publicado
     # en 693055f (su snapshot, con la huella anotada en modified_round_paths) sigue en dea/index.html o en dea/dea.js; si su
     # redacción de interfaz cambió, está en textos_interfaz_reubicados con los fragmentos informativos que deben seguir.

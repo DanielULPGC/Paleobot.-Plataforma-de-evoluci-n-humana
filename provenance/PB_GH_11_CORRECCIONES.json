@@ -6418,6 +6418,97 @@
       "evidence": "docs/validacion/resultados/2026-12-31_correcciones-y-tecnica.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/data/taxones.json",
+      "import_sha256": "d1e220d3698bcd5c56b8d15f2245204f4ad7df8cfeebbc69d3c518cf59a81755",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/data/taxones.json.snapshot",
+      "previous_sha256": "507d1462dd898a4c37b0b8cae773a4cccec8add29c4d76d4874e1b5e0b6e7100",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/data/taxones.json.snapshot",
+      "corrected_sha256": "f98f7ffc68d076e7572a63850a348d3c5235dd8ce046cc8b4f1dd966c6cf418b",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/cronologia.html",
+      "import_sha256": "91bc3030fbd74ee1f3e35922975bc1e9d8618ddba583f8ee46183ba5290b6390",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/cronologia.html.snapshot",
+      "previous_sha256": "d72c3065d58584e7a33666d95b655e9477d15a8cc71a656c7fc3bf4541dfa7f2",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/cronologia.html.snapshot",
+      "corrected_sha256": "693829cc6c0ba699fa2eebe19b801c2d08ea14d6cea5588cc37a4805be2f8b69",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/datos.js",
+      "import_sha256": "aee95f81a4be76f67fc5a53e3ef90b815c79fc07987e10b04177b151630b085d",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/datos.js.snapshot",
+      "previous_sha256": "6e8ba76442052b2f7d5af2400a80a681d454e908db176acd04b855a20feab2da",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/datos.js.snapshot",
+      "corrected_sha256": "797135db5d9e8bf8de6a7932120df09029539bf1e250d6c3e07f0d89b867c126",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/ficha.html",
+      "import_sha256": "3e200c4c1a7956d20f6a9ef251d069ef212573acc70d3086610e954e67af1543",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/ficha.html.snapshot",
+      "previous_sha256": "c6ac1ac54656e09db46170c6a114e2a0d8f4f2265c70bec8c08d21e5d6e05259",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/ficha.html.snapshot",
+      "corrected_sha256": "142dfc2d6249db5ee8c88b20bb1125cd1f1f6f300c02bbe3dec0a177ec9dcb54",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/integracion.css",
+      "import_sha256": "0247bf2746343074e29cb7e811c88b9ec377e5441c509dcd9599507d7f3fa36c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/integracion.css.snapshot",
+      "previous_sha256": "cc4e2673184fb33450a9ccbd708c2983dd3febd17c096bc53f83d62e97144070",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/integracion.css.snapshot",
+      "corrected_sha256": "e852865ed96cb4bdb8f42631a76d2d413dc7c08a5a081642b4353b553a4548a6",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/parentesco.html",
+      "import_sha256": "d8558989c023b2a1338f0b0635d95613c63eee4a0a1cf4c65070c5969d896ebb",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/parentesco.html.snapshot",
+      "previous_sha256": "79ca3e02c95dd71435055d036f0ad3a8438b26c5769933b1977fc03c0fa7af55",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/parentesco.html.snapshot",
+      "corrected_sha256": "15963aaf3820615fbec9215fbf6481c969bf14235b15eda8da8da333aa22eca9",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/territorio.html",
+      "import_sha256": "d5c58ce7aed598820483a60d4b34dd5003e425ecfc37697df50a3b98c227872b",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
+      "previous_sha256": "a17a62d324f4cf099c9f7ed3561084fc98bad22efa6253aa8b2c8b14c5c98ba4",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/territorio.html.snapshot",
+      "corrected_sha256": "14f87b6309f06ca4fb29239a79e895ad2fcac1402704a70ba22c7a4473a04784",
+      "change": "tres escalas en la línea del tiempo, grupos separados y notas plegadas",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md",
+      "impact": "Recorrido y curso del DEA",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }

@@ -19,7 +19,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-AUfWDN3g+voehZO0gIBD5Ygf/bAofs+3LJQRIuR3bo8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fM8doedh7BkdAtzqr9i5E0vpjzUR35i5XMNxTkr848w='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Parentesco y diversidad · Atlas de paleoantropología</title>
 <meta name="description" content="Bloque 01 del recorrido: parentesco y diversidad de los hominoideos y homininos del atlas, con las hipótesis en debate.">
@@ -38,7 +38,7 @@
 <link rel="stylesheet" href="../../assets/paleobot-base.css">
 <style>
 :root{--fondo:var(--papel);--fondo-alt:var(--superficie);--tinta-suave:var(--tinta-2);--radio:var(--r-contenedor);
-  --c-basales:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;
+  --c-mioceno:#a79a92;--c-primeros:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;
   --ft:var(--f-titulo);--fc:var(--f-lectura)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -137,11 +137,13 @@ a{color:var(--acento)}
   <p class="k">Bloque 01 · Parentesco</p>
   <h1>Qué parentescos se proponen</h1>
   <p>Las entradas del atlas se agrupan por afinidad y se distribuyen a lo largo del tiempo. El diagrama hace visible la diversidad y la coexistencia; las relaciones se muestran como hipótesis, no como certezas.</p>
+  <p class="pb-ir"><a href="#lienzo">Ir al diagrama</a></p>
 </header>
 
 <div class="aviso" role="region" aria-label="Advertencia epistémica">
   <div class="caja">
-    <strong>Advertencia epistémica.</strong> La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las entradas cuya clasificación se discute. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.
+    <p><strong>Este diagrama es una hipótesis, no un árbol cerrado.</strong> No hay consenso sobre qué grupo procede de cuál: las líneas discontinuas son propuestas.</p>
+    <details class="pb-plegable pb-detalle"><summary>Advertencia epistémica: cómo leer el diagrama</summary><p>La filogenia de los hominoideos y homininos está debatida y no existe un cladograma de consenso único. Este esquema es una simplificación pedagógica: agrupa las entradas por afinidades convencionales, señala con trazo discontinuo relaciones hipotéticas y marca con círculo discontinuo las entradas cuya clasificación se discute. El tiempo corre de izquierda (antiguo) a derecha (reciente). De 8 millones de años (Ma) a hoy, la escala es proporcional; antes de 8 Ma, en la zona sombreada, va comprimida. Las relaciones hipotéticas unen grupos, no especies concretas, y el punto del que sale cada línea es orientativo. La barra de un grupo va de su entrada más antigua a la más reciente y puede incluir huecos sin fósiles. Las barras muy cortas tienen un ancho mínimo: lea la cifra. Que dos barras coincidan en el tiempo no prueba que hubiera parentesco ni contacto. No debe leerse como una filogenia resuelta.</p></details>
   </div>
 </div>
 
@@ -157,7 +159,7 @@ a{color:var(--acento)}
   <div class="panel" id="panel">
     <h2>Seleccione una entrada</h2>
     <p class="meta">Explore el diagrama</p>
-    <p>Pulse cualquier entrada (o navegue con el tabulador y pulse Intro) para ver el clado, el rango temporal y la fuente de cada una.</p>
+    <p>Pulse cualquier entrada (o navegue con el tabulador y pulse Intro) para ver el grupo, el rango temporal y la fuente de cada una.</p>
   </div>
 </section>
 
@@ -166,8 +168,9 @@ a{color:var(--acento)}
   <p>Alternativa textual del diagrama. Distingue lo razonablemente sostenido de lo que permanece en debate.</p>
   <ul>
     <li><strong>Coexistencia.</strong> Varias especies vivieron a la vez; la evolución humana es ramificada, no lineal. Es el punto mejor sostenido y el que ordena el atlas.</li>
-    <li><strong>Relaciones hipotéticas del diagrama.</strong> Las líneas discontinuas son tres: de las formas basales a <em>Australopithecus</em>, de <em>Australopithecus</em> a <em>Paranthropus</em> y de <em>Australopithecus</em> a <em>Homo</em>. <em>Kenyanthropus</em> no lleva línea porque su posición se discute.</li>
-    <li><strong>Hominoideos miocenos y formas basales.</strong> Los grandes simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos. Sahelanthropus, Orrorin y Ardipithecus se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida.</li>
+    <li><strong>Relaciones hipotéticas del diagrama.</strong> Las líneas discontinuas son tres: de los posibles primeros homininos a <em>Australopithecus</em>, de <em>Australopithecus</em> a <em>Paranthropus</em> y de <em>Australopithecus</em> a <em>Homo</em>. <em>Kenyanthropus</em> no lleva línea porque su posición se discute.</li>
+    <li><strong>Simios del Mioceno.</strong> Los simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos; por eso ninguna línea sale de ellos. Tampoco se extinguieron donde acaba su barra: el atlas no incluye los posteriores. Aquí figura también <em>Graecopithecus</em>, que se ha propuesto como posible hominino sin que haya consenso.</li>
+    <li><strong>Posibles primeros homininos.</strong> <em>Sahelanthropus</em>, <em>Orrorin</em> y <em>Ardipithecus</em> se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida. No todos tienen el mismo apoyo: el de <em>Ardipithecus ramidus</em> es el más firme (<a href="https://doi.org/10.1111/j.1469-7580.2008.00871.x" target="_blank" rel="noopener">Wood y Lonergan, 2008</a>). Este grupo y el anterior son agrupaciones prácticas, no clados; los demás llevan nombre de género, que tampoco equivale siempre a un clado.</li>
     <li><strong>Grado australopiteco.</strong> Australopithecus se considera próximo al origen de los linajes posteriores, aunque cuál de sus especies conduce a Homo no está resuelto.</li>
     <li><strong>Paranthropus.</strong> Los australopitecos robustos forman un grupo convencional, pero su monofilia, es decir, si descienden de un antepasado común exclusivo, está debatida.</li>
     <li><strong>Homo.</strong> El género agrupa a nuestra especie y a formas afines; el flujo génico entre neandertales y sapiens no africanos está documentado por ADN antiguo. La validez de algunos taxones y la posición de naledi o floresiensis siguen abiertas.</li>
@@ -199,8 +202,9 @@ a{color:var(--acento)}
      · el tiempo corre de izquierda (antiguo) a derecha (reciente), como en la línea del tiempo;
      · el tramo anterior a 8 Ma va comprimido y rotulado; de 8 Ma a hoy, la escala es lineal;
      · las relaciones hipotéticas unen grupos, en el resumen superior, y nunca una especie con otra. */
-  const ORDEN = ['basales', 'kenya', 'paran', 'austra', 'homo'].filter(ck => D.clados[ck]);
+  const ORDEN = ['mioceno', 'primeros', 'kenya', 'paran', 'austra', 'homo'].filter(ck => D.clados[ck]);
   Object.keys(D.clados).forEach(ck => { if (!ORDEN.includes(ck)) ORDEN.push(ck); });
+  const ENPROSA = ['mioceno', 'primeros'];   // rótulos que no son nombres científicos: sin cursiva
   const MAXMA = Math.ceil(Math.max.apply(null, D.taxones.map(t => t.desde))), QUIEBRE = 8;
 
   /* 07-12-2026 · Mismo formato que la ficha (verificación del Datador, R4): unidad en Ma y ka, hasta dos decimales sin
@@ -227,6 +231,7 @@ a{color:var(--acento)}
       if (g) { g.scrollIntoView({ block: 'center', behavior: suave }); g.focus({ preventScroll: true }); }
     });
     panel.appendChild(b);
+    panel.tabIndex = -1; panel.focus({ preventScroll: true });   // con el teclado, el foco acompaña a la vista
     panel.scrollIntoView({ block: 'center', behavior: suave });
   }
 
@@ -255,7 +260,7 @@ a{color:var(--acento)}
     const fondo = el('g', { 'aria-hidden': 'true' }), res = el('g', { 'aria-hidden': 'true' }), nodos = el('g', {});
     svg.appendChild(fondo); svg.appendChild(res); svg.appendChild(nodos);
 
-    // 1 · Resumen: los cinco grupos, del registro más antiguo al más reciente de cada uno
+    // 1 · Resumen: los seis grupos, del registro más antiguo al más reciente de cada uno
     res.appendChild(txt(M, 24, 'Los grupos, en resumen', { class: 'tit' }));
     const g0 = 24 + EJE, lin = {};
     ORDEN.forEach((ck, i) => {
@@ -263,17 +268,17 @@ a{color:var(--acento)}
       const y = g0 + i * CARRIL + (movil ? 30 : 18), d = Math.max.apply(null, a.map(t => t.desde)), h = Math.min.apply(null, a.map(t => t.hasta));
       lin[ck] = { y: y, d: d, h: h };
       const nombre = D.clados[ck].nombre;
-      res.appendChild(txt(M, movil ? y - 12 : y + 5, (movil && W >= 312) || nombre.length < 30 ? nombre : 'Hominoideos y formas basales', { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic' }));
+      res.appendChild(txt(M, movil ? y - 12 : y + 5, nombre, { class: 'grupo', 'font-style': ENPROSA.includes(ck) ? 'normal' : 'italic' }));
       res.appendChild(el('rect', { x: X(d), y: y - 6, width: Math.max(6, X(h) - X(d)), height: 12, rx: 3, fill: D.clados[ck].color }));
     });
     // Enlaces hipotéticos entre grupos: el punto de partida dentro del grupo es orientativo y siempre anterior a la llegada.
-    [['basales', 'austra', 0], ['austra', 'paran', .55], ['austra', 'homo', .55]].forEach(e => {
+    [['primeros', 'austra', 0], ['austra', 'paran', .55], ['austra', 'homo', .55]].forEach(e => {
       const a = lin[e[0]], b = lin[e[1]]; if (!a || !b) return;
       const sale = Math.max(a.h, Math.min(a.d, b.d + e[2])), xa = X(sale), xb = X(b.d) + 3, baja = b.y > a.y ? 1 : -1;
       const ya = a.y + 7 * baja, yb = b.y - 7 * baja, m = (ya + yb) / 2;
       res.appendChild(el('path', { class: 'hip', d: `M${xa},${ya} C${xa},${m} ${xb},${m} ${xb},${yb}` }));
       // El signo va fuera de la línea y lejos de las barras de otros grupos.
-      res.appendChild(txt(Math.min(xa, xb) - 11, e[0] === 'basales' ? b.y - 16 : m + 5, '?', { class: 'duda', 'text-anchor': 'middle' }));
+      res.appendChild(txt(Math.min(xa, xb) - 11, e[0] === 'primeros' ? b.y - 16 : m + 5, '?', { class: 'duda', 'text-anchor': 'middle' }));
     });
 
     // 2 · Las entradas, grupo a grupo, sobre el mismo eje
@@ -283,7 +288,7 @@ a{color:var(--acento)}
     const eje2 = y + 14; y = eje2 + EJE - 12;
     ORDEN.forEach(ck => {
       const a = porClado[ck]; if (!a) return;
-      const cab = txt(M, y + 26, W < 312 && ck === 'basales' ? 'Hominoideos y formas basales' : D.clados[ck].nombre, { class: 'grupo', 'font-style': ck === 'basales' ? 'normal' : 'italic', 'aria-hidden': 'true' });
+      const cab = txt(M, y + 26, D.clados[ck].nombre, { class: 'grupo', 'font-style': ENPROSA.includes(ck) ? 'normal' : 'italic', 'aria-hidden': 'true' });
       nodos.appendChild(cab); nodos.appendChild(el('line', { x1: M, y1: y + 33, x2: W - M, y2: y + 33, stroke: D.clados[ck].color, 'stroke-width': 1.5 }));
       y += CAB;
       a.forEach(t => {
