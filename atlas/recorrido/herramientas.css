@@ -1,0 +1,46 @@
+/* Leer las herramientas (02-01-2027). Usa también huellas.css, preguntas.css y huesos.css. */
+.hr{--piedra:#d6ccb8;--piedra-2:#b9ad96;--piedra-3:#978a73;--piedra-l:#4a4133}
+.hr .hr-p{fill:var(--piedra);stroke:var(--piedra-l);stroke-width:1.6;stroke-linejoin:round}
+.hr .hr-p2{fill:var(--piedra-2);stroke:var(--piedra-l);stroke-width:1.4;stroke-linejoin:round}
+.hr .hr-p3{fill:var(--piedra-3);stroke:var(--piedra-l);stroke-width:1.4;stroke-linejoin:round}
+.hr .hr-onda{fill:none;stroke:var(--piedra-l);stroke-width:1.2;stroke-opacity:.6;stroke-linecap:round}
+.hr .hr-ar{fill:none;stroke:var(--piedra-l);stroke-width:1.8;stroke-linejoin:round}
+.hr .hr-bulbo{fill:#ece4d3;stroke:none}
+.hr .hr-vacio{fill:var(--superficie);stroke:none}
+.hr .hr-fl{fill:none;stroke:var(--mv-rojo);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.hr .hr-num{fill:#7a1f14;stroke:#fff;stroke-width:1.5}
+.hr .hr-nt{font-size:15px;font-weight:700;text-anchor:middle;fill:#fff}
+.hr .mv-fig svg{max-width:28rem}
+.hr .mv-fig svg[aria-labelledby^="d3-"]{max-width:22rem}
+
+/* Golpear: el hueco aparece en el núcleo y la lasca baja a la fila. */
+.hr .gp,.hr .lk{opacity:0;transition:opacity .25s,transform .55s}
+.hr .lk{transform:translate(var(--dx),var(--dy))}
+.hr .gp.ya{opacity:1}
+.hr .lk.ya{opacity:1;transform:none}
+.hr .perc{transition:transform .12s}
+.hr .perc.da{transform:translate(-44px,22px)}
+
+/* Núcleo preparado: los pasos se acumulan. */
+.hr :is(.l1,.l2,.l3){opacity:0;transition:opacity .4s}
+.hr .sale{transform:translateX(-150px);transition:opacity .2s,transform .7s}
+.hr [data-n="1"] .l1,.hr [data-n="2"] :is(.l1,.l2),.hr [data-n="3"] :is(.l1,.l2,.l3){opacity:1}
+.hr [data-n="3"] .sale{transform:none}
+
+.hr-foto{display:flex;gap:var(--e-4);align-items:flex-start;margin:var(--e-5) 0 0}
+.hr-foto img{flex:none;width:min(16rem,42%);height:auto;max-height:19rem;object-fit:contain;object-position:top;border-radius:var(--r-control)}
+.hr-foto figcaption{min-width:0;font-size:var(--t-s);color:var(--tinta-2);max-width:46ch;overflow-wrap:break-word}
+@media (max-width:30rem){.hr-foto{flex-direction:column}.hr-foto img{width:auto;max-width:100%;max-height:20rem}}
+.hr-tiempo+p{margin-top:var(--e-5)}
+.hr .mv-idea+p{margin-top:var(--e-5)}
+@media (min-width:60rem){.hr-tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.hr .hr-iz{text-anchor:start}
+.hr .hr-reja{stroke:var(--borde);stroke-width:1}
+.hr .hr-b1{fill:#c98a4b}
+.hr .hr-b2{fill:#d8a93a}
+.hr .hr-b3{fill:#7fae9a}
+.hr .hr-duda{fill:none;stroke:#c98a4b;stroke-width:2;stroke-dasharray:4 3}
+.hr .hr-s0{stop-color:#c98a4b;stop-opacity:1}
+.hr .hr-s1{stop-color:#c98a4b;stop-opacity:0}
+@media print{.hr :is(.gp,.lk,.l1,.l2,.l3){opacity:1;transform:none}}

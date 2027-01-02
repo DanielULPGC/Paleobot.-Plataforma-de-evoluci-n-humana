@@ -1,8 +1,8 @@
 # Registro de cambios
 
-## El mapa de Territorio, por periodos · 02/01/2027
+## Mapa por periodos y actividad «Leer las herramientas» · 02/01/2027
 
-- Seis periodos en el mapa, con nota y recuento por continente; mismo rótulo de grupo en el atlas completo y «siete millones» en la guía del trabajo. Detalle en `docs/validacion/resultados/2027-01-02_mapa-por-periodos.md`.
+- Seis periodos en el mapa de Territorio, con nota y recuento por continente; actividad nueva con cuatro pruebas y cuatro casos sobre las herramientas; mismo rótulo de grupo en el atlas completo y «siete millones» en la guía del trabajo. Detalle en `docs/validacion/resultados/2027-01-02_mapa-por-periodos.md`.
 
 ## Línea del tiempo con tres escalas, grupos separados y notas plegadas · 02/01/2027
 

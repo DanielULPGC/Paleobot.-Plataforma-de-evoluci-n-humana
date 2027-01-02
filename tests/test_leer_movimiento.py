@@ -78,14 +78,14 @@ class LeerMovimiento(unittest.TestCase):
         self.assertNotIn("%", re.search(r"<desc.*?</desc>", d, re.S)[0])
         for m in re.findall(r"M-7 37\.2 ", d):
             self.assertEqual(d.count('<g class="fm"><path d="' + m), 3)
-        self.assertIn("beforeprint", leer("atlas/recorrido/huesos.js"))
+        self.assertIn("beforeprint", leer("atlas/recorrido/actividad.js"))
 
     def test_portada_con_tres_entradas_y_temas_aparte(self):
         p = leer("atlas/recorrido/portada-estrato.html")
         a, b = p.index("Tres maneras de entrar"), p.index("Temas para profundizar")
         self.assertEqual(p[a:b].count('<article class="camino'), 3)
         self.assertEqual(p.count('<article class="camino'), 3)
-        self.assertEqual(p.count('<article class="tema"'), 3)
+        self.assertEqual(p.count('<article class="tema"'), 4)
 
     def test_huesos_reales(self):
         cr = leer("img/huesos/CREDITOS.md")
@@ -101,7 +101,8 @@ class LeerMovimiento(unittest.TestCase):
     def test_se_encuentra(self):
         for r in ("atlas/recorrido/portada-estrato.html", "atlas/recorrido/index.html", "atlas/index.html", "atlas/recorrido/integracion.js", "atlas/recorrido/preguntas.html", "dea/dea.js"):
             self.assertIn("huesos.html", leer(r), r)
-        self.assertNotRegex(leer("atlas/recorrido/huesos.js"), r"innerHTML|fetch\(|eval\(")
+        self.assertNotRegex(leer("atlas/recorrido/huesos.js") + leer("atlas/recorrido/actividad.js"), r"innerHTML|fetch\(|eval\(")
+        self.assertLess(H.index('src="actividad.js"'), H.index('src="huesos.js"'))
 
 
 if __name__ == "__main__":
