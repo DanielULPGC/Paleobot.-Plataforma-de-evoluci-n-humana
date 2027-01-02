@@ -4314,7 +4314,7 @@ const PaleoBot = (() => {
 
 
 const CLADE_COLORS = {basal:'#c07800',australo:'#0a6b49',paran:'#aa1f1f',homo:'#1a4fa0'};
-const CLADE_NAMES  = {basal:'Basales / Mioceno',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
+const CLADE_NAMES  = {basal:'Mioceno y primeros homininos',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
 // 31-12-2026 · La etiqueta «Debatida» procede de atlas/recorrido/datos.js (campo «debatido»); una prueba comprueba que coinciden.
 const ESTADO_LABEL = {aceptada:'Aceptada',debatida:'Debatida',revision:'En revisión'};
 const CONTINENT_LANES = [
@@ -10164,7 +10164,7 @@ function cmpFilterDropdown(query) {
     dd.style.right  = 'auto';
   }
   const q = String(query || '').toLowerCase().trim();
-  const CLADE_NM = { basal: 'Basal/Mioceno', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
+  const CLADE_NM = { basal: 'Mioceno y primeros homininos', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
   let matches = DB.filter(sp => {
     if (!q) return true;
     return sp.nombre.toLowerCase().includes(q) || (sp.anos || '').toLowerCase().includes(q);
@@ -10271,7 +10271,7 @@ function renderMultiComparison() {
   const seriesColors = {};
   species.forEach((sp, i) => { seriesColors[sp.id] = CMP_SERIES_COLORS[i % CMP_SERIES_COLORS.length]; });
 
-  const CLADE_NM = { basal: 'Basal/Mioceno', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
+  const CLADE_NM = { basal: 'Mioceno y primeros homininos', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
   const ESTADO_L = { aceptada: 'Aceptada ✓', debatida: 'Debatida [DEBATIDO]', revision: 'En revisión ↺' };
 
   try {
@@ -11594,7 +11594,7 @@ function drawEncefChart() {
   // Legend
   const legend = document.getElementById('chartLegendEnhanced');
   if (legend) {
-    const CLADE_NM = {basal:'Basales/Mioceno',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
+    const CLADE_NM = {basal:'Mioceno y primeros homininos',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
     legend.innerHTML = Object.entries(CLADE_COLORS).map(([k,v]) => {
       const cnt = species.filter(s => s.clado === k).length;
     return `<div class="chart-leg-row" style="--legend-color:${v}"><div class="chart-leg-dot"></div><span>${CLADE_NM[k]||k} <span class="chart-leg-count">(${cnt})</span></span><div class="chart-leg-line"></div><span class="chart-leg-note">tendencia</span></div>`;
@@ -12737,7 +12737,7 @@ const TEACHING_DOWNLOADABLE_TEMPLATES = [
 ];
 
 function cladeTeachingLabel(clado) {
-  return ({ basal: 'Basales / Mioceno', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' })[clado] || clado || 'Sin clado';
+  return ({ basal: 'Mioceno y primeros homininos', australo: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' })[clado] || clado || 'Sin clado';
 }
 
 function getTeachingDoiCount(sp) {
@@ -13876,7 +13876,7 @@ function renderItinStop() {
 
   const total = itin.stops.length;
   const pct = ((currentStop + 1) / total) * 100;
-  const CLADE_NM = {basal:'Basales/Mioceno',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
+  const CLADE_NM = {basal:'Mioceno y primeros homininos',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
   const CLADE_BG = {basal:'#fdf3e0',australo:'#e8f8f1',paran:'#fdecea',homo:'#e8edf8'};
   const itinVars = `--itin-color:${escapeHtmlAttr(itin.color)};--itin-soft:${escapeHtmlAttr(CLADE_BG[sp.clado] || 'var(--accent-light)')}`;
 
@@ -14733,7 +14733,7 @@ function renderPhyloTimelineLegacy() {
     // ── Rich tooltip ─────────────────────────────────────────────
     const tip = document.getElementById('phyloTooltip');
     const MAX_CC_T = 1800;
-    const CLADE_NM_T = {basal:'Basal / Mioceno', australo:'Australopithecus', paran:'Paranthropus', homo:'Homo'};
+    const CLADE_NM_T = {basal:'Mioceno y primeros homininos', australo:'Australopithecus', paran:'Paranthropus', homo:'Homo'};
     const BADGE_CL   = {basal:'pt-badge-basal', australo:'pt-badge-australo', paran:'pt-badge-paran', homo:'pt-badge-homo'};
 
     function _pos(e) {
@@ -15731,7 +15731,7 @@ const PRES_CLADE_BG = {
   paran:   'rgba(170,31,31,0.22)',
   homo:    'rgba(26,79,160,0.22)'
 };
-const PRES_CLADE_NM = {basal:'Basales / Mioceno',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
+const PRES_CLADE_NM = {basal:'Mioceno y primeros homininos',australo:'Australopithecus',paran:'Paranthropus',homo:'Homo'};
 const PRES_DIDACTIC_BY_CLADE = {
   basal: {
     key: 'Sitúe el taxón dentro del problema del origen: no todo hominoideo temprano es hominino, pero todos ayudan a reconstruir el repertorio anatómico disponible.',

@@ -17,7 +17,7 @@ class PasosYSiguiente(unittest.TestCase):
         self.assertIn("PASOS.slice(0,4).forEach(p=>(p.sub||[p])", INTEG)
         self.assertIn("../../dea/index.html#repaso", INTEG)
         self.assertIn('id="repaso"', leer("dea/index.html"))
-        for f in ("evolucion", "parentesco", "huellas", "huesos", "preguntas", "caso-naledi", "caso-sapiens"):
+        for f in ("evolucion", "parentesco", "huellas", "huesos", "herramientas", "preguntas", "caso-naledi", "caso-sapiens"):
             self.assertIn(f"f:'{f}.html'", INTEG)
 
 

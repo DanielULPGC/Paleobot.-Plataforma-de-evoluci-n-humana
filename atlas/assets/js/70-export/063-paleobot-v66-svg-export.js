@@ -40,13 +40,13 @@
   /* ── Leyenda de clados (para constructor) ────────────────────────────── */
   function _cladeLegendsVg(x, y) {
     const CLADE_NAMES_LOCAL = window.CLADE_NAMES || {
-      basal:'Mioceno/Basales', australo:'Australopithecus',
+      basal:'Mioceno y primeros homininos', australo:'Australopithecus',
       paran:'Paranthropus', homo:'Homo'
     };
     return Object.entries(EXPORT_COLORS)
       .filter(([k]) => ['basal','australo','paran','homo'].includes(k))
       .map(([k, col], i) => {
-        const lx = x + i * 130;
+        const lx = x + (i ? 180 + (i - 1) * 130 : 0);   // el primer rótulo es más largo
         return `<g>
           <rect x="${lx}" y="${y}" width="12" height="12" rx="3" fill="${col}"/>
           <text x="${lx+16}" y="${y+10}" font-size="10" fill="${EXPORT_COLORS.text}"

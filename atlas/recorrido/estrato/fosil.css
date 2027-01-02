@@ -124,4 +124,4 @@
 .estrato .tema h3 a:focus-visible::after { outline: 3px solid #f2c46d; outline-offset: 3px; }
 .tema p { margin: 0; }
 .tema .tarjeta-guia, .tema small { color: inherit; opacity: .82; font-size: .875rem; }
-@media (min-width: 64rem) { .temas-rejilla { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .temas-rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

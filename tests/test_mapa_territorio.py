@@ -19,11 +19,11 @@ class MapaTerritorio(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "Node no disponible")
     def test_cada_region_cae_en_un_solo_mapa_del_telefono(self):
         marcos = [tuple(map(float, m)) for m in re.findall(r"lon0: (-?\d+), lon1: (-?\d+), lat0: (-?\d+), lat1: (-?\d+)", HTML)]
-        self.assertEqual(len(marcos), 4)  # mapa ancho, detalle, África-Europa y Asia
+        self.assertEqual(len(marcos), 5)  # mapa ancho, detalle, mapa por periodos, África-Europa y Asia
         salida = subprocess.run(["node", "-e", "global.window={};require(process.argv[1]);const D=window.AtlasPaleo;console.log(JSON.stringify([...new Set(D.taxones.map(t=>t.region))].map(k=>D.regiones[k])))", str(ROOT / "atlas/recorrido/datos.js")], capture_output=True, text=True, check=True).stdout
         for r in json.loads(salida):
             dentro = [m for m in marcos if m[0] < r["lon"] < m[1] and m[2] < r["lat"] < m[3]]
-            self.assertGreaterEqual(len(dentro), 2, r["nombre"])  # siempre en el ancho y en alguno del teléfono
+            self.assertGreaterEqual(len(dentro), 3, r["nombre"])  # siempre en el ancho, en el de periodos y en alguno del teléfono
 
 
 if __name__ == "__main__":

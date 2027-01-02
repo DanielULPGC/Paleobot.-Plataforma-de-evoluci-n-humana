@@ -8,7 +8,7 @@ import base64, hashlib, re, sys
 from pathlib import Path
 
 REC = Path(__file__).resolve().parents[1] / "atlas/recorrido"
-PAGINAS = ("aula", "caso-naledi", "caso-sapiens", "clima", "cronologia", "evolucion", "ficha", "huellas", "huesos", "index",
+PAGINAS = ("aula", "caso-naledi", "caso-sapiens", "clima", "cronologia", "evolucion", "ficha", "herramientas", "huellas", "huesos", "index",
            "introduccion", "metodos", "parentesco", "preguntas", "territorio")
 META = re.compile(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n')
 

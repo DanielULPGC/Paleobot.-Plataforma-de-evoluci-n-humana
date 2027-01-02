@@ -8,7 +8,7 @@
   let core3dPromise = null;
   const CLADE_ORDER = ["basal", "australo", "paran", "homo"];
   const FALLBACK_CLADE_NAMES = {
-    basal: "Basales y Mioceno",
+    basal: "Mioceno y primeros homininos",
     australo: "Australopithecus",
     paran: "Paranthropus",
     homo: "Homo"
