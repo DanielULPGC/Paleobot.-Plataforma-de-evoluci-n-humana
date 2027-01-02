@@ -112,14 +112,21 @@
     { id:'flores', site:'Liang Bua', fauna:['Stegodon insular','Varanus komodoensis','Aves','Roedores gigantes'], env:'Insularidad, endemismo y recursos limitados: excelente para enseñar evolución en islas.', link:'https://paleobiodb.org/' }
   ];
 
+  // 02-01-2027: lugares con coordenadas reales (lat, lon; antes, puntos x/y a ojo que situaban Jebel Irhoud en el centro de
+  // África). Cada lugar lleva su edad publicada y su fuente; «ka» es el extremo más antiguo, que decide cuándo aparece.
+  // Cambios: «Omo / Herto» (200 ka) se separa en dos, porque tienen edades distintas en sus fichas; «Arabia / costa Índica»
+  // (70 ka, sin fuente) pasa a Al Wusta; América pasa de 16 a 23 ka, como en la página de huellas; se añade Misliya.
+  const geo = (lat, lon) => ({ lat, lon, x: (lon + 180) / 360 * 1000, y: (90 - lat) / 180 * 500 });
   const OUT_OF_AFRICA_EVENTS = [
-    {ka:315,label:'Jebel Irhoud',x:500,y:235,type:'origen',note:'Sapiens temprano en África noroccidental.'},
-    {ka:200,label:'Omo / Herto',x:545,y:260,type:'origen',note:'África oriental y consolidación de sapiens.'},
-    {ka:120,label:'Levante',x:585,y:218,type:'expansion',note:'Salidas tempranas hacia el Próximo Oriente.'},
-    {ka:70,label:'Arabia / costa Índica',x:620,y:250,type:'expansion',note:'Rutas meridionales debatidas.'},
-    {ka:50,label:'Sahul',x:780,y:325,type:'expansion',note:'Llegada a Australia-Sahul.'},
-    {ka:45,label:'Europa',x:560,y:165,type:'expansion',note:'Primeros sapiens europeos y contactos arcaicos.'},
-    {ka:16,label:'América',x:265,y:210,type:'expansion',note:'Poblamiento americano de Homo sapiens.'}
+    {ka:315,label:'Jebel Irhoud',pais:'Marruecos',...geo(31.85,-8.87),type:'origen',edad:'unos 315 000 años',note:'Los fósiles más antiguos atribuidos a <em>Homo sapiens</em>.',fuente:'Richter et al., 2017',doi:'10.1038/nature22335'},
+    {ka:233,label:'Omo Kibish',pais:'Etiopía',...geo(5.4,35.93),type:'origen',edad:'al menos 233 000 años',note:'Es una edad mínima: la de la ceniza volcánica que cubre el fósil Omo I.',fuente:'Vidal et al., 2022',doi:'10.1038/s41586-021-04275-8'},
+    {ka:194,label:'Misliya',pais:'Israel',...geo(32.74,34.97),type:'expansion',edad:'entre 194 000 y 177 000 años',note:'Según sus autores, muestra que nuestra especie salió de África antes de lo que se pensaba. En Apidima (Grecia) se ha propuesto otro de unos 210 000 años, pero se discute (<a href="https://doi.org/10.1038/s41586-019-1376-z" target="_blank" rel="noopener">Harvati et al., 2019</a>).',fuente:'Hershkovitz et al., 2018',doi:'10.1126/science.aap8369'},
+    {ka:160,label:'Herto',pais:'Etiopía',...geo(10.25,40.55),type:'origen',edad:'entre 160 000 y 154 000 años',note:'El límite más reciente se ha discutido.',fuente:'Clark et al., 2003',doi:'10.1038/nature01670'},
+    {ka:120,label:'Skhul y Qafzeh',pais:'Israel',...geo(32.68,35.1),type:'expansion',edad:'entre 120 000 y 90 000 años',note:'Dos cuevas con restos de varias personas.',fuente:'Hershkovitz et al., 2018',doi:'10.1126/science.aap8369'},
+    {ka:95,label:'Al Wusta',pais:'Arabia Saudí',...geo(27.4,39.4),type:'expansion',edad:'entre 95 000 y 86 000 años',note:'Un hueso de un dedo, hallado junto a un antiguo lago.',fuente:'Groucutt et al., 2018',doi:'10.1038/s41559-018-0518-2'},
+    {ka:50,label:'Sahul',pais:'Australia y Nueva Guinea, entonces unidas',...geo(-12.5,132.9),type:'expansion',edad:'entre unos 50 000 y 48 000 años',note:'Para Madjedbebe, en el norte de Australia, se ha propuesto una edad de unos 65 000 años (<a href="https://doi.org/10.1038/nature22968" target="_blank" rel="noopener">Clarkson et al., 2017</a>); otros investigadores no la aceptan.',fuente:'O’Connell et al., 2018',doi:'10.1073/pnas.1808385115'},
+    {ka:45,label:'Ranis',pais:'Alemania',...geo(50.65,11.56),type:'expansion',edad:'unos 45 000 años',note:'De los primeros <em>Homo sapiens</em> conocidos en Europa. Todavía vivían neandertales en el suroeste del continente.',fuente:'Mylopotamitaki et al., 2024',doi:'10.1038/s41586-023-06923-7'},
+    {ka:23,label:'White Sands',pais:'Estados Unidos',...geo(32.8,-106.3),type:'expansion',edad:'entre 23 000 y 21 000 años',note:'Son huellas, no huesos, y su edad se discute.',fuente:'Pigati et al., 2023',doi:'10.1126/science.adh5007'}
   ];
   // PB-GH-11 (04, fila 4): 008-…m11m20-layer.js (updateDispersalFrame) lee OUT_OF_AFRICA_EVENTS fuera de este
   // cierre y lanzaba ReferenceError; se expone la misma constante (sin copiar los datos).

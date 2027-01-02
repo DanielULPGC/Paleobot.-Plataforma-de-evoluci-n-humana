@@ -29,8 +29,8 @@
     {mis:'MIS 5', start:130, end:71, climate:'interglacial cálido'},
     {mis:'MIS 4', start:71, end:57, climate:'glacial árido'},
     {mis:'MIS 3', start:57, end:29, climate:'oscilante'},
-    {mis:'MIS 2', start:29, end:14, climate:'LGM y deshielo'},
-    {mis:'MIS 1', start:14, end:0, climate:'Holoceno'}
+    {mis:'MIS 2', start:29, end:14, climate:'máximo glacial y deshielo'},
+    {mis:'MIS 1', start:14, end:0, climate:'Holoceno, cálido'}
   ];
   const M16_DEBATED = new Set(['naledi','longi','luzon','flores','habilis','rudolfensis','bodoensis','heidelbergensis']);
   const M17_FAUNA = {
@@ -64,16 +64,26 @@
   // rótulo neutro. Antes: «|| M12_MIS[M12_MIS.length-1]».
   const M12_MIS_FUERA = {mis:'Sin estadio MIS', start:NaN, end:NaN, climate:'edad fuera de la tabla del simulador'};
   function currentMis(ka){ return M12_MIS.find(m => ka <= m.start && ka >= m.end) || M12_MIS_FUERA; }
+  // 02-01-2027: costas reales (costas-datos.js, Natural Earth). Antes eran cinco manchas dibujadas a mano.
+  let _tierras = '';
   function landPaths(){
-    const paths = (typeof PRES_WORLD_LAND_PATHS !== 'undefined' && PRES_WORLD_LAND_PATHS.length) ? PRES_WORLD_LAND_PATHS : [
-      'M95 92 C150 52 215 66 242 120 C268 175 232 220 170 224 C112 228 67 188 66 136 C66 116 76 101 95 92Z',
-      'M437 93 C505 47 614 58 666 122 C716 184 694 268 624 294 C550 322 466 294 430 226 C398 166 398 122 437 93Z',
-      'M522 242 C562 262 584 326 560 396 C540 454 478 462 454 402 C429 340 470 258 522 242Z',
-      'M664 167 C725 137 842 151 907 207 C974 265 949 336 856 340 C752 344 693 294 666 228 C655 200 652 180 664 167Z',
-      'M790 335 C838 318 904 340 930 386 C892 424 826 424 790 390 C770 370 768 350 790 335Z'
-    ];
-    return paths.map(d=>`<path class="v34-dispersal-continent" d="${d}"/>`).join('');
+    if (!_tierras && window.PB_COSTAS && Array.isArray(window.PB_COSTAS.anillos)) {
+      _tierras = `<path class="pb-sim-tierra" d="${window.PB_COSTAS.anillos.map(a => {
+        let s = '';
+        for (let i = 0; i < a.length; i += 2) s += (i ? 'L' : 'M') + ((a[i] + 180) / 360 * 1000).toFixed(1) + ' ' + ((90 - a[i + 1]) / 180 * 500).toFixed(1);
+        return s + 'Z';
+      }).join('')}"/>`;
+    }
+    return _tierras;
   }
+  const miles = n => String(Math.round(n) * 1000).replace(/\B(?=(\d{3})+$)/g, '\u00a0');
+  const juntas = s => String(s).replace(/(\d) (?=\d{3}\b)/g, '$1\u00a0');   // cifras sin salto de línea
+  // Posición del número respecto al punto, en píxeles de pantalla: [dx, dy] en teléfono; [dx, dy, lado del nombre] en pantalla ancha.
+  const SIM_NUMEROS = {
+    'Jebel Irhoud': [[-22, 4], [-30, 4, 'end']], 'Omo Kibish': [[24, 16], [38, 20, 'start']], 'Misliya': [[-24, 7], [-38, -26, 'end']],
+    'Herto': [[26, 0], [40, 2, 'start']], 'Skhul y Qafzeh': [[4, -26], [6, -48, 'start']], 'Al Wusta': [[28, -12], [44, -12, 'start']],
+    'Sahul': [[-20, 12], [-26, 14, 'end']], 'Ranis': [[-10, -20], [-24, -24, 'end']], 'White Sands': [[2, 22], [8, 28, 'start']]
+  };
   function applyM11Reference(){
     if (typeof PHYLO_REFERENCE_TREE === 'undefined' || typeof BUILDER_REFERENCE_EDGES === 'undefined') return;
     PHYLO_REFERENCE_TREE.name = WB2016;
@@ -137,23 +147,50 @@
         <button type="button" data-v34-dispersal-speed="1" class="${dispersalState.speed===1?'active':''}">×1</button>
         <button type="button" data-v34-dispersal-speed="2" class="${dispersalState.speed===2?'active':''}">×2</button>
         <button type="button" data-v34-dispersal-speed="4" class="${dispersalState.speed===4?'active':''}">×4</button>
-        <label style="flex:1;min-width:220px">Tiempo: <strong id="m12DispersalKa">${Math.round(dispersalState.ka)} ka</strong><input class="sim-range" type="range" min="0" max="315" step="5" aria-label="Tiempo en ka" value="${dispersalState.ka}" data-dispersal-time></label>
+        <label class="pb-sim-tiempo"><strong id="m12DispersalKa"></strong><input class="sim-range" type="range" min="0" max="315" step="5" aria-label="Miles de años antes del presente" value="${dispersalState.ka}" data-dispersal-time></label>
       </div>
-      <div class="v34-dispersal-board"><div class="v34-dispersal-map"><svg id="m12DispersalSvg" viewBox="0 0 1000 500" role="img" aria-label="Animación Out of África 315 ka-presente"></svg></div><aside class="sim-info" id="m12DispersalInfo"></aside></div>`;
+      <div class="v34-dispersal-board"><div><div class="v34-dispersal-map pb-sim-mapa"><svg id="m12DispersalSvg" viewBox="130 20 800 365" role="img" aria-label="Mapa del mundo con los lugares que aparecen en la lista">${landPaths()}<g id="m12DispersalLugares"></g></svg></div>
+        <ol class="pb-sim-lista" id="m12DispersalLista"></ol></div>
+        <aside class="sim-info" id="m12DispersalInfo">
+          <h3>Cómo leerlo</h3>
+          <p>El mapa señala lugares con fósiles o huellas de <em>Homo sapiens</em>. Al avanzar el tiempo aparecen los más recientes.</p>
+          <p>Los números siguen el orden de las fechas, no un camino: las rutas no se dibujan porque no se conocen con detalle. Cada fecha indica que ya había personas allí, no cuándo llegaron las primeras.</p>
+          <details class="pb-sim-pregunta"><summary>¿Una salida de África o varias?</summary><p>Avance hasta hoy y mire los puntos que quedan fuera de África. Tres son de hace entre 194&nbsp;000 y 86&nbsp;000 años, en Oriente Próximo y Arabia; los demás son de hace 50&nbsp;000 años o menos. Por eso no se habla de una sola salida, sino de varias (<a href="https://doi.org/10.1038/s41559-018-0518-2" target="_blank" rel="noopener">Groucutt et al., 2018</a>).</p></details>
+        </aside></div>`;
       updateDispersalFrame();
     };
     updateDispersalFrame = function(){
-      const svg = document.getElementById('m12DispersalSvg') || document.getElementById('dispersalSvg'), info = document.getElementById('m12DispersalInfo') || document.getElementById('dispersalInfo');
+      const svg = document.getElementById('m12DispersalSvg');
       if (!svg) return;
       const ka = Number.isFinite(dispersalState.ka) ? dispersalState.ka : 315;
       const mis = currentMis(ka);
-      const visible = OUT_OF_AFRICA_EVENTS.filter(e => e.ka >= ka);
-      const pts = visible.map(e => `${e.x},${e.y}`).join(' ');
-      svg.innerHTML = `<rect width="1000" height="500" fill="#12384a"/><rect class="v34-cenogrid-band" x="0" y="0" width="${Math.max(4,1000-(ka/315*1000))}" height="500"/><g>${landPaths()}</g>${pts ? `<polyline class="v34-dispersal-route" points="${pts}"/>` : ''}${visible.map(e=>`<g class="v34-dispersal-site"><title>${escapeHtmlAttr(e.label)} · ${escapeHtmlAttr(e.note)}</title><circle cx="${e.x}" cy="${e.y}" r="${e.type==='origen'?12:9}" fill="#f0bd4d" stroke="#07151f" stroke-width="3"/><text x="${e.x+14}" y="${e.y-10}" fill="#fff" font-size="14" font-weight="800" paint-order="stroke" stroke="#07151f" stroke-width="3">${escapeHtmlText(e.label)}</text></g>`).join('')}<text x="28" y="44" fill="white" font-size="24" font-weight="900">${Math.round(ka)} ka BP</text><text x="28" y="74" fill="#f0bd4d" font-size="17" font-weight="900">${mis.mis} · ${escapeHtmlText(mis.climate)}</text>`;
-      const label = document.getElementById('m12DispersalKa') || document.getElementById('v34DispersalKa'); if (label) label.textContent = Math.round(ka) + ' ka';
+      const anchoPx = svg.getBoundingClientRect().width || 760;
+      const u = 800 / anchoPx, estrecho = anchoPx < 560;              // unidades del mapa por píxel de pantalla
+      const visibles = OUT_OF_AFRICA_EVENTS.map((e, i) => ({ ...e, n: i + 1 })).filter(e => e.ka >= ka);
+      const ultimo = visibles.length ? visibles[visibles.length - 1].n : 0;
+      const capa = document.getElementById('m12DispersalLugares'), firma = ultimo + '/' + Math.round(anchoPx);
+      if (capa && capa.dataset.firma !== firma) { capa.dataset.firma = firma; capa.innerHTML = visibles.map(e => {
+        const d = (SIM_NUMEROS[e.label] || [[0, -20], [0, -24, 'start']])[estrecho ? 0 : 1];
+        const bx = e.x + d[0] * u, by = e.y + d[1] * u, r = (estrecho ? 9 : 11) * u, lado = d[2] || 'start';
+        return `<g class="pb-sim-lugar${e.n === ultimo ? ' es-ultimo' : ''}"><title>${e.n}. ${escapeHtmlAttr(e.label)} (${escapeHtmlAttr(e.pais)}): ${escapeHtmlAttr(e.edad)}</title>
+          <line x1="${e.x.toFixed(1)}" y1="${e.y.toFixed(1)}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}" stroke-width="${(1.3 * u).toFixed(2)}"/>
+          <circle class="punto" cx="${e.x.toFixed(1)}" cy="${e.y.toFixed(1)}" r="${(3 * u).toFixed(2)}"/>
+          <circle class="numero" cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${r.toFixed(2)}" stroke-width="${(1.5 * u).toFixed(2)}"/>
+          <text class="cifra" x="${bx.toFixed(1)}" y="${by.toFixed(1)}" dy=".35em" text-anchor="middle" font-size="${((estrecho ? 11 : 13) * u).toFixed(2)}">${e.n}</text>
+          ${estrecho ? '' : `<text class="nombre" x="${(bx + (lado === 'end' ? -1 : 1) * (r + 4 * u)).toFixed(1)}" y="${by.toFixed(1)}" dy=".35em" text-anchor="${lado}" font-size="${(13.5 * u).toFixed(2)}" stroke-width="${(3.5 * u).toFixed(2)}">${escapeHtmlText(e.label)}</text>`}</g>`;
+      }).join(''); }
+      const mando = document.querySelector('#dispersalContent [data-dispersal-time]');
+      if (mando && dispersalState.playing) mando.value = ka;
+      const label = document.getElementById('m12DispersalKa');
+      if (label) label.textContent = ka > 0 ? `Hace ${miles(ka)} años · ${mis.mis}, ${mis.climate}` : 'Hoy';
       const play = document.querySelector('[data-dispersal-play]'); if (play) play.textContent = dispersalState.playing ? 'Pausar' : 'Reproducir';
-      if (info) info.innerHTML = `<h3>Out of Africa por MIS <span class="v34-mis-badge">${mis.mis}</span></h3><p>Mapa SVG inline sin dependencia de red. El fotograma se sincroniza con el estadio isotópico marino activo y una lectura simplificada del clima.</p><div class="v34-kpi-grid"><div class="v34-kpi"><strong>${visible.length}</strong><span>yacimientos/rutas</span></div><div class="v34-kpi"><strong>×${dispersalState.speed||1}</strong><span>velocidad</span></div></div>`;
+      const lista = document.getElementById('m12DispersalLista');
+      if (lista && lista.dataset.hasta !== String(ultimo)) {
+        lista.dataset.hasta = String(ultimo);
+        lista.innerHTML = visibles.map(e => `<li${e.n === ultimo ? ' class="es-ultimo"' : ''}><strong>${escapeHtmlText(e.label)}</strong> (${escapeHtmlText(e.pais)}): ${juntas(escapeHtmlText(e.edad))}. ${juntas(e.note)} <a href="https://doi.org/${escapeHtmlAttr(e.doi)}" target="_blank" rel="noopener">${escapeHtmlText(e.fuente)}</a>.</li>`).join('');
+      }
     };
+    window.addEventListener('resize', () => { if (document.getElementById('m12DispersalSvg')) updateDispersalFrame(); });
   }
 
   function buildM13Bank(){

@@ -17247,7 +17247,9 @@ const PALEOGENOMICS_LATEST_REFERENCES = [
   {a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified'},
   {a:'Sümer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified'},
   {a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified'},
-  {a:'Jakobsson et al.', y:2026, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'}
+  {a:'Jakobsson et al.', y:2026, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'},
+  {a:'Fu et al.', y:'2025a', t:'The proteome of the late Middle Pleistocene Harbin individual', j:'Science', d:'10.1126/science.adu9677', kind:'primary', status:'verified'},
+  {a:'Fu et al.', y:'2025b', t:'Denisovan mitochondrial DNA from dental calculus of the >146,000-year-old Harbin cranium', j:'Cell', d:'10.1016/j.cell.2025.05.040', kind:'primary', status:'verified'}
 ];
 
 const PALEOPROTEOMICS_REFERENCES = {
@@ -17579,8 +17581,8 @@ const GENOMICS_DATA = [
     color: '#1a4fa0',
     summary: 'Genomas de alta cobertura permiten estimar mezcla con Homo sapiens, selección posterior y adaptación a ambientes pleistocenos. Los estudios 2024-2025 sitúan la mezcla principal hace unos 50,5-43,5 ka (Iasi et al.) o 49-45 ka (Sümer et al.).',
     intro: [
-      ['ADN neandertal en humanos no africanos', 2, '≈2 %'],
-      ['Mezcla principal H. sapiens-neandertal', 3.5, '50,5-43,5 ka']
+      ['ADN neandertal en humanos no africanos', [1.8, 2.6], '1,8-2,6 %'],
+      ['Mezcla principal H. sapiens-neandertal', null, '50,5-43,5 ka']
     ],
     genes: ['FOXP2', 'MC1R', 'HLA', 'OAS'],
     caution: 'La introgresión varía por población y región genómica; no equivale a rasgos visibles simples.'
@@ -17591,8 +17593,8 @@ const GENOMICS_DATA = [
     color: '#4f79b7',
     summary: 'Linaje identificado primero por ADN; la revisión de 2024 sintetiza al menos tres episodios de introgresión desde poblaciones denisovanas diferenciadas.',
     intro: [
-      ['ADN denisovano en Oceanía', 5, '4-6 %'],
-      ['Alelo EPAS1 en poblaciones tibetanas', 2, 'adaptativo']
+      ['ADN denisovano en Melanesia', [4, 6], '4-6 %'],
+      ['Alelo EPAS1 en poblaciones tibetanas', null, 'adaptativo']
     ],
     genes: ['EPAS1', 'TBX15', 'WARS2', 'HLA'],
     caution: 'La anatomía denisovana sigue pobremente documentada frente a su genómica; puede representar varias poblaciones asiáticas.'
@@ -17603,8 +17605,8 @@ const GENOMICS_DATA = [
     color: '#0e7f65',
     summary: 'La historia genómica muestra expansión africana, estructura profunda dentro de África y mezcla con linajes arcaicos. Genomas africanos antiguos publicados en 2026 refuerzan la persistencia de diversidad regional profunda.',
     intro: [
-      ['Introgresión arcaica fuera de África', 3, 'variable'],
-      ['Estructura africana profunda', 2, 'inferida']
+      ['Introgresión arcaica fuera de África', null, 'variable'],
+      ['Estructura africana profunda', null, 'inferida']
     ],
     genes: ['FOXP2', 'AMY1', 'SLC24A5', 'LCT'],
     caution: 'No equivale a una sustitución simple: hubo mezcla, extinciones locales, cuellos de botella y estructura poblacional.'
@@ -17613,13 +17615,13 @@ const GENOMICS_DATA = [
     id: 'longi',
     label: 'Homo longi / grupos asiáticos medios',
     color: '#2f6f88',
-    summary: 'Sin genoma directo publicado para el holotipo; se incluye como nodo comparativo por su posible relación con poblaciones asiáticas arcaicas.',
+    summary: 'No hay genoma nuclear del cráneo de Harbin. En 2025 se leyeron sus proteínas y el ADN mitocondrial de su sarro dental, y ambos lo vinculan a los denisovanos (Fu et al., 2025a, 2025b).',
     intro: [
-      ['ADN directo del holotipo', 0, 'no disponible'],
-      ['Hipótesis de afinidad denisovana', 1, 'debatida']
+      ['ADN mitocondrial del sarro dental', null, 'línea denisovana'],
+      ['Genoma nuclear', null, 'no disponible']
     ],
-    genes: ['sin ADN', 'morfología', 'proteómica futura'],
-    caution: 'Panel deliberadamente marcado como inferencial, no como evidencia genómica directa.'
+    genes: ['ADN mitocondrial', '95 proteínas', 'sin genoma nuclear'],
+    caution: 'El ADN mitocondrial solo informa de la línea materna. Sigue en discusión si Homo longi es el nombre válido de los denisovanos.'
   }
 ];
 
@@ -17646,7 +17648,7 @@ function renderGenomicsView() {
       <p>${escapeHtmlAttr(item.summary)}</p>
       ${item.intro.map(([label,value,txt]) => `<div class="introgression-row">
         <label><span>${escapeHtmlAttr(label)}</span><span>${escapeHtmlAttr(txt)}</span></label>
-        <div class="introgression-track"><div class="introgression-fill" style="width:${Math.min(100, value * 14)}%"></div></div>
+        ${Array.isArray(value) ? `<div class="pb-rango" aria-hidden="true"><i style="width:${value[1] * 10}%"></i><b style="width:${value[0] * 10}%"></b></div><div class="pb-rango-eje" aria-hidden="true"><span>0 %</span><span>5 %</span><span>10 %</span></div>` : ''}
       </div>`).join('')}
       <div class="gene-chip-row">${item.genes.map(g => `<span class="gene-chip">${escapeHtmlAttr(g)}</span>`).join('')}</div>
       <p style="margin-top:10px;color:var(--text-hint)">${escapeHtmlAttr(item.caution)}</p>
@@ -17674,20 +17676,19 @@ function renderGenomicsView() {
     </div>` : ''}
     ${cards || `<div class="cmp-placeholder">No hay linajes con datos genómicos visibles en el filtro de clado actual.</div>`}
     <div class="genome-tree">
-      <svg viewBox="0 0 900 210" role="img" aria-label="Árbol simplificado de distancias genéticas arcaicas">
-        <line x1="80" y1="105" x2="250" y2="105" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="250" y1="105" x2="440" y2="55" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="250" y1="105" x2="440" y2="155" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="55" x2="650" y2="35" stroke="#1a4fa0" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="55" x2="650" y2="78" stroke="#4f79b7" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="155" x2="650" y2="155" stroke="#0e7f65" stroke-width="4" stroke-linecap="round"/>
-        <path d="M650 35 C720 42 730 130 650 155" fill="none" stroke="#a06b3f" stroke-width="2.2" stroke-dasharray="6 4"/>
-        <path d="M650 78 C722 92 730 135 650 155" fill="none" stroke="#4f79b7" stroke-width="2.2" stroke-dasharray="6 4"/>
-        <text x="75" y="96" font-family="'JetBrains Mono',monospace" font-size="13" fill="#6a5f55" text-anchor="end">Homo medio</text>
-        <text x="665" y="39" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#1a4fa0">Neandertal</text>
-        <text x="665" y="82" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#4f79b7">Denisovano</text>
-        <text x="665" y="159" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#0e7f65">H. sapiens</text>
-        <text x="735" y="118" font-family="'JetBrains Mono',monospace" font-size="12" fill="#8a5a00">introgresión</text>
+      <svg viewBox="0 0 450 196" role="img" aria-label="Árbol simplificado: de una población ancestral salen la rama de neandertales y denisovanos y la de Homo sapiens; dos líneas discontinuas unen neandertales y denisovanos con Homo sapiens e indican introgresión">
+        <path d="M12 100 H96 L190 48 M96 100 L190 152" fill="none" stroke="#8f8174" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M190 48 L300 26" stroke="#1a4fa0" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M190 48 L300 76" stroke="#8b2be2" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M190 152 H300" stroke="#0a6b49" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M304 26 C352 40 352 132 304 150" fill="none" stroke="#1a4fa0" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M304 78 C330 92 330 130 304 148" fill="none" stroke="#8b2be2" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="12" y="88" font-size="16" fill="#4a423a">Población</text>
+        <text x="12" y="122" font-size="16" fill="#4a423a">ancestral</text>
+        <text x="312" y="24" font-size="17" font-weight="700" fill="#1a4fa0">Neandertal</text>
+        <text x="348" y="80" font-size="17" font-weight="700" fill="#7322c0">Denisovano</text>
+        <text x="312" y="172" font-size="17" font-weight="700" fill="#0a6b49"><tspan font-style="italic">H. sapiens</tspan></text>
+        <text x="348" y="118" font-size="16" fill="#4a423a">introgresión</text>
       </svg>
     </div>
     <div class="pg-refs" style="margin-top:14px">
@@ -20689,7 +20690,7 @@ function introgFecha(ev) {
 const INTROGRESSION_EVENTS = [
   {
     id: 'nea_to_eur_asia',
-    from: 'Neanderthal',
+    from: 'Neandertal',
     to: 'H. sapiens\n(Europa/Asia)',
     pct_min: 1.8, pct_max: 2.6,
     ka_min: 43.5, ka_max: 50.5,
@@ -20704,7 +20705,7 @@ const INTROGRESSION_EVENTS = [
   {
     id: 'den_to_melanesia',
     from: 'Denisovano',
-    to: 'H. sapiens\n(Melanesia/Oceanía)',
+    to: 'H. sapiens\n(Melanesia)',
     pct_min: 4, pct_max: 6,
     ka_min: null, ka_max: null,
     traits: ['Variantes del sistema inmunitario'],
@@ -20725,14 +20726,14 @@ const INTROGRESSION_EVENTS = [
     description: 'Una fracción pequeña pero funcionalmente significativa del genoma tibetano procede de denisovanos. El gen EPAS1 confiere adaptación a bajos niveles de oxígeno en altitudes superiores a 4000 m.',
     doi: '10.1038/nature13408',
     doi_label: 'Huerta-Sánchez et al. 2014, Nature',
-    color: '#7a00c8',
+    color: '#8b2be2',
     fromPos: { x: 260, y: 100 },
     toPos:   { x: 360, y: 100 }
   },
   {
     id: 'nea_to_africa',
     from: 'H. sapiens\n(Eurasia)',
-    to: 'H. sapiens\n(África Subsahariana)',
+    to: 'H. sapiens\n(África subsahariana)',
     pct_min: null, pct_max: null, cifra: 'unos 17 millones de pares de bases',
     ka_min: null, ka_max: null,
     traits: ['Sin rasgos comprobados aquí'],
@@ -20746,7 +20747,7 @@ const INTROGRESSION_EVENTS = [
   {
     id: 'arcaic_afr_to_afr',
     from: 'Arcaico africano\n[PROVISIONAL]',
-    to: 'H. sapiens\n(W-C África)',
+    to: 'H. sapiens\n(África occidental)',
     pct_min: 2.0, pct_max: 19.0,
     ka_min: 6, ka_max: 124,
     traits: ['Origen discutido'],
@@ -20782,7 +20783,7 @@ function renderIntrogressionView() {
   if (!el) return;
 
   const legendHtml = [
-    { label:'Neanderthal', color:'#1a4fa0' },
+    { label:'Neandertal', color:'#1a4fa0' },
     { label:'Denisovano', color:'#8b2be2' },
     { label:'Arcaico africano', color:'#c07800' },
     { label:'H. sapiens', color:'#0a6b49' }
@@ -20805,7 +20806,7 @@ function renderIntrogressionView() {
       </div>
     </div>
     <p style="font-size:0.71rem;color:var(--text-hint);font-family:var(--font-mono);margin-top:12px;line-height:1.5">
-      Grosor de flecha proporcional al porcentaje máximo documentado. Los porcentajes son estimaciones con márgenes de incertidumbre. [PROVISIONAL] indica que la identidad del donante no está confirmada por fósiles con ADN recuperable.
+      El color indica el donante. La anchura de la flecha es proporcional al porcentaje de ADN heredado: el tono oscuro marca el valor más bajo de la estimación y el claro, el más alto. La línea discontinua indica que no se da un porcentaje. [PROVISIONAL] indica que la identidad del donante no está confirmada por fósiles con ADN recuperable.
     </p>`;
 }
 
@@ -20917,10 +20918,7 @@ function _buildIntrogPanel() {
   if (!ev) return '';
 
   const isProvisional = ev.description.includes('[PROVISIONAL]');
-  const pctMid = (ev.pct_min + ev.pct_max) / 2;
-  // Escala visual: máximo documentado es ~19% (arcaico africano), mapeamos 0-20% → 0-100% visual
-  const PCT_VISUAL_MAX = 20;
-  const pctFillW = Math.min(100, Math.round((pctMid / PCT_VISUAL_MAX) * 100));
+  const PCT_VISUAL_MAX = 20;   // escala de la barra: la estimación más alta es del 19 %
 
   const traitHtml = ev.traits.map(t => `<span class="introg-trait-chip">${escapeHtmlText(t)}</span>`).join('');
 
@@ -20935,11 +20933,9 @@ function _buildIntrogPanel() {
         <span>Herencia estimada</span>
         <span>${introgCifra(ev)}</span>
       </div>
-${ev.pct_max === null ? '' : `      <div class="introg-pct-track" role="progressbar"
-           aria-valuenow="${pctMid}" aria-valuemin="0" aria-valuemax="20"
-           aria-label="Porcentaje de herencia: ${introgCifra(ev)}">
-        <div class="introg-pct-fill" style="width:${pctFillW}%;background:${ev.color}"></div>
-      </div>`}
+${ev.pct_max === null ? '' : `      <div class="pb-rango" role="img" aria-label="Porcentaje de herencia: ${introgCifra(ev)}, en una escala de 0 a 20 %">
+        <i style="width:${ev.pct_max / PCT_VISUAL_MAX * 100}%;background:${ev.color}"></i><b style="width:${ev.pct_min / PCT_VISUAL_MAX * 100}%;background:${ev.color}"></b>
+      </div><div class="pb-rango-eje" aria-hidden="true"><span>0 %</span><span>10 %</span><span>20 %</span></div>`}
     </div>
     <div style="margin:10px 0">
       <strong style="font-size:0.69rem;text-transform:uppercase;letter-spacing:0.07em;color:var(--text-hint);font-family:var(--font-mono)">Rasgos adaptativos asociados</strong>

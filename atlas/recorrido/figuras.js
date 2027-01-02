@@ -690,7 +690,7 @@
         lectura: 'La curva representa un indicador del clima: oscila poco en unos tramos y mucho en otros (sombreados). Los triángulos son cambios evolutivos o técnicos; la mayoría cae en las fases sombreadas, pero no todos. Para simplificar, el esquema dibuja cambios de fase bruscos; en realidad, la amplitud cambia de forma gradual (figura 4).',
         muestra: 'La idea de que los cambios del registro tienden a concentrarse en los intervalos de mayor variabilidad.',
         noMuestra: 'Fechas reales ni una relación de causa: coincidir en el tiempo no demuestra que el clima provocara el cambio.',
-        nota: 'Esquema ilustrativo, sin fechas.',
+        nota: 'Esquema ilustrativo, sin fechas. La curva con datos reales está al comienzo de esta página.',
         fuentes: ['pottsFaith2015']
       },
       {

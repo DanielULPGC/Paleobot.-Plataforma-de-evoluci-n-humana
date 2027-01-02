@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Gráficos que representan lo que dicen y curva climática real · 02/01/2027
+
+- Corregidos cinco gráficos del atlas (leyendas, alcance del ADN y de las proteínas, porcentajes, flechas de introgresión y mapa del simulador) y añadida a Clima la serie LR04 completa con los grupos del atlas. Detalle en `docs/validacion/resultados/2027-01-02_graficos-y-datos.md`.
+
 ## Mapa por periodos y actividad «Leer las herramientas» · 02/01/2027
 
 - Seis periodos en el mapa de Territorio, con nota y recuento por continente; actividad nueva con cuatro pruebas y cuatro casos sobre las herramientas; mismo rótulo de grupo en el atlas completo y «siete millones» en la guía del trabajo. Detalle en `docs/validacion/resultados/2027-01-02_mapa-por-periodos.md`.

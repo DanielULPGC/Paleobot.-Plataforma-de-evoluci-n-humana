@@ -6613,6 +6613,84 @@
       "evidence": "docs/validacion/resultados/2027-01-02_mapa-por-periodos.md",
       "impact": "Recorrido y curso del DEA",
       "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/00-core/002-script.js",
+      "import_sha256": "b6052b999d1021ab4b28af6be25e89fe584db45cf135d7100e9d324bc484035f",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/00-core/002-script.js.snapshot",
+      "previous_sha256": "69a9461cdc3694b935907bd6896b0e493f995cd0ac53afaccb3850c34a8a0f2a",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/00-core/002-script.js.snapshot",
+      "corrected_sha256": "0dbefd5cb091dbffb71c89b0fa2dbe006147f40ffb1420a8f7257955566d3c16",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js",
+      "import_sha256": "fab0d660b913db50208c5e53587fa80534563928c10ce053eba16b973bacf75c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "previous_sha256": "235040867033ce148360f16f93f2ec7c6265e38d7344ef259b934a436d81c851",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/10-legacy-ui/007-paleobot-v34-layer.js.snapshot",
+      "corrected_sha256": "0b805ad015e6e3d229ea88edabbb64c8971a3e626788ec1e472435ddc92616db",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js",
+      "import_sha256": "cb419e5be37ef4faf0c7076c7e2cb896fe8c238595f724244afb8015a208f06c",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js.snapshot",
+      "previous_sha256": "5bb7e00bd4c8ad648f64e8f834d7c9d0fe05769f60ba49c6d84fb8cd3ec8993f",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/10-legacy-ui/008-paleobot-v34-m11m20-layer.js.snapshot",
+      "corrected_sha256": "0736ab455a46bbd6c17817b70ba212018fc28faedc8ff3a997fec9938ba5c6ce",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js",
+      "import_sha256": "cb1dcdfd825972df56706e79ac240355cb35d457085970509b449e245bf2efd5",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "previous_sha256": "bc346ca52936dc3abaef204264a2f444aad798b5dda995addff0e47cff3bcc27",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/assets/js/40-media/035-paleobot-v64-real-image-visuals-runtime.js.snapshot",
+      "corrected_sha256": "ac66c103c7f70d1fa4fbd5c061cf835a07834e39606a696f692fb553be9eb912",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/index.html",
+      "import_sha256": "14c712de9ecad78ec478009a15d74efe40a750902ddad9685eb3404de25805b4",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/index.html.snapshot",
+      "previous_sha256": "4be317112a4f816164d832dfce6f869e0269fc617dd039e2eef849c0615ffe25",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/index.html.snapshot",
+      "corrected_sha256": "7f9f94367e9f6cfe36e66af4ece216af3ff9d10f5e860950c4b2b3f5157b191e",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
+    },
+    {
+      "path": "atlas/recorrido/clima.html",
+      "import_sha256": "e72d108e062bada515360eea2169e7f97253b1559d0ca34ab150659d6b114276",
+      "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/clima.html.snapshot",
+      "previous_sha256": "0303f2ce6238450a3bfa7e8a53017dfe4c6568d60f3cf07bcdb33a6d01417d07",
+      "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/clima.html.snapshot",
+      "corrected_sha256": "7f962477895ae12151030df608228fcbe69bd14586e13b240ff0868746703004",
+      "change": "gráficos que representan sus datos y curva climática LR04",
+      "reason": "Petición de la titular",
+      "evidence": "docs/validacion/resultados/2027-01-02_graficos-y-datos.md",
+      "impact": "Atlas completo y página de Clima del recorrido",
+      "return": "Restaurar el snapshot anterior o revertir el commit."
     }
   ]
 }
