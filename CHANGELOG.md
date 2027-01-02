@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## Dibujos que enseñan en qué fijarse · 02/01/2027
+
+- Rehechos «corte o pisoteo», la secuencia del Rift, las cuatro escenas del caso *Homo naledi* y los mapas del caso *Homo sapiens*, ya sin fronteras actuales. Detalle en `docs/validacion/resultados/2027-01-02_dibujos-que-ensenan.md`.
+
 ## Gráficos que representan lo que dicen y curva climática real · 02/01/2027
 
 - Corregidos cinco gráficos del atlas (leyendas, alcance del ADN y de las proteínas, porcentajes, flechas de introgresión y mapa del simulador) y añadida a Clima la serie LR04 completa con los grupos del atlas. Detalle en `docs/validacion/resultados/2027-01-02_graficos-y-datos.md`.

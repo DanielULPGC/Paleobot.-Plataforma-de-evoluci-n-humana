@@ -135,24 +135,46 @@
       '</svg>';
   }
 
-  // Figura: equifinalidad (dos procesos, marcas semejantes).
+  // Figura: corte o pisoteo (rehecha el 02-01-2027). Antes los dos huesos llevaban las mismas cuatro rayas y no se veía en
+  // qué se fija quien decide. Cifras: Domínguez-Rodrigo et al. (2010), a partir de los experimentos de 2009.
+  // El cuerpo es el mismo en las dos versiones; solo cambian los centros de las dos columnas.
+  function cuerpoEquifinalidad(id, movil) {
+    var a = movil ? 78 : 140, b = movil ? 242 : 380, c = (a + b) / 2, R = movil ? 56 : 62, s = '', yL = 226, yP = 372;
+    var txt = function (x, y, v, k) { return '<text x="' + x + '" y="' + y + '" text-anchor="middle" class="' + (k || 'f-peq') + '">' + v + '</text>'; };
+    var hueso = function (x, d) { return huesoLargo(x, 92, movil ? 126 : 176, 0, 1.9) + '<path transform="translate(' + x + ' 92)" d="' + d + '" class="f-estria"/>'; };
+    // Lupa: un trozo de hueso ampliado.
+    var lupa = function (x, k, dentro) {
+      return '<clipPath id="' + id + '-' + k + '"><circle cx="' + x + '" cy="' + yL + '" r="' + R + '"/></clipPath><circle cx="' + x + '" cy="' + yL + '" r="' + R + '" class="f-lupa"/>' +
+        '<g clip-path="url(#' + id + '-' + k + ')"><g transform="translate(' + x + ' ' + yL + ')">' + dentro + '</g></g><circle cx="' + x + '" cy="' + yL + '" r="' + R + '" class="f-aro"/>';
+    };
+    var corte = '<g transform="rotate(-62)"><path d="M-62 -10.5 L-24 -9.4 M-12 -9.6 L30 -8.4 M6 -12 L52 -10.4 M-40 10.4 L4 9 M14 9.4 L58 8.2" class="f-rasguno"/><path d="M-80 -8 L80 -6 L80 6 L-80 8 Z" class="f-surco"/><path d="M-80 0 L80 0" class="f-surco-hondo"/>' +
+      '<path d="M-80 -5 L80 -3.8 M-80 5 L80 3.8" class="f-raya-clara"/></g>';
+    var pisoteo = '<path d="M-64 30 C-40 4,-22 34,4 6 S40 -2,66 -30" class="f-surco-ancho"/>' +
+      '<path d="M-58 20 C-48 11,-40 13,-32 15 M-20 19 C-10 19,-4 12,4 4 M14 1 C22 -4,30 -3,40 -9 M-46 23 C-38 18,-32 20,-24 22 M22 3 C30 0,38 -1,48 -12" class="f-raya"/>' +
+      '<path d="M-44 -34 L-20 -22 M-8 -46 L2 -18 M18 -40 L40 -30 M-40 -8 L-26 -14 M-30 46 L-6 38 M10 32 L34 44 M28 18 L50 22 M-12 -6 L10 -14 M-54 2 L-46 -14 M0 52 L14 44" class="f-rasguno"/>';
+    // Perfil: el surco visto de lado, con el hueso cortado por la mitad.
+    var perfil = function (x, d) { return '<path d="M' + (x - 62) + ' ' + yP + ' ' + d + ' H' + (x + 62) + ' V' + (yP + 44) + ' H' + (x - 62) + ' Z" class="f-hueso"/>'; };
+    s += txt(a, 22, movil ? 'Corte' : 'Corte con herramienta', 'f-rot f-neg') + txt(b, 22, movil ? 'Pisoteo' : 'Pisoteo sobre sedimento', 'f-rot f-neg') +
+      txt(c, 50, 'A simple vista se parecen', 'f-peq f-acento f-neg') +
+      hueso(a, 'M-26 -9 l9 18 M-15 -9 l9 18 M-3 -9 l9 18') + hueso(b, 'M-28 -9 l11 18 M-13 -8 q7 7 6 15 M-2 -9 l13 17') +
+      txt(c, 146, 'Ampliadas, desde arriba', 'f-peq f-acento f-neg') +
+      lupa(a, 'lc', corte) + lupa(b, 'lp', pisoteo) +
+      txt(a, 308, 'rectas: 97 %', 'f-peq f-neg') + txt(b, 308, 'rectas: 30 %', 'f-peq f-neg') +
+      txt(c, 348, 'De perfil', 'f-peq f-acento f-neg') +
+      perfil(a, 'H' + (a - 8) + ' L' + a + ' ' + (yP + 30) + ' L' + (a + 8) + ' ' + yP) +
+      perfil(b, 'H' + (b - 34) + ' Q' + (b - 30) + ' ' + (yP + 12) + ' ' + (b - 24) + ' ' + (yP + 13) + ' L' + (b + 22) + ' ' + (yP + 11) + ' Q' + (b + 30) + ' ' + (yP + 10) + ' ' + (b + 34) + ' ' + yP) +
+      txt(a, 440, (movil ? '' : 'con ') + 'fondo ancho: 4 %', 'f-peq f-neg') + txt(b, 440, (movil ? '' : 'con ') + 'fondo ancho: 96 %', 'f-peq f-neg') +
+      txt(a, 457, movil ? 'con lascas simples' : '(hechas con lascas simples)', 'f-peq f-suave');
+    return s + (movil
+      ? txt(c, 492, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 514, 'En los experimentos, al valorar muchos', 'f-peq') + txt(c, 531, 'a la vez, se acertó en más del 90 %.', 'f-peq') + '<text x="6" y="560" class="f-peq f-suave">Esquema ilustrativo</text>'
+      : txt(c, 494, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 516, 'En los experimentos, al valorar muchos a la vez, se acertó en más del 90 %.', 'f-peq') + '<text x="14" y="546" class="f-peq f-suave">Esquema ilustrativo</text>');
+  }
   function svgEquifinalidad(id) {
-    function hueso(x, y) {
-      return huesoLargo(x, y, 190, 0, 2.2) + '<g transform="translate(' + x + ' ' + y + ')">' +
-        '<path d="M-28 -9 l10 18 M-18 -9 l10 18 M-8 -9 l10 18 M2 -9 l10 18" class="f-estria"/></g>';
-    }
     return '' +
-      '<svg viewBox="0 0 520 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
-      '<title id="' + id + '-t">Dos procesos distintos que dejan estrías parecidas en un hueso</title>' +
-      '<desc id="' + id + '-d">A la izquierda, un hueso con estrías atribuidas a cortes con una herramienta de piedra; a la derecha, un hueso con estrías parecidas producidas por pisoteo sobre sedimento. Entre ambos, un signo de interrogación: a simple vista no se distinguen y hace falta más contexto.</desc>' +
-      '<text x="130" y="34" text-anchor="middle" class="f-rot f-neg">Corte con herramienta</text>' +
-      '<text x="390" y="34" text-anchor="middle" class="f-rot f-neg">Pisoteo sobre sedimento</text>' +
-      hueso(130, 100) + hueso(390, 100) +
-      '<circle cx="260" cy="100" r="22" class="f-num"/><text x="260" y="108" text-anchor="middle" class="f-gran f-sobre f-neg">?</text>' +
-      '<text x="260" y="168" text-anchor="middle" class="f-rot">Marcas semejantes, causas distintas</text>' +
-      '<text x="260" y="194" text-anchor="middle" class="f-peq f-suave">Para decidir hacen falta más datos: la forma de cada marca,</text>' +
-      '<text x="260" y="214" text-anchor="middle" class="f-peq f-suave">su posición en el hueso y el resto del conjunto.</text>' +
-      '<text x="14" y="242" class="f-peq f-suave">Esquema ilustrativo</text>' +
+      '<svg viewBox="0 0 520 556" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Cómo se distingue una marca de corte de una de pisoteo</title>' +
+      '<desc id="' + id + '-d">Dos columnas: corte con herramienta y pisoteo sobre sedimento. A simple vista, las marcas de los dos huesos se parecen. Al ampliarlas, la de corte es recta, con rayas finas y continuas en su interior y rozaduras pegadas a los bordes; la de pisoteo es sinuosa y ancha, con rayas interrumpidas y arañazos sueltos alrededor. De perfil, la de corte tiene forma de uve, y la de pisoteo, el fondo ancho y plano. En los experimentos eran rectas el 97 % de las marcas de corte y el 30 % de las de pisoteo; tenían el fondo ancho el 4 % de las hechas con lascas simples y el 96 % de las de pisoteo.</desc>' +
+      cuerpoEquifinalidad(id, false) +
       '</svg>';
   }
 
@@ -375,39 +397,44 @@
       '</svg>';
   }
 
-  // Figura: por qué el Rift oriental concentra el registro (corte esquemático).
+  // Figura: por qué tantos hallazgos proceden del Rift (rehecha el 02-01-2027 como secuencia de tres momentos).
+  // Cada escena mide 160 × 120; las mismas capas, en el mismo orden, permiten seguir al fósil de una a otra.
+  function escenaRift(id, n) {
+    var capa = function (y0, y1, y2, y3, k) { return '<path d="M0 ' + y0 + ' C50 ' + (y0 + 3) + ',110 ' + (y1 + 2) + ',160 ' + y1 + ' V' + y2 + ' C110 ' + (y2 + 2) + ',50 ' + (y3 + 3) + ',0 ' + y3 + ' Z" class="' + k + '"/>'; };
+    // Todo el terreno sube a la vez en la tercera escena: el bloque y las capas, las mismas 22 unidades.
+    var bloque = function (alza) { var e = 34 - alza / 4; return '<path d="M0 ' + (34 - alza) + ' C14 ' + (30 - alza) + ',' + (e - 8) + ' ' + (33 - alza) + ',' + e + ' ' + (34 - alza) + ' L58 130 H0 Z" class="f-suelo f-borde"/><path d="M' + e + ' ' + (34 - alza) + ' L56 122" class="f-falla"/>'; };
+    var flecha = function (x, y, d) { return '<path d="M' + x + ' ' + y + ' v' + 16 * d + ' M' + (x - 5) + ' ' + (y + 10 * d) + ' l5 ' + 7 * d + ' l5 ' + -7 * d + '" class="f-mueve"/>'; };
+    var s = '<g clip-path="url(#' + id + '-e)"><rect width="160" height="120" class="f-cielo"/>';
+    s += '<path' + (n === 3 ? ' transform="translate(0 -10)"' : '') + ' d="M96 72 C116 46,126 28,134 18 H142 C150 28,156 44,172 72 Z" class="f-volcan"/>';
+    if (n === 2) s += '<path d="M138 18 C134 8,126 10,122 4 C112 8,98 2,90 8 C80 6,70 12,62 10 M138 18 C142 10,148 8,150 2" class="f-humo"/>' +
+      '<path d="M66 20 v4 M78 26 v4 M90 18 v4 M100 30 v4 M84 38 v4 M70 40 v4 M112 22 v4 M58 30 v4 M96 44 v4" class="f-lluvia"/>';
+    // Capas, de abajo arriba: sedimento, toba antigua, sedimento con el fósil, toba reciente y sedimento posterior.
+    if (n === 1) s += capa(70, 64, 130, 130, 'f-agua') + capa(84, 76, 130, 130, 'f-sed1') + capa(98, 90, 130, 130, 'f-capa-toba') + capa(104, 96, 130, 130, 'f-sed2') + capa(118, 110, 130, 130, 'f-suelo') +
+      huesoLargo(112, 79, 26, 4, .55) + '<path d="M76 74 v5 M90 72 v5 M134 69 v5 M146 68 v5 M102 70 v4 M122 69 v4" class="f-grano"/>';
+    if (n === 2) s += capa(60, 54, 130, 130, 'f-agua') + capa(68, 62, 130, 130, 'f-capa-toba') + capa(74, 68, 130, 130, 'f-sed1') + capa(98, 90, 130, 130, 'f-capa-toba') + capa(104, 96, 130, 130, 'f-sed2') + capa(118, 110, 130, 130, 'f-suelo') + huesoLargo(112, 81, 26, 4, .55);
+    if (n === 3) s += '<clipPath id="' + id + '-b"><path d="M0 120 V0 H80 L84 24 L93 46 L97 52 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 48 L154 20 L156 0 H160 V120 Z"/></clipPath>' +
+      // Barranco abierto por la erosión: recorta las capas y deja ver el paisaje del fondo.
+      '<path d="M0 52 H160 V120 H0 Z" class="f-suelo"/><g clip-path="url(#' + id + '-b)">' + capa(28, 22, 130, 130, 'f-sed2') + capa(46, 40, 130, 130, 'f-capa-toba') + capa(52, 46, 130, 130, 'f-sed1') + capa(76, 68, 130, 130, 'f-capa-toba') + capa(82, 74, 130, 130, 'f-sed2') + capa(96, 88, 130, 130, 'f-suelo') + '</g>' +
+      '<path d="M84.6 26 L93 46 L97 52 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 48 L153 23" class="f-perfil"/>' +
+      huesoLargo(97, 61, 26, 8, .55) + '<path d="M115 86 l5 -2 M122 87.5 l5 .5" class="f-esquirla"/>';
+    return s + bloque(n === 3 ? 22 : 0) + (n === 1 ? flecha(76, 96, 1) : n === 3 ? flecha(66, 96, -1) : '') + '</g><rect x=".75" y=".75" width="158.5" height="118.5" rx="8" class="f-contorno"/>';
+  }
+  function cuerpoRift(id, movil) {
+    var P = [['La fosa se hunde.', 'El sedimento del lago', 'cubre los restos.'], ['Un volcán deja', 'capas de ceniza, las', 'tobas, que se datan.'], ['Fallas y erosión', 'sacan las capas', 'a la superficie.']];
+    return '<defs><clipPath id="' + id + '-e"><rect width="160" height="120" rx="8"/></clipPath></defs>' + P.map(function (l, i) {
+      var x = movil ? 2 : 6 + i * 174, y = movil ? 4 + i * 136 : 8, tx = movil ? 172 : x, ty = movil ? y + 34 : y + 150;
+      return '<g transform="translate(' + x + ' ' + y + ')">' + escenaRift(id, i + 1) + '<circle cx="146" cy="106" r="11" class="f-num"/><text x="146" y="111" text-anchor="middle" class="f-peq f-sobre f-neg">' + (i + 1) + '</text></g>' +
+        l.map(function (v, k) { return '<text x="' + tx + '" y="' + (ty + k * 17) + '" class="f-peq' + (k ? '' : ' f-neg') + '">' + v + '</text>'; }).join('');
+    }).join('') + (movil
+      ? '<path d="M6 424 h22 v10 h-22 Z" class="f-capa-toba"/><text x="36" y="434" class="f-peq">capa de ceniza (toba)</text><text x="4" y="460" class="f-peq f-suave">Esquema ilustrativo, sin escala</text>'
+      : '<path d="M6 214 h22 v10 h-22 Z" class="f-capa-toba"/><text x="36" y="224" class="f-peq">capa de ceniza (toba)</text><text x="514" y="224" text-anchor="end" class="f-peq f-suave">Esquema ilustrativo, sin escala</text>');
+  }
   function svgRift(id) {
-    var capas = '', capasIzq = '';
-    [['f-sed2', 0], ['f-capa-toba', 1], ['f-sed1', 2], ['f-sed2', 3]].forEach(function (c) {
-      var y = 120 + c[1] * 14;
-      capasIzq += '<path d="M0 ' + y + ' L150 ' + y + ' L150 ' + (y + 14) + ' L0 ' + (y + 14) + ' Z" class="' + c[0] + '"/>';
-    });
-    [['f-sed1', 0], ['f-capa-toba', 1], ['f-sed2', 2], ['f-sed1', 3], ['f-capa-toba', 4], ['f-sed2', 5]].forEach(function (c) {
-      var y = 236 - c[1] * 14;
-      capas += '<path d="M150 ' + y + ' L370 ' + y + ' L370 ' + (y - 14) + ' L150 ' + (y - 14) + ' Z" class="' + c[0] + '"/>';
-    });
     return '' +
-      '<svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
-      '<title id="' + id + '-t">Corte esquemático de una fosa del Rift con sedimentos, tobas volcánicas y capas expuestas</title>' +
-      '<desc id="' + id + '-d">Entre dos bloques elevados por fallas, la fosa central se hunde y acumula capas de sedimento con un lago encima. Un volcán a la derecha intercala capas de ceniza, o tobas, entre los sedimentos. A la izquierda, la erosión corta las capas y deja un fósil al descubierto. Tres rótulos numerados: 1, la fosa acumula sedimentos; 2, los volcanes intercalan tobas datables; 3, las fallas y la erosión exponen capas antiguas.</desc>' +
-      '<path d="M0 120 L150 120 L150 260 L0 260 Z" class="f-suelo"/>' +
-      capasIzq +
-      '<path d="M370 120 L520 120 L520 260 L370 260 Z" class="f-suelo"/>' +
-      '<path d="M150 260 L370 260 L370 236 L150 236 Z" class="f-suelo"/>' +
-      capas +
-      '<path d="M150 152 L370 152 L370 144 L150 144 Z" class="f-agua"/>' +
-      '<path d="M150 118 L150 262 M370 118 L370 262" class="f-falla"/>' +
-      '<path d="M410 120 L445 66 L480 120 Z" class="f-volcan"/>' +
-      '<path d="M445 60 c -10 -14, 6 -22, -4 -36" class="f-envolvente"/>' +
-      '<path d="M40 120 L58 152 L76 152 L94 120 Z" class="f-papel"/>' +
-      huesoLargo(66, 146, 20, 0, 0.7) +
-      '<circle cx="260" cy="182" r="11" class="f-num"/><text x="260" y="187" text-anchor="middle" class="f-peq f-sobre f-neg">1</text>' +
-      '<circle cx="445" cy="140" r="11" class="f-num"/><text x="445" y="145" text-anchor="middle" class="f-peq f-sobre f-neg">2</text>' +
-      '<circle cx="66" cy="104" r="11" class="f-num"/><text x="66" y="109" text-anchor="middle" class="f-peq f-sobre f-neg">3</text>' +
-      '<text x="14" y="22" class="f-peq"><tspan class="f-neg">1</tspan> La fosa se hunde y acumula sedimentos, a menudo bajo un lago.</text>' +
-      '<text x="14" y="42" class="f-peq"><tspan class="f-neg">2</tspan> Los volcanes intercalan tobas, que se pueden datar.</text>' +
-      '<text x="14" y="62" class="f-peq"><tspan class="f-neg">3</tspan> Las fallas y la erosión exponen capas antiguas.</text>' +
-      '<text x="14" y="290" class="f-peq f-suave">Esquema ilustrativo, sin escala</text>' +
+      '<svg viewBox="0 0 520 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<title id="' + id + '-t">Tres momentos en una fosa del Rift: los restos se entierran, cae ceniza y las capas salen a la superficie</title>' +
+      '<desc id="' + id + '-d">Tres escenas del mismo lugar, separadas por mucho tiempo. En la primera, una falla separa un bloque elevado de la fosa, que se hunde; la fosa contiene un lago, y el sedimento del fondo, que ya tiene debajo una capa de ceniza antigua, empieza a cubrir un hueso. Al fondo hay un volcán. En la segunda, el volcán en erupción ha cubierto el sedimento con otra capa de ceniza, de modo que el hueso queda entre dos tobas. En la tercera ya no hay lago: todo el terreno ha subido, un barranco corta las capas y el hueso asoma en la pared, entre las dos tobas.</desc>' +
+      cuerpoRift(id, false) +
       '</svg>';
   }
 
@@ -637,12 +664,16 @@
       },
       {
         id: 'fig-equifinalidad', ancla: '#tafonomia', svg: svgEquifinalidad,
-        titulo: 'Equifinalidad: marcas parecidas que no tienen la misma causa',
-        lectura: 'Compare los dos huesos: las estrías se parecen, pero una procede de un corte intencionado y la otra, del pisoteo. Una sola marca no basta para decidir.',
-        muestra: 'El límite principal de la tafonomía: procesos distintos pueden dejar huellas semejantes.',
-        noMuestra: 'Los criterios concretos con que se distinguen las marcas en el laboratorio.',
-        nota: 'Esquema ilustrativo. Blasco (2022) cita la clasificación experimental de marcas de corte, de dientes y de pisoteo.',
-        fuentes: ['blasco2022']
+        titulo: 'Corte o pisoteo: marcas parecidas que no tienen la misma causa',
+        lectura: 'Compare las dos columnas de arriba abajo. A simple vista las marcas se parecen, y eso se llama equifinalidad: causas distintas dejan huellas semejantes. Al ampliarlas aparecen diferencias en el trazado y en la forma del surco. Los porcentajes indican cuántas marcas de cada tipo tenían ese rasgo en los experimentos: fíjese en que ninguno separa del todo los dos grupos.',
+        muestra: 'Dos de los rasgos en que se fijan los especialistas, y por qué no deciden con uno solo: casi un tercio de las marcas de pisoteo también son rectas. Al valorar más de una docena de rasgos a la vez se acertó en más del 90 % de los casos.',
+        noMuestra: 'Todos los rasgos ni todos los casos. El 4 % de fondo ancho corresponde a cortes hechos con lascas simples, es decir, con el filo tal como sale al tallar. Con lascas retocadas, de filo trabajado, el surco casi nunca tiene forma de uve, como en el pisoteo. Son además marcas recientes y limpias: en un fósil desgastado es más difícil. Por eso cuentan también la posición de la marca en el hueso y el resto del conjunto.',
+        nota: 'Esquema ilustrativo. Porcentajes de los experimentos de Domínguez-Rodrigo et al. (2009), tal como los resumen Domínguez-Rodrigo et al. (2010).',
+        fuentes: ['blasco2022'],
+        fuentesExtra: [
+          ['Domínguez-Rodrigo, M., de Juana, S., Galán, A. B., y Rodríguez, M. (2009). A new protocol to differentiate trampling marks from butchery cut marks. Journal of Archaeological Science, 36(12), 2643-2654.', '10.1016/j.jas.2009.07.017'],
+          ['Domínguez-Rodrigo, M., Pickering, T. R., y Bunn, H. T. (2010). Configurational approach to identifying the earliest hominin butchers. Proceedings of the National Academy of Sciences, 107(49), 20929-20934.', '10.1073/pnas.1013711107']
+        ]
       },
       {
         id: 'fig-flujo', ancla: '#adn', svg: svgFlujo,
@@ -725,7 +756,7 @@
       {
         id: 'fig-rift', ancla: '#fig-corpus-continentes', posicion: 'despues', suelta: true, svg: svgRift,
         titulo: 'Por qué tantos hallazgos proceden del Rift oriental',
-        lectura: 'Siga los números: la fosa acumula sedimentos que entierran los restos (1), los volcanes intercalan tobas que permiten acotar su edad (2) y las fallas y la erosión acaban exponiendo esas capas en superficie (3).',
+        lectura: 'Son tres momentos del mismo lugar, separados por mucho tiempo. Siga el hueso: la fosa acumula sedimentos que lo entierran (1), un volcán deja otra capa de ceniza, de modo que el hueso queda entre dos tobas que permiten acotar su edad (2), y las fallas y la erosión acaban sacando esas capas a la superficie (3).',
         muestra: 'Tres condiciones geológicas que se dan juntas en el Rift oriental: enterramiento, materiales datables y exposición. Por eso allí se encuentran y se datan muchos fósiles.',
         noMuestra: 'Que los homininos vivieran solo allí: donde faltan estas condiciones, los restos se conservan o se encuentran menos, y la falta de fósiles en una región no prueba que allí no vivieran poblaciones. Tampoco muestra que la búsqueda se ha concentrado en el Rift y en las cuevas sudafricanas, ni representa esas cuevas kársticas, donde los restos suelen conservarse en brechas cementadas, sin tobas volcánicas que datar.',
         nota: 'Esquema ilustrativo de manual. Las fuentes citadas documentan tobas datadas en yacimientos del Rift; no describen este dibujo concreto.',
@@ -835,12 +866,7 @@
       });
       return o + lineas(160, 496, ['En cada etapa puede perderse,', 'moverse o alterarse información'], 'f-peq f-acento f-neg', M);
     }],
-    'fig-equifinalidad': [262, function () {
-      var h = function (x) { return huesoLargo(x, 92, 124, 0, 1.8) + '<path transform="translate(' + x + ' 92)" d="M-20 -8 l8 16 M-11 -8 l8 16 M-2 -8 l8 16 M7 -8 l8 16" class="f-estria"/>'; };
-      return lineas(74, 22, ['Corte con', 'herramienta'], 'f-rot f-neg', M) + lineas(246, 22, ['Pisoteo sobre', 'sedimento'], 'f-rot f-neg', M) + h(72) + h(248) +
-        '<circle cx="160" cy="92" r="14" class="f-num"/>' + T(160, 98, '?', 'f-rot f-sobre f-neg', M) + T(160, 146, 'Marcas semejantes, causas distintas', 'f-rot', M) +
-        lineas(160, 174, ['Para decidir hacen falta más datos:', 'la forma de cada marca, su posición en', 'el hueso y el resto del conjunto.'], S, M) + T(6, 250, 'Esquema ilustrativo', S);
-    }],
+    'fig-equifinalidad': [568, function (id) { return cuerpoEquifinalidad(id, true); }],
     'fig-flujo': [290, function (id) {
       return '<path d="M8 150 H92 V60 H196" class="f-rama"/><path d="M92 150 V200 H146 V170 H196 M146 200 V236 H196" class="f-rama"/>' +
         lineas(4, 122, ['antepasado', 'común'], S) + T(204, 62, 'Neandertales', 'f-peq f-neg') + T(204, 79, 'linaje extinto', S) + lineas(204, 166, ['Poblaciones', 'no africanas']) + lineas(204, 232, ['Poblaciones', 'africanas']) +
@@ -903,12 +929,7 @@
       return o + '<rect x="6" y="212" width="14" height="14" class="f-g1"/>' + T(28, 224, 'Simios del Mioceno') + '<rect x="6" y="234" width="14" height="14" class="f-g0"/>' + T(28, 246, 'Posibles primeros homininos') + '<rect x="6" y="256" width="14" height="14" class="f-g2"/><g font-style="italic">' + T(28, 268, 'Australopithecus, Kenyanthropus') + '</g><text x="28" y="285" class="f-peq">y <tspan font-style="italic">Paranthropus</tspan></text>' +
         '<rect x="6" y="294" width="14" height="14" class="f-g3"/><g font-style="italic">' + T(28, 306, 'Homo') + '</g>' + lineas(6, 332, ['Recuento de las entradas de este Atlas,', 'no de todos los fósiles conocidos'], S);
     }],
-    'fig-rift': [356, function (id, ancho) {
-      // El corte se toma de la versión ancha, reducido; números y textos conservan su tamaño.
-      var dib = ancho.slice(ancho.indexOf('</desc>') + 7).replace(/<circle[\s\S]*$/, ''), n = function (x, y, s) { return '<circle cx="' + x + '" cy="' + y + '" r="11" class="f-num"/>' + T(x, y + 5, s, 'f-peq f-sobre f-neg', M); };
-      return '<g transform="translate(0 -8) scale(.6154)">' + dib + '</g>' + n(160, 105, 1) + n(274, 84, 2) + n(41, 50, 3) +
-        [['1', 'La fosa se hunde y acumula sedimentos,', 'a menudo bajo un lago.'], ['2', 'Los volcanes intercalan tobas,', 'que se pueden datar.'], ['3', 'Las fallas y la erosión exponen', 'capas antiguas.']].map(function (l, i) { return n(14, 180 + i * 48, l[0]) + lineas(32, 177 + i * 48, l.slice(1)); }).join('') + T(4, 340, 'Esquema ilustrativo, sin escala', S);
-    }],
+    'fig-rift': [468, function (id) { return cuerpoRift(id, true); }],
     'fig-escalera-arbusto': [292, function (id, ancho) {
       var dib = ancho.slice(ancho.indexOf('</defs>') + 7).replace('</svg>', '').replace(/<text[\s\S]*?<\/text>/g, '').replace(/<line x1="236"[^>]*>/, '').replace(/<circle cx="412"[^>]*>/, '');
       return T(78, 20, 'Escalera', 'f-rot f-neg', M) + lineas(78, 40, ['una forma', 'sustituye a otra'], S, M) + T(240, 20, 'Arbusto', 'f-rot f-neg', M) + lineas(240, 40, ['ramas que conviven', 'y se extinguen'], S, M) +
