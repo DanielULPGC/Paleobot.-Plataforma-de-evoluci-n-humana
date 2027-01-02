@@ -69,13 +69,28 @@ class GraficosDelAtlas(unittest.TestCase):
         self.assertNotIn("polyline", dibujo)
         self.assertIn("no un camino", dibujo)
 
+    def test_un_solo_porcentaje_denisovano(self):
+        for f in ("atlas/assets/js/00-core/002-script.js", "ligera/index.html"):
+            self.assertNotRegex(leer(f), r"4[-–]6 ?% (de ADN )?denisovano", f)
+        self.assertIn("pct_min: 1.9, pct_max: 6,", NUCLEO)
+        self.assertIn("['ADN denisovano en Melanesia', [1.9, 6], '1,9-6 %']", NUCLEO)
+
+    def test_reproducir_vuelve_a_empezar(self):
+        self.assertIn("if (dispersalState.playing && dispersalState.ka <= 0) dispersalState.ka = 315;", CAPA_007)
+
+    def test_contexto_con_leyenda_completa(self):
+        leyenda = leer("atlas/index.html").split('<div class="context-legend">', 1)[1].split("</div>", 1)[0]
+        for grupo in ("basal", "australo", "paran", "homo"):
+            self.assertIn("context-legend-swatch " + grupo, leyenda)
+
     def test_alcance_del_adn_y_de_las_proteinas_a_escala(self):
         fig = leer("atlas/index.html").split('<div class="pb-alcance"', 1)[1].split("</ol>", 1)[0]
         puntos = {int(n): float(p) * 2 / 100 for p, n in re.findall(r'style="left:([\d.]+)%">(\d)</span>', fig)}
-        self.assertEqual(set(puntos), {1, 2, 3, 4, 5})
-        for n, ma in ((1, .43), (3, .949), (4, 1.9), (5, 2)):
+        self.assertEqual(set(puntos), {1, 2, 3, 4})
+        for n, ma in ((1, .43), (2, .949), (3, 1.9), (4, 2)):
             self.assertAlmostEqual(puntos[n], ma, places=3)
-        self.assertTrue(1.1 <= puntos[2] <= 1.2)
+        self.assertIn('style="width:21.5%;', fig)
+        self.assertIn('En homínidos', fig)
 
 
 @unittest.skipUnless(shutil.which("node"), "Node no disponible")

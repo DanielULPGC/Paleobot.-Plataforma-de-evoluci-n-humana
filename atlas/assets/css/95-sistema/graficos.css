@@ -83,9 +83,11 @@
 .pb-sim-lugar .nombre { fill: var(--tinta); font-family: var(--f-titulo); font-weight: 600; paint-order: stroke; stroke: #fff; stroke-opacity: .85; stroke-linejoin: round; }
 .pb-sim-lugar.es-ultimo .numero { fill: var(--acento); stroke: #fff; }
 .pb-sim-lugar.es-ultimo .cifra { fill: #fff; }
+:root:root:root body #dispersalContent .v34-dispersal-controls button { min-height: 44px; min-width: 44px; }
 :root:root body .pb-sim-tiempo { flex: 1 1 16rem; display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-1) var(--e-3); min-width: 0; }
 :root:root body .pb-sim-tiempo strong { flex: 1 1 100%; font-variant-numeric: tabular-nums; }
 :root:root body .pb-sim-tiempo input { flex: 1 1 100%; min-width: 0; }
+:root:root body .pb-sim-extremos { flex: 1 1 100%; display: flex; justify-content: space-between; font-size: var(--t-xs); font-weight: 400; color: var(--tinta-2); }
 :root:root body .pb-sim-lista { margin: var(--e-3) 0 0; padding-left: 1.6rem; max-width: var(--medida); font-size: var(--t-s); line-height: 1.5; color: var(--tinta); }
 :root:root body .pb-sim-lista li { margin-bottom: var(--e-2); }
 :root:root body .pb-sim-lista li::marker { font-weight: 700; }
@@ -99,7 +101,7 @@
 :root:root body .pb-rango-eje { display: flex; justify-content: space-between; margin: 2px 0 6px; font-size: var(--t-xs); color: var(--tinta-3); font-variant-numeric: tabular-nums; }
 :root:root body .genome-tree svg { max-width: 600px; margin: 0 auto; font-family: var(--f-titulo); }
 :root:root body .introgression-row label { gap: var(--e-3); }
-:root:root body .introgression-row label span + span { text-align: right; }
+:root:root body .introgression-row label span + span { text-align: right; white-space: nowrap; }
 
 /* Introgresión: una flecha por fila, todas a la misma escala. */
 :root:root:root body .introg-photo-grid { grid-template-columns: 1fr !important; }
@@ -120,7 +122,6 @@
 .pb-alcance-fila > strong { display: block; margin-bottom: 4px; font-size: .92rem; }
 .pb-alcance-barra { position: relative; height: 18px; background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), #d9d3c5 calc(25% - 1px) 25%); }
 .pb-alcance-barra i { position: absolute; left: 0; top: 3px; height: 12px; border-radius: 2px; }
-.pb-alcance-barra .raro { background: repeating-linear-gradient(90deg, #0a7059 0 5px, transparent 5px 10px); opacity: .55; }
 .pb-alcance-barra span { position: absolute; top: 0; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: #fff; border: 1.5px solid #34423b; color: #1c261d; font-size: 12px; font-weight: 700; line-height: 15px; text-align: center; }
 .pb-alcance-eje { position: relative; height: 1.5em; font-size: .8rem; color: #54625b; }
 .pb-alcance-eje span { position: absolute; transform: translateX(-50%); white-space: nowrap; }

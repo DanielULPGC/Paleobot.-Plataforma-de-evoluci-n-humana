@@ -32,6 +32,7 @@
   const ESCALA_FLECHA = 1.5;
   function flecha(ev){
     const limpio = s => String(s || '').replace(/\n/g, ' ').replace(/\s*\[PROVISIONAL\]/, '');
+    const nombre = s => esc(limpio(s)).replace('H. sapiens', '<i>H. sapiens</i>');
     const c = esc(ev.color || '#3d4d3c'), W = 320, x0 = 8, x1 = W - 8, p = 16;
     const tinta = c === '#c07800' ? '#8a5600' : c;   // ocre más oscuro en el texto, para que se lea sobre crema
     const maximo = ev.pct_max ? ev.pct_max * ESCALA_FLECHA : 0, cabeza = Math.max(8, maximo / 2 + 5), y = cabeza + 3;
@@ -39,9 +40,9 @@
     const cuerpo = maximo ? banda(maximo, .3) + banda(ev.pct_min * ESCALA_FLECHA, 1)
       : `<path d="M${x0} ${y}H${x1 - p}" stroke="${c}" stroke-width="2" stroke-dasharray="6 5"/>`;
     const cifra = typeof introgCifra === 'function' ? introgCifra(ev) : '';
-    return `<span class="introg-flecha"><span class="introg-extremos"><b style="color:${tinta}">${esc(limpio(ev.from))}</b><b>${esc(limpio(ev.to))}</b></span>
+    return `<span class="introg-flecha"><span class="introg-extremos"><b style="color:${tinta}">${nombre(ev.from)}</b><b>${nombre(ev.to)}</b></span>
       <svg viewBox="0 0 ${W} ${y * 2}" aria-hidden="true" focusable="false">${cuerpo}<path d="M${x1 - p} ${y - cabeza}L${x1} ${y}L${x1 - p} ${y + cabeza}Z" fill="${c}"/></svg>
-      <span class="introg-cifra">${esc(cifra)}</span></span>`;
+      <span class="introg-cifra">${esc(cifra)}${/\[PROVISIONAL\]/.test(ev.from) ? ' · <em>discutido</em>' : ''}</span></span>`;
   }
   function replaceIntrogVisual(){
     const wrap = document.querySelector('#view-introgresion .introg-svg-wrap');

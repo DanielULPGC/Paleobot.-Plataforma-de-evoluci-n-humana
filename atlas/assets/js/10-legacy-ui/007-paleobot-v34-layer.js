@@ -120,13 +120,13 @@
   const OUT_OF_AFRICA_EVENTS = [
     {ka:315,label:'Jebel Irhoud',pais:'Marruecos',...geo(31.85,-8.87),type:'origen',edad:'unos 315 000 años',note:'Los fósiles más antiguos atribuidos a <em>Homo sapiens</em>.',fuente:'Richter et al., 2017',doi:'10.1038/nature22335'},
     {ka:233,label:'Omo Kibish',pais:'Etiopía',...geo(5.4,35.93),type:'origen',edad:'al menos 233 000 años',note:'Es una edad mínima: la de la ceniza volcánica que cubre el fósil Omo I.',fuente:'Vidal et al., 2022',doi:'10.1038/s41586-021-04275-8'},
-    {ka:194,label:'Misliya',pais:'Israel',...geo(32.74,34.97),type:'expansion',edad:'entre 194 000 y 177 000 años',note:'Según sus autores, muestra que nuestra especie salió de África antes de lo que se pensaba. En Apidima (Grecia) se ha propuesto otro de unos 210 000 años, pero se discute (<a href="https://doi.org/10.1038/s41586-019-1376-z" target="_blank" rel="noopener">Harvati et al., 2019</a>).',fuente:'Hershkovitz et al., 2018',doi:'10.1126/science.aap8369'},
-    {ka:160,label:'Herto',pais:'Etiopía',...geo(10.25,40.55),type:'origen',edad:'entre 160 000 y 154 000 años',note:'El límite más reciente se ha discutido.',fuente:'Clark et al., 2003',doi:'10.1038/nature01670'},
+    {ka:194,label:'Misliya',pais:'Israel',...geo(32.74,34.97),type:'expansion',edad:'entre 194 000 y 177 000 años',note:'Se ha criticado esa edad (<a href="https://doi.org/10.1126/science.aat6598" target="_blank" rel="noopener">Sharp y Paces, 2018</a>), y sus autores la mantienen. En Apidima (Grecia) se ha propuesto otro fósil aún más antiguo, de unos 210 000 años, que también se discute (<a href="https://doi.org/10.1038/s41586-019-1376-z" target="_blank" rel="noopener">Harvati et al., 2019</a>).',fuente:'Hershkovitz et al., 2018',doi:'10.1126/science.aap8369'},
+    {ka:160,label:'Herto',pais:'Etiopía',...geo(10.25,40.55),type:'origen',edad:'entre 160 000 y 154 000 años',note:'Los estudios posteriores ponen en duda parte de estas fechas (<a href="https://doi.org/10.1038/s41586-021-04275-8" target="_blank" rel="noopener">Vidal et al., 2022</a>).',fuente:'Clark et al., 2003',doi:'10.1038/nature01670'},
     {ka:120,label:'Skhul y Qafzeh',pais:'Israel',...geo(32.68,35.1),type:'expansion',edad:'entre 120 000 y 90 000 años',note:'Dos cuevas con restos de varias personas.',fuente:'Hershkovitz et al., 2018',doi:'10.1126/science.aap8369'},
     {ka:95,label:'Al Wusta',pais:'Arabia Saudí',...geo(27.4,39.4),type:'expansion',edad:'entre 95 000 y 86 000 años',note:'Un hueso de un dedo, hallado junto a un antiguo lago.',fuente:'Groucutt et al., 2018',doi:'10.1038/s41559-018-0518-2'},
-    {ka:50,label:'Sahul',pais:'Australia y Nueva Guinea, entonces unidas',...geo(-12.5,132.9),type:'expansion',edad:'entre unos 50 000 y 48 000 años',note:'Para Madjedbebe, en el norte de Australia, se ha propuesto una edad de unos 65 000 años (<a href="https://doi.org/10.1038/nature22968" target="_blank" rel="noopener">Clarkson et al., 2017</a>); otros investigadores no la aceptan.',fuente:'O’Connell et al., 2018',doi:'10.1073/pnas.1808385115'},
+    {ka:50,label:'Sahul',pais:'Australia y Nueva Guinea, entonces unidas',...geo(-25,134),type:'expansion',edad:'entre unos 50 000 y 46 000 años',note:'Son sobre todo herramientas, de varios yacimientos: el punto es orientativo. Para el de Madjedbebe se ha propuesto una edad de unos 65 000 años (<a href="https://doi.org/10.1038/nature22968" target="_blank" rel="noopener">Clarkson et al., 2017</a>); otros investigadores no la aceptan.',fuente:'O’Connell et al., 2018',doi:'10.1073/pnas.1808385115'},
     {ka:45,label:'Ranis',pais:'Alemania',...geo(50.65,11.56),type:'expansion',edad:'unos 45 000 años',note:'De los primeros <em>Homo sapiens</em> conocidos en Europa. Todavía vivían neandertales en el suroeste del continente.',fuente:'Mylopotamitaki et al., 2024',doi:'10.1038/s41586-023-06923-7'},
-    {ka:23,label:'White Sands',pais:'Estados Unidos',...geo(32.8,-106.3),type:'expansion',edad:'entre 23 000 y 21 000 años',note:'Son huellas, no huesos, y su edad se discute.',fuente:'Pigati et al., 2023',doi:'10.1126/science.adh5007'}
+    {ka:23,label:'White Sands',pais:'Estados Unidos',...geo(32.8,-106.3),type:'expansion',edad:'entre 23 000 y 21 000 años',note:'Son huellas, no huesos. Su edad se discutió, y dos estudios posteriores la apoyan.',fuente:'Pigati et al., 2023',doi:'10.1126/science.adh5007'}
   ];
   // PB-GH-11 (04, fila 4): 008-…m11m20-layer.js (updateDispersalFrame) lee OUT_OF_AFRICA_EVENTS fuera de este
   // cierre y lanzaba ReferenceError; se expone la misma constante (sin copiar los datos).
@@ -256,7 +256,11 @@
     updateDispersalFrame();
   };
   setDispersalTime = function(value){ dispersalState.ka = Math.max(0, Math.min(315, Number(value))); updateDispersalFrame(); };
-  setDispersalSpeed = function(value){ dispersalState.speed = Number(value) || 1; renderDispersalSimulator(); };
+  setDispersalSpeed = function(value){
+    // 02-01-2027: ya no repinta la vista entera, que hacía perder el foco del teclado al pulsar ×1, ×2 o ×4.
+    dispersalState.speed = Number(value) || 1;
+    document.querySelectorAll('[data-v34-dispersal-speed]').forEach(b => { const on = Number(b.dataset.v34DispersalSpeed) === dispersalState.speed; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
+  };
   let v34Raf = null, v34Last = 0;
   function v34DispersalStep(now){
     if (!dispersalState.playing) return;
@@ -270,6 +274,7 @@
   }
   toggleDispersalPlay = function(){
     dispersalState.playing = !dispersalState.playing;
+    if (dispersalState.playing && dispersalState.ka <= 0) dispersalState.ka = 315;   // al final, «Reproducir» vuelve a empezar
     v34Last = 0;
     if (v34Raf) cancelAnimationFrame(v34Raf);
     if (dispersalState.playing) v34Raf = requestAnimationFrame(v34DispersalStep);

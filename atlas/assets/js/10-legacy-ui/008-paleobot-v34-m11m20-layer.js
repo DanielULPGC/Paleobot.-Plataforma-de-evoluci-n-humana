@@ -82,7 +82,7 @@
   const SIM_NUMEROS = {
     'Jebel Irhoud': [[-22, 4], [-30, 4, 'end']], 'Omo Kibish': [[24, 16], [38, 20, 'start']], 'Misliya': [[-24, 7], [-38, -26, 'end']],
     'Herto': [[26, 0], [40, 2, 'start']], 'Skhul y Qafzeh': [[4, -26], [6, -48, 'start']], 'Al Wusta': [[28, -12], [44, -12, 'start']],
-    'Sahul': [[-20, 12], [-26, 14, 'end']], 'Ranis': [[-10, -20], [-24, -24, 'end']], 'White Sands': [[2, 22], [8, 28, 'start']]
+    'Sahul': [[-20, 12], [-32, 20, 'end']], 'Ranis': [[-10, -20], [-24, -24, 'end']], 'White Sands': [[2, 22], [8, 28, 'start']]
   };
   function applyM11Reference(){
     if (typeof PHYLO_REFERENCE_TREE === 'undefined' || typeof BUILDER_REFERENCE_EDGES === 'undefined') return;
@@ -144,18 +144,19 @@
       dispersalState.speed = dispersalState.speed || 1;
       el.innerHTML = `<div class="v34-dispersal-controls">
         <button type="button" class="sim-btn" data-dispersal-play>${dispersalState.playing ? 'Pausar' : 'Reproducir'}</button>
-        <button type="button" data-v34-dispersal-speed="1" class="${dispersalState.speed===1?'active':''}">×1</button>
-        <button type="button" data-v34-dispersal-speed="2" class="${dispersalState.speed===2?'active':''}">×2</button>
-        <button type="button" data-v34-dispersal-speed="4" class="${dispersalState.speed===4?'active':''}">×4</button>
-        <label class="pb-sim-tiempo"><strong id="m12DispersalKa"></strong><input class="sim-range" type="range" min="0" max="315" step="5" aria-label="Miles de años antes del presente" value="${dispersalState.ka}" data-dispersal-time></label>
+        <button type="button" data-v34-dispersal-speed="1" aria-label="Velocidad ×1" aria-pressed="${dispersalState.speed===1}" class="${dispersalState.speed===1?'active':''}">×1</button>
+        <button type="button" data-v34-dispersal-speed="2" aria-label="Velocidad ×2" aria-pressed="${dispersalState.speed===2}" class="${dispersalState.speed===2?'active':''}">×2</button>
+        <button type="button" data-v34-dispersal-speed="4" aria-label="Velocidad ×4" aria-pressed="${dispersalState.speed===4}" class="${dispersalState.speed===4?'active':''}">×4</button>
+        <label class="pb-sim-tiempo"><strong id="m12DispersalKa"></strong><input class="sim-range" dir="rtl" type="range" min="0" max="315" step="5" aria-label="Momento que se muestra" value="${dispersalState.ka}" data-dispersal-time><span class="pb-sim-extremos" aria-hidden="true"><span>hace 315&nbsp;000 años</span><span>hoy</span></span></label>
       </div>
       <div class="v34-dispersal-board"><div><div class="v34-dispersal-map pb-sim-mapa"><svg id="m12DispersalSvg" viewBox="130 20 800 365" role="img" aria-label="Mapa del mundo con los lugares que aparecen en la lista">${landPaths()}<g id="m12DispersalLugares"></g></svg></div>
         <ol class="pb-sim-lista" id="m12DispersalLista"></ol></div>
         <aside class="sim-info" id="m12DispersalInfo">
           <h3>Cómo leerlo</h3>
-          <p>El mapa señala lugares con fósiles o huellas de <em>Homo sapiens</em>. Al avanzar el tiempo aparecen los más recientes.</p>
+          <p>El mapa señala lugares con fósiles, huellas o herramientas atribuidos a <em>Homo sapiens</em>. Al avanzar el tiempo aparecen los más recientes.</p>
           <p>Los números siguen el orden de las fechas, no un camino: las rutas no se dibujan porque no se conocen con detalle. Cada fecha indica que ya había personas allí, no cuándo llegaron las primeras.</p>
-          <details class="pb-sim-pregunta"><summary>¿Una salida de África o varias?</summary><p>Avance hasta hoy y mire los puntos que quedan fuera de África. Tres son de hace entre 194&nbsp;000 y 86&nbsp;000 años, en Oriente Próximo y Arabia; los demás son de hace 50&nbsp;000 años o menos. Por eso no se habla de una sola salida, sino de varias (<a href="https://doi.org/10.1038/s41559-018-0518-2" target="_blank" rel="noopener">Groucutt et al., 2018</a>).</p></details>
+          <p>Junto a la fecha se lee la etapa del clima: «MIS» más un número, impar en las cálidas y par en las frías (MIS 3, intermedio, es una excepción).</p>
+          <details class="pb-sim-pregunta"><summary>¿Una salida de África o varias?</summary><p>Avance hasta hoy y mire los puntos que quedan fuera de África. Tres, en Oriente Próximo y Arabia, tienen entre 194&nbsp;000 y 86&nbsp;000 años; los demás, 50&nbsp;000 o menos. Por eso no se habla de una sola salida, sino de varias (<a href="https://doi.org/10.1038/s41559-018-0518-2" target="_blank" rel="noopener">Groucutt et al., 2018</a>).</p><p>Las personas actuales de origen no africano descienden de la expansión más reciente: los restos de más de 50&nbsp;000 años hallados fuera de África serían de poblaciones distintas (<a href="https://doi.org/10.1038/s41586-024-08420-x" target="_blank" rel="noopener">Sümer et al., 2025</a>).</p></details>
         </aside></div>`;
       updateDispersalFrame();
     };
@@ -180,7 +181,10 @@
           ${estrecho ? '' : `<text class="nombre" x="${(bx + (lado === 'end' ? -1 : 1) * (r + 4 * u)).toFixed(1)}" y="${by.toFixed(1)}" dy=".35em" text-anchor="${lado}" font-size="${(13.5 * u).toFixed(2)}" stroke-width="${(3.5 * u).toFixed(2)}">${escapeHtmlText(e.label)}</text>`}</g>`;
       }).join(''); }
       const mando = document.querySelector('#dispersalContent [data-dispersal-time]');
-      if (mando && dispersalState.playing) mando.value = ka;
+      if (mando) {
+        if (Math.abs(Number(mando.value) - ka) >= 5) mando.value = ka;
+        mando.setAttribute('aria-valuetext', ka > 0 ? `Hace ${miles(ka)} años` : 'Hoy');
+      }
       const label = document.getElementById('m12DispersalKa');
       if (label) label.textContent = ka > 0 ? `Hace ${miles(ka)} años · ${mis.mis}, ${mis.climate}` : 'Hoy';
       const play = document.querySelector('[data-dispersal-play]'); if (play) play.textContent = dispersalState.playing ? 'Pausar' : 'Reproducir';
