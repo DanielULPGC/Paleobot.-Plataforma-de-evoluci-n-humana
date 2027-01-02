@@ -43,4 +43,7 @@
 .hr .hr-duda{fill:none;stroke:#c98a4b;stroke-width:2;stroke-dasharray:4 3}
 .hr .hr-s0{stop-color:#c98a4b;stop-opacity:1}
 .hr .hr-s1{stop-color:#c98a4b;stop-opacity:0}
-@media print{.hr :is(.gp,.lk,.l1,.l2,.l3){opacity:1;transform:none}}
+/* En papel, o sin JavaScript: la leyenda de las marcas y tres bifaces fijos en lugar del control. */
+.hr .hr-papel{display:none}
+.hr .hr-papel svg{max-width:40rem}
+@media print{.hr :is(.gp,.lk,.l1,.l2,.l3){opacity:1;transform:none}.hr .hr-papel{display:block}.hr svg[aria-labelledby^="d3-"]{display:none}}

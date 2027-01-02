@@ -6607,7 +6607,7 @@
       "snapshot": "docs/historial/BASE_4D320EE/atlas/recorrido/territorio.html.snapshot",
       "previous_sha256": "14f87b6309f06ca4fb29239a79e895ad2fcac1402704a70ba22c7a4473a04784",
       "previous_snapshot": "docs/historial/PB_GH_11zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz/atlas/recorrido/territorio.html.snapshot",
-      "corrected_sha256": "33474e0c2f6893503bccd1c502345146a843e6edaed6dd92c6be35a108a7346b",
+      "corrected_sha256": "669c8771888c95cc7e51c37f1ca9305eff59aad451e45f05c2e883060cea46f7",
       "change": "mapa por periodos, actividad sobre herramientas y rótulos de grupo",
       "reason": "Petición de la titular",
       "evidence": "docs/validacion/resultados/2027-01-02_mapa-por-periodos.md",

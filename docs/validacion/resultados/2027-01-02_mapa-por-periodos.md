@@ -32,3 +32,12 @@ Cómo se leyó cada fuente:
 - Ya citadas en el recurso: Richter et al. (2017) y Zaidner et al. (2025).
 
 La actividad no se ha probado con estudiantes.
+
+## Revisión independiente
+
+Dos informes del Datador, uno por parte. Cambios principales:
+
+- **Mapa:** «Regiones con fósiles» pasa a recuento de regiones del atlas, con aviso de los fósiles que no son entradas (China, España) y de las herramientas de Shangchen; la excepción de *H. erectus* se explica mejor; ningún marcador tapa el punto real de otro en el teléfono; se corrigen el detalle que quedaba anticuado al cambiar de periodo y el orden de las tareas de la guía.
+- **Actividad:** el dibujo del núcleo preparado estaba mal (la punta no salía desde el borde) y se ha rehecho; la lasca tiene ya el tamaño de su hueco; en Konso se dice que varias de las piezas más antiguas solo están talladas por una cara; en Nyayanga fue un diente, no varios, el hallado junto a las herramientas (corregido también en «Herramientas y huellas»); el Olduvayense empieza en 2,75 Ma; se matizan Lomekwi 3, el final del Achelense y el de la Edad de Piedra Media; hay versión en papel y sin JavaScript.
+
+No pudo confirmar en texto completo Olorgesailie, el hueso de Olduvai, Pinnacle Point ni Rots y Plisson (2014): esas frases se apoyan en resúmenes, extractos o, en el último caso, solo en la referencia.

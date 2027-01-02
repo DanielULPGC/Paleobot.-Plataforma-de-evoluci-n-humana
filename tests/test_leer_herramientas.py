@@ -45,9 +45,15 @@ class LeerHerramientas(unittest.TestCase):
         x = lambda ma: round(14 + (3.5 - ma) / 3.5 * 332, 1)
         g = re.search(r'aria-labelledby="g5-t.*?</svg>', H, re.S)[0]
         r = [(float(a), float(b)) for a, b in re.findall(r'<rect x="([\d.]+)" y="\d+" width="([\d.]+)"', g)]
-        for (a, b), (ini, fin) in zip(r, [(2.9, 2.6), (2.6, 1.26), (1.26, 0.5), (1.75, 0.17), (0.32, 0.011)]):
+        for (a, b), (ini, fin) in zip(r, [(2.9, 2.75), (2.75, 1.26), (1.26, 0.5), (1.75, 0.17), (0.32, 0.011)]):
             self.assertAlmostEqual(a, x(ini), delta=0.06)
             self.assertAlmostEqual(a + b, x(fin), delta=0.12)
+
+    def test_sirve_en_papel_y_sin_javascript(self):
+        self.assertEqual(H.count('class="hr-papel"'), 2)
+        papel = re.search(r'<div class="hr-papel">.*?</div>', H, re.S)[0]
+        self.assertEqual([papel.count(f'data-b="{n}"') for n in (12, 17, 30)], [1, 1, 1])
+        self.assertEqual(papel.count("data-hueco"), 12 + 17 + 30)
 
     def test_no_atribuye_una_tecnica_a_una_especie(self):
         self.assertIn("Una técnica no es una especie ni un escalón", H)

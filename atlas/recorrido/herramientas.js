@@ -48,8 +48,8 @@
     bf.appendChild(crear('path', { d: d + 'Z', 'class': 'hr-ar' }));
     num.textContent = n;
     var x = n === 0 ? 'Una lasca muy grande, todavía sin trabajar.' : n < 10 ? 'Los primeros golpes quitan lo que sobra: aún no hay una forma clara.' :
-      n < 15 ? 'Como la media de los bifaces de Konso de hace entre 1,75 y 1,45 Ma: pocos golpes y un contorno irregular.' : n < 20 ? 'Como la media de hace entre 1,4 y 1,25 Ma: la punta y los lados son más regulares.' :
-      n < 28 ? 'Cada vez más golpes, y más pequeños, para corregir el contorno.' : 'Como la media de hace 0,85 Ma: casi simétrico y más fino.';
+      n < 15 ? 'Como la media de Konso de hace entre 1,75 y 1,45 Ma: pocos golpes y un contorno irregular.' : n < 20 ? 'Como la media de hace entre 1,4 y 1,25 Ma: la punta y los lados son más regulares.' :
+      n < 28 ? 'Cada vez más golpes, y más pequeños, para corregir el contorno.' : 'Como la media de hace 0,85 Ma: piezas más finas y, algunas, muy simétricas.';
     tal.setAttribute('aria-valuetext', n + (n === 1 ? ' trozo quitado. ' : ' trozos quitados. ') + x); poner(r3, hablar ? x : '');
   }
   tal.addEventListener('input', function () { bifaz(Number(tal.value), true); });
@@ -59,7 +59,7 @@
   /* Núcleo preparado: tres pasos. */
   var f4 = id('f4'), r4 = id('r4'), prep = id('prep'), n4 = 0;
   var T4 = ['', 'Paso 1. Se golpea todo el borde: así queda un apoyo para los golpes siguientes.', 'Paso 2. Se quitan lascas de la cara de arriba, desde el borde hacia el centro. Las aristas que quedan guiarán el último golpe.',
-    'Paso 3. Un solo golpe, y sale una punta triangular. La forma estaba decidida antes de darlo.'];
+    'Paso 3. Un solo golpe en el borde, y sale una punta triangular. La forma estaba decidida antes de darlo.'];
   function pinta4(n) { n4 = n; f4.dataset.n = n; prep.disabled = n >= 3; poner(r4, T4[n]); }
   prep.addEventListener('click', function () { pinta4(n4 + 1); if (n4 >= 3) id('prep0').focus(); });
   id('prep0').addEventListener('click', function () { pinta4(0); prep.focus(); });
