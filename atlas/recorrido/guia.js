@@ -37,7 +37,7 @@
       ],
       tiempo: '15-20 minutos',
       tareas: [
-        'Con la escala «Últimos 7,5 millones», recorra la gráfica de izquierda (lo más antiguo) a derecha (hoy) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>. Después pulse «Todo: 23 millones» y fíjese en qué parte de ese tiempo ocupa <em>Homo</em>.',
+        'Con la escala «Últimos 7,5 millones», recorra la gráfica de izquierda (lo más antiguo) a derecha (hoy) y anote en qué orden aparecen <em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y <em>Homo</em>. Después pulse «Todo: 23 millones» y fíjese en la parte de ese tiempo que ocupa <em>Homo</em>.',
         'Lea las figuras «Cómo leer una barra» y «Un corte en el tiempo, resuelto», bajo la nota de criterio: le servirán de modelo para los dos cortes siguientes.',
         { t: 'Sitúese hacia 1,9 Ma y cuente cuántas barras atraviesan ese momento. ¿A qué géneros pertenecen?', accion: { tipo: 'corte', ma: 1.9, rotulo: '1,9 Ma' } },
         { t: 'Repita la operación hacia 60 ka. ¿Qué formas humanas coinciden con <em>Homo sapiens</em>?', accion: { tipo: 'corte', ma: 0.06, rotulo: '60 ka' } },
@@ -447,7 +447,8 @@
         if (t && t.debatido) { b.classList.add('pb-debatida'); k++; }
       });
       llevarA('#grafico');
-      avisar('En la escala elegida, ' + k + ' entradas debatidas llevan ahora un borde discontinuo. Pulse una para leer su nota.');
+      var tot = D.taxones.filter(function (t) { return t.debatido; }).length;
+      avisar((k < tot ? 'En la escala elegida se ven ' + k + ' de las ' + tot + ' entradas debatidas: llevan' : 'Las ' + tot + ' entradas debatidas llevan') + ' ahora un borde discontinuo. Pulse una para leer su nota.');
     } else if (a.tipo === 'leyenda') {
       var ley = document.getElementById('leyenda');
       if (ley) { ley.classList.add('pb-resalta'); llevarA('#leyenda'); }

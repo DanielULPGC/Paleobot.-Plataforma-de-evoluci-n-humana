@@ -25,7 +25,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N+dby1Lqe1uFpLxcvzma+PfRhZdHnHY8slDRE6yBh8E=' 'sha256-wYPX17grkSOntMZPSWWlOGhqQt1YFk6LeKRcRu54p8U='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N+dby1Lqe1uFpLxcvzma+PfRhZdHnHY8slDRE6yBh8E=' 'sha256-EWaFQzijWjKMDOSh4D67/xSWlBeqQw4Ty2p2X8mD8fE='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cronología · Atlas de paleoantropología</title>
 <meta name="description" content="Bloque 01 del recorrido: las especies del atlas situadas en el tiempo, con el tipo de datación y sus cautelas.">
@@ -102,7 +102,7 @@ body .barra,body .pb-pasos{position:static}
 .fila .fechas{font-size:var(--t-xs);color:var(--tinta-suave);padding-left:var(--e-3);font-variant-numeric:tabular-nums;white-space:nowrap}
 /* Cuadrícula: una línea en cada marca del eje, contada desde hoy (derecha). */
 .pista{position:relative;height:36px;background-image:linear-gradient(to left,var(--borde) 1px,transparent 1px);background-size:var(--reja,20%) 100%;background-position:right top;background-repeat:repeat-x}
-.barra-taxon{position:absolute;border-radius:var(--r-control);border:none;padding:0;cursor:pointer;overflow:hidden;transition:filter .15s,transform .15s}
+.barra-taxon{position:absolute;border-radius:var(--r-control);border:none;padding:0;min-width:6px;cursor:pointer;overflow:hidden;transition:filter .15s,transform .15s}
 /* La entrada empieza antes de lo que cabe en la escala: el borde izquierdo se difumina. */
 .barra-taxon.sigue{-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000 34px);mask-image:linear-gradient(to right,rgba(0,0,0,.12),#000 34px);border-top-left-radius:0;border-bottom-left-radius:0}
 .flecha{position:absolute;top:50%;transform:translate(-100%,-50%);padding-right:2px;font-size:var(--t-s);line-height:1;color:var(--tinta);pointer-events:none}
@@ -223,7 +223,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
   <span><i class="m-mixed" aria-hidden="true"></i>ambas (mixta)</span>
   <span><i class="m-min" aria-hidden="true">◂</i>edad mínima: puede ser más antiguo</span>
   <span><i class="m-alt" aria-hidden="true"></i>hay otra edad publicada</span>
-  <span><i class="m-sigue" aria-hidden="true"></i>empieza antes de lo que cabe en la escala</span>
+  <span><i class="m-sigue" aria-hidden="true"></i>empieza antes del inicio de la escala</span>
   <span><i class="m-none" aria-hidden="true"></i>sin datación revisada</span>
 </div>
 <div class="criterio">
@@ -376,6 +376,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
       x.scrollIntoView({ block: 'center', behavior: suave() }); x.focus({ preventScroll: true });
     });
     panel.appendChild(b);
+    panel.tabIndex = -1; panel.focus({ preventScroll: true });   // con el teclado, el foco acompaña a la vista
     panel.scrollIntoView({ block: 'center', behavior: suave() });
   }
 
@@ -387,9 +388,9 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
 
   function nota() {
     const o = TAXONES.filter(fuera), n = TAXONES.length;
-    if (escala === 'siete') return `Desde los posibles primeros homininos hasta hoy. Faltan ${plural(o.length, 'entrada más antigua', 'entradas más antiguas')}, todas simios del Mioceno: están en «Todo».`;
-    if (escala === 'millon') return `Aquí solo quedan entradas de <em>Homo</em>: ${n - o.length} de las ${n} del atlas. Es la escala adecuada para ver quiénes coincidieron en la etapa más reciente.`;
-    return `Las ${n} entradas del atlas a la misma escala. Las más recientes quedan muy juntas a la derecha: para distinguirlas, elija otro periodo.`;
+    if (escala === 'siete') return `Desde los posibles primeros homininos y el simio <em>Graecopithecus</em>, de la misma época, hasta hoy. Faltan ${plural(o.length, 'entrada más antigua', 'entradas más antiguas')}, todas simios del Mioceno: están en «Todo».`;
+    if (escala === 'millon') return `Aquí solo quedan entradas de <em>Homo</em>: ${n - o.length} de las ${n} del atlas. Sirve para ver quiénes coincidieron en la etapa más reciente. <em>Paranthropus robustus</em> se extinguió hacia el comienzo de esta escala, hace alrededor de 1 millón de años.`;
+    return `Las ${n} entradas del atlas a la misma escala. Las más recientes quedan muy juntas a la derecha y algunas barras parecen llegar a hoy: lea las fechas o elija otro periodo.`;
   }
 
   function ver(cual) {
@@ -432,9 +433,9 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
     const pista = document.createElement('div'); pista.className = 'pista';
     const b = document.createElement('button');
     b.className = 'barra-taxon'; b.type = 'button'; b.dataset.id = t.id;
-    const ancho = Math.max(1.5, maX(t.hasta) - Math.max(0, maX(t.desde)));   // ancho mínimo usable
-    const izq = Math.min(100 - ancho, Math.max(0, maX(t.desde)));
-    b.style.left = izq + '%'; b.style.width = ancho + '%';
+    // Ancho proporcional, con un mínimo de 6 px para que se vea (toda la fila responde, así que no hace falta más).
+    const izq = Math.max(0, maX(t.desde));
+    b.style.left = 'min(' + izq + '%, calc(100% - 6px))'; b.style.width = (maX(t.hasta) - izq) + '%';
     b.style.backgroundColor = CLADOS[ck].color; // backgroundColor, no background: el atajo borraría el patrón de la datación
     b.setAttribute('aria-pressed', 'false');
     const dt = datacion(t);
@@ -444,7 +445,7 @@ td.rango{font-variant-numeric:tabular-nums;white-space:nowrap}
     pista.appendChild(b);
     if (dt.clase.includes('minima')) {
       const m = document.createElement('span'); m.className = 'flecha'; m.textContent = '◂'; m.setAttribute('aria-hidden', 'true');
-      m.style.left = izq + '%'; pista.appendChild(m);
+      m.style.left = b.style.left; pista.appendChild(m);
     }
     f.addEventListener('click', () => abrir(t));   // toda la fila responde: algunas barras son muy estrechas
     f.appendChild(etq); f.appendChild(pista); f.appendChild(fechas);

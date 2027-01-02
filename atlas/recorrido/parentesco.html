@@ -19,7 +19,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0dWSTnX0G6MpvZ3qjjLM2zCm5e8EKplNiEXIb0aB3pk='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fM8doedh7BkdAtzqr9i5E0vpjzUR35i5XMNxTkr848w='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Parentesco y diversidad · Atlas de paleoantropología</title>
 <meta name="description" content="Bloque 01 del recorrido: parentesco y diversidad de los hominoideos y homininos del atlas, con las hipótesis en debate.">
@@ -169,8 +169,8 @@ a{color:var(--acento)}
   <ul>
     <li><strong>Coexistencia.</strong> Varias especies vivieron a la vez; la evolución humana es ramificada, no lineal. Es el punto mejor sostenido y el que ordena el atlas.</li>
     <li><strong>Relaciones hipotéticas del diagrama.</strong> Las líneas discontinuas son tres: de los posibles primeros homininos a <em>Australopithecus</em>, de <em>Australopithecus</em> a <em>Paranthropus</em> y de <em>Australopithecus</em> a <em>Homo</em>. <em>Kenyanthropus</em> no lleva línea porque su posición se discute.</li>
-    <li><strong>Simios del Mioceno.</strong> Los grandes simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos; por eso ninguna línea sale de ellos. Aquí figura también <em>Graecopithecus</em>, que se ha propuesto como posible hominino sin que haya consenso.</li>
-    <li><strong>Posibles primeros homininos.</strong> Sahelanthropus, Orrorin y Ardipithecus se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida. Este grupo y el anterior son agrupaciones prácticas, no clados.</li>
+    <li><strong>Simios del Mioceno.</strong> Los simios miocenos aportan contexto, pero no deben leerse como antepasados humanos directos; por eso ninguna línea sale de ellos. Tampoco se extinguieron donde acaba su barra: el atlas no incluye los posteriores. Aquí figura también <em>Graecopithecus</em>, que se ha propuesto como posible hominino sin que haya consenso.</li>
+    <li><strong>Posibles primeros homininos.</strong> <em>Sahelanthropus</em>, <em>Orrorin</em> y <em>Ardipithecus</em> se sitúan cerca de la divergencia con los chimpancés, aunque su posición exacta sigue discutida. No todos tienen el mismo apoyo: el de <em>Ardipithecus ramidus</em> es el más firme (<a href="https://doi.org/10.1111/j.1469-7580.2008.00871.x" target="_blank" rel="noopener">Wood y Lonergan, 2008</a>). Este grupo y el anterior son agrupaciones prácticas, no clados; los demás llevan nombre de género, que tampoco equivale siempre a un clado.</li>
     <li><strong>Grado australopiteco.</strong> Australopithecus se considera próximo al origen de los linajes posteriores, aunque cuál de sus especies conduce a Homo no está resuelto.</li>
     <li><strong>Paranthropus.</strong> Los australopitecos robustos forman un grupo convencional, pero su monofilia, es decir, si descienden de un antepasado común exclusivo, está debatida.</li>
     <li><strong>Homo.</strong> El género agrupa a nuestra especie y a formas afines; el flujo génico entre neandertales y sapiens no africanos está documentado por ADN antiguo. La validez de algunos taxones y la posición de naledi o floresiensis siguen abiertas.</li>
@@ -231,6 +231,7 @@ a{color:var(--acento)}
       if (g) { g.scrollIntoView({ block: 'center', behavior: suave }); g.focus({ preventScroll: true }); }
     });
     panel.appendChild(b);
+    panel.tabIndex = -1; panel.focus({ preventScroll: true });   // con el teclado, el foco acompaña a la vista
     panel.scrollIntoView({ block: 'center', behavior: suave });
   }
 

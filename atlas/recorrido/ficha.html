@@ -15,7 +15,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-30pDOatEDEaHv7XeiniIoGTU83g/s/NSiuG4LgFvgvY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OnveCc8Czz9QioCT6WlT+Mjdn0ipKHRSPkJS8aW9SJA='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fichas · Atlas de paleoantropología</title>
 <meta name="description" content="Fichas del Atlas de paleoantropología: cronología, yacimientos, evidencia y bibliografía de cada taxón.">
@@ -191,7 +191,7 @@ a{color:var(--acento)}
         <div class="campos">
           <div class="campo"><h2>Cronología</h2><p>${rango(t)}</p><p class="sub">Rango aproximado y revisable.</p></div>
           <div class="campo"><h2>Territorio</h2><p>${reg ? esc(reg.nombre) : 'Región no asignada'}</p>${t.geoNota ? `<p class="sub">${esc(t.geoNota)}</p>` : ''}</div>
-          <div class="campo"><h2>Clado</h2><p>${cl.nombre}</p></div>
+          <div class="campo"><h2>Grupo</h2><p>${cl.nombre}</p></div>
         </div>
         <div id="hueco-figura"></div>
         ${window.PBCronologia && PBCronologia.registro(t.id) ? `<div class="bloque-texto">${PBCronologia.html(t.id, 2)}</div>` : ''}

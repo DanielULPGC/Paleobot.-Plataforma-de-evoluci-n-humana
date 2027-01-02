@@ -9,4 +9,13 @@ Mejoras acordadas con la titular tras la revisión visual, didáctica y científ
 - **Sesión 1.** «Siete millones de años en África», con autorización expresa de la titular: *Sahelanthropus* se sitúa entre 7,2 y 6,8 Ma. El cambio consta en `provenance/PB_GH_10_CORRECCIONES.json` y el verificador solo admite los textos de sesión registrados allí.
 - **Preguntas.** El aviso distingue la revisión completa (27-12-2026) de las respuestas añadidas después (hasta el 1-1-2027).
 
-No se han añadido fuentes ni cambiado fechas de ninguna entrada.
+No ha cambiado la fecha de ninguna entrada. Fuente añadida en Parentesco: Wood y Lonergan (2008), 10.1111/j.1469-7580.2008.00871.x, consultada en parte en PubMed Central; reúne los mismos cuatro taxones como homininos posibles y probables, con *A. ramidus* como el más firme, y advierte de que un género no equivale siempre a un clado.
+
+## Revisión independiente
+
+Confirmó las cifras de cada escala, los resaltes a 1,9 Ma y 60 ka, los enlaces directos y que las notas plegadas están íntegras. Se aplicaron sus correcciones, entre ellas: mención de *P. robustus* en la escala del último millón, foco del teclado en el detalle (también en Parentesco), «Grupo» en lugar de «Clado» en las fichas, ancho mínimo de barra reducido a 6 px y aclaración de que los simios no se extinguieron donde acaba su barra.
+
+Queda sin cambiar, a la espera de decisión de la titular:
+
+- `dea/index.html`, ejemplo de pregunta para el trabajo: «…cinco especies africanas sobre seis millones de años de evolución» (texto protegido).
+- En el atlas completo, el filtro y la columna «Basales / Mioceno», que siguen reuniendo los dos grupos.
