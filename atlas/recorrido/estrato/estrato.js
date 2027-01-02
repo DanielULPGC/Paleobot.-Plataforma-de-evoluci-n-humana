@@ -1,7 +1,7 @@
 /* PaleoBot · portada «Estrato»: tabla de rangos en 3D (prototipo, 02-12-2026).
    Cada entrada de datos.js es una barra vertical entre su registro más antiguo (desde) y el más reciente (hasta),
    en escala logarítmica de Ma. Las entradas con atribución en debate se dibujan punteadas. Las barras se
-   disponen en corona, agrupadas por grupo (los cinco grupos del atlas; «formas basales» no es un clado), y la corona gira despacio; se puede detener, arrastrar y, al
+   disponen en corona, agrupadas por grupo (los seis grupos del atlas; los dos primeros no son clados), y la corona gira despacio; se puede detener, arrastrar y, al
    señalar una barra, ver su nombre y abrir su ficha. Sin WebGL o sin datos, la figura remite a la cronología.
    16-12-2026 · Auditoría didáctica de la portada, aprobada por la titular: la corona lee la cronología revisada
    común (assets/cronologia-tipada.js), igual que la línea del tiempo desde la PR n.º 69. Las edades mínimas llevan
@@ -25,8 +25,8 @@
   }
   if (!D || !window.THREE || !lienzo) { sinEscena(); return; }
 
-  var ORDEN = ['basales', 'kenya', 'austra', 'paran', 'homo'];
-  var NOMBRES = { basales: 'Hominoideos miocenos y formas basales (grupo no natural)', kenya: 'Kenyanthropus', austra: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
+  var ORDEN = ['mioceno', 'primeros', 'kenya', 'austra', 'paran', 'homo'];
+  var NOMBRES = { mioceno: 'Simios del Mioceno', primeros: 'Posibles primeros homininos', kenya: 'Kenyanthropus', austra: 'Australopithecus', paran: 'Paranthropus', homo: 'Homo' };
   var css = getComputedStyle(document.documentElement);
   var COLOR = {};
   ORDEN.forEach(function (c) { COLOR[c] = (css.getPropertyValue('--c-' + c) || '#e9dcc0').trim(); });

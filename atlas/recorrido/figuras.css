@@ -80,6 +80,7 @@
 
 /* Territorio */
 .pb-figuras-suelta{max-width:1150px;margin:var(--e-5) auto 0;padding:0 var(--margen)}
+.pb-figura .f-g0{fill:color-mix(in srgb,#c98a4b 55%,var(--superficie))}
 .pb-figura .f-g1{fill:color-mix(in srgb,var(--tinta-3) 40%,var(--superficie))}
 .pb-figura .f-g2{fill:color-mix(in srgb,var(--acento) 45%,var(--superficie))}
 .pb-figura .f-g3{fill:var(--acento)}
