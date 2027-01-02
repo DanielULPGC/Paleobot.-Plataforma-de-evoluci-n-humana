@@ -18,7 +18,7 @@ class MapaPorPeriodos(unittest.TestCase):
         bloque = HTML[HTML.index("  const ERECTUS"):HTML.index("  let periodo = PERIODOS[0];")]
         cont = re.search(r"var CONT = (\{.*?\n    \});", leer("atlas/recorrido/figuras.js"), re.S).group(1)
         guion = ("global.window={};require('./atlas/recorrido/datos.js');const D=window.AtlasPaleo;" + bloque +
-                 ";const CONT=" + cont + ";console.log(JSON.stringify({p:PERIODOS.map(p=>({id:p.id,nota:p.nota,"
+                 ";const CONT=" + cont + ";console.log(JSON.stringify({p:PERIODOS.map(p=>({id:p.id,nota:p.nota+' '+(p.matiz||''),"
                  "e:D.taxones.filter(t=>enPeriodo(t,p)).map(t=>({id:t.id,c:t.c,k:continente(t.region)}))})),"
                  "total:D.taxones.length,CONT,cont:Object.keys(D.regiones).map(k=>[k,continente(k)])}))")
         cls.d = json.loads(subprocess.run(["node", "-e", guion], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
@@ -44,11 +44,17 @@ class MapaPorPeriodos(unittest.TestCase):
             self.assertEqual({t["c"] for t in self.p[k]}, {"homo"})
             self.assertEqual({t["k"] for t in self.p[k]}, {"África", "Europa", "Asia"})
 
+    def test_no_confunde_ausencia_en_el_atlas_con_ausencia_de_fosiles(self):
+        nota = {p["id"]: p["nota"] for p in self.d["p"]}
+        self.assertIn("En el atlas: ${e} entradas", HTML)
+        self.assertIn("que no son entradas del atlas", nota["salida"])
+        self.assertIn("sin fósiles que digan quién las hizo", nota["austra"])
+
     def test_erectus_no_se_dibuja_en_el_rift_hace_cien_mil_anos(self):
         for k in ("medio", "reciente"):
             self.assertNotIn("erectus", {t["id"] for t in self.p[k]})
             self.assertTrue(any(t["id"].startswith("erectus_") for t in self.p[k]), k)
-            self.assertIn("<em>Homo erectus</em> seguía vivo", next(p["nota"] for p in self.d["p"] if p["id"] == k))
+            self.assertIn("En África, el mapa solo lo dibuja hasta hace 1 Ma", next(p["nota"] for p in self.d["p"] if p["id"] == k))
 
     def test_la_guia_pide_predecir_y_vuelve_al_mapa_completo(self):
         guia = leer("atlas/recorrido/guia.js")

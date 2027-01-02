@@ -172,8 +172,8 @@
       ],
       tiempo: '15 minutos',
       tareas: [
-        { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
         'Antes de tocar nada, prediga: ¿en qué periodo aparecerán los primeros fósiles humanos fuera de África? Pulse después los periodos uno a uno, del más antiguo al más reciente, y compruébelo.',
+        { t: 'Elija «Todos los periodos» y pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
         'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este atlas.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
         'Abra y lea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
@@ -465,8 +465,8 @@
     }
   }
 
-  // Si se cambia de escala a mano, la línea y los resaltes ya no corresponden: se retiran.
-  document.addEventListener('click', function (e) { if (activo && e.target.closest && e.target.closest('#escalas button')) limpiar(); });
+  // Si se cambia de escala o de periodo a mano, la línea y los resaltes ya no corresponden: se retiran.
+  document.addEventListener('click', function (e) { if (activo && e.target.closest && e.target.closest('#escalas button, #periodos button')) limpiar(); });
 
   function botonMostrar(a) {
     var btn = el('button', 'pb-mostrar', 'Muéstremelo');

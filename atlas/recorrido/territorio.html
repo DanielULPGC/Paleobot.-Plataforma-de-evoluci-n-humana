@@ -20,7 +20,7 @@
 <html lang="es" class="pb-recorrido">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-d+HEgvPJW8qNt0Cdj1h9gzyJ+yugUO6m5k+sdtk8hf4='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-H+OhKX1q0/lkTF3bYwGytVQGMWJ/eRy2gcsCRFB6cBU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://paleobot-ulpgc.goatcounter.com; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Territorio y dispersión · Atlas de paleoantropología</title>
 <meta name="description" content="Bloque 02 del recorrido: yacimientos y dispersión de los homininos en el territorio.">
@@ -88,12 +88,14 @@ a{color:var(--acento)}
 /* 02-01-2027 · El mapa por periodos */
 .periodos{border:0;margin:0 0 var(--e-3);min-width:0}
 .periodos legend{font-weight:600;font-size:var(--t-s);margin-bottom:var(--e-2)}
+.periodos p{font-size:var(--t-s);color:var(--tinta-suave);margin-bottom:var(--e-2)}
 .periodos div{display:flex;flex-wrap:wrap;gap:var(--e-2)}
 .periodos button{font:inherit;font-size:var(--t-s);font-weight:600;min-height:44px;padding:var(--e-2) var(--e-3);background:var(--superficie);color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
 .periodos button[aria-pressed="true"]{background:var(--acento);color:var(--sobre-acento)}
 .periodos button:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
 .periodo-nota{max-width:78ch;margin-bottom:var(--e-3)}
 .periodo-nota p{color:var(--tinta-suave);font-size:var(--t-s)}
+.periodo-matiz{max-width:78ch;margin-top:var(--e-3);font-size:var(--t-s);color:var(--tinta-suave)}
 .periodo-nota .cuenta{color:var(--tinta);font-weight:600}
 .region .punto.simio{fill:var(--c-mioceno)}
 .region .punto.simio.generica{fill:var(--superficie);stroke:var(--c-mioceno)}
@@ -184,9 +186,10 @@ th{color:var(--acento);font-weight:600}
 <script src="guia.js"></script>
 <main id="lienzo" class="lienzo" aria-label="Esquema geográfico de las regiones del atlas">
   <p class="pb-alternativa">Los mismos datos, en texto: <a href="#tabla">tabla de regiones</a>.</p>
-  <fieldset class="periodos" id="periodos"><legend>Elija un periodo y observe cómo cambia el mapa</legend><div></div></fieldset>
+  <fieldset class="periodos" id="periodos"><legend>Elija un periodo y observe cómo cambia el mapa</legend><p>Ma: millones de años; ka: miles de años.</p><div></div></fieldset>
   <div class="periodo-nota" id="periodo-nota" aria-live="polite"></div>
   <svg id="svg" viewBox="0 0 1000 660" role="group" aria-label="Mapa de las regiones del atlas" aria-describedby="tabla"></svg>
+  <p class="periodo-matiz" id="periodo-matiz" aria-live="polite" hidden></p>
   <p class="clave-mapa"><span><i class="m-reg"></i>Región aproximada</span><span><i class="m-simio"></i>Región donde solo se muestran simios del Mioceno</span><span><i class="m-gen"></i>Continente entero: hay fósiles, pero el punto no señala una región</span><span class="solo-ancho">A mayor tamaño, más entradas</span></p>
   <p id="sin-costas" class="clave-mapa" hidden>No se han podido cargar las costas: el fondo solo muestra la retícula.</p>
   <div id="lista-regiones" class="lista-regiones" hidden></div>
@@ -231,22 +234,24 @@ th{color:var(--acento);font-weight:600}
   const el = (n, a) => { const e = document.createElementNS(SVG, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
 
   /* 02-01-2027 · El mapa por periodos: qué regiones tienen entradas en cada tramo. Una entrada se muestra en todos los
-     periodos que toca su intervalo. Excepción: el punto general de Homo erectus está en el Rift oriental, pero sus fósiles
-     más recientes (117-108 ka) son de Java; por eso allí solo se dibuja hasta hace 1 Ma y la nota lo dice. */
-  const ERECTUS = ' <em>Homo erectus</em> seguía vivo: desde hace 1 Ma se muestra solo en Asia, con sus subespecies, porque sus fósiles más recientes son de Java.';
+     periodos que toca su intervalo. Excepción: el punto general de Homo erectus está en el Rift oriental y su intervalo acaba
+     en 108 ka, pero esos últimos fósiles son de Java; allí solo se dibuja hasta hace 1 Ma y la nota lo dice. */
+  // «nota», breve, va sobre el mapa; «matiz», lo que conviene saber y el mapa no muestra, debajo.
+  const ERECTUS = '<em>Homo erectus</em> seguía vivo. En África, el mapa solo lo dibuja hasta hace 1 Ma, aunque hay algún fósil posterior (<a href="https://doi.org/10.1126/science.1097661" target="_blank" rel="noopener">Potts et al., 2004</a>). Los más recientes que se conocen, de 117 a 108 ka, son de Java.';
   const PERIODOS = [
     { id: 'todo', rotulo: 'Todos los periodos', nota: 'Todas las entradas a la vez, desde hace 23 millones de años hasta hoy.' },
-    { id: 'mioceno', rotulo: 'Más de 7,5 Ma', de: Infinity, a: 7.5, nota: 'Solo hay simios, en África y en Europa. También los hubo en Asia, pero este atlas no los recoge. No se conoce ningún hominino tan antiguo.' },
-    { id: 'primeros', rotulo: 'De 7,5 a 4 Ma', de: 7.5, a: 4, nota: 'Los posibles primeros homininos y, al final, el primer <em>Australopithecus</em>: todos en África. El punto de Grecia y Bulgaria es <em>Graecopithecus</em>, un simio que se ha propuesto como hominino sin que haya consenso.' },
-    { id: 'austra', rotulo: 'De 4 a 2 Ma', de: 4, a: 2, nota: '<em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y los primeros <em>Homo</em>. Todas las entradas de este periodo son africanas.' },
-    { id: 'salida', rotulo: 'De 2 a 1 Ma', de: 2, a: 1, nota: 'Aparecen los primeros fósiles humanos fuera de África: en Dmanisi (Georgia), hace unos 1,8 Ma, y después en Java.' },
-    { id: 'medio', rotulo: 'De 1 Ma a 350 ka', de: 1, a: .35, nota: 'Hay <em>Homo</em> en los tres continentes, con formas distintas en cada uno.' + ERECTUS },
-    { id: 'reciente', rotulo: 'Últimos 350 ka', de: .35, a: 0, nota: 'Varias formas humanas a la vez en lugares distintos. <em>Homo sapiens</em> surge en África y después llega a todo el mundo; el mapa no dibuja esa expansión.' + ERECTUS }
+    { id: 'mioceno', rotulo: 'Más de 7,5 Ma', de: Infinity, a: 7.5, nota: 'Solo hay simios. No se conoce ningún hominino tan antiguo.', matiz: 'También hubo simios en Asia, pero este atlas no los recoge.' },
+    { id: 'primeros', rotulo: 'De 7,5 a 4 Ma', de: 7.5, a: 4, nota: 'Los posibles primeros homininos y, al final, el primer <em>Australopithecus</em>: todos en África.', matiz: 'El punto de Grecia y Bulgaria es <em>Graecopithecus</em>, un simio que se ha propuesto como hominino sin que haya consenso.' },
+    { id: 'austra', rotulo: 'De 4 a 2 Ma', de: 4, a: 2, nota: '<em>Australopithecus</em>, <em>Kenyanthropus</em>, <em>Paranthropus</em> y los primeros <em>Homo</em>: todas las entradas son africanas.', matiz: 'En China hay piedras talladas de hace unos 2,1 Ma, sin fósiles que digan quién las hizo (<a href="https://doi.org/10.1038/s41586-018-0299-4" target="_blank" rel="noopener">Zhu et al., 2018</a>).' },
+    { id: 'salida', rotulo: 'De 2 a 1 Ma', de: 2, a: 1, nota: 'Aparecen los primeros fósiles humanos fuera de África: en este atlas, los de Dmanisi (Georgia), de hace unos 1,8 Ma, y los de Java.', matiz: 'También los hay de este periodo en China (<a href="https://doi.org/10.1126/sciadv.ady2270" target="_blank" rel="noopener">Tu et al., 2026</a>) y en España (<a href="https://doi.org/10.1038/s41586-025-08681-0" target="_blank" rel="noopener">Huguet et al., 2025</a>), que no son entradas del atlas.' },
+    { id: 'medio', rotulo: 'De 1 Ma a 350 ka', de: 1, a: .35, nota: 'Hay <em>Homo</em> en los tres continentes.', matiz: ERECTUS },
+    { id: 'reciente', rotulo: 'Últimos 350 ka', de: .35, a: 0, nota: 'Varias formas humanas a la vez en lugares distintos. <em>Homo sapiens</em> surge en África y después llega a todo el mundo; el mapa no dibuja esa expansión.', matiz: ERECTUS }
   ];
   const HASTA_EN_MAPA = { erectus: 1 };
   const enPeriodo = (t, p) => p.id === 'todo' || (t.desde > p.a && Math.max(t.hasta, HASTA_EN_MAPA[t.id] || 0) < p.de);
   const continente = (k) => ['europa', 'cataluna', 'balcanes'].includes(k) ? 'Europa' : D.regiones[k].lon > 44 ? 'Asia' : 'África';
   let periodo = PERIODOS[0];
+  const INICIAL = panel.innerHTML;
 
   // Agrupar taxones por región: todos (TODAS) y los del periodo elegido (porRegion)
   const agrupar = (p) => { const o = {}; D.taxones.filter(t => enPeriodo(t, p)).forEach(t => { (o[t.region] = o[t.region] || []).push(t); }); return o; };
@@ -428,12 +433,14 @@ th{color:var(--acento);font-weight:600}
       const ul = document.createElement('ul'); lista.appendChild(ul);
       // Los que están solos conservan su sitio; los que se pisan buscan el hueco más cercano.
       const real = ids.map(k => ({ k: k, x: pr.X(D.regiones[k].lon), y: pr.Y(D.regiones[k].lat) }));
-      const libre = (x, yy) => x > m.x + R && x < m.x + m.w - R && yy > m.y + R && yy < m.y + m.h - R && !puestos.some(q => Math.hypot(q.x - x, q.y - yy) < 2 * R + 3);
+      // Por periodos el mapa es pequeño: ningún marcador puede tapar el punto real de otro.
+      const tapa = (x, yy, o) => periodo.id !== 'todo' && real.some(q => q !== o && Math.hypot(q.x - x, q.y - yy) < R + 4);
+      const libre = (x, yy, o) => !tapa(x, yy, o) && x > m.x + R && x < m.x + m.w - R && yy > m.y + R && yy < m.y + m.h - R && !puestos.some(q => Math.hypot(q.x - x, q.y - yy) < 2 * R + 3);
       real.forEach(o => {
         let bx = o.x, by = o.y;
         busca: for (let d = 0; d < 140; d += 2) for (let a = 0; a < 32; a++) {
           const x = o.x + d * Math.cos(a * Math.PI / 16), yy = o.y + d * Math.sin(a * Math.PI / 16);
-          if (libre(x, yy)) { bx = x; by = yy; break busca; }
+          if (libre(x, yy, o)) { bx = x; by = yy; break busca; }
         }
         puestos.push({ x: bx, y: by }); o.mx = bx; o.my = by;
       });
@@ -510,11 +517,10 @@ th{color:var(--acento);font-weight:600}
     periodo = PERIODOS.find(p => p.id === id); porRegion = agrupar(periodo);
     botones.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.periodo === id)));
     const n = { 'África': 0, Europa: 0, Asia: 0 }, e = Object.keys(porRegion).reduce((s, k) => { n[continente(k)]++; return s + porRegion[k].length; }, 0);
-    document.getElementById('periodo-nota').innerHTML = `<p>${periodo.nota}</p><p class="cuenta">${e} entradas. Regiones con fósiles: ${Object.keys(n).map(c => `${c}, ${n[c] || 'ninguna'}`).join('; ')}.</p>`;
-    if (elegida && !porRegion[elegida]) {
-      elegida = null;
-      panel.innerHTML = '<h2>Seleccione una región</h2><p class="meta">' + periodo.rotulo + '</p><p>La región que estaba abierta no tiene entradas en este periodo.</p>';
-    } else if (elegida) mostrar(elegida);
+    document.getElementById('periodo-nota').innerHTML = `<p>${periodo.nota}</p><p class="cuenta">En el atlas: ${e} entradas. Regiones: ${Object.keys(n).map(c => `${c}, ${n[c] || 'ninguna'}`).join('; ')}.</p>`;
+    const mz = document.getElementById('periodo-matiz'); mz.hidden = !periodo.matiz; mz.innerHTML = periodo.matiz ? '<strong>Tenga en cuenta.</strong> ' + periodo.matiz : '';
+    if (elegida && !porRegion[elegida]) { elegida = null; panel.innerHTML = INICIAL; }   // la región abierta no tiene entradas en este periodo
+    else if (elegida) mostrar(elegida);
     dibujar(true);
   }
   window.PBPeriodo = elegirPeriodo;   // la usa «Muéstremelo» (guia.js)
