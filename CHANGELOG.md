@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## El mapa de Territorio, por periodos · 02/01/2027
+
+- Seis periodos en el mapa, con nota y recuento por continente; mismo rótulo de grupo en el atlas completo y «siete millones» en la guía del trabajo. Detalle en `docs/validacion/resultados/2027-01-02_mapa-por-periodos.md`.
+
 ## Línea del tiempo con tres escalas, grupos separados y notas plegadas · 02/01/2027
 
 - Tres escalas en la línea del tiempo, «Simios del Mioceno» y «Posibles primeros homininos» por separado, notas plegadas en Parentesco y Territorio y nuevo título de la sesión 1. Detalle en `docs/validacion/resultados/2027-01-02_cronologia-grupos-y-notas.md`.

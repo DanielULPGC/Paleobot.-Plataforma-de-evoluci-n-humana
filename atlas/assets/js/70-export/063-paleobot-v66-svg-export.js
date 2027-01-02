@@ -40,7 +40,7 @@
   /* ── Leyenda de clados (para constructor) ────────────────────────────── */
   function _cladeLegendsVg(x, y) {
     const CLADE_NAMES_LOCAL = window.CLADE_NAMES || {
-      basal:'Mioceno/Basales', australo:'Australopithecus',
+      basal:'Mioceno y primeros homininos', australo:'Australopithecus',
       paran:'Paranthropus', homo:'Homo'
     };
     return Object.entries(EXPORT_COLORS)

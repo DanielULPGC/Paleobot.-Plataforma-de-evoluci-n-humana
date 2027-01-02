@@ -173,6 +173,7 @@
       tiempo: '15 minutos',
       tareas: [
         { t: 'Pulse las regiones del Rift oriental (Afar y Turkana) y la Cuna de la Humanidad (Sudáfrica). Anote cuántas entradas reúne cada una.', accion: { tipo: 'regiones', ids: ['afar', 'turkana', 'sudafrica'] } },
+        'Antes de tocar nada, prediga: ¿en qué periodo aparecerán los primeros fósiles humanos fuera de África? Pulse después los periodos uno a uno, del más antiguo al más reciente, y compruébelo.',
         'Busque la entrada del género <em>Homo</em> más antigua documentada fuera de África en este atlas.',
         'Recorra Asia oriental y el Sudeste asiático: ¿qué formas humanas aparecen y de qué época son?',
         'Abra y lea la nota sobre las posiciones: son regionales y aproximadas, no coordenadas de yacimiento.',
@@ -454,6 +455,7 @@
       if (ley) { ley.classList.add('pb-resalta'); llevarA('#leyenda'); }
       avisar('La leyenda queda resaltada: busque el trazo discontinuo y el círculo discontinuo.');
     } else if (a.tipo === 'regiones') {
+      window.PBPeriodo('todo');   // las cuentas que pide la tarea son las del mapa completo
       a.ids.forEach(function (id) {
         // En el mapa y, en el teléfono, también en la lista de regiones.
         document.querySelectorAll('.region[data-rid="' + id + '"], .lista-regiones button[data-rid="' + id + '"]').forEach(function (g) { g.classList.add('pb-resalta'); });
