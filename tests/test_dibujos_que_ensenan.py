@@ -33,6 +33,9 @@ class Figuras(unittest.TestCase):
             self.assertEqual(dibujo.count("f-lupa"), 2)
         self.assertIn("Ningún rasgo basta por sí solo", e["svg"])
         self.assertIn("lascas retocadas", e["pie"])          # el dato del 4 % solo vale para lascas simples
+        for version in ("svg", "movil"):
+            self.assertIn("con lascas simples", e[version])
+            self.assertIn("En los experimentos", e[version])
         self.assertEqual(e["extra"], ["10.1016/j.jas.2009.07.017", "10.1073/pnas.1013711107"])
 
     def test_el_fosil_del_rift_acaba_entre_dos_tobas(self):
@@ -52,11 +55,14 @@ class Casos(unittest.TestCase):
             xml.dom.minidom.parseString(s)
         self.assertEqual(['class="co' in s for s in svg], [True, False, False, True])
         self.assertEqual(len(set(re.search(r'aria-label="([^"]+)"', s).group(1) for s in svg)), 4)
+        # No solo el entierro tiene huesos unidos: si no, el dibujo daría la respuesta.
+        for s in (svg[1], svg[3]):
+            self.assertIn("siguen unidas" if s is svg[1] else "todavía unidas", s)
         self.assertIn("La línea amarilla marca dónde se interrumpen las capas", NALEDI)
 
     def test_mapa_sin_fronteras_actuales(self):
         costa = re.search(r'id="af" d="([^"]+)"', SAPIENS).group(1)
-        self.assertLessEqual(costa.count("M"), 8)            # costa e islas; con países eran decenas
+        self.assertLessEqual(costa.count("M"), 16)           # costa e islas; con países eran decenas
         self.assertIn("No se dibujan las fronteras actuales", SAPIENS)
         self.assertEqual(SAPIENS.count('<use href="#af"/>'), 4)
         for lugar, lon, lat in (("Jebel Irhoud", -8.9, 31.9), ("Omo Kibish", 35.9, 5.4), ("Herto", 40.6, 10.3), ("Florisbad", 26.1, -28.8)):

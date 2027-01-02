@@ -147,32 +147,33 @@
       return '<clipPath id="' + id + '-' + k + '"><circle cx="' + x + '" cy="' + yL + '" r="' + R + '"/></clipPath><circle cx="' + x + '" cy="' + yL + '" r="' + R + '" class="f-lupa"/>' +
         '<g clip-path="url(#' + id + '-' + k + ')"><g transform="translate(' + x + ' ' + yL + ')">' + dentro + '</g></g><circle cx="' + x + '" cy="' + yL + '" r="' + R + '" class="f-aro"/>';
     };
-    var corte = '<g transform="rotate(-62)"><path d="M-80 -7 L80 -5 L80 5 L-80 7 Z" class="f-surco"/><path d="M-80 0 L80 0" class="f-surco-hondo"/>' +
-      '<path d="M-80 -4 L80 -3 M-80 4 L80 3" class="f-raya"/><path d="M-60 -12 L40 -10 M-30 -15.5 L70 -12.5 M-70 11 L10 10" class="f-rasguno"/></g>';
+    var corte = '<g transform="rotate(-62)"><path d="M-62 -10.5 L-24 -9.4 M-12 -9.6 L30 -8.4 M6 -12 L52 -10.4 M-40 10.4 L4 9 M14 9.4 L58 8.2" class="f-rasguno"/><path d="M-80 -8 L80 -6 L80 6 L-80 8 Z" class="f-surco"/><path d="M-80 0 L80 0" class="f-surco-hondo"/>' +
+      '<path d="M-80 -5 L80 -3.8 M-80 5 L80 3.8" class="f-raya-clara"/></g>';
     var pisoteo = '<path d="M-64 30 C-40 4,-22 34,4 6 S40 -2,66 -30" class="f-surco-ancho"/>' +
-      '<path d="M-58 20 C-44 8,-36 12,-28 15 M-20 20 C-8 20,-2 12,6 3 M14 2 C24 -6,34 -2,42 -10 M-50 30 C-40 18,-32 20,-24 24 M20 8 C30 0,40 2,56 -14" class="f-raya"/>' +
+      '<path d="M-58 20 C-48 11,-40 13,-32 15 M-20 19 C-10 19,-4 12,4 4 M14 1 C22 -4,30 -3,40 -9 M-46 23 C-38 18,-32 20,-24 22 M22 3 C30 0,38 -1,48 -12" class="f-raya"/>' +
       '<path d="M-44 -34 L-20 -22 M-8 -46 L2 -18 M18 -40 L40 -30 M-40 -8 L-26 -14 M-30 46 L-6 38 M10 32 L34 44 M28 18 L50 22 M-12 -6 L10 -14 M-54 2 L-46 -14 M0 52 L14 44" class="f-rasguno"/>';
     // Perfil: el surco visto de lado, con el hueso cortado por la mitad.
     var perfil = function (x, d) { return '<path d="M' + (x - 62) + ' ' + yP + ' ' + d + ' H' + (x + 62) + ' V' + (yP + 44) + ' H' + (x - 62) + ' Z" class="f-hueso"/>'; };
     s += txt(a, 22, movil ? 'Corte' : 'Corte con herramienta', 'f-rot f-neg') + txt(b, 22, movil ? 'Pisoteo' : 'Pisoteo sobre sedimento', 'f-rot f-neg') +
       txt(c, 50, 'A simple vista se parecen', 'f-peq f-acento f-neg') +
       hueso(a, 'M-26 -9 l9 18 M-15 -9 l9 18 M-3 -9 l9 18') + hueso(b, 'M-28 -9 l11 18 M-13 -8 q7 7 6 15 M-2 -9 l13 17') +
-      txt(c, 146, 'Con lupa, desde arriba', 'f-peq f-acento f-neg') +
+      txt(c, 146, 'Ampliadas, desde arriba', 'f-peq f-acento f-neg') +
       lupa(a, 'lc', corte) + lupa(b, 'lp', pisoteo) +
       txt(a, 308, 'rectas: 97 %', 'f-peq f-neg') + txt(b, 308, 'rectas: 30 %', 'f-peq f-neg') +
       txt(c, 348, 'De perfil', 'f-peq f-acento f-neg') +
       perfil(a, 'H' + (a - 8) + ' L' + a + ' ' + (yP + 30) + ' L' + (a + 8) + ' ' + yP) +
       perfil(b, 'H' + (b - 34) + ' Q' + (b - 30) + ' ' + (yP + 12) + ' ' + (b - 24) + ' ' + (yP + 13) + ' L' + (b + 22) + ' ' + (yP + 11) + ' Q' + (b + 30) + ' ' + (yP + 10) + ' ' + (b + 34) + ' ' + yP) +
-      txt(a, 440, (movil ? '' : 'con ') + 'fondo ancho: 4 %', 'f-peq f-neg') + txt(b, 440, (movil ? '' : 'con ') + 'fondo ancho: 96 %', 'f-peq f-neg');
+      txt(a, 440, (movil ? '' : 'con ') + 'fondo ancho: 4 %', 'f-peq f-neg') + txt(b, 440, (movil ? '' : 'con ') + 'fondo ancho: 96 %', 'f-peq f-neg') +
+      txt(a, 457, movil ? 'con lascas simples' : '(hechas con lascas simples)', 'f-peq f-suave');
     return s + (movil
-      ? txt(c, 476, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 498, 'Al valorar muchos a la vez, se acierta', 'f-peq') + txt(c, 515, 'en más del 90 % de los casos.', 'f-peq') + '<text x="6" y="544" class="f-peq f-suave">Esquema ilustrativo</text>'
-      : txt(c, 478, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 500, 'Al valorar muchos a la vez, se acierta en más del 90 % de los casos.', 'f-peq') + '<text x="14" y="530" class="f-peq f-suave">Esquema ilustrativo</text>');
+      ? txt(c, 492, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 514, 'En los experimentos, al valorar muchos', 'f-peq') + txt(c, 531, 'a la vez, se acertó en más del 90 %.', 'f-peq') + '<text x="6" y="560" class="f-peq f-suave">Esquema ilustrativo</text>'
+      : txt(c, 494, 'Ningún rasgo basta por sí solo.', 'f-rot f-neg') + txt(c, 516, 'En los experimentos, al valorar muchos a la vez, se acertó en más del 90 %.', 'f-peq') + '<text x="14" y="546" class="f-peq f-suave">Esquema ilustrativo</text>');
   }
   function svgEquifinalidad(id) {
     return '' +
-      '<svg viewBox="0 0 520 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
+      '<svg viewBox="0 0 520 556" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
       '<title id="' + id + '-t">Cómo se distingue una marca de corte de una de pisoteo</title>' +
-      '<desc id="' + id + '-d">Dos columnas: corte con herramienta y pisoteo sobre sedimento. A simple vista, las marcas de los dos huesos se parecen. Con lupa, la de corte es recta, con rayas finas y continuas en su interior; la de pisoteo es sinuosa y ancha, con rayas interrumpidas y arañazos sueltos alrededor. De perfil, la de corte tiene forma de uve, y la de pisoteo, el fondo ancho y plano. En los experimentos eran rectas el 97 % de las marcas de corte y el 30 % de las de pisoteo; tenían el fondo ancho el 4 % de las hechas con lascas simples y el 96 % de las de pisoteo.</desc>' +
+      '<desc id="' + id + '-d">Dos columnas: corte con herramienta y pisoteo sobre sedimento. A simple vista, las marcas de los dos huesos se parecen. Al ampliarlas, la de corte es recta, con rayas finas y continuas en su interior y rozaduras pegadas a los bordes; la de pisoteo es sinuosa y ancha, con rayas interrumpidas y arañazos sueltos alrededor. De perfil, la de corte tiene forma de uve, y la de pisoteo, el fondo ancho y plano. En los experimentos eran rectas el 97 % de las marcas de corte y el 30 % de las de pisoteo; tenían el fondo ancho el 4 % de las hechas con lascas simples y el 96 % de las de pisoteo.</desc>' +
       cuerpoEquifinalidad(id, false) +
       '</svg>';
   }
@@ -400,8 +401,9 @@
   // Cada escena mide 160 × 120; las mismas capas, en el mismo orden, permiten seguir al fósil de una a otra.
   function escenaRift(id, n) {
     var capa = function (y0, y1, y2, y3, k) { return '<path d="M0 ' + y0 + ' C50 ' + (y0 + 3) + ',110 ' + (y1 + 2) + ',160 ' + y1 + ' V' + y2 + ' C110 ' + (y2 + 2) + ',50 ' + (y3 + 3) + ',0 ' + y3 + ' Z" class="' + k + '"/>'; };
-    var bloque = function (alza) { return '<path d="M0 ' + (34 - alza) + ' C14 ' + (30 - alza) + ',26 ' + (33 - alza) + ',34 ' + (34 - alza) + ' L58 130 H0 Z" class="f-suelo f-borde"/>'; };
-    var falla = '<path d="M34 34 L56 122" class="f-falla"/>';
+    // Todo el terreno sube a la vez en la tercera escena: el bloque y las capas, las mismas 22 unidades.
+    var bloque = function (alza) { var e = 34 - alza / 4; return '<path d="M0 ' + (34 - alza) + ' C14 ' + (30 - alza) + ',' + (e - 8) + ' ' + (33 - alza) + ',' + e + ' ' + (34 - alza) + ' L58 130 H0 Z" class="f-suelo f-borde"/><path d="M' + e + ' ' + (34 - alza) + ' L56 122" class="f-falla"/>'; };
+    var flecha = function (x, y, d) { return '<path d="M' + x + ' ' + y + ' v' + 16 * d + ' M' + (x - 5) + ' ' + (y + 10 * d) + ' l5 ' + 7 * d + ' l5 ' + -7 * d + '" class="f-mueve"/>'; };
     var s = '<g clip-path="url(#' + id + '-e)"><rect width="160" height="120" class="f-cielo"/>';
     s += '<path' + (n === 3 ? ' transform="translate(0 -10)"' : '') + ' d="M96 72 C116 46,126 28,134 18 H142 C150 28,156 44,172 72 Z" class="f-volcan"/>';
     if (n === 2) s += '<path d="M138 18 C134 8,126 10,122 4 C112 8,98 2,90 8 C80 6,70 12,62 10 M138 18 C142 10,148 8,150 2" class="f-humo"/>' +
@@ -410,11 +412,12 @@
     if (n === 1) s += capa(70, 64, 130, 130, 'f-agua') + capa(84, 76, 130, 130, 'f-sed1') + capa(98, 90, 130, 130, 'f-capa-toba') + capa(104, 96, 130, 130, 'f-sed2') + capa(118, 110, 130, 130, 'f-suelo') +
       huesoLargo(112, 79, 26, 4, .55) + '<path d="M76 74 v5 M90 72 v5 M134 69 v5 M146 68 v5 M102 70 v4 M122 69 v4" class="f-grano"/>';
     if (n === 2) s += capa(60, 54, 130, 130, 'f-agua') + capa(68, 62, 130, 130, 'f-capa-toba') + capa(74, 68, 130, 130, 'f-sed1') + capa(98, 90, 130, 130, 'f-capa-toba') + capa(104, 96, 130, 130, 'f-sed2') + capa(118, 110, 130, 130, 'f-suelo') + huesoLargo(112, 81, 26, 4, .55);
-    if (n === 3) s += '<g>' + capa(34, 28, 130, 130, 'f-sed2') + capa(46, 40, 130, 130, 'f-capa-toba') + capa(52, 46, 130, 130, 'f-sed1') + capa(76, 70, 130, 130, 'f-capa-toba') + capa(82, 76, 130, 130, 'f-sed2') + capa(104, 98, 130, 130, 'f-suelo') + '</g>' +
-      // Barranco abierto por la erosión: el cielo ocupa el hueco y las capas quedan a la vista en las paredes.
-      '<path d="M84 24 L93 46 L97 52 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 48 L154 22 Z" class="f-cielo"/><path d="M84 31 L93 47 L97 53 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 47 L151 28" class="f-perfil"/>' +
-      huesoLargo(97, 61, 26, 8, .55) + '<path d="M116 86 l5 -2 M123 88 l5 1" class="f-esquirla"/>';
-    return s + bloque(n === 3 ? 8 : 0) + falla + '</g><rect x=".75" y=".75" width="158.5" height="118.5" rx="8" class="f-contorno"/>';
+    if (n === 3) s += '<clipPath id="' + id + '-b"><path d="M0 120 V0 H80 L84 24 L93 46 L97 52 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 48 L154 20 L156 0 H160 V120 Z"/></clipPath>' +
+      // Barranco abierto por la erosión: recorta las capas y deja ver el paisaje del fondo.
+      '<path d="M0 52 H160 V120 H0 Z" class="f-suelo"/><g clip-path="url(#' + id + '-b)">' + capa(28, 22, 130, 130, 'f-sed2') + capa(46, 40, 130, 130, 'f-capa-toba') + capa(52, 46, 130, 130, 'f-sed1') + capa(76, 68, 130, 130, 'f-capa-toba') + capa(82, 74, 130, 130, 'f-sed2') + capa(96, 88, 130, 130, 'f-suelo') + '</g>' +
+      '<path d="M84.6 26 L93 46 L97 52 L104 72 L112 88 C118 92,126 92,130 88 L139 70 L144 48 L153 23" class="f-perfil"/>' +
+      huesoLargo(97, 61, 26, 8, .55) + '<path d="M115 86 l5 -2 M122 87.5 l5 .5" class="f-esquirla"/>';
+    return s + bloque(n === 3 ? 22 : 0) + (n === 1 ? flecha(76, 96, 1) : n === 3 ? flecha(66, 96, -1) : '') + '</g><rect x=".75" y=".75" width="158.5" height="118.5" rx="8" class="f-contorno"/>';
   }
   function cuerpoRift(id, movil) {
     var P = [['La fosa se hunde.', 'El sedimento del lago', 'cubre los restos.'], ['Un volcán deja', 'capas de ceniza, las', 'tobas, que se datan.'], ['Fallas y erosión', 'sacan las capas', 'a la superficie.']];
@@ -429,8 +432,8 @@
   function svgRift(id) {
     return '' +
       '<svg viewBox="0 0 520 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="' + id + '-t ' + id + '-d" focusable="false">' +
-      '<title id="' + id + '-t">Tres momentos en una fosa del Rift: el enterramiento, la ceniza y la exposición</title>' +
-      '<desc id="' + id + '-d">Tres escenas del mismo lugar, separadas por mucho tiempo. En la primera, junto a un bloque elevado por una falla, la fosa contiene un lago y el sedimento del fondo empieza a cubrir un hueso. En la segunda, un volcán en erupción ha cubierto el sedimento con una capa de ceniza, de modo que el hueso queda entre dos capas de ceniza o tobas. En la tercera ya no hay lago: un barranco corta las capas, que han subido, y el hueso asoma en la pared, entre las dos tobas.</desc>' +
+      '<title id="' + id + '-t">Tres momentos en una fosa del Rift: los restos se entierran, cae ceniza y las capas salen a la superficie</title>' +
+      '<desc id="' + id + '-d">Tres escenas del mismo lugar, separadas por mucho tiempo. En la primera, una falla separa un bloque elevado de la fosa, que se hunde; la fosa contiene un lago, y el sedimento del fondo, que ya tiene debajo una capa de ceniza antigua, empieza a cubrir un hueso. Al fondo hay un volcán. En la segunda, el volcán en erupción ha cubierto el sedimento con otra capa de ceniza, de modo que el hueso queda entre dos tobas. En la tercera ya no hay lago: todo el terreno ha subido, un barranco corta las capas y el hueso asoma en la pared, entre las dos tobas.</desc>' +
       cuerpoRift(id, false) +
       '</svg>';
   }
@@ -662,9 +665,9 @@
       {
         id: 'fig-equifinalidad', ancla: '#tafonomia', svg: svgEquifinalidad,
         titulo: 'Corte o pisoteo: marcas parecidas que no tienen la misma causa',
-        lectura: 'Compare las dos columnas de arriba abajo. A simple vista las marcas se parecen, y eso se llama equifinalidad: causas distintas dejan huellas semejantes. Con lupa aparecen diferencias en el trazado y en la forma del surco. Los porcentajes indican cuántas marcas de cada tipo tenían ese rasgo en los experimentos: fíjese en que ninguno separa del todo los dos grupos.',
+        lectura: 'Compare las dos columnas de arriba abajo. A simple vista las marcas se parecen, y eso se llama equifinalidad: causas distintas dejan huellas semejantes. Al ampliarlas aparecen diferencias en el trazado y en la forma del surco. Los porcentajes indican cuántas marcas de cada tipo tenían ese rasgo en los experimentos: fíjese en que ninguno separa del todo los dos grupos.',
         muestra: 'Dos de los rasgos en que se fijan los especialistas, y por qué no deciden con uno solo: casi un tercio de las marcas de pisoteo también son rectas. Al valorar más de una docena de rasgos a la vez se acertó en más del 90 % de los casos.',
-        noMuestra: 'Todos los rasgos ni todos los casos. El 4 % de fondo ancho corresponde a cortes hechos con lascas simples; con lascas retocadas, el fondo se parece más al del pisoteo. Son además marcas recientes y limpias: en un fósil desgastado es más difícil. Por eso cuentan también la posición de la marca en el hueso y el resto del conjunto.',
+        noMuestra: 'Todos los rasgos ni todos los casos. El 4 % de fondo ancho corresponde a cortes hechos con lascas simples, es decir, con el filo tal como sale al tallar. Con lascas retocadas, de filo trabajado, el surco casi nunca tiene forma de uve, como en el pisoteo. Son además marcas recientes y limpias: en un fósil desgastado es más difícil. Por eso cuentan también la posición de la marca en el hueso y el resto del conjunto.',
         nota: 'Esquema ilustrativo. Porcentajes de los experimentos de Domínguez-Rodrigo et al. (2009), tal como los resumen Domínguez-Rodrigo et al. (2010).',
         fuentes: ['blasco2022'],
         fuentesExtra: [
@@ -863,7 +866,7 @@
       });
       return o + lineas(160, 496, ['En cada etapa puede perderse,', 'moverse o alterarse información'], 'f-peq f-acento f-neg', M);
     }],
-    'fig-equifinalidad': [552, function (id) { return cuerpoEquifinalidad(id, true); }],
+    'fig-equifinalidad': [568, function (id) { return cuerpoEquifinalidad(id, true); }],
     'fig-flujo': [290, function (id) {
       return '<path d="M8 150 H92 V60 H196" class="f-rama"/><path d="M92 150 V200 H146 V170 H196 M146 200 V236 H196" class="f-rama"/>' +
         lineas(4, 122, ['antepasado', 'común'], S) + T(204, 62, 'Neandertales', 'f-peq f-neg') + T(204, 79, 'linaje extinto', S) + lineas(204, 166, ['Poblaciones', 'no africanas']) + lineas(204, 232, ['Poblaciones', 'africanas']) +
