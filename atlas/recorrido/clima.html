@@ -71,6 +71,32 @@ a{color:var(--acento)}
 
 .pie{border-top:1px solid var(--borde);margin-top:var(--e-7);padding:var(--e-6) var(--margen);text-align:center;color:var(--tinta-3);font-size:var(--t-xs);line-height:1.7}
 .pie a{color:var(--acento);word-break:break-all}
+/* 02-01-2027 · Curva con datos reales (curva-clima.js) */
+.curva{--c-primeros:#c98a4b;--c-austra:#d8a93a;--c-paran:#7fae9a;--c-homo:#cbb488;margin-top:var(--e-5)}
+.curva h2{font-family:var(--ft);font-weight:700;font-size:var(--t-l);margin-bottom:var(--e-2)}
+.curva>p{max-width:72ch;margin-bottom:var(--e-4)}
+.escalas{border:0;margin:0 0 var(--e-2);min-width:0}
+.escalas legend{font-weight:600;font-size:var(--t-s);margin-bottom:var(--e-2)}
+.escalas div{display:flex;gap:var(--e-2);flex-wrap:wrap}
+.escalas button{font:inherit;font-size:var(--t-s);font-weight:600;min-height:44px;padding:var(--e-2) var(--e-4);background:var(--superficie);color:var(--acento);border:1px solid var(--acento);border-radius:var(--r-control);cursor:pointer}
+.escalas button[aria-pressed="true"]{background:var(--acento);color:var(--sobre-acento)}
+.escalas button:focus-visible{outline:var(--foco-ancho) solid var(--foco);outline-offset:2px}
+.curva-aviso{font-size:var(--t-s);color:var(--tinta-suave)}
+.curva .pb-figura-lienzo svg{max-width:100%}
+.curva .pb-figura-lienzo:empty{min-height:26rem}
+.curva .pb-figura-nota a{word-break:normal}
+.curva svg .c-reja{stroke:var(--borde);stroke-width:1}
+.curva svg .c-curva{fill:none;stroke:var(--tinta-2);stroke-linejoin:round}
+.curva svg .c-media{fill:none;stroke:var(--acento);stroke-width:3;stroke-linejoin:round}
+.curva svg .c-suave{fill:var(--tinta-3);font-variant-numeric:tabular-nums}
+.curva svg .c-polo{font-weight:600}
+.curva svg .c-dentro{fill:#1c261d}
+.curva-caja{overflow-x:auto;margin-top:var(--e-3)}
+.curva-caja table{border-collapse:collapse;font-size:var(--t-s);font-variant-numeric:tabular-nums}
+.curva-caja caption{text-align:left;padding-bottom:var(--e-2)}
+.curva-caja :is(th,td){padding:var(--e-1) var(--e-2) var(--e-1) 0;border-bottom:1px solid var(--borde);text-align:left;font-weight:400;vertical-align:bottom}
+.curva-caja thead th{font-weight:600}
+@media print{.curva .escalas{display:none}}
 /* PB-GH-10: reserva de altura para el bloque que pinta el script (CLS de carga); menor que su altura real en teléfono, tableta y escritorio */
 #ideas{min-height:80vh}
 </style>
@@ -109,6 +135,35 @@ a{color:var(--acento)}
   </div>
 
 <script src="guia.js"></script>
+  <section class="curva pb-figuras-suelta" id="curva-clima" aria-labelledby="curva-titulo">
+    <h2 id="curva-titulo">El clima medido: lo que guarda el fondo del océano</h2>
+    <p>Las figuras de más abajo son esquemas; esta se dibuja con datos reales. Las conchas de unos organismos diminutos del fondo del mar, los foraminíferos, guardan una señal del clima: la proporción de oxígeno pesado (oxígeno 18). Esa proporción sube cuando hay más hielo en la Tierra o el agua profunda está más fría.</p>
+    <fieldset class="escalas" id="curva-escalas"><legend>Elija el periodo que quiere ver</legend><div>
+      <button type="button" data-escala="todo" aria-pressed="true" data-aviso="De hace 5,3 millones de años a hoy.">5,3 millones de años</button>
+      <button type="button" data-escala="millon" aria-pressed="false" data-aviso="Solo el último millón de años. Las subidas son épocas cálidas, como la actual; las bajadas, épocas con mucho hielo.">Último millón</button>
+    </div></fieldset>
+    <p class="curva-aviso" id="curva-aviso" aria-live="polite">De hace 5,3 millones de años a hoy.</p>
+    <figure class="pb-figura">
+      <div class="pb-figura-lienzo" id="curva-lienzo"></div>
+      <figcaption>
+        <p class="pb-figura-titulo">El clima de la Tierra y los grupos del atlas, en la misma escala de tiempo</p>
+        <p>La línea fina une los valores de la serie, en tantos por mil (‰). En la vista de 5,3&nbsp;millones de años, la línea gruesa es su media móvil de 200&nbsp;000 años y deja ver la tendencia (en los extremos se calcula con menos datos). El eje vertical va al revés de lo habitual: abajo, el frío.</p>
+        <details class="pb-plegable"><summary>Mire la línea de izquierda a derecha: ¿qué dos cosas cambian?</summary>
+          <p>Baja: el clima se fue enfriando. Y, en conjunto, oscila más: hace entre 5,3 y 4&nbsp;millones de años, los valores se movían en una franja de 0,65&nbsp;‰; en el último millón, en una de casi 2&nbsp;‰.</p>
+          <p>Las dos cosas ocurren a la vez. Por eso cuesta separar la idea de la <a href="#variabilidad">tendencia y la de la variabilidad</a>, que se explican más abajo.</p></details>
+        <details class="pb-plegable"><summary>Qué muestra, qué no muestra y de dónde sale</summary>
+          <dl>
+            <dt>Qué muestra</dt><dd>Una señal del conjunto del planeta: la media de 57 sondeos del fondo oceánico.</dd>
+            <dt>Qué no muestra</dt><dd>El clima de África, que pudo cambiar de otra manera en cada región. Tampoco que el clima causara la aparición o la extinción de ningún grupo. Las barras van de la entrada más antigua a la más reciente de cada grupo en este atlas; no indican cuándo empezó ni cuándo se extinguió. La de los posibles primeros homininos comienza antes que la curva.</dd>
+            <dt>Fuente</dt><dd>Lisiecki, L. E., y Raymo, M. E. (2005). A Pliocene-Pleistocene stack of 57 globally distributed benthic δ¹⁸O records. Paleoceanography, 20(1), PA1003. DOI: <a href="https://doi.org/10.1029/2004PA001071" target="_blank" rel="noopener">10.1029/2004PA001071</a><br><span class="pb-figura-nota">Serie completa, sin modificar: 2115 valores. La media móvil y la tabla son cálculos propios. En el <a href="../index.html?view=clima#main-content">atlas completo</a> puede compararla con la temperatura de la Antártida.</span></dd>
+          </dl></details>
+        <details class="pb-plegable"><summary>Los valores, en una tabla</summary>
+          <div class="curva-caja" tabindex="0" role="region" aria-label="Tabla de valores de la curva"><table><caption>Valores en tantos por mil (‰). Cuanto más alto, más frío.</caption>
+            <thead><tr><th scope="col">Millones de años</th><th scope="col">Media</th><th scope="col">Más cálido</th><th scope="col">Más frío</th><th scope="col">Diferencia</th></tr></thead>
+            <tbody id="curva-tabla"></tbody></table></div></details>
+      </figcaption>
+    </figure>
+  </section>
   <section id="ideas" aria-label="Ideas clave sobre clima y evolución"></section>
 
   <div class="cierre">
@@ -151,6 +206,8 @@ a{color:var(--acento)}
 })();
 </script>
 <script src="figuras.js"></script>
+<script src="lr04.js"></script>
+<script src="curva-clima.js"></script>
 <script src="../../dea/glosario.js"></script>
 <script src="glosario-contextual.js"></script>
 <script src="../../assets/contador.js" defer></script>

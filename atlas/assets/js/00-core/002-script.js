@@ -2933,7 +2933,7 @@ const DB = [
     experto: { descripcion_tecnica: "Cc ~1520 cc. Moño occipital ('chignon'). Cresta supramastoide. Cara media proyectada anteriormente. Nariz grande para humedificar aire frío. Tórax en barril. Cuerpo robusto adaptado al frío glacial. Extremidades distales cortas (Regla de Allen).", debate: "¿Extinción por competencia con H. sapiens, absorción génica progresiva, o catástrofe climática? La presencia de en torno al 2 % de ADN neandertal en sapiens modernos no africanos evidencia hibridación. El debate sobre la capacidad simbólica independiente de los neandertales (ornamentos, arte rupestre) sigue activo. Nota: la propuesta de Ji et al. (2021) sugiere que H. longi podría ser filogenéticamente más próximo a H. sapiens que los neandertales, lo que revisaría el estatus de ‘linaje hermano más próximo’.", anatomia_craneal: "Cc media ~1520 cc. Forma alargada y baja. Toros supraorbitarios separados por surcos. Moño occipital.", anatomia_postcraneal: "Extremidades distales cortas (adaptación al frío). Cuerpo extremadamente robusto. Esternón corto.", paleoecologia: "Europa glacial e interglaciar. Caza activa de megafauna: mamuts, rinocerontes lanudos, bisontes, renos.", cultura: "Musteriense / Charentiense (Modo 3). Ornamentos con plumas y conchas. Uso de pigmentos. Enterramientos documentados. Posible flauta (Divje Babe, debatida). Industria Châtelperronense en la transición.", referencias: [{a:"King", y:1864, t:"The Reputed Fossil Man of the Neanderthal", j:"Q J Sci", d:""}, {a:"Green et al.", y:2010, t:"A Draft Sequence of the Neandertal Genome", j:"Science", d:"10.1126/science.1188021"}, {a:"Higham et al.", y:2014, t:"The timing and spatiotemporal patterning of Neanderthal disappearance", j:"Nature", d:"10.1038/nature13621"}, {a:"Rendu et al.", y:2014, t:"Evidence supporting an intentional Neandertal burial at La Chapelle-aux-Saints", j:"PNAS", d:"10.1073/pnas.1316780110"}, {a:"Kivell & Schmitt", y:2009, t:"Independent evolution of knuckle-walking in African apes shows that humans did not evolve from a knuckle-walking ancestor", j:"PNAS", d:"10.1073/pnas.0901280106"}, {a:"Iasi et al.", y:2024, t:"Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans", j:"Science", d:"10.1126/science.adq3010"}, {a:"Prüfer et al.", y:2017, t:"A high-coverage Neandertal genome from Vindija Cave in Croatia", j:"Science", d:"10.1126/science.aao1887"}, {a:"Sümer et al.", y:2024, t:"Earliest modern human genomes constrain timing of Neanderthal admixture", j:"Nature", d:"10.1038/s41586-024-08420-x"}] }, val_time: 0.04 },
 
   { id: "denisova", clado: "homo", estado: "debatida", nombre: "Linaje denisovano", anos: "200-32 ka (estimado)", ubicacion: "Siberia y Asia", holo: "ADN", datacion: "Reloj", cc: null, dieta: "Omnívora", herramientas: "Atribución de objetos en revisión", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Denisova_Phalanx_distalis.jpg/800px-Denisova_Phalanx_distalis.jpg", mapa: MAPS.eurasia, 
-    descripcion: "Los denisovanos [denominación informal: no hay acuerdo sobre su nombre de especie] se conocen sobre todo por su ADN y sus proteínas. Sus fósiles incluyen dientes, una falange de la mano, la mandíbula de Baishiya (Tíbet, ~160 ka), la de Penghu (Taiwán) y el cráneo de Harbin (China), estos dos últimos identificados en 2025. Fueron identificados en 2010 por el equipo de Svante Pääbo cuando la secuenciación del genoma de Denisova 3 reveló un linaje desconocido, emparentado con los neandertales. Los denisovanos se hibridaron con H. sapiens en el sudeste asiático: las poblaciones melanesias y aborígenes australianas llevan hasta 4-6% de ADN denisovano, y muchos tibetanos llevan una variante del gen EPAS1 que facilita la vida a gran altitud. Procede de otro episodio de mezcla, ocurrido en Asia oriental (Zhang et al., 2021, 10.1073/pnas.2020803118). El espécimen 'Xiahe' del Tíbet —una mandíbula parcial con molares enormes hallada en una cueva a 3280 m de altitud— amplió dramáticamente la distribución geográfica conocida. En 2025 se atribuyó a este linaje el cráneo de Harbin (Fu et al., 2025); el nombre formal de la especie sigue en discusión.",
+    descripcion: "Los denisovanos [denominación informal: no hay acuerdo sobre su nombre de especie] se conocen sobre todo por su ADN y sus proteínas. Sus fósiles incluyen dientes, una falange de la mano, la mandíbula de Baishiya (Tíbet, ~160 ka), la de Penghu (Taiwán) y el cráneo de Harbin (China), estos dos últimos identificados en 2025. Fueron identificados en 2010 por el equipo de Svante Pääbo cuando la secuenciación del genoma de Denisova 3 reveló un linaje desconocido, emparentado con los neandertales. Los denisovanos se hibridaron con H. sapiens en el sudeste asiático: las poblaciones de Melanesia llevan entre un 2 % y un 6 % de ADN denisovano, según el estudio, y las aborígenes australianas también lo tienen; además, muchos tibetanos llevan una variante del gen EPAS1 que facilita la vida a gran altitud. Procede de otro episodio de mezcla, ocurrido en Asia oriental (Zhang et al., 2021, 10.1073/pnas.2020803118). El espécimen 'Xiahe' del Tíbet —una mandíbula parcial con molares enormes hallada en una cueva a 3280 m de altitud— amplió dramáticamente la distribución geográfica conocida. En 2025 se atribuyó a este linaje el cráneo de Harbin (Fu et al., 2025); el nombre formal de la especie sigue en discusión.",
     experto: { descripcion_tecnica: "Fósiles escasos, aunque en aumento. Molares extraordinariamente grandes (Xiahe). ADN genoma completo a alta cobertura. Genéticamente distintos de neandertales y sapiens. Según una estimación, su linaje se separó del neandertal hace unos 390-440 ka (Prüfer et al., 2017, 10.1126/science.aao1887).", debate: "Hasta 2025 no se conocía ningún cráneo. Ese año, la paleoproteómica identificó como denisovanos el cráneo de Harbin ('Homo longi', Fu et al. 2025) y la mandíbula de Penghu (Tsutaya et al. 2025), lo que aportó por primera vez un rostro y amplió su distribución asiática. Sigue abierto si 'Homo longi' debería ser el nombre formal de los denisovanos.", anatomia_craneal: "La morfología del cráneo de Harbin, biomolecularmente vinculado a una población denisovana en 2025, ofrece un referente craneal casi completo. Presenta una bóveda grande y robusta y una cara ancha. La variación morfológica del linaje sigue insuficientemente conocida y las reconstrucciones basadas en metilación no equivalen a observaciones fósiles directas. Bianfu aporta también dos fragmentos parietales identificados por proteómica.", anatomia_postcraneal: "Una falange de la mano, una costilla de la cueva de Baishiya (Tíbet) y un fragmento de radio de Bianfu (China).", paleoecologia: "Cueva de Denisova (Siberia altaica). Mandíbula del Tíbet a 3280 m. Posiblemente distribuidos por todo el este y sudeste de Asia durante el Pleistoceno medio y superior.", cultura: "En la cueva de Denisova se hallaron colgantes de diente y puntas de hueso de hace 49-43 ka. No está demostrado quién los hizo: denisovanos o humanos modernos (Douka et al., 2019).", referencias: [{a:"Krause et al.", y:2010, t:"The complete mitochondrial DNA genome of an unknown hominin from southern Siberia", j:"Nature", d:"10.1038/nature08976"}, {a:"Reich et al.", y:2010, t:"Genetic history of an archaic hominin group from Denisova Cave in Siberia", j:"Nature", d:"10.1038/nature09710"}, {a:"Chen et al.", y:2019, t:"A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau", j:"Nature", d:"10.1038/s41586-019-1139-x"}, {a:"Fu et al.", y:2025, t:"The proteome of the late Middle Pleistocene Harbin individual", j:"Science", d:"10.1126/science.adu9677"}, {a:"Douka et al.", y:2019, t:"Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave", j:"Nature", d:"10.1038/s41586-018-0870-z"}] }, val_time: 0.1 },
 
   { id: "flores", clado: "homo", estado: "debatida", nombre: "Homo floresiensis", anos: "~100-60 ka", ubicacion: "Indonesia", holo: "LB1", datacion: "Múltiples (U-series, luminiscencia, ESR, 14C)", cc: 417, dieta: "Carne, en parte de carroña", herramientas: "Líticas", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG/800px-Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG", mapa: MAPS.indonesia, 
@@ -2950,7 +2950,7 @@ const DB = [
 
   { id: "sapiens", clado: "homo", nombre: "Homo sapiens", anos: "315 ka", ubicacion: "Global", holo: "N/A", datacion: "Múltiples", cc: 1400, dieta: "Omnívora", herramientas: "Todas las industrias (MSA→actual)", imagen: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Reconstruction_of_early_Homo_Sapiens.jpg/800px-Reconstruction_of_early_Homo_Sapiens.jpg", mapa: MAPS.global, 
     descripcion: "Homo sapiens es la única especie viva del género Homo y la única superviviente de una diversidad hominina que incluía al menos otras tres formas simultáneas hace 100 000 años (neandertales, denisovanos y floresiensis) y quizá luzonensis, de la que solo se conoce una edad mínima. Los fósiles más antiguos atribuidos a H. sapiens proceden de Jebel Irhoud (Marruecos, ~315 ka, Hublin et al. 2017), lo que sitúa el origen de la especie en un proceso panafricano multipoblacional, no en un único 'Jardín del Edén' geográfico. Las características diagnósticas incluyen un cráneo globular con bóveda alta, mentón óseo (sínfisis mandibular protuberante, único en el género Homo), reducción de los arcos superciliares y cara verticalizada. La expansión fuera de África es múltiple: existe una propuesta controvertida de salidas tempranas a 210 ka (Apidima, Grecia; Harvati et al. 2019, DOI 10.1038/s41586-019-1376-z), aunque esta identificación no es universalmente aceptada, y flujos posteriores más exitosos a ~70-50 ka que colonizaron Eurasia, Australia, América y finalmente todas las islas habitables del planeta. El pensamiento simbólico acumulativo y la tecnología culturalmente transmitida son las claves de esta expansión sin precedentes en la historia de los primates.",
-    experto: { descripcion_tecnica: "Cc media ~1350-1400 cc (alta variabilidad: 1100-1800 cc). Cráneo globular. Mentón óseo (protuberancia mentalis). Cara pequeña y verticalizada. Frente vertical. Sin toro supraorbitario continuo.", debate: "El modelo 'Out of Africa' único ha sido reemplazado por un origen multipoblacional panafricano con redes de intercambio génico entre poblaciones africanas dispersas. La mezcla con arcaicos (en torno al 2 % neandertal, 4-6% denisovano en melanesios) añade complejidad al modelo. Ji et al. (2021) proponen que H. longi (cráneo de Harbin) podría ser el linaje hermano más próximo a sapiens, desplazando a los neandertales de ese lugar; en 2025, sin embargo, las proteínas del cráneo lo vincularon a los denisovanos (Fu et al., 2025). Los fósiles de la cantera Thomas (Casablanca, ~773 ka) son muy anteriores a nuestra especie y se sitúan cerca de la separación entre el linaje africano y el de neandertales y denisovanos (Hublin et al., 2026). El cuello de botella propuesto entre 930 y 813 ka (Hu et al., 2023) no es un hecho establecido: Deng et al. (2025) y Cousins y Durvasula (2025) lo cuestionan, y parte de sus autores lo defiende (Zhou et al., 2026).", anatomia_craneal: "Cráneo globular. Cc media ~1350-1400 cc. Frente vertical. Mentón. Sin toro supraorbitario continuo.", anatomia_postcraneal: "Más grácil que cualquier otro Homo. Bípedos obligados con arco plantar eficiente. Proporciones de extremidades adaptadas a distintos climas.", paleoecologia: "Global: desde el Ártico hasta los desiertos tropicales. Domesticación de plantas y animales desde ~12 ka. Transformación de todos los ecosistemas del planeta.", cultura: "Todos los estadios tecnoculturales conocidos en el registro (categorías descriptivas, no estadios de progreso obligatorio): MSA → LSA → Neolítico → Edad del Bronce → Industrial → Digital. Muchas de las cuentas de concha de Bizmoune (Marruecos) proceden de depósitos de al menos 142 ka (Sehasseh et al., 2021). Blombos Cave (Sudáfrica) documenta un taller de ocre de ~100 ka, ocres grabados de ~100-75 ka (Henshilwood et al., 2009) y cuentas de concha; Apollo 11 Cave (~25 ka) aporta el arte mueble más antiguo conocido de África. En África, el ocre pasa a ser habitual hace unos 160 ka (Dapschauskas et al., 2022). Fuera de ella, una mano pintada en la isla de Muna (Sulawesi, Indonesia) tiene al menos 67,8 ka; sus autores la atribuyen a H. sapiens, sin prueba directa (Oktaviana et al., 2026).", referencias: [{a:"Hublin et al.", y:2017, t:"New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens", j:"Nature", d:"10.1038/nature22336"}, {a:"Stringer", y:2016, t:"The origin and evolution of Homo sapiens", j:"Phil Trans R Soc B", d:"10.1098/rstb.2015.0237"}, {a:"Pagani et al.", y:2016, t:"Genomic analyses inform on migration events during the peopling of Eurasia", j:"Nature", d:"10.1038/nature19792"}, {a:"Henshilwood et al.", y:2002, t:"Emergence of modern human behaviour: Middle Stone Age engravings from South Africa", j:"Science", d:"10.1126/science.1067575"}, {a:"Wendt", y:1976, t:"'Art mobilier' from the Apollo 11 Cave, South West Africa", j:"South African Archaeological Bulletin", d:""}, {a:"Harvati et al.", y:2019, t:"Apidima Cave fossils provide earliest evidence of Homo sapiens in Eurasia", j:"Nature", d:"10.1038/s41586-019-1376-z"}, {a:"Hublin et al.", y:2026, t:"Early hominins from Morocco basal to the Homo sapiens lineage", j:"Nature", d:"10.1038/s41586-025-09914-y"}, {a:"Hu et al.", y:2023, t:"Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition", j:"Science", d:"10.1126/science.abq7487"}, {a:"Deng et al.", y:2025, t:"A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact", j:"Genetics", d:"10.1093/genetics/iyae192"}, {a:"Cousins y Durvasula", y:2025, t:"Insufficient evidence for a severe bottleneck in humans during the Early to Middle Pleistocene transition", j:"Mol Biol Evol", d:"10.1093/molbev/msaf041"}, {a:"Zhou et al.", y:2026, t:"Severe bottleneck of ancient Homo populations: insights from computational modeling and relevant fossil evidence", j:"Mol Biol Evol", d:"10.1093/molbev/msag157"}, {a:"Henshilwood et al.", y:2009, t:"Engraved ochres from the Middle Stone Age levels at Blombos Cave, South Africa", j:"J Hum Evol", d:"10.1016/j.jhevol.2009.01.005"}, {a:"Fu et al.", y:2025, t:"The proteome of the late Middle Pleistocene Harbin individual", j:"Science", d:"10.1126/science.adu9677"}, {a:"Sehasseh et al.", y:2021, t:"Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco", j:"Sci Adv", d:"10.1126/sciadv.abi8620"}, {a:"Henshilwood et al.", y:2011, t:"A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa", j:"Science", d:"10.1126/science.1211535"}, {a:"Dapschauskas et al.", y:2022, t:"The Emergence of Habitual Ochre Use in Africa and its Significance for The Development of Ritual Behavior During The Middle Stone Age", j:"J World Prehist", d:"10.1007/s10963-022-09170-2"}, {a:"Oktaviana et al.", y:2026, t:"Rock art from at least 67,800 years ago in Sulawesi", j:"Nature", d:"10.1038/s41586-025-09968-y"}] }, val_time: 0 }
+    experto: { descripcion_tecnica: "Cc media ~1350-1400 cc (alta variabilidad: 1100-1800 cc). Cráneo globular. Mentón óseo (protuberancia mentalis). Cara pequeña y verticalizada. Frente vertical. Sin toro supraorbitario continuo.", debate: "El modelo 'Out of Africa' único ha sido reemplazado por un origen multipoblacional panafricano con redes de intercambio génico entre poblaciones africanas dispersas. La mezcla con arcaicos (en torno al 2 % neandertal, entre un 2 % y un 6 % denisovano en Melanesia, según el estudio) añade complejidad al modelo. Ji et al. (2021) proponen que H. longi (cráneo de Harbin) podría ser el linaje hermano más próximo a sapiens, desplazando a los neandertales de ese lugar; en 2025, sin embargo, las proteínas del cráneo lo vincularon a los denisovanos (Fu et al., 2025). Los fósiles de la cantera Thomas (Casablanca, ~773 ka) son muy anteriores a nuestra especie y se sitúan cerca de la separación entre el linaje africano y el de neandertales y denisovanos (Hublin et al., 2026). El cuello de botella propuesto entre 930 y 813 ka (Hu et al., 2023) no es un hecho establecido: Deng et al. (2025) y Cousins y Durvasula (2025) lo cuestionan, y parte de sus autores lo defiende (Zhou et al., 2026).", anatomia_craneal: "Cráneo globular. Cc media ~1350-1400 cc. Frente vertical. Mentón. Sin toro supraorbitario continuo.", anatomia_postcraneal: "Más grácil que cualquier otro Homo. Bípedos obligados con arco plantar eficiente. Proporciones de extremidades adaptadas a distintos climas.", paleoecologia: "Global: desde el Ártico hasta los desiertos tropicales. Domesticación de plantas y animales desde ~12 ka. Transformación de todos los ecosistemas del planeta.", cultura: "Todos los estadios tecnoculturales conocidos en el registro (categorías descriptivas, no estadios de progreso obligatorio): MSA → LSA → Neolítico → Edad del Bronce → Industrial → Digital. Muchas de las cuentas de concha de Bizmoune (Marruecos) proceden de depósitos de al menos 142 ka (Sehasseh et al., 2021). Blombos Cave (Sudáfrica) documenta un taller de ocre de ~100 ka, ocres grabados de ~100-75 ka (Henshilwood et al., 2009) y cuentas de concha; Apollo 11 Cave (~25 ka) aporta el arte mueble más antiguo conocido de África. En África, el ocre pasa a ser habitual hace unos 160 ka (Dapschauskas et al., 2022). Fuera de ella, una mano pintada en la isla de Muna (Sulawesi, Indonesia) tiene al menos 67,8 ka; sus autores la atribuyen a H. sapiens, sin prueba directa (Oktaviana et al., 2026).", referencias: [{a:"Hublin et al.", y:2017, t:"New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens", j:"Nature", d:"10.1038/nature22336"}, {a:"Stringer", y:2016, t:"The origin and evolution of Homo sapiens", j:"Phil Trans R Soc B", d:"10.1098/rstb.2015.0237"}, {a:"Pagani et al.", y:2016, t:"Genomic analyses inform on migration events during the peopling of Eurasia", j:"Nature", d:"10.1038/nature19792"}, {a:"Henshilwood et al.", y:2002, t:"Emergence of modern human behaviour: Middle Stone Age engravings from South Africa", j:"Science", d:"10.1126/science.1067575"}, {a:"Wendt", y:1976, t:"'Art mobilier' from the Apollo 11 Cave, South West Africa", j:"South African Archaeological Bulletin", d:""}, {a:"Harvati et al.", y:2019, t:"Apidima Cave fossils provide earliest evidence of Homo sapiens in Eurasia", j:"Nature", d:"10.1038/s41586-019-1376-z"}, {a:"Hublin et al.", y:2026, t:"Early hominins from Morocco basal to the Homo sapiens lineage", j:"Nature", d:"10.1038/s41586-025-09914-y"}, {a:"Hu et al.", y:2023, t:"Genomic inference of a severe human bottleneck during the Early to Middle Pleistocene transition", j:"Science", d:"10.1126/science.abq7487"}, {a:"Deng et al.", y:2025, t:"A previously reported bottleneck in human ancestry 900 kya is likely a statistical artifact", j:"Genetics", d:"10.1093/genetics/iyae192"}, {a:"Cousins y Durvasula", y:2025, t:"Insufficient evidence for a severe bottleneck in humans during the Early to Middle Pleistocene transition", j:"Mol Biol Evol", d:"10.1093/molbev/msaf041"}, {a:"Zhou et al.", y:2026, t:"Severe bottleneck of ancient Homo populations: insights from computational modeling and relevant fossil evidence", j:"Mol Biol Evol", d:"10.1093/molbev/msag157"}, {a:"Henshilwood et al.", y:2009, t:"Engraved ochres from the Middle Stone Age levels at Blombos Cave, South Africa", j:"J Hum Evol", d:"10.1016/j.jhevol.2009.01.005"}, {a:"Fu et al.", y:2025, t:"The proteome of the late Middle Pleistocene Harbin individual", j:"Science", d:"10.1126/science.adu9677"}, {a:"Sehasseh et al.", y:2021, t:"Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco", j:"Sci Adv", d:"10.1126/sciadv.abi8620"}, {a:"Henshilwood et al.", y:2011, t:"A 100,000-year-old ochre-processing workshop at Blombos Cave, South Africa", j:"Science", d:"10.1126/science.1211535"}, {a:"Dapschauskas et al.", y:2022, t:"The Emergence of Habitual Ochre Use in Africa and its Significance for The Development of Ritual Behavior During The Middle Stone Age", j:"J World Prehist", d:"10.1007/s10963-022-09170-2"}, {a:"Oktaviana et al.", y:2026, t:"Rock art from at least 67,800 years ago in Sulawesi", j:"Nature", d:"10.1038/s41586-025-09968-y"}] }, val_time: 0 }
 ];
 
 // FIX M-7 (v25): DB_INDEX local — eliminado de window para no contaminar el scope global.
@@ -4332,7 +4332,7 @@ const CONTINENT_OVERRIDES = {
 const CONTEXT_EVENTS = [
   { id: 'rift', label: 'Tectónica del Rift africano', note: 'levantamiento y fragmentación', start: 8.0, end: 0, type: 'tectonica', color: '#8b5a2b' },
   { id: 'c4', label: 'Expansión de plantas C4', note: 'sabanización progresiva', start: 8.0, end: 2.0, type: 'vegetacion', color: '#6f8f3a' },
-  { id: 'sahara', label: 'Aridificación del Sahara', note: 'pulsos secos y húmedos', start: 7.0, end: 0, type: 'clima', color: '#b98b3f' },
+  { id: 'sahara', label: 'Aridificación del Sahara', note: 'pulsos secos y húmedos', start: 7.0, end: 0, type: 'clima', color: '#4f79b7' },
   { id: 'glaciation', label: 'Glaciaciones hemisferio norte', note: 'ciclos glaciales recurrentes', start: 2.6, end: 0, type: 'clima', color: '#4f79b7' },
   { id: 'mpt', label: 'Transición del Pleistoceno medio', note: 'oscilaciones más amplias (Clark et al., 2006)', start: 1.25, end: 0.7, type: 'clima', color: '#315f9c' }
 ];
@@ -9077,7 +9077,7 @@ const VIEW_META = {
   aula:          { family: 'aprender',    title: 'Centro docente', audience: 'Pensada para aula, investigación inicial y transferencia', goal: 'Pregunta principal: qué materiales, datos y productos se pueden construir', description: 'Reúne banco de datos exportable, materiales por nivel, itinerarios de investigación y rutas de trabajo para convertir el atlas en laboratorio docente.' },
   recursos:      { family: 'aprender',    title: 'Banco de recursos', audience: 'Pensado para docentes, estudiantes y preparación de actividades', goal: 'Pregunta principal: qué recurso usar para cada producto de aula', description: 'Organiza enlaces internos, fuentes verificadas, plantillas y propuestas de uso para preparar sesiones, trabajos, debates y ejercicios con evidencia.' },
   itinerarios:   { family: 'aprender',    title: 'Itinerarios',   audience: 'Diseñada para aula, exposición y estudio guiado',     goal: 'Pregunta principal: por dónde conviene empezar a enseñar',      description: 'Organiza rutas de aprendizaje con objetivos, preguntas y productos académicos para convertir el atlas en secuencia docente.' },
-  dispersal:     { family: 'aprender',    title: 'Simulador',     audience: 'Muy útil para aprendizaje visual y explicación oral', goal: 'Pregunta principal: cómo se expanden los linajes en el espacio', description: 'Anima la dispersión de distintos linajes y permite pausar la lectura para discutir coexistencias, rutas y contexto ambiental.' },
+  dispersal:     { family: 'aprender',    title: 'Simulador',     audience: 'Muy útil para aprendizaje visual y explicación oral', goal: 'Pregunta principal: dónde hay restos de Homo sapiens en cada momento', description: 'Muestra en el mapa nueve lugares, con su edad y su fuente, y permite detener el tiempo para comentar lo que se ve.' },
   constructor:   { family: 'aprender',    title: 'Constructor',   audience: 'Idónea para aprendizaje activo y evaluación formativa', goal: 'Pregunta principal: cómo se construye una hipótesis filogenética', description: 'Invita a construir árboles propios y comparar hipótesis, haciendo visible el razonamiento cladístico paso a paso.' },
   /* v30 — cuatro vistas nuevas */
   estratigrafia: { family: 'investigar',  title: 'Estratigrafía',    audience: 'Ideal para secundaria, bachillerato y metodología arqueológica', goal: 'Pregunta principal: qué orden temporal revelan las capas y qué método data cada una', description: 'Perfil estratigráfico interactivo de yacimientos clave con modo de inferencia para practicar ordenación temporal antes de revelar edades absolutas.' },
@@ -9110,12 +9110,12 @@ const VIEW_HERO_META = {
   aula: { kicker: 'Centro docente', badge: 'Materiales y datos', question: 'Esta vista convierte el atlas en un espacio de trabajo: banco de datos, tareas evaluables y rutas para investigar.', steps: ['Elija nivel educativo o seminario.', 'Exporte el banco de datos visible.', 'Cierre con un producto verificable y una reflexión metodológica.'], pills: ['Banco de datos', 'Guía docente', 'Investigación'] },
   recursos: { kicker: 'Banco de aula', badge: 'Recursos listos para usar', question: 'Elija primero el producto que quiere conseguir: debate, ficha, mapa, comparación, lectura crítica o actividad de evaluación.', steps: ['Seleccione una categoría.', 'Abra el recurso interno o la fuente primaria.', 'Asocie cada recurso a una tarea concreta.'], pills: ['Plantillas', 'Fuentes', 'Actividades', 'Evaluación'] },
   itinerarios: { kicker: 'Secuencia docente', badge: 'Aula y exposición', question: 'La clave aquí es usar el atlas como recorrido guiado, no solo como base de consulta libre.', steps: ['Elija una ruta.', 'Siga regiones o taxones propuestos.', 'Cierre con un producto evaluable.'], pills: ['Guías de clase', 'Objetivos', 'Evaluación'] },
-  dispersal: { kicker: 'Simulación', badge: 'Aprendizaje visual', question: 'Sirve para transformar la dispersión en proceso observable y no en una lista de flechas aprendida de memoria.', steps: ['Active un linaje.', 'Pause en momentos clave.', 'Compare rutas y coexistencias.'], pills: ['Animación', 'Migraciones', 'Explicación oral'] },
+  dispersal: { kicker: 'Simulación', badge: 'Aprendizaje visual', question: 'Sirve para transformar la dispersión en proceso observable y no en una lista de flechas aprendida de memoria.', steps: ['Pulse «Reproducir» o mueva el control del tiempo.', 'Deténgase cada vez que aparezca un lugar y lea su edad.', 'Compare los lugares de fuera de África y responda: ¿una salida o varias?'], pills: ['Animación', 'Fuera de África', 'Explicación oral'] },
   constructor:   { kicker: 'Aprender construyendo',  badge: 'Práctica guiada',        question: 'Esta vista funciona mejor si se entiende antes que un árbol es una hipótesis justificable, no un dibujo libre.',                                                                              steps: ['Seleccione pocos taxones al inicio.', 'Conecte ramas con criterio.', 'Compare su resultado con hipótesis publicadas.'],                                                            pills: ['Trabajo activo', 'Hipótesis', 'Cladística aplicada'] },
   /* ── Vistas de la familia investigar — añadidas v33 ───────── */
   estratigrafia: { kicker: 'Registro fósil en capas', badge: 'Método estratigráfico',   question: 'Un perfil estratigráfico no es un dibujo de capas: es un argumento temporal. Léalo como si cada estrato fuera una oración en una historia que puede tener páginas arrancadas.',                   steps: ['Elija un yacimiento y observe el perfil completo.', 'Active el Modo inferencia y razone el orden antes de revelar edades.', 'Relacione la litología y la fauna con el método de datación aplicado.'], pills: ['Yacimientos clave', 'Modo inferencia', 'Datación integrada', 'Pensamiento temporal'] },
   tafonomia:     { kicker: 'Epistemología del fósil', badge: 'Sesgo y preservación',    question: 'El registro fósil no es una fotografía del pasado: es lo que sobrevivió a un filtro tafonómico. Manipule las variables y pregúntese qué inferencias serían válidas con ese registro.',                steps: ['Ajuste las condiciones de preservación.', 'Observe qué elementos esqueléticos sobreviven.', 'Formule qué conclusiones serían válidas y cuáles no con ese registro.'],                  pills: ['Sesgo de muestreo', 'Supervivencia esquelética', 'Metacognición científica'] },
-  introgresion:  { kicker: 'Genómica de la mezcla',  badge: 'Flujo génico documentado', question: 'La introgresión arcaica no es una anomalía: es parte de la historia evolutiva de Homo sapiens. Cada flecha del diagrama representa un hallazgo con DOI publicado, no una especulación.',         steps: ['Pulse cada evento para leer su evidencia.', 'Distinga certeza (porcentaje documentado) de incertidumbre (PROVISIONAL).', 'Relacione el rasgo adaptativo con el contexto ecológico del receptor.'], pills: ['ADN antiguo', 'Rasgos adaptativos', 'Evidencia documentada', 'Flujo génico'] }
+  introgresion:  { kicker: 'Genómica de la mezcla',  badge: 'Flujo génico documentado', question: 'La introgresión arcaica no es una anomalía: es parte de la historia evolutiva de Homo sapiens. Cada flecha representa un estudio publicado, con su DOI; el del linaje africano se discute.',         steps: ['Pulse cada evento para leer su evidencia.', 'Distinga certeza (porcentaje documentado) de incertidumbre (PROVISIONAL).', 'Relacione el rasgo adaptativo con el contexto ecológico del receptor.'], pills: ['ADN antiguo', 'Rasgos adaptativos', 'Evidencia documentada', 'Flujo génico'] }
 };
 
 /* 25-12-2026 · «Pregunta guía» encabezaba frases que no eran preguntas. Cada vista tiene ahora la suya; la frase anterior
@@ -9209,7 +9209,7 @@ const VIEW_EXIT_PRODUCTS = {
   aula: 'Una secuencia de clase: objetivo, recurso, actividad y criterio de evaluación.',
   recursos: 'Un recurso elegido con uso concreto: para qué tarea sirve y qué producto genera.',
   itinerarios: 'Un recorrido de aprendizaje con inicio, dos paradas y producto final.',
-  dispersal:     'Una explicación oral de una ruta de dispersión con pausa, comparación y cautela.',
+  dispersal:     'Una explicación oral de por qué se habla de varias salidas de África, con los lugares, sus edades y las dudas.',
   constructor:   'Un árbol propio defendido con tres decisiones y una revisión crítica.',
   /* ── Vistas de la familia investigar — añadidas v33 ──────── */
   estratigrafia: 'Una lectura de perfil estratigráfico: ordene las capas, identifique el método de datación de cada una y formule una pregunta que el registro no puede responder aún.',
@@ -17247,7 +17247,9 @@ const PALEOGENOMICS_LATEST_REFERENCES = [
   {a:'Iasi et al.', y:2024, t:'Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans', j:'Science', d:'10.1126/science.adq3010', kind:'primary', status:'verified'},
   {a:'Sümer et al.', y:2024, t:'Earliest modern human genomes constrain timing of Neanderthal admixture', j:'Nature', d:'10.1038/s41586-024-08420-x', kind:'primary', status:'verified'},
   {a:'Ongaro & Huerta-Sanchez', y:2024, t:'A history of multiple Denisovan introgression events in modern humans', j:'Nature Genetics', d:'10.1038/s41588-024-01960-y', kind:'synthesis', status:'verified'},
-  {a:'Jakobsson et al.', y:2026, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'}
+  {a:'Jakobsson et al.', y:2026, t:'Homo sapiens-specific evolution unveiled by ancient southern African genomes', j:'Nature', d:'10.1038/s41586-025-09811-4', kind:'primary', status:'verified'},
+  {a:'Fu et al.', y:'2025a', t:'The proteome of the late Middle Pleistocene Harbin individual', j:'Science', d:'10.1126/science.adu9677', kind:'primary', status:'verified'},
+  {a:'Fu et al.', y:'2025b', t:'Denisovan mitochondrial DNA from dental calculus of the >146,000-year-old Harbin cranium', j:'Cell', d:'10.1016/j.cell.2025.05.040', kind:'primary', status:'verified'}
 ];
 
 const PALEOPROTEOMICS_REFERENCES = {
@@ -17579,8 +17581,8 @@ const GENOMICS_DATA = [
     color: '#1a4fa0',
     summary: 'Genomas de alta cobertura permiten estimar mezcla con Homo sapiens, selección posterior y adaptación a ambientes pleistocenos. Los estudios 2024-2025 sitúan la mezcla principal hace unos 50,5-43,5 ka (Iasi et al.) o 49-45 ka (Sümer et al.).',
     intro: [
-      ['ADN neandertal en humanos no africanos', 2, '≈2 %'],
-      ['Mezcla principal H. sapiens-neandertal', 3.5, '50,5-43,5 ka']
+      ['ADN neandertal en humanos no africanos', [1.8, 2.6], '1,8-2,6 %'],
+      ['Mezcla principal H. sapiens-neandertal', null, '50,5-43,5 ka']
     ],
     genes: ['FOXP2', 'MC1R', 'HLA', 'OAS'],
     caution: 'La introgresión varía por población y región genómica; no equivale a rasgos visibles simples.'
@@ -17591,8 +17593,8 @@ const GENOMICS_DATA = [
     color: '#4f79b7',
     summary: 'Linaje identificado primero por ADN; la revisión de 2024 sintetiza al menos tres episodios de introgresión desde poblaciones denisovanas diferenciadas.',
     intro: [
-      ['ADN denisovano en Oceanía', 5, '4-6 %'],
-      ['Alelo EPAS1 en poblaciones tibetanas', 2, 'adaptativo']
+      ['ADN denisovano en Melanesia', [1.9, 6], '1,9-6 %'],
+      ['Alelo EPAS1 en poblaciones tibetanas', null, 'adaptativo']
     ],
     genes: ['EPAS1', 'TBX15', 'WARS2', 'HLA'],
     caution: 'La anatomía denisovana sigue pobremente documentada frente a su genómica; puede representar varias poblaciones asiáticas.'
@@ -17603,8 +17605,8 @@ const GENOMICS_DATA = [
     color: '#0e7f65',
     summary: 'La historia genómica muestra expansión africana, estructura profunda dentro de África y mezcla con linajes arcaicos. Genomas africanos antiguos publicados en 2026 refuerzan la persistencia de diversidad regional profunda.',
     intro: [
-      ['Introgresión arcaica fuera de África', 3, 'variable'],
-      ['Estructura africana profunda', 2, 'inferida']
+      ['Introgresión arcaica fuera de África', null, 'variable'],
+      ['Estructura africana profunda', null, 'inferida']
     ],
     genes: ['FOXP2', 'AMY1', 'SLC24A5', 'LCT'],
     caution: 'No equivale a una sustitución simple: hubo mezcla, extinciones locales, cuellos de botella y estructura poblacional.'
@@ -17613,13 +17615,13 @@ const GENOMICS_DATA = [
     id: 'longi',
     label: 'Homo longi / grupos asiáticos medios',
     color: '#2f6f88',
-    summary: 'Sin genoma directo publicado para el holotipo; se incluye como nodo comparativo por su posible relación con poblaciones asiáticas arcaicas.',
+    summary: 'No hay genoma nuclear del cráneo de Harbin. En 2025 se leyeron sus proteínas y el ADN mitocondrial de su sarro dental, y ambos lo vinculan a los denisovanos (Fu et al., 2025a, 2025b).',
     intro: [
-      ['ADN directo del holotipo', 0, 'no disponible'],
-      ['Hipótesis de afinidad denisovana', 1, 'debatida']
+      ['ADN mitocondrial del sarro dental', null, 'línea denisovana'],
+      ['Genoma nuclear', null, 'no disponible']
     ],
-    genes: ['sin ADN', 'morfología', 'proteómica futura'],
-    caution: 'Panel deliberadamente marcado como inferencial, no como evidencia genómica directa.'
+    genes: ['ADN mitocondrial', '95 proteínas', 'sin genoma nuclear'],
+    caution: 'El ADN mitocondrial solo informa de la línea materna. Sigue en discusión si Homo longi es el nombre válido de los denisovanos.'
   }
 ];
 
@@ -17646,7 +17648,7 @@ function renderGenomicsView() {
       <p>${escapeHtmlAttr(item.summary)}</p>
       ${item.intro.map(([label,value,txt]) => `<div class="introgression-row">
         <label><span>${escapeHtmlAttr(label)}</span><span>${escapeHtmlAttr(txt)}</span></label>
-        <div class="introgression-track"><div class="introgression-fill" style="width:${Math.min(100, value * 14)}%"></div></div>
+        ${Array.isArray(value) ? `<div class="pb-rango" aria-hidden="true"><i style="width:${value[1] * 10}%"></i><b style="width:${value[0] * 10}%"></b></div><div class="pb-rango-eje" aria-hidden="true"><span>0 %</span><span>5 %</span><span>10 %</span></div>` : ''}
       </div>`).join('')}
       <div class="gene-chip-row">${item.genes.map(g => `<span class="gene-chip">${escapeHtmlAttr(g)}</span>`).join('')}</div>
       <p style="margin-top:10px;color:var(--text-hint)">${escapeHtmlAttr(item.caution)}</p>
@@ -17674,20 +17676,19 @@ function renderGenomicsView() {
     </div>` : ''}
     ${cards || `<div class="cmp-placeholder">No hay linajes con datos genómicos visibles en el filtro de clado actual.</div>`}
     <div class="genome-tree">
-      <svg viewBox="0 0 900 210" role="img" aria-label="Árbol simplificado de distancias genéticas arcaicas">
-        <line x1="80" y1="105" x2="250" y2="105" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="250" y1="105" x2="440" y2="55" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="250" y1="105" x2="440" y2="155" stroke="#8f8174" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="55" x2="650" y2="35" stroke="#1a4fa0" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="55" x2="650" y2="78" stroke="#4f79b7" stroke-width="4" stroke-linecap="round"/>
-        <line x1="440" y1="155" x2="650" y2="155" stroke="#0e7f65" stroke-width="4" stroke-linecap="round"/>
-        <path d="M650 35 C720 42 730 130 650 155" fill="none" stroke="#a06b3f" stroke-width="2.2" stroke-dasharray="6 4"/>
-        <path d="M650 78 C722 92 730 135 650 155" fill="none" stroke="#4f79b7" stroke-width="2.2" stroke-dasharray="6 4"/>
-        <text x="75" y="96" font-family="'JetBrains Mono',monospace" font-size="13" fill="#6a5f55" text-anchor="end">Homo medio</text>
-        <text x="665" y="39" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#1a4fa0">Neandertal</text>
-        <text x="665" y="82" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#4f79b7">Denisovano</text>
-        <text x="665" y="159" font-family="'Source Sans 3',sans-serif" font-size="15" font-weight="800" fill="#0e7f65">H. sapiens</text>
-        <text x="735" y="118" font-family="'JetBrains Mono',monospace" font-size="12" fill="#8a5a00">introgresión</text>
+      <svg viewBox="0 0 450 200" role="img" aria-label="Árbol simplificado: de una población ancestral salen la rama de neandertales y denisovanos y la de Homo sapiens; dos líneas discontinuas unen neandertales y denisovanos con Homo sapiens e indican introgresión">
+        <path d="M12 100 H96 L190 48 M96 100 L190 152" fill="none" stroke="#8f8174" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M190 48 L300 26" stroke="#1a4fa0" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M190 48 L300 76" stroke="#8b2be2" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M190 152 H300" stroke="#2b3a2c" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M304 26 C352 40 352 132 304 150" fill="none" stroke="#1a4fa0" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M304 78 C330 92 330 130 304 148" fill="none" stroke="#8b2be2" stroke-width="2" stroke-dasharray="6 4"/>
+        <text x="12" y="88" font-size="18" fill="#4a423a">Población</text>
+        <text x="12" y="122" font-size="18" fill="#4a423a">ancestral</text>
+        <text x="312" y="24" font-size="18.5" font-weight="700" fill="#1a4fa0">Neandertal</text>
+        <text x="348" y="80" font-size="18.5" font-weight="700" fill="#7322c0">Denisovano</text>
+        <text x="312" y="174" font-size="18.5" font-weight="700" fill="#2b3a2c"><tspan font-style="italic">H. sapiens</tspan></text>
+        <text x="348" y="118" font-size="18" fill="#4a423a">introgresión</text>
       </svg>
     </div>
     <div class="pg-refs" style="margin-top:14px">
@@ -20689,7 +20690,7 @@ function introgFecha(ev) {
 const INTROGRESSION_EVENTS = [
   {
     id: 'nea_to_eur_asia',
-    from: 'Neanderthal',
+    from: 'Neandertal',
     to: 'H. sapiens\n(Europa/Asia)',
     pct_min: 1.8, pct_max: 2.6,
     ka_min: 43.5, ka_max: 50.5,
@@ -20704,11 +20705,11 @@ const INTROGRESSION_EVENTS = [
   {
     id: 'den_to_melanesia',
     from: 'Denisovano',
-    to: 'H. sapiens\n(Melanesia/Oceanía)',
-    pct_min: 4, pct_max: 6,
+    to: 'H. sapiens\n(Melanesia)',
+    pct_min: 1.9, pct_max: 6,
     ka_min: null, ka_max: null,
     traits: ['Variantes del sistema inmunitario'],
-    description: 'Los melanesios y aborígenes australianos conservan más ADN denisovano que otras poblaciones. En Melanesia se calculó entre un 4 % y un 6 % (Reich et al., 2010). La variante de EPAS1 de los tibetanos procede de otro episodio de mezcla (Zhang et al., 2021).',
+    description: 'Los melanesios y aborígenes australianos conservan más ADN denisovano que otras poblaciones. En Melanesia, un cálculo de 2010 dio entre un 4 % y un 6 % (Reich et al., 2010) y otro posterior, entre un 1,9 % y un 3,4 % (Vernot et al., 2016, 10.1126/science.aad9416). La variante de EPAS1 de los tibetanos procede de otro episodio de mezcla (Zhang et al., 2021).',
     doi: '10.1038/nature09710',
     doi_label: 'Reich et al. 2010, Nature',
     color: '#8b2be2',
@@ -20725,28 +20726,28 @@ const INTROGRESSION_EVENTS = [
     description: 'Una fracción pequeña pero funcionalmente significativa del genoma tibetano procede de denisovanos. El gen EPAS1 confiere adaptación a bajos niveles de oxígeno en altitudes superiores a 4000 m.',
     doi: '10.1038/nature13408',
     doi_label: 'Huerta-Sánchez et al. 2014, Nature',
-    color: '#7a00c8',
+    color: '#8b2be2',
     fromPos: { x: 260, y: 100 },
     toPos:   { x: 360, y: 100 }
   },
   {
     id: 'nea_to_africa',
     from: 'H. sapiens\n(Eurasia)',
-    to: 'H. sapiens\n(África Subsahariana)',
-    pct_min: null, pct_max: null, cifra: 'unos 17 millones de pares de bases',
+    to: 'H. sapiens\n(África subsahariana)',
+    pct_min: null, pct_max: null, cifra: 'unos 17 millones de letras de ADN',
     ka_min: null, ka_max: null,
     traits: ['Sin rasgos comprobados aquí'],
     description: 'Las personas africanas estudiadas conservan cerca de un tercio de la secuencia neandertal que se halla fuera de África. Se explica por migraciones de regreso desde Eurasia y por una mezcla más antigua, de humanos modernos a neandertales, que hace que ambos compartan secuencias.',
     doi: '10.1016/j.cell.2020.01.012',
     doi_label: 'Chen et al. 2020, Cell',
-    color: '#0a6b49',
+    color: '#2b3a2c',
     fromPos: { x: 340, y: 60 },
     toPos:   { x: 180, y: 150 }
   },
   {
     id: 'arcaic_afr_to_afr',
     from: 'Arcaico africano\n[PROVISIONAL]',
-    to: 'H. sapiens\n(W-C África)',
+    to: 'H. sapiens\n(África occidental)',
     pct_min: 2.0, pct_max: 19.0,
     ka_min: 6, ka_max: 124,
     traits: ['Origen discutido'],
@@ -20782,10 +20783,10 @@ function renderIntrogressionView() {
   if (!el) return;
 
   const legendHtml = [
-    { label:'Neanderthal', color:'#1a4fa0' },
+    { label:'Neandertal', color:'#1a4fa0' },
     { label:'Denisovano', color:'#8b2be2' },
     { label:'Arcaico africano', color:'#c07800' },
-    { label:'H. sapiens', color:'#0a6b49' }
+    { label:'H. sapiens', color:'#2b3a2c' }
   ].map(n => `
     <div class="introg-legend-item" role="listitem">
       <div class="introg-legend-dot" style="background:${n.color}"></div>
@@ -20805,7 +20806,7 @@ function renderIntrogressionView() {
       </div>
     </div>
     <p style="font-size:0.71rem;color:var(--text-hint);font-family:var(--font-mono);margin-top:12px;line-height:1.5">
-      Grosor de flecha proporcional al porcentaje máximo documentado. Los porcentajes son estimaciones con márgenes de incertidumbre. [PROVISIONAL] indica que la identidad del donante no está confirmada por fósiles con ADN recuperable.
+      El color indica el donante. La anchura de la flecha es proporcional al porcentaje de ADN heredado: el tono oscuro marca el valor más bajo de las estimaciones y el claro, el más alto. La línea discontinua indica que no se da un porcentaje. [PROVISIONAL] indica que la identidad del donante no está confirmada por fósiles con ADN recuperable.
     </p>`;
 }
 
@@ -20917,10 +20918,7 @@ function _buildIntrogPanel() {
   if (!ev) return '';
 
   const isProvisional = ev.description.includes('[PROVISIONAL]');
-  const pctMid = (ev.pct_min + ev.pct_max) / 2;
-  // Escala visual: máximo documentado es ~19% (arcaico africano), mapeamos 0-20% → 0-100% visual
-  const PCT_VISUAL_MAX = 20;
-  const pctFillW = Math.min(100, Math.round((pctMid / PCT_VISUAL_MAX) * 100));
+  const PCT_VISUAL_MAX = 20;   // escala de la barra: la estimación más alta es del 19 %
 
   const traitHtml = ev.traits.map(t => `<span class="introg-trait-chip">${escapeHtmlText(t)}</span>`).join('');
 
@@ -20935,11 +20933,9 @@ function _buildIntrogPanel() {
         <span>Herencia estimada</span>
         <span>${introgCifra(ev)}</span>
       </div>
-${ev.pct_max === null ? '' : `      <div class="introg-pct-track" role="progressbar"
-           aria-valuenow="${pctMid}" aria-valuemin="0" aria-valuemax="20"
-           aria-label="Porcentaje de herencia: ${introgCifra(ev)}">
-        <div class="introg-pct-fill" style="width:${pctFillW}%;background:${ev.color}"></div>
-      </div>`}
+${ev.pct_max === null ? '' : `      <div class="pb-rango" role="img" aria-label="Porcentaje de herencia: ${introgCifra(ev)}, en una escala de 0 a 20 %">
+        <i style="width:${ev.pct_max / PCT_VISUAL_MAX * 100}%;background:${ev.color}"></i><b style="width:${ev.pct_min / PCT_VISUAL_MAX * 100}%;background:${ev.color}"></b>
+      </div><div class="pb-rango-eje" aria-hidden="true"><span>0 %</span><span>10 %</span><span>20 %</span></div>`}
     </div>
     <div style="margin:10px 0">
       <strong style="font-size:0.69rem;text-transform:uppercase;letter-spacing:0.07em;color:var(--text-hint);font-family:var(--font-mono)">Rasgos adaptativos asociados</strong>

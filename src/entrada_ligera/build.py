@@ -1083,7 +1083,8 @@ CORRECCIONES_2026_12_31 = {'ergaster': {'descripcion': [(' Probablemente fue el 
                               'compatibles; el lugar no se conoce con seguridad')],
              'debate': [('La presencia de 1–4% de ADN neandertal en',
                          'La presencia de en torno al 2 % de ADN neandertal en')]},
- 'sapiens': {'debate': [('(1–4% neandertal,', '(en torno al 2 % neandertal,')]},
+ 'sapiens': {'debate': [('(1–4% neandertal,', '(en torno al 2 % neandertal,'),
+                        ('4–6% denisovano en melanesios)', 'entre un 2 % y un 6 % denisovano en Melanesia, según el estudio)')]},
  'afarensis': {'descripcion': [('es la especie australopitecina más longeva y geográficamente distribuida.',
                                 'es una de las especies de australopitecos mejor documentadas en el tiempo y en el '
                                 'espacio.')]},
