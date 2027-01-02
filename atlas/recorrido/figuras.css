@@ -88,6 +88,20 @@
 .pb-figura .f-falla{fill:none;stroke:var(--tinta);stroke-width:2.5;stroke-dasharray:8 5}
 .pb-figura .f-volcan{fill:color-mix(in srgb,var(--tinta-3) 55%,var(--superficie));stroke:var(--tinta-3)}
 .pb-figura .f-papel{fill:var(--superficie)}
+/* 02-01-2027 · corte o pisoteo, y secuencia del Rift */
+.pb-figura .f-lupa{fill:#f3ecdc}
+.pb-figura .f-aro{fill:none;stroke:var(--tinta-2);stroke-width:3}
+.pb-figura .f-surco{fill:#a87449}
+.pb-figura .f-surco-hondo{fill:none;stroke:#4a2a16;stroke-width:3.5}
+.pb-figura .f-surco-ancho{fill:none;stroke:#cfa97c;stroke-width:22;stroke-linecap:butt}
+.pb-figura .f-raya{fill:none;stroke:#7a4a2a;stroke-width:1}
+.pb-figura .f-rasguno{fill:none;stroke:#9a6a45;stroke-width:1.2;stroke-linecap:round}
+.pb-figura .f-cielo{fill:color-mix(in srgb,var(--tinta-3) 14%,var(--superficie))}
+.pb-figura .f-humo{fill:none;stroke:color-mix(in srgb,var(--tinta) 45%,var(--superficie));stroke-width:5;stroke-linecap:round}
+.pb-figura .f-lluvia{stroke:color-mix(in srgb,var(--tinta) 60%,var(--superficie));stroke-width:1.6;stroke-linecap:round;fill:none}
+.pb-figura .f-grano{stroke:var(--tierra);stroke-width:2;stroke-linecap:round;fill:none}
+.pb-figura .f-perfil{fill:none;stroke:var(--tinta-2);stroke-width:1.2;stroke-linejoin:round}
+.pb-figura .f-esquirla{fill:none;stroke:#f3ecdc;stroke-width:2.5;stroke-linecap:round}
 
 /* Parentesco */
 .pb-figura .f-nodo{fill:var(--superficie);stroke:var(--tinta-2);stroke-width:2.5}
